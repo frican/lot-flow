@@ -40,7 +40,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-22",
     "lastSeen": "2026-11-09",
     "listedDays": 58,
@@ -64,22 +64,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 13812,
-      "expected": 13950,
+      "marketValue": 15598,
+      "expected": 15754,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 1648,
-      "dealPct": 0.1182,
-      "rating": "overpriced",
-      "dealScore": 0.25,
-      "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
-      "ratingConfident": false,
+      "dealDelta": -156,
+      "dealPct": -0.0099,
+      "rating": "fair",
+      "dealScore": 0.571,
+      "basis": "cohort",
+      "cohortN": 7,
+      "confidence": 0.792,
+      "ratingConfident": true,
       "signals": {
         "listedDays": 58,
-        "cohortMedianDaysListed": 76,
+        "cohortMedianDaysListed": 68,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -100,7 +100,8 @@
         "price": null
       }
     ],
-    "stock": "No"
+    "stock": "No",
+    "exitReason": "unseen"
   },
   {
     "id": "api-lpsed3ka0nl054866",
@@ -119,7 +120,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2022,
     "mileage": 15037,
-    "price": 21500,
+    "price": 21000,
     "priceBasis": "listing",
     "dealer": "Gas Charged Motors",
     "dealerId": "d_c6dc7bf3edb8e59c",
@@ -135,22 +136,26 @@
     "url": "https://www.autolist.com/polestar-2#vin=LPSED3KA0NL054866",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=LPSED3KA0NL054866&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/LPSED3KA0NL054866-1.jpg",
-    "photoCount": 1,
+    "photoCount": 55,
     "baseMsrp": 49900,
     "squishVin": "LPSED3KANL",
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Lease",
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 10,
+    "lastSeen": "2026-12-01",
+    "listedDays": 31,
     "priceHistory": [
       {
         "date": "2026-11-09",
         "price": 21500
+      },
+      {
+        "date": "2026-11-23",
+        "price": 21000
       }
     ],
     "sellerType": "independent",
@@ -159,16 +164,76 @@
     "powertrainVerifiedBy": "single",
     "powertrainFlagged": false,
     "powertrainConflict": false,
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
-    "trimFlagged": true,
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 19870,
+      "expected": 20069,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": 931,
+      "dealPct": 0.0464,
+      "rating": "fair",
+      "dealScore": 0.429,
+      "basis": "cohort",
+      "cohortN": 7,
+      "confidence": 0.792,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 31,
+        "cohortMedianDaysListed": 68,
+        "priceDrop": {
+          "total": 500,
+          "pct": -0.0233,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-11-09"
+    "searchedAt": "2026-12-01",
+    "trimSearch": "Long Range Dual Motor",
+    "powertrainSearch": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "pointev.com",
+        "trim": "Long Range Dual Motor",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "Long Range Dual Motor",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 15037,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "Long Range Dual Motor",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-lpsed3ka1nl052527",
@@ -305,22 +370,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21161,
-      "expected": 21373,
+      "marketValue": 18722,
+      "expected": 18909,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 102,
-      "dealPct": 0.0048,
-      "rating": "fair",
-      "dealScore": 0.75,
-      "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
-      "ratingConfident": false,
+      "dealDelta": 2566,
+      "dealPct": 0.1357,
+      "rating": "overpriced",
+      "dealScore": 0.0,
+      "basis": "cohort",
+      "cohortN": 7,
+      "confidence": 0.792,
+      "ratingConfident": true,
       "signals": {
         "listedDays": 74,
-        "cohortMedianDaysListed": 76,
+        "cohortMedianDaysListed": 68,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -398,7 +463,7 @@
     "url": "https://www.grandkennesaw.com/used-polestar/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=LPSED3KA4NL053851&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/LPSED3KA4NL053851-1.jpg",
-    "photoCount": 1,
+    "photoCount": 93,
     "baseMsrp": 49900,
     "squishVin": "LPSED3KANL",
     "accidentCount": 0,
@@ -406,10 +471,10 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 92,
+    "lastSeen": "2026-11-16",
+    "listedDays": 137,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -434,22 +499,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24846,
-      "expected": 25094,
+      "marketValue": 20288,
+      "expected": 20491,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -4806,
-      "dealPct": -0.1915,
-      "rating": "great",
-      "dealScore": 1.0,
-      "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
-      "ratingConfident": false,
+      "dealDelta": -203,
+      "dealPct": -0.0099,
+      "rating": "fair",
+      "dealScore": 0.714,
+      "basis": "cohort",
+      "cohortN": 7,
+      "confidence": 0.792,
+      "ratingConfident": true,
       "signals": {
-        "listedDays": 92,
-        "cohortMedianDaysListed": 76,
+        "listedDays": 137,
+        "cohortMedianDaysListed": 68,
         "priceDrop": {
           "total": 4000,
           "pct": -0.1647,
@@ -508,7 +573,8 @@
       }
     ],
     "trimSite": "Long Range Dual Motor",
-    "stock": "NL053851"
+    "stock": "NL053851",
+    "exitReason": "unseen"
   },
   {
     "id": "api-lpsed3ka5nl056595",
@@ -597,10 +663,10 @@
     "engine": "electric",
     "year": 2022,
     "mileage": 51600,
-    "price": 18500,
+    "price": 16900,
     "priceBasis": "listing",
     "dealer": "100hp Auto Sales",
-    "dealerId": "d_c43595371350e1eb",
+    "dealerId": "d_5a7b889e93e72684",
     "distanceMi": 18,
     "state": "GA",
     "city": "Peachtree Corners",
@@ -613,7 +679,7 @@
     "url": "https://www.carfax.com/vehicle/LPSED3KA6NL060669",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=LPSED3KA6NL060669&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/LPSED3KA6NL060669-1.jpg",
-    "photoCount": 17,
+    "photoCount": 18,
     "baseMsrp": 49900,
     "squishVin": "LPSED3KANL",
     "accidentCount": 0,
@@ -623,8 +689,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 58,
+    "lastSeen": "2026-11-30",
+    "listedDays": 80,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -633,6 +699,10 @@
       {
         "date": "2026-11-09",
         "price": 18500
+      },
+      {
+        "date": "2026-11-30",
+        "price": 16900
       }
     ],
     "sellerType": "independent",
@@ -655,7 +725,7 @@
       "rating": "branded",
       "ratingConfident": true
     },
-    "searchedAt": "2026-11-09",
+    "searchedAt": "2026-12-01",
     "trimSearch": "Long Range Dual Motor Performance",
     "verifyLog": [
       {
@@ -713,7 +783,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2022,
     "mileage": 21532,
-    "price": 20000,
+    "price": 19500,
     "priceBasis": "listing",
     "dealer": "Gas Charged Motors",
     "dealerId": "d_c6dc7bf3edb8e59c",
@@ -729,18 +799,18 @@
     "url": "https://www.autolist.com/polestar-2#vin=LPSED3KA6NL077570",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=LPSED3KA6NL077570&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/LPSED3KA6NL077570-1.jpg",
-    "photoCount": 1,
+    "photoCount": 53,
     "baseMsrp": 49900,
     "squishVin": "LPSED3KANL",
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Personal Use",
-    "flagged": true,
-    "gone": false,
+    "flagged": false,
+    "gone": true,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 54,
+    "lastSeen": "2026-11-24",
+    "listedDays": 68,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -749,6 +819,10 @@
       {
         "date": "2026-11-09",
         "price": 20000
+      },
+      {
+        "date": "2026-11-23",
+        "price": 19500
       }
     ],
     "sellerType": "independent",
@@ -758,16 +832,65 @@
     "powertrainVerifiedBy": "single",
     "powertrainFlagged": false,
     "powertrainConflict": false,
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
-    "trimFlagged": true,
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 19597,
+      "expected": 19793,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -293,
+      "dealPct": -0.0148,
+      "rating": "fair",
+      "dealScore": 1.0,
+      "basis": "cohort",
+      "cohortN": 7,
+      "confidence": 0.792,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 68,
+        "cohortMedianDaysListed": 68,
+        "priceDrop": {
+          "total": 1000,
+          "pct": -0.0488,
+          "drops": 2
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-11-09"
+    "searchedAt": "2026-11-24",
+    "trimSearch": "Long Range Dual Motor",
+    "verifyLog": [
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "Long Range Dual Motor",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "Long Range Dual Motor",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-lpsed3ka7nl073074",
@@ -783,10 +906,10 @@
     "series": "Long Range Dual Motor 4dr Hatchback AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2022,
     "mileage": 66250,
-    "price": 18475,
+    "price": 16977,
     "priceBasis": "listing",
     "dealer": "Carvilla",
     "dealerId": "d_d1b1a05ac2cd3504",
@@ -802,7 +925,7 @@
     "url": "https://www.carvilla.com/details-2022-polestar-2-long_range_dual_motor-used-lpsed3ka7nl073074.html",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=LPSED3KA7NL073074&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/LPSED3KA7NL073074-1.jpg",
-    "photoCount": 43,
+    "photoCount": 49,
     "baseMsrp": 49900,
     "squishVin": "LPSED3KANL",
     "accidentCount": 0,
@@ -810,10 +933,10 @@
     "oneOwner": false,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 77,
+    "lastSeen": "2026-11-16",
+    "listedDays": 85,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -822,6 +945,10 @@
       {
         "date": "2026-11-09",
         "price": 18475
+      },
+      {
+        "date": "2026-11-16",
+        "price": 16977
       }
     ],
     "sellerType": "independent",
@@ -838,26 +965,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 18789,
-      "expected": 18225,
+      "marketValue": 17713,
+      "expected": 17182,
       "adjustments": {
         "owners": -0.03
       },
-      "dealDelta": 250,
-      "dealPct": 0.0137,
+      "dealDelta": -205,
+      "dealPct": -0.0119,
       "rating": "fair",
-      "dealScore": 0.5,
-      "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
-      "ratingConfident": false,
+      "dealScore": 0.857,
+      "basis": "cohort",
+      "cohortN": 7,
+      "confidence": 0.792,
+      "ratingConfident": true,
       "signals": {
-        "listedDays": 77,
-        "cohortMedianDaysListed": 76,
+        "listedDays": 85,
+        "cohortMedianDaysListed": 68,
         "priceDrop": {
-          "total": 1800,
-          "pct": -0.0888,
-          "drops": 1
+          "total": 3298,
+          "pct": -0.1627,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -877,7 +1004,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-lpsed3ka7nl075973",
@@ -980,7 +1108,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2022,
     "mileage": 13065,
-    "price": 20500,
+    "price": 20000,
     "priceBasis": "listing",
     "dealer": "Gas Charged Motors",
     "dealerId": "d_c6dc7bf3edb8e59c",
@@ -996,7 +1124,7 @@
     "url": "https://www.autolist.com/polestar-2#vin=LPSED3KA8NL069406",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=LPSED3KA8NL069406&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/LPSED3KA8NL069406-1.jpg",
-    "photoCount": 1,
+    "photoCount": 57,
     "baseMsrp": 49900,
     "squishVin": "LPSED3KANL",
     "accidentCount": 0,
@@ -1006,8 +1134,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 38,
+    "lastSeen": "2026-12-01",
+    "listedDays": 59,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -1016,6 +1144,10 @@
       {
         "date": "2026-11-09",
         "price": 20500
+      },
+      {
+        "date": "2026-11-23",
+        "price": 20000
       }
     ],
     "sellerType": "independent",
@@ -1025,8 +1157,8 @@
     "powertrainVerifiedBy": "single",
     "powertrainFlagged": false,
     "powertrainConflict": false,
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
+    "trimConfidence": 0.772,
+    "trimVerifiedBy": "search",
     "trimFlagged": true,
     "trimConflict": false,
     "comboConflict": false,
@@ -1034,7 +1166,132 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-11-09"
+    "searchedAt": "2026-12-01",
+    "trimSearch": "Long Range Dual Motor",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "Long Range Dual Motor",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
+  },
+  {
+    "id": "api-lpsed3ka9nl057412",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Long Range Dual Motor",
+    "trimFeed": "Long Range Dual Motor",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Long Range Dual Motor 4dr Hatchback AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "electric",
+    "year": 2022,
+    "mileage": 28815,
+    "price": 21500,
+    "priceBasis": "listing",
+    "dealer": "Gas Charged Motors",
+    "dealerId": "d_c6dc7bf3edb8e59c",
+    "distanceMi": 16,
+    "state": "GA",
+    "city": "Marietta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Gray",
+    "interiorColor": "Gray",
+    "vin": "LPSED3KA9NL057412",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "#7975098504513286799",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=LPSED3KA9NL057412&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/LPSED3KA9NL057412-1.jpg",
+    "photoCount": 1,
+    "baseMsrp": 49900,
+    "squishVin": "LPSED3KANL",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Lease",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-12-01",
+    "listedDays": 23,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 21500
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 19290,
+      "expected": 19483,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": 2017,
+      "dealPct": 0.1035,
+      "rating": "overpriced",
+      "dealScore": 0.286,
+      "basis": "cohort",
+      "cohortN": 7,
+      "confidence": 0.792,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 23,
+        "cohortMedianDaysListed": 68,
+        "negotiability": "medium"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSearch": "Long Range Dual Motor",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "Long Range Dual Motor",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "Long Range Dual Motor",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-lpsed3ka9nl081175",

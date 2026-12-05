@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-09",
+  "generatedAt": "2026-12-01",
   "bands": {
     "great": -0.1,
     "good": -0.05,
@@ -21,13 +21,41 @@
       "parentKey": "Performance|electric",
       "msrp": 68290
     },
+    "2024|Standard|electric": {
+      "year": 2024,
+      "trim": "Standard",
+      "powertrain": "electric",
+      "n": 2,
+      "mileageRange": [
+        2880,
+        19708
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Standard|electric",
+      "msrp": 52000
+    },
+    "2024|Advanced|electric": {
+      "year": 2024,
+      "trim": "Advanced",
+      "powertrain": "electric",
+      "n": 1,
+      "mileageRange": [
+        21592,
+        21592
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Advanced|electric",
+      "msrp": 60550
+    },
     "2024|Performance|electric": {
       "year": 2024,
       "trim": "Performance",
       "powertrain": "electric",
-      "n": 1,
+      "n": 2,
       "mileageRange": [
-        11965,
+        8199,
         11965
       ],
       "theilSen": null,
@@ -38,8 +66,8 @@
   },
   "parents": {
     "Performance|electric": {
-      "slope": -0.335,
-      "intercept": 47786.0
+      "slope": -0.3592,
+      "intercept": 47951.41
     }
   },
   "depreciation": {
@@ -48,9 +76,37 @@
         "year": 2023,
         "age": 3,
         "medianMileage": 36212,
-        "marketValue": 36614,
+        "marketValue": 34942,
         "msrp": 68290,
-        "retained": 0.536
+        "retained": 0.512
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 10082,
+        "marketValue": 44034,
+        "msrp": 69550,
+        "retained": 0.633
+      }
+    ],
+    "Standard|electric": [
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 11294,
+        "marketValue": 31578,
+        "msrp": 52000,
+        "retained": 0.607
+      }
+    ],
+    "Advanced|electric": [
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 21592,
+        "marketValue": 36011,
+        "msrp": 60550,
+        "retained": 0.595
       }
     ]
   }

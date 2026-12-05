@@ -16,7 +16,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2026,
     "mileage": 2134,
-    "price": 34469,
+    "price": 31979,
     "priceBasis": "listing",
     "dealer": "Buddy Chevrolet",
     "dealerId": "d_7b6d7d976effa9bc",
@@ -32,18 +32,18 @@
     "url": "https://buddychevy.com/used/Chevrolet/2026-Chevrolet-Blazer-EV-091d54aaac1848577d092645dce3bcaf.htm",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDARM4TS101913&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GNKDARM4TS101913-1.jpg",
-    "photoCount": 1,
+    "photoCount": 113,
     "baseMsrp": 44700,
     "squishVin": "3GNKDARMTS",
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Lease",
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-11-09",
-    "listedDays": 135,
+    "lastSeen": "2026-11-30",
+    "listedDays": 157,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -52,6 +52,14 @@
       {
         "date": "2026-11-09",
         "price": 34469
+      },
+      {
+        "date": "2026-11-16",
+        "price": 31989
+      },
+      {
+        "date": "2026-11-23",
+        "price": 31979
       }
     ],
     "sellerType": "franchise",
@@ -62,16 +70,39 @@
     "powertrainConflict": false,
     "plantCountry": "Mexico",
     "plantSource": "vin1",
-    "trimConfidence": 0.772,
+    "trimConfidence": 0.92,
     "trimVerifiedBy": "search",
-    "trimFlagged": true,
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 31979,
+      "expected": 32299,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -320,
+      "dealPct": -0.0099,
+      "rating": "fair",
+      "dealScore": 1.0,
+      "basis": "msrp_curve",
+      "cohortN": 1,
+      "confidence": 0.19,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 157,
+        "cohortMedianDaysListed": 157,
+        "priceDrop": {
+          "total": 2500,
+          "pct": -0.0725,
+          "drops": 3
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-11-09",
+    "searchedAt": "2026-11-16",
     "trimSearch": "LT",
     "powertrainSearch": "electric",
     "verifyLog": [
@@ -85,6 +116,17 @@
         "strength": "snippet",
         "mileage": 2134,
         "price": 34499
+      },
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "LT",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 2134,
+        "price": null
       }
     ]
   },

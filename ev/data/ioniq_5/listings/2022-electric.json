@@ -40,7 +40,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-21",
     "lastSeen": "2026-11-09",
     "listedDays": 82,
@@ -74,22 +74,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21560,
-      "expected": 21775,
+      "marketValue": 22430,
+      "expected": 22655,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -840,
-      "dealPct": -0.0386,
-      "rating": "fair",
-      "dealScore": 1.0,
-      "basis": "pooled",
-      "cohortN": 2,
-      "confidence": 0.35,
-      "ratingConfident": false,
+      "dealDelta": -1720,
+      "dealPct": -0.0759,
+      "rating": "good",
+      "dealScore": 0.857,
+      "basis": "cohort",
+      "cohortN": 7,
+      "confidence": 0.792,
+      "ratingConfident": true,
       "signals": {
         "listedDays": 82,
-        "cohortMedianDaysListed": 75,
+        "cohortMedianDaysListed": 35,
         "priceDrop": {
           "total": 1062,
           "pct": -0.0483,
@@ -125,7 +125,8 @@
         "price": null
       }
     ],
-    "powertrainSearch": "electric"
+    "powertrainSearch": "electric",
+    "exitReason": "unseen"
   },
   {
     "id": "api-km8km4ae2nu080315",
@@ -144,7 +145,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2022,
     "mileage": 68307,
-    "price": 17000,
+    "price": 16500,
     "priceBasis": "listing",
     "dealer": "Gas Charged Motors",
     "dealerId": "d_c6dc7bf3edb8e59c",
@@ -160,22 +161,26 @@
     "url": "https://www.autolist.com/hyundai-ioniq+5#vin=KM8KM4AE2NU080315",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KM4AE2NU080315&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KM8KM4AE2NU080315-1.jpg",
-    "photoCount": 1,
+    "photoCount": 49,
     "baseMsrp": 44000,
     "squishVin": "KM8KM4AENU",
     "accidentCount": null,
     "ownerCount": null,
     "oneOwner": null,
     "usageType": null,
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 14,
+    "lastSeen": "2026-11-30",
+    "listedDays": 35,
     "priceHistory": [
       {
         "date": "2026-11-09",
         "price": 17000
+      },
+      {
+        "date": "2026-11-16",
+        "price": 16500
       }
     ],
     "sellerType": "independent",
@@ -186,16 +191,37 @@
     "powertrainConflict": false,
     "plantCountry": "South Korea",
     "plantSource": "vin1",
-    "trimConfidence": 0.772,
+    "trimConfidence": 0.92,
     "trimVerifiedBy": "search",
-    "trimFlagged": true,
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 16500,
+      "expected": 16500,
+      "adjustments": {},
+      "dealDelta": 0,
+      "dealPct": 0.0,
+      "rating": "fair",
+      "dealScore": 0.571,
+      "basis": "cohort",
+      "cohortN": 7,
+      "confidence": 0.792,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 35,
+        "cohortMedianDaysListed": 35,
+        "priceDrop": {
+          "total": 500,
+          "pct": -0.0294,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-11-09",
+    "searchedAt": "2026-11-16",
     "trimSearch": "SE",
     "verifyLog": [
       {
@@ -208,8 +234,155 @@
         "strength": "snippet",
         "mileage": null,
         "price": null
+      },
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "SE",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "cars.com",
+        "trim": "SE",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
       }
-    ]
+    ],
+    "powertrainSearch": "electric"
+  },
+  {
+    "id": "api-km8km4ae4nu054959",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "SE",
+    "trimFeed": "SE",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "SE 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "0.0L 0Cyl electric",
+    "year": 2022,
+    "mileage": 60180,
+    "price": 16500,
+    "priceBasis": "listing",
+    "dealer": "Gas Charged Motors",
+    "dealerId": "d_c6dc7bf3edb8e59c",
+    "distanceMi": 16,
+    "state": "GA",
+    "city": "Marietta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Turquoise",
+    "interiorColor": "Gray",
+    "vin": "KM8KM4AE4NU054959",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://gaschargedmotors.com/inventory/used-2022-hyundai-ioniq-5-se-km8km4ae4nu054959-in-marietta-ga",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KM4AE4NU054959&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KM4AE4NU054959-1.jpg",
+    "photoCount": 55,
+    "baseMsrp": 44000,
+    "squishVin": "KM8KM4AENU",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-11-30",
+    "listedDays": 25,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 16500
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.992,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 17719,
+      "expected": 17719,
+      "adjustments": {},
+      "dealDelta": -1219,
+      "dealPct": -0.0688,
+      "rating": "good",
+      "dealScore": 0.714,
+      "basis": "cohort",
+      "cohortN": 7,
+      "confidence": 0.792,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 25,
+        "cohortMedianDaysListed": 35,
+        "negotiability": "medium"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-24",
+    "trimSearch": "SE",
+    "verifyLog": [
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "SE",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "site",
+        "host": "gaschargedmotors.com",
+        "trim": "SE",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "SE",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "trimSite": "SE",
+    "urlOrigin": "search"
   },
   {
     "id": "api-km8km4ae6nu064778",
@@ -244,18 +417,18 @@
     "url": "https://vccarsg.com/vdp/24309703/Used-2022-Hyundai-Ioniq-5-SE-for-sale-in-Duluth-GA-30096",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KM4AE6NU064778&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KM8KM4AE6NU064778-1.jpg",
-    "photoCount": 40,
+    "photoCount": 42,
     "baseMsrp": 44000,
     "squishVin": "KM8KM4AENU",
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Personal Use",
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-11-09",
-    "listedDays": 51,
+    "lastSeen": "2026-11-30",
+    "listedDays": 74,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -263,6 +436,14 @@
       },
       {
         "date": "2026-11-09",
+        "price": 18700
+      },
+      {
+        "date": "2026-11-16",
+        "price": 19749
+      },
+      {
+        "date": "2026-11-23",
         "price": 18700
       }
     ],
@@ -275,17 +456,40 @@
     "powertrainConflict": false,
     "plantCountry": "South Korea",
     "plantSource": "vin1",
-    "trimConfidence": 0.772,
+    "trimConfidence": 0.92,
     "trimVerifiedBy": "search",
-    "trimFlagged": true,
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 18353,
+      "expected": 18536,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": 164,
+      "dealPct": 0.0088,
+      "rating": "fair",
+      "dealScore": 0.286,
+      "basis": "cohort",
+      "cohortN": 7,
+      "confidence": 0.792,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 74,
+        "cohortMedianDaysListed": 35,
+        "priceDrop": {
+          "total": 1049,
+          "pct": -0.0531,
+          "drops": 2
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-11-09",
-    "trimSearch": "Limited",
+    "searchedAt": "2026-11-16",
+    "trimSearch": "SE",
     "verifyLog": [
       {
         "date": "2026-10-21",
@@ -319,6 +523,17 @@
         "strength": "snippet",
         "mileage": null,
         "price": null
+      },
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "SE",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
       }
     ],
     "powertrainSearch": "electric"
@@ -340,7 +555,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2022,
     "mileage": 56666,
-    "price": 17000,
+    "price": 16500,
     "priceBasis": "listing",
     "dealer": "Gas Charged Motors",
     "dealerId": "d_c6dc7bf3edb8e59c",
@@ -356,22 +571,26 @@
     "url": "https://www.autolist.com/hyundai-ioniq+5#vin=KM8KM4AE8NU055659",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KM4AE8NU055659&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KM8KM4AE8NU055659-1.jpg",
-    "photoCount": 1,
+    "photoCount": 57,
     "baseMsrp": 44000,
     "squishVin": "KM8KM4AENU",
     "accidentCount": null,
     "ownerCount": null,
     "oneOwner": null,
     "usageType": null,
-    "flagged": true,
-    "gone": false,
+    "flagged": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 17,
+    "lastSeen": "2026-11-16",
+    "listedDays": 24,
     "priceHistory": [
       {
         "date": "2026-11-09",
         "price": 17000
+      },
+      {
+        "date": "2026-11-16",
+        "price": 16500
       }
     ],
     "sellerType": "independent",
@@ -382,16 +601,64 @@
     "powertrainConflict": false,
     "plantCountry": "South Korea",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
-    "trimFlagged": true,
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 18246,
+      "expected": 18246,
+      "adjustments": {},
+      "dealDelta": -1746,
+      "dealPct": -0.0957,
+      "rating": "good",
+      "dealScore": 1.0,
+      "basis": "cohort",
+      "cohortN": 7,
+      "confidence": 0.792,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 24,
+        "cohortMedianDaysListed": 35,
+        "priceDrop": {
+          "total": 500,
+          "pct": -0.0294,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-11-09"
+    "searchedAt": "2026-11-16",
+    "trimSearch": "SE",
+    "powertrainSearch": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "pointev.com",
+        "trim": "SE",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "SE",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-km8kmdaf0nu060413",
@@ -410,7 +677,7 @@
     "engine": "electric",
     "year": 2022,
     "mileage": 49159,
-    "price": 20575,
+    "price": 23375,
     "priceBasis": "listing",
     "dealer": "Carvilla",
     "dealerId": "d_d1b1a05ac2cd3504",
@@ -426,7 +693,7 @@
     "url": "https://www.carvilla.com/details-2022-hyundai-ioniq_5-se_awd-used-km8kmdaf0nu060413.html",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KMDAF0NU060413&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KM8KMDAF0NU060413-1.jpg",
-    "photoCount": 44,
+    "photoCount": 138,
     "baseMsrp": 47500,
     "squishVin": "KM8KMDAFNU",
     "accidentCount": 1,
@@ -436,8 +703,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-11-09",
-    "listedDays": 68,
+    "lastSeen": "2026-11-30",
+    "listedDays": 117,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -450,6 +717,14 @@
       {
         "date": "2026-11-09",
         "price": 20575
+      },
+      {
+        "date": "2026-11-16",
+        "price": 20375
+      },
+      {
+        "date": "2026-11-30",
+        "price": 23375
       }
     ],
     "sellerType": "independent",
@@ -468,28 +743,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 19950,
-      "expected": 17756,
+      "marketValue": 19373,
+      "expected": 17242,
       "adjustments": {
         "accidents": -0.07,
         "owners": -0.04
       },
-      "dealDelta": 2819,
-      "dealPct": 0.1588,
+      "dealDelta": 6133,
+      "dealPct": 0.3557,
       "rating": "overpriced",
-      "dealScore": 0.5,
-      "basis": "pooled",
-      "cohortN": 2,
-      "confidence": 0.35,
-      "ratingConfident": false,
+      "dealScore": 0.143,
+      "basis": "cohort",
+      "cohortN": 7,
+      "confidence": 0.792,
+      "ratingConfident": true,
       "signals": {
-        "listedDays": 68,
-        "cohortMedianDaysListed": 75,
-        "priceDrop": {
-          "total": 301,
-          "pct": -0.0144,
-          "drops": 2
-        },
+        "listedDays": 117,
+        "cohortMedianDaysListed": 35,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -561,7 +831,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2022,
     "mileage": 62242,
-    "price": 18000,
+    "price": 17250,
     "priceBasis": "listing",
     "dealer": "Gas Charged Motors",
     "dealerId": "d_c6dc7bf3edb8e59c",
@@ -574,25 +844,29 @@
     "interiorColor": "Black",
     "vin": "KM8KMDAF9NU101072",
     "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
-    "url": "https://www.autolist.com/hyundai-ioniq+5#vin=KM8KMDAF9NU101072",
+    "url": "https://gaschargedmotors.com/inventory/page/2",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KMDAF9NU101072&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KM8KMDAF9NU101072-1.jpg",
-    "photoCount": 1,
+    "photoCount": 54,
     "baseMsrp": 47500,
     "squishVin": "KM8KMDAFNU",
     "accidentCount": null,
     "ownerCount": null,
     "oneOwner": null,
     "usageType": null,
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 10,
+    "lastSeen": "2026-12-01",
+    "listedDays": 31,
     "priceHistory": [
       {
         "date": "2026-11-09",
         "price": 18000
+      },
+      {
+        "date": "2026-11-16",
+        "price": 17250
       }
     ],
     "sellerType": "independent",
@@ -603,16 +877,189 @@
     "powertrainConflict": false,
     "plantCountry": "South Korea",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
-    "trimFlagged": true,
+    "trimConfidence": 0.992,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 17410,
+      "expected": 17410,
+      "adjustments": {},
+      "dealDelta": -160,
+      "dealPct": -0.0092,
+      "rating": "fair",
+      "dealScore": 0.571,
+      "basis": "cohort",
+      "cohortN": 7,
+      "confidence": 0.792,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 31,
+        "cohortMedianDaysListed": 35,
+        "priceDrop": {
+          "total": 750,
+          "pct": -0.0417,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-11-09"
+    "searchedAt": "2026-12-01",
+    "trimSearch": "SE",
+    "powertrainSearch": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "pointev.com",
+        "trim": "SE",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "site",
+        "host": "gaschargedmotors.com",
+        "trim": "SE",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "SE",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "trimSite": "SE",
+    "urlOrigin": "search",
+    "stock": "NU101072"
+  },
+  {
+    "id": "api-km8krdaf0nu089718",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Limited",
+    "trimFeed": "Limited",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Limited 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "0.0L 0Cyl electric",
+    "year": 2022,
+    "mileage": 46819,
+    "price": 21000,
+    "priceBasis": "listing",
+    "dealer": "Gas Charged Motors",
+    "dealerId": "d_c6dc7bf3edb8e59c",
+    "distanceMi": 16,
+    "state": "GA",
+    "city": "Marietta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "White",
+    "interiorColor": "Black",
+    "vin": "KM8KRDAF0NU089718",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "#-3603127282320373401",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KRDAF0NU089718&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KRDAF0NU089718-1.jpg",
+    "photoCount": 54,
+    "baseMsrp": 55000,
+    "squishVin": "KM8KRDAFNU",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": false,
+    "gone": true,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-11-23",
+    "listedDays": 11,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 21000
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 22590,
+      "expected": 22590,
+      "adjustments": {},
+      "dealDelta": -1590,
+      "dealPct": -0.0704,
+      "rating": "good",
+      "dealScore": 1.0,
+      "basis": "pooled",
+      "cohortN": 2,
+      "confidence": 0.35,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 11,
+        "cohortMedianDaysListed": 12,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-16",
+    "trimSearch": "Limited",
+    "verifyLog": [
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "autostoday.com",
+        "trim": "Limited",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "Limited",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-km8krdaf0nu117937",
@@ -713,6 +1160,76 @@
     "exitReason": "unseen"
   },
   {
+    "id": "api-km8krdaf4nu096803",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Limited",
+    "trimFeed": "Limited",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Limited 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "Other",
+    "year": 2022,
+    "mileage": 4887,
+    "price": 54500,
+    "priceBasis": "listing",
+    "dealer": "World Toyota",
+    "dealerId": "d_33da7bd3e2de089f",
+    "distanceMi": 11,
+    "state": "GA",
+    "city": "Atlanta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Lucid Blue",
+    "interiorColor": "Black",
+    "vin": "KM8KRDAF4NU096803",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://shannonfosterdemo.com/used/Hyundai/2022-Hyundai-IONIQ-5-arudnel-me-323269250a0e0a946659eac1e31667d2.htm",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KRDAF4NU096803&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KRDAF4NU096803-1.jpg",
+    "photoCount": 32,
+    "baseMsrp": 55000,
+    "squishVin": "KM8KRDAFNU",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-11-23",
+    "lastSeen": "2026-11-30",
+    "listedDays": 16,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 54500
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.35,
+    "trimVerifiedBy": "feed",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-01"
+  },
+  {
     "id": "api-km8krdaf6nu064497",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -753,7 +1270,7 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-11-09",
     "listedDays": 14,
@@ -778,20 +1295,20 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24607,
-      "expected": 24607,
+      "marketValue": 19910,
+      "expected": 19910,
       "adjustments": {},
-      "dealDelta": -3107,
-      "dealPct": -0.1263,
-      "rating": "great",
-      "dealScore": 1.0,
-      "basis": "msrp_curve",
-      "cohortN": 1,
-      "confidence": 0.19,
+      "dealDelta": 1590,
+      "dealPct": 0.0799,
+      "rating": "high",
+      "dealScore": 0.5,
+      "basis": "pooled",
+      "cohortN": 2,
+      "confidence": 0.35,
       "ratingConfident": false,
       "signals": {
         "listedDays": 14,
-        "cohortMedianDaysListed": 14,
+        "cohortMedianDaysListed": 12,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -821,6 +1338,7 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   }
 ]

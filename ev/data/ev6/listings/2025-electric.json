@@ -40,7 +40,7 @@
     "oneOwner": true,
     "usageType": "Corporate Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-21",
     "lastSeen": "2026-11-09",
     "listedDays": 38,
@@ -70,11 +70,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "basis": "none",
-      "cohortN": 1,
+      "marketValue": 29497,
+      "expected": 30087,
+      "adjustments": {
+        "oneOwner": 0.01,
+        "cpo": 0.01
+      },
+      "dealDelta": -1000,
+      "dealPct": -0.0332,
+      "rating": "fair",
+      "dealScore": 1.0,
+      "basis": "pooled",
+      "cohortN": 2,
+      "confidence": 0.35,
+      "ratingConfident": false,
       "signals": {
         "listedDays": 38,
-        "cohortMedianDaysListed": 38,
+        "cohortMedianDaysListed": 74,
         "priceDrop": {
           "total": 10,
           "pct": -0.0003,
@@ -98,7 +110,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-5xyc34jaxsg010776",
@@ -106,7 +119,7 @@
     "seenBy": [
       "auto.dev"
     ],
-    "trim": "Light",
+    "trim": "Light Long Range",
     "trimFeed": "Wind",
     "powertrain": "electric",
     "powertrainFeed": "electric",
@@ -117,10 +130,10 @@
     "engine": "electric",
     "year": 2025,
     "mileage": 23990,
-    "price": 26990,
+    "price": 26800,
     "priceBasis": "listing",
     "dealer": "Georgia Auto World",
-    "dealerId": "d_8ad875a6394cd118",
+    "dealerId": "d_d4389b3c114a44ee",
     "distanceMi": 16,
     "state": "GA",
     "city": "Marietta",
@@ -130,29 +143,33 @@
     "interiorColor": "Blue",
     "vin": "5XYC34JAXSG010776",
     "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
-    "url": "https://www.carfax.com/vehicle/5XYC34JAXSG010776",
+    "url": "https://www.gaautoworld.com/vdp/24178733/Used-2025-Kia-EV6-for-sale-in-Marietta-GA",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=5XYC34JAXSG010776&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/5XYC34JAXSG010776-1.jpg",
-    "photoCount": 52,
+    "photoCount": 54,
     "baseMsrp": 50300,
     "squishVin": "5XYC34JASG",
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Personal Use",
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-11-09",
-    "listedDays": 90,
+    "lastSeen": "2026-12-01",
+    "listedDays": 111,
     "priceHistory": [
       {
         "date": "2026-10-21",
         "price": 26990
+      },
+      {
+        "date": "2026-11-23",
+        "price": 26800
       }
     ],
     "sellerType": "independent",
-    "urlOrigin": "stored",
+    "urlOrigin": "search",
     "powertrainVin": "electric",
     "powertrainConfidence": 1.0,
     "powertrainVerifiedBy": "single",
@@ -160,16 +177,39 @@
     "powertrainConflict": false,
     "plantCountry": "United States",
     "plantSource": "vin1",
-    "trimConfidence": 0.65,
-    "trimVerifiedBy": "search",
-    "trimFlagged": true,
+    "trimConfidence": 0.988,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
     "trimConflict": true,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 26639,
+      "expected": 26906,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -106,
+      "dealPct": -0.0039,
+      "rating": "fair",
+      "dealScore": 0.5,
+      "basis": "pooled",
+      "cohortN": 2,
+      "confidence": 0.35,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 111,
+        "cohortMedianDaysListed": 74,
+        "priceDrop": {
+          "total": 190,
+          "pct": -0.007,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-11-09",
+    "searchedAt": "2026-12-01",
     "trimSearch": "Light",
     "verifyLog": [
       {
@@ -182,8 +222,54 @@
         "strength": "snippet",
         "mileage": null,
         "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "site",
+        "host": "gaautoworld.com",
+        "trim": "Light Long Range",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "carjinga.com",
+        "trim": "Light Long Range",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 23990,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "Light Long Range",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 23990,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "Light",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
       }
-    ]
+    ],
+    "trimSite": "Light Long Range",
+    "powertrainSearch": "electric"
   },
   {
     "id": "api-5xyc34jb7sg013370",
@@ -218,7 +304,7 @@
     "url": "https://www.autolist.com/kia-ev6#vin=5XYC34JB7SG013370",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=5XYC34JB7SG013370&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/5XYC34JB7SG013370-1.jpg",
-    "photoCount": 1,
+    "photoCount": 163,
     "baseMsrp": 42900,
     "squishVin": "5XYC34JBSG",
     "accidentCount": 0,
@@ -228,8 +314,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-11-09",
-    "listedDays": 46,
+    "lastSeen": "2026-11-30",
+    "listedDays": 68,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -241,6 +327,18 @@
       },
       {
         "date": "2026-11-09",
+        "price": 31164
+      },
+      {
+        "date": "2026-11-16",
+        "price": 26920
+      },
+      {
+        "date": "2026-11-23",
+        "price": 28164
+      },
+      {
+        "date": "2026-11-30",
         "price": 31164
       }
     ],
@@ -260,23 +358,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28773,
-      "expected": 29061,
+      "marketValue": 27873,
+      "expected": 28151,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 2103,
-      "dealPct": 0.0724,
-      "rating": "high",
+      "dealDelta": 3013,
+      "dealPct": 0.107,
+      "rating": "overpriced",
       "dealScore": 1.0,
       "basis": "msrp_curve",
       "cohortN": 1,
       "confidence": 0.19,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 46,
-        "cohortMedianDaysListed": 46,
-        "negotiability": "medium"
+        "listedDays": 68,
+        "cohortMedianDaysListed": 68,
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -318,5 +416,122 @@
         "price": 29920
       }
     ]
+  },
+  {
+    "id": "api-5xyc4djc8sg001007",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "GT-Line",
+    "trimFeed": "GT-Line",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "GT-Line 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "electric",
+    "year": 2025,
+    "mileage": 10058,
+    "price": 38774,
+    "priceBasis": "listing",
+    "dealer": "Nalley Kia",
+    "dealerId": "d_e8a80e56605a2226",
+    "distanceMi": 17,
+    "state": "GA",
+    "city": "Lithonia",
+    "cpo": "unknown",
+    "cpoFeed": true,
+    "exteriorColor": "Ebony Black",
+    "interiorColor": "Saturn Black w/White leatherette/sueded microfiber",
+    "vin": "5XYC4DJC8SG001007",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.nalleyinfinitiatlanta.com/viewdetails/used/5xyc4djc8sg001007/2025-kia-ev6-sport-utility?type=finance",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=5XYC4DJC8SG001007&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/5XYC4DJC8SG001007-1.jpg",
+    "photoCount": 39,
+    "baseMsrp": 58900,
+    "squishVin": "5XYC4DJCSG",
+    "accidentCount": 0,
+    "ownerCount": 0,
+    "oneOwner": false,
+    "usageType": "Vehicle Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-11-30",
+    "listedDays": 21,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 41082
+      },
+      {
+        "date": "2026-11-23",
+        "price": 40629
+      },
+      {
+        "date": "2026-11-30",
+        "price": 38774
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "United States",
+    "plantSource": "vin1",
+    "trimConfidence": 0.935,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 37982,
+      "expected": 38362,
+      "adjustments": {
+        "cpo": 0.01
+      },
+      "dealDelta": 412,
+      "dealPct": 0.0107,
+      "rating": "fair",
+      "dealScore": 1.0,
+      "basis": "msrp_curve",
+      "cohortN": 1,
+      "confidence": 0.19,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 21,
+        "cohortMedianDaysListed": 21,
+        "priceDrop": {
+          "total": 2308,
+          "pct": -0.0562,
+          "drops": 2
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-16",
+    "trimSite": "GT-Line",
+    "powertrainSite": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "site",
+        "host": "nalleyinfinitiatlanta.com",
+        "trim": "GT-Line",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 10058,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search"
   }
 ]

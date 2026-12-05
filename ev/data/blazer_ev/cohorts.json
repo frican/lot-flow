@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-09",
+  "generatedAt": "2026-12-01",
   "bands": {
     "great": -0.1,
     "good": -0.05,
@@ -11,18 +11,18 @@
       "year": 2024,
       "trim": "LT",
       "powertrain": "electric",
-      "n": 6,
+      "n": 10,
       "mileageRange": [
         10711,
-        20627
+        24936
       ],
       "theilSen": {
-        "slope": -0.1019,
-        "intercept": 27123.07
+        "slope": -0.1327,
+        "intercept": 27000.8
       },
       "ols": {
-        "slope": -0.1523,
-        "intercept": 28371.73
+        "slope": -0.1361,
+        "intercept": 27649.2
       },
       "parentKey": "LT|electric",
       "msrp": null
@@ -31,10 +31,10 @@
       "year": 2024,
       "trim": "2LT",
       "powertrain": "electric",
-      "n": 1,
+      "n": 2,
       "mileageRange": [
         19360,
-        19360
+        20787
       ],
       "theilSen": null,
       "ols": null,
@@ -45,31 +45,45 @@
       "year": 2024,
       "trim": "RS",
       "powertrain": "electric",
-      "n": 3,
+      "n": 8,
       "mileageRange": [
         15452,
-        26705
+        40410
       ],
       "theilSen": {
-        "slope": -0.3215,
-        "intercept": 32543.04
+        "slope": -0.106,
+        "intercept": 29212.98
       },
       "ols": {
-        "slope": -0.3172,
-        "intercept": 32278.76
+        "slope": -0.0716,
+        "intercept": 28331.78
       },
       "parentKey": "RS|electric",
       "msrp": 53200
+    },
+    "2026|LT|electric": {
+      "year": 2026,
+      "trim": "LT",
+      "powertrain": "electric",
+      "n": 1,
+      "mileageRange": [
+        2134,
+        2134
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "LT|electric",
+      "msrp": 44700
     }
   },
   "parents": {
     "LT|electric": {
-      "slope": -0.1019,
-      "intercept": 27123.07
+      "slope": -0.274,
+      "intercept": 30409.2
     },
     "RS|electric": {
-      "slope": -0.3215,
-      "intercept": 32543.04
+      "slope": -0.106,
+      "intercept": 29212.98
     }
   },
   "depreciation": {
@@ -77,20 +91,38 @@
       {
         "year": 2024,
         "age": 2,
-        "medianMileage": 18566,
-        "marketValue": 25232,
+        "medianMileage": 20256,
+        "marketValue": 24312,
         "msrp": null,
         "retained": null
+      },
+      {
+        "year": 2026,
+        "age": 0,
+        "medianMileage": 2134,
+        "marketValue": 31979,
+        "msrp": 44700,
+        "retained": 0.715
+      }
+    ],
+    "2LT|electric": [
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 20073,
+        "marketValue": 24131,
+        "msrp": 48800,
+        "retained": 0.494
       }
     ],
     "RS|electric": [
       {
         "year": 2024,
         "age": 2,
-        "medianMileage": 20283,
-        "marketValue": 26022,
+        "medianMileage": 24948,
+        "marketValue": 26568,
         "msrp": 53200,
-        "retained": 0.489
+        "retained": 0.499
       }
     ]
   }

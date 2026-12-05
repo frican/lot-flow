@@ -16,14 +16,14 @@
     "engine": "electric",
     "year": 2025,
     "mileage": 6179,
-    "price": 26496,
+    "price": 25896,
     "priceBasis": "listing",
     "dealer": "EchoPark Automotive Atlanta Duluth",
     "dealerId": "d_bb9c5094e1906d91",
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "White",
     "interiorColor": "Black",
@@ -32,22 +32,30 @@
     "url": "https://sonicvipservices.com/used/Honda/2025-Honda-Prologue-a7a923c2ac1817dfac417dcdc30bf9a7.htm",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHVRJ3SS504823&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GPKHVRJ3SS504823-1.jpg",
-    "photoCount": 1,
+    "photoCount": 29,
     "baseMsrp": 50400,
     "squishVin": "3GPKHVRJSS",
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Personal Use",
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 4,
+    "lastSeen": "2026-11-30",
+    "listedDays": 38,
     "priceHistory": [
       {
         "date": "2026-11-09",
         "price": 26496
+      },
+      {
+        "date": "2026-11-16",
+        "price": 26186
+      },
+      {
+        "date": "2026-11-23",
+        "price": 25896
       }
     ],
     "sellerType": "independent",
@@ -58,14 +66,38 @@
     "powertrainConflict": false,
     "plantCountry": "Mexico",
     "plantSource": "vin1",
-    "trimConfidence": 0.772,
-    "trimVerifiedBy": "search",
-    "trimFlagged": true,
+    "trimConfidence": 0.977,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 30888,
+      "expected": 31506,
+      "adjustments": {
+        "oneOwner": 0.01,
+        "cpo": 0.01
+      },
+      "dealDelta": -5610,
+      "dealPct": -0.1781,
+      "rating": "great",
+      "dealScore": 1.0,
+      "basis": "msrp_curve",
+      "cohortN": 1,
+      "confidence": 0.19,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 38,
+        "cohortMedianDaysListed": 38,
+        "priceDrop": {
+          "total": 600,
+          "pct": -0.0226,
+          "drops": 2
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-11-09",
     "trimSearch": "EX",
@@ -91,7 +123,27 @@
         "strength": "snippet",
         "mileage": null,
         "price": null
+      },
+      {
+        "date": "2026-11-16",
+        "how": "stored",
+        "tier": "site",
+        "host": "sonicvipservices.com",
+        "trim": "EX",
+        "powertrain": "electric",
+        "strength": "jsonld",
+        "mileage": 6179,
+        "price": 26186
       }
+    ],
+    "trimSite": "EX",
+    "powertrainSite": "electric",
+    "cpoSite": "dealer",
+    "urlOrigin": "stored",
+    "options": [
+      "Adaptive Cruise",
+      "Heated Seats",
+      "Panoramic Roof"
     ]
   },
   {
@@ -118,8 +170,8 @@
     "distanceMi": 11,
     "state": "GA",
     "city": "Chamblee",
-    "cpo": "none",
-    "cpoFeed": false,
+    "cpo": "unknown",
+    "cpoFeed": true,
     "exteriorColor": "North Shore Pearl",
     "interiorColor": "Black leather",
     "vin": "3GPKHWRM6SS500376",
@@ -127,7 +179,7 @@
     "url": "https://curryhondaga.com/certified/Honda/2025-Honda-Prologue--a6f11bf6ac184088ef41bc97c3ef44b0.htm",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHWRM6SS500376&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GPKHWRM6SS500376-1.jpg",
-    "photoCount": 1,
+    "photoCount": 74,
     "baseMsrp": 51700,
     "squishVin": "3GPKHWRMSS",
     "accidentCount": 0,
@@ -137,8 +189,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-11-09",
-    "listedDays": 54,
+    "lastSeen": "2026-11-30",
+    "listedDays": 76,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -168,22 +220,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30094,
-      "expected": 30395,
+      "marketValue": 29847,
+      "expected": 30444,
       "adjustments": {
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": -824,
-      "dealPct": -0.0271,
+      "dealDelta": -873,
+      "dealPct": -0.0287,
       "rating": "fair",
       "dealScore": 1.0,
       "basis": "pooled",
-      "cohortN": 3,
-      "confidence": 0.375,
+      "cohortN": 4,
+      "confidence": 0.4,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 54,
-        "cohortMedianDaysListed": 5,
+        "listedDays": 76,
+        "cohortMedianDaysListed": 48,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -256,7 +309,7 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-11-09",
     "listedDays": 2,
@@ -281,20 +334,20 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30817,
-      "expected": 30817,
+      "marketValue": 30567,
+      "expected": 30567,
       "adjustments": {},
-      "dealDelta": 2127,
-      "dealPct": 0.069,
+      "dealDelta": 2377,
+      "dealPct": 0.0778,
       "rating": "high",
-      "dealScore": 0.333,
+      "dealScore": 0.25,
       "basis": "pooled",
-      "cohortN": 3,
-      "confidence": 0.375,
+      "cohortN": 4,
+      "confidence": 0.4,
       "ratingConfident": false,
       "signals": {
         "listedDays": 2,
-        "cohortMedianDaysListed": 5,
+        "cohortMedianDaysListed": 48,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -335,7 +388,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-3gpkhxrj4ss518144",
@@ -354,7 +408,7 @@
     "engine": "electric",
     "year": 2025,
     "mileage": 27709,
-    "price": 26496,
+    "price": 25896,
     "priceBasis": "listing",
     "dealer": "EchoPark Automotive Atlanta Duluth",
     "dealerId": "d_bb9c5094e1906d91",
@@ -370,7 +424,7 @@
     "url": "https://sonicvipservices.com/used/Honda/2025-Honda-Prologue-a43d812bac1844b00b9822507034e0b9.htm",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHXRJ4SS518144&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GPKHXRJ4SS518144-1.jpg",
-    "photoCount": 1,
+    "photoCount": 32,
     "baseMsrp": 54700,
     "squishVin": "3GPKHXRJSS",
     "accidentCount": 0,
@@ -380,12 +434,20 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 5,
+    "lastSeen": "2026-11-30",
+    "listedDays": 40,
     "priceHistory": [
       {
         "date": "2026-11-09",
         "price": 26496
+      },
+      {
+        "date": "2026-11-16",
+        "price": 26186
+      },
+      {
+        "date": "2026-11-23",
+        "price": 25896
       }
     ],
     "sellerType": "independent",
@@ -403,23 +465,28 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26496,
-      "expected": 26099,
+      "marketValue": 26267,
+      "expected": 25873,
       "adjustments": {
         "owners": -0.015
       },
-      "dealDelta": 397,
-      "dealPct": 0.0152,
+      "dealDelta": 23,
+      "dealPct": 0.0009,
       "rating": "fair",
-      "dealScore": 0.667,
+      "dealScore": 0.75,
       "basis": "pooled",
-      "cohortN": 3,
-      "confidence": 0.375,
+      "cohortN": 4,
+      "confidence": 0.4,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 5,
-        "cohortMedianDaysListed": 5,
-        "negotiability": "low"
+        "listedDays": 40,
+        "cohortMedianDaysListed": 48,
+        "priceDrop": {
+          "total": 600,
+          "pct": -0.0226,
+          "drops": 2
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -467,7 +534,7 @@
     "engine": "electric",
     "year": 2025,
     "mileage": 8309,
-    "price": 31719,
+    "price": 30454,
     "priceBasis": "listing",
     "dealer": "Nalley Honda",
     "dealerId": "d_653d519837f52532",
@@ -480,21 +547,21 @@
     "interiorColor": "Black",
     "vin": "3GPKHXRJ8SS507227",
     "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. CPO per source.",
-    "url": "https://nalleyhonda.com/certified/Honda/2025-Honda-Prologue-in-Atlanta-1182b8aaac180d50c4c90ee12e1d2e0d.htm",
+    "url": "https://www.nalleybmw.com/used/Honda/2025-Honda-Prologue-in-Atlanta-1182b8aaac180d50c4c90ee12e1d2e0d.htm",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHXRJ8SS507227&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GPKHXRJ8SS507227-1.jpg",
-    "photoCount": 1,
+    "photoCount": 37,
     "baseMsrp": 54700,
     "squishVin": "3GPKHXRJSS",
     "accidentCount": 1,
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Personal Use",
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-11-09",
-    "listedDays": 36,
+    "lastSeen": "2026-11-30",
+    "listedDays": 57,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -503,6 +570,18 @@
       {
         "date": "2026-11-09",
         "price": 31719
+      },
+      {
+        "date": "2026-11-16",
+        "price": 29497
+      },
+      {
+        "date": "2026-11-23",
+        "price": 31067
+      },
+      {
+        "date": "2026-11-30",
+        "price": 30454
       }
     ],
     "sellerType": "franchise",
@@ -513,15 +592,51 @@
     "powertrainConflict": false,
     "plantCountry": "Mexico",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
-    "trimFlagged": true,
+    "trimConfidence": 0.935,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 30178,
+      "expected": 28669,
+      "adjustments": {
+        "accidents": -0.07,
+        "oneOwner": 0.01,
+        "cpo": 0.01
+      },
+      "dealDelta": 1785,
+      "dealPct": 0.0623,
+      "rating": "high",
+      "dealScore": 0.5,
+      "basis": "pooled",
+      "cohortN": 4,
+      "confidence": 0.4,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 57,
+        "cohortMedianDaysListed": 48,
+        "negotiability": "medium"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-11-09"
+    "searchedAt": "2026-11-16",
+    "trimSite": "Touring",
+    "verifyLog": [
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "site",
+        "host": "nalleybmw.com",
+        "trim": "Touring",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "Number"
   }
 ]

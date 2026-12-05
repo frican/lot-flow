@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-09",
+  "generatedAt": "2026-12-01",
   "bands": {
     "great": -0.1,
     "good": -0.05,
@@ -17,12 +17,12 @@
         70490
       ],
       "theilSen": {
-        "slope": -0.0686,
-        "intercept": 24143.11
+        "slope": -0.0752,
+        "intercept": 24442.52
       },
       "ols": {
-        "slope": -0.0756,
-        "intercept": 24440.73
+        "slope": -0.0827,
+        "intercept": 24764.77
       },
       "parentKey": "Wind|electric",
       "msrp": null
@@ -41,17 +41,37 @@
       "parentKey": "Light|electric",
       "msrp": null
     },
+    "2022|GT-Line|electric": {
+      "year": 2022,
+      "trim": "GT-Line",
+      "powertrain": "electric",
+      "n": 1,
+      "mileageRange": [
+        114746,
+        114746
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "GT-Line|electric",
+      "msrp": 51700
+    },
     "2023|Wind|electric": {
       "year": 2023,
       "trim": "Wind",
       "powertrain": "electric",
-      "n": 1,
+      "n": 3,
       "mileageRange": [
-        19515,
-        19515
+        19517,
+        42114
       ],
-      "theilSen": null,
-      "ols": null,
+      "theilSen": {
+        "slope": -0.1595,
+        "intercept": 28102.63
+      },
+      "ols": {
+        "slope": -0.1405,
+        "intercept": 27193.5
+      },
       "parentKey": "Wind|electric",
       "msrp": 48700
     },
@@ -59,18 +79,18 @@
       "year": 2023,
       "trim": "GT-Line",
       "powertrain": "electric",
-      "n": 3,
+      "n": 5,
       "mileageRange": [
         13363,
-        28109
+        33899
       ],
       "theilSen": {
-        "slope": -0.0743,
-        "intercept": 29184.21
+        "slope": -0.1323,
+        "intercept": 33513.11
       },
       "ols": {
-        "slope": -0.1446,
-        "intercept": 31758.56
+        "slope": -0.1851,
+        "intercept": 32979.06
       },
       "parentKey": "GT-Line|electric",
       "msrp": 57600
@@ -79,18 +99,18 @@
       "year": 2023,
       "trim": "GT",
       "powertrain": "electric",
-      "n": 3,
+      "n": 6,
       "mileageRange": [
-        23577,
+        23552,
         59189
       ],
       "theilSen": {
-        "slope": -0.0482,
-        "intercept": 28936.74
+        "slope": 0.0522,
+        "intercept": 27570.89
       },
       "ols": {
-        "slope": -0.0995,
-        "intercept": 33559.28
+        "slope": -0.0749,
+        "intercept": 31562.4
       },
       "parentKey": "GT|electric",
       "msrp": 61600
@@ -99,18 +119,18 @@
       "year": 2024,
       "trim": "Wind",
       "powertrain": "electric",
-      "n": 3,
+      "n": 4,
       "mileageRange": [
-        10623,
+        10624,
         34956
       ],
       "theilSen": {
-        "slope": -0.2732,
-        "intercept": 31988.86
+        "slope": -0.2628,
+        "intercept": 31003.77
       },
       "ols": {
-        "slope": -0.2771,
-        "intercept": 31401.38
+        "slope": -0.232,
+        "intercept": 30593.44
       },
       "parentKey": "Wind|electric",
       "msrp": null
@@ -119,9 +139,9 @@
       "year": 2024,
       "trim": "Light Long Range",
       "powertrain": "electric",
-      "n": 1,
+      "n": 2,
       "mileageRange": [
-        21716,
+        17449,
         21716
       ],
       "theilSen": null,
@@ -133,13 +153,19 @@
       "year": 2024,
       "trim": "Light",
       "powertrain": "electric",
-      "n": 2,
+      "n": 3,
       "mileageRange": [
         3071,
         17752
       ],
-      "theilSen": null,
-      "ols": null,
+      "theilSen": {
+        "slope": -0.3195,
+        "intercept": 27972.27
+      },
+      "ols": {
+        "slope": -0.377,
+        "intercept": 27978.13
+      },
       "parentKey": "Light|electric",
       "msrp": 42600
     },
@@ -147,21 +173,21 @@
       "year": 2024,
       "trim": "GT-Line",
       "powertrain": "electric",
-      "n": 3,
+      "n": 6,
       "mileageRange": [
-        21431,
-        32420
+        11590,
+        51863
       ],
       "theilSen": {
-        "slope": 0.1633,
-        "intercept": 24697.3
+        "slope": 0.0252,
+        "intercept": 28680.02
       },
       "ols": {
-        "slope": 0.1132,
-        "intercept": 26362.86
+        "slope": -0.0044,
+        "intercept": 29744.04
       },
       "parentKey": "GT-Line|electric",
-      "msrp": 52900
+      "msrp": 55250
     },
     "2024|GT|electric": {
       "year": 2024,
@@ -181,10 +207,10 @@
       "year": 2025,
       "trim": "Light Long Range",
       "powertrain": "electric",
-      "n": 1,
+      "n": 2,
       "mileageRange": [
         7708,
-        7708
+        23990
       ],
       "theilSen": null,
       "ols": null,
@@ -204,24 +230,42 @@
       "ols": null,
       "parentKey": "Light|electric",
       "msrp": 42900
+    },
+    "2025|GT-Line|electric": {
+      "year": 2025,
+      "trim": "GT-Line",
+      "powertrain": "electric",
+      "n": 1,
+      "mileageRange": [
+        10058,
+        10058
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "GT-Line|electric",
+      "msrp": 58900
     }
   },
   "parents": {
     "Wind|electric": {
-      "slope": -0.1351,
-      "intercept": 28271.76
+      "slope": -0.1254,
+      "intercept": 27129.5
     },
     "Light|electric": {
-      "slope": -0.2621,
-      "intercept": 28148.65
+      "slope": -0.2826,
+      "intercept": 27858.81
     },
     "GT-Line|electric": {
-      "slope": 0.0006,
-      "intercept": 28840.48
+      "slope": -0.1145,
+      "intercept": 32975.7
     },
     "GT|electric": {
-      "slope": -0.0926,
-      "intercept": 32844.11
+      "slope": -0.1043,
+      "intercept": 33034.69
+    },
+    "Light Long Range|electric": {
+      "slope": -0.1755,
+      "intercept": 29038.45
     }
   },
   "depreciation": {
@@ -230,79 +274,113 @@
         "year": 2022,
         "age": 4,
         "medianMileage": 67992,
-        "marketValue": 19087,
+        "marketValue": 18911,
         "msrp": null,
         "retained": null
       },
       {
         "year": 2023,
         "age": 3,
-        "medianMileage": 19515,
-        "marketValue": 24497,
+        "medianMileage": 23248,
+        "marketValue": 23749,
         "msrp": 48700,
-        "retained": 0.503
+        "retained": 0.488
       },
       {
         "year": 2024,
         "age": 2,
-        "medianMileage": 23646,
-        "marketValue": 23968,
+        "medianMileage": 22155,
+        "marketValue": 25093,
         "msrp": null,
         "retained": null
       }
     ],
     "GT-Line|electric": [
       {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 114746,
+        "marketValue": 15223,
+        "msrp": 51700,
+        "retained": 0.294
+      },
+      {
         "year": 2023,
         "age": 3,
-        "medianMileage": 17314,
-        "marketValue": 28193,
+        "medianMileage": 28109,
+        "marketValue": 29795,
         "msrp": 57600,
-        "retained": 0.489
+        "retained": 0.517
       },
       {
         "year": 2024,
         "age": 2,
-        "medianMileage": 22185,
-        "marketValue": 29512,
-        "msrp": 52900,
-        "retained": 0.558
+        "medianMileage": 27302,
+        "marketValue": 29369,
+        "msrp": 55250,
+        "retained": 0.532
+      },
+      {
+        "year": 2025,
+        "age": 1,
+        "medianMileage": 10058,
+        "marketValue": 37982,
+        "msrp": 58900,
+        "retained": 0.645
       }
     ],
     "GT|electric": [
       {
         "year": 2023,
         "age": 3,
-        "medianMileage": 34874,
-        "marketValue": 28334,
+        "medianMileage": 34895,
+        "marketValue": 29392,
         "msrp": 61600,
-        "retained": 0.46
+        "retained": 0.477
       },
       {
         "year": 2024,
         "age": 2,
         "medianMileage": 1458,
-        "marketValue": 37197,
+        "marketValue": 35947,
         "msrp": 61600,
-        "retained": 0.604
+        "retained": 0.584
+      }
+    ],
+    "Light Long Range|electric": [
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 19582,
+        "marketValue": 24092,
+        "msrp": null,
+        "retained": null
+      },
+      {
+        "year": 2025,
+        "age": 1,
+        "medianMileage": 15849,
+        "marketValue": 28068,
+        "msrp": null,
+        "retained": null
       }
     ],
     "Light|electric": [
       {
         "year": 2024,
         "age": 2,
-        "medianMileage": 10411,
-        "marketValue": 24896,
+        "medianMileage": 15638,
+        "marketValue": 22897,
         "msrp": 42600,
-        "retained": 0.584
+        "retained": 0.537
       },
       {
         "year": 2025,
         "age": 1,
         "medianMileage": 6251,
-        "marketValue": 28773,
+        "marketValue": 27873,
         "msrp": 42900,
-        "retained": 0.671
+        "retained": 0.65
       }
     ]
   }

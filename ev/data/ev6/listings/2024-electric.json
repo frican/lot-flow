@@ -5,7 +5,7 @@
     "seenBy": [
       "auto.dev"
     ],
-    "trim": "Light Long Range",
+    "trim": "Wind",
     "trimFeed": "Light Long Range",
     "powertrain": "electric",
     "powertrainFeed": "electric",
@@ -18,9 +18,9 @@
     "mileage": 20664,
     "price": 27998,
     "priceBasis": "listing",
-    "dealer": "CarMax Lithia Springs",
-    "dealerId": null,
-    "distanceMi": 13,
+    "dealer": "CarMax Roswell",
+    "dealerId": "d_a56b21a46c6ecd18",
+    "distanceMi": 22,
     "state": "GA",
     "city": "Lithia Springs",
     "cpo": "none",
@@ -32,18 +32,18 @@
     "url": "https://www.carmax.com/car/29101330",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KNDC34LA0R5210095&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KNDC34LA0R5210095-1.jpg",
-    "photoCount": 1,
+    "photoCount": 31,
     "baseMsrp": 45950,
     "squishVin": "KNDC34LAR5",
-    "accidentCount": null,
-    "ownerCount": null,
-    "oneOwner": null,
-    "usageType": null,
-    "flagged": true,
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 3,
+    "lastSeen": "2026-11-30",
+    "listedDays": 24,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -58,16 +58,71 @@
     "powertrainConflict": false,
     "plantCountry": "South Korea",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
-    "trimFlagged": true,
-    "trimConflict": false,
+    "trimConfidence": 0.878,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": true,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 25280,
+      "expected": 25533,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": 2465,
+      "dealPct": 0.0965,
+      "rating": "high",
+      "dealScore": 0.25,
+      "basis": "pooled",
+      "cohortN": 4,
+      "confidence": 0.4,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 24,
+        "cohortMedianDaysListed": 27,
+        "negotiability": "medium"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-11-09"
+    "searchedAt": "2026-11-24",
+    "trimSearch": "Wind",
+    "powertrainSearch": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "pointev.com",
+        "trim": "Wind",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "GT-Line",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "Wind",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-kndc34la4r5161967",
@@ -85,16 +140,16 @@
     "drivetrain": "RWD",
     "engine": "0.0L 0Cyl electric",
     "year": 2024,
-    "mileage": 10623,
-    "price": 29087,
+    "mileage": 10624,
+    "price": 27587,
     "priceBasis": "listing",
     "dealer": "Ed Voyles Kia of Chamblee",
-    "dealerId": "d_f327cde73de71e6c",
+    "dealerId": "d_1dd725d35f757e06",
     "distanceMi": 12,
     "state": "GA",
     "city": "Chamblee",
-    "cpo": "none",
-    "cpoFeed": false,
+    "cpo": "unknown",
+    "cpoFeed": true,
     "exteriorColor": "Black",
     "interiorColor": "Black",
     "vin": "KNDC34LA4R5161967",
@@ -102,7 +157,7 @@
     "url": "https://www.edvoylesacura.com/inventory/certified-used-2024-kia-ev6-wind-rwd-sport-utility-kndc34la4r5161967/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KNDC34LA4R5161967&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KNDC34LA4R5161967-1.jpg",
-    "photoCount": 1,
+    "photoCount": 41,
     "baseMsrp": 45950,
     "squishVin": "KNDC34LAR5",
     "accidentCount": 0,
@@ -112,12 +167,24 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 9,
+    "lastSeen": "2026-11-30",
+    "listedDays": 30,
     "priceHistory": [
       {
         "date": "2026-11-09",
         "price": 29087
+      },
+      {
+        "date": "2026-11-16",
+        "price": 28887
+      },
+      {
+        "date": "2026-11-23",
+        "price": 28087
+      },
+      {
+        "date": "2026-11-30",
+        "price": 27587
       }
     ],
     "sellerType": "franchise",
@@ -135,23 +202,29 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25727,
-      "expected": 25984,
+      "marketValue": 26539,
+      "expected": 27070,
       "adjustments": {
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": 3103,
-      "dealPct": 0.1194,
-      "rating": "overpriced",
-      "dealScore": 0.333,
+      "dealDelta": 517,
+      "dealPct": 0.0191,
+      "rating": "fair",
+      "dealScore": 0.5,
       "basis": "pooled",
-      "cohortN": 3,
-      "confidence": 0.375,
+      "cohortN": 4,
+      "confidence": 0.4,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 9,
-        "cohortMedianDaysListed": 9,
-        "negotiability": "low"
+        "listedDays": 30,
+        "cohortMedianDaysListed": 27,
+        "priceDrop": {
+          "total": 1500,
+          "pct": -0.0516,
+          "drops": 3
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -238,7 +311,7 @@
     "oneOwner": true,
     "usageType": "Lease",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-11-09",
     "listedDays": 6,
@@ -263,22 +336,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23968,
-      "expected": 24207,
+      "marketValue": 24906,
+      "expected": 25155,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -711,
-      "dealPct": -0.0294,
-      "rating": "fair",
+      "dealDelta": -1659,
+      "dealPct": -0.066,
+      "rating": "good",
       "dealScore": 1.0,
       "basis": "pooled",
-      "cohortN": 3,
-      "confidence": 0.375,
+      "cohortN": 4,
+      "confidence": 0.4,
       "ratingConfident": false,
       "signals": {
         "listedDays": 6,
-        "cohortMedianDaysListed": 9,
+        "cohortMedianDaysListed": 27,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -308,7 +381,138 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
+  },
+  {
+    "id": "api-kndc34la5r5204194",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Light Long Range",
+    "trimFeed": "Wind",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Wind 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 17449,
+    "price": 24574,
+    "priceBasis": "listing",
+    "dealer": "Nalley Kia",
+    "dealerId": "d_e8a80e56605a2226",
+    "distanceMi": 17,
+    "state": "GA",
+    "city": "Lithonia",
+    "cpo": "unknown",
+    "cpoFeed": true,
+    "exteriorColor": "Gravity Blue",
+    "interiorColor": "Black",
+    "vin": "KNDC34LA5R5204194",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.nalleyinfinitiatlanta.com/viewdetails/used/kndc34la5r5204194/2024-kia-ev6-sport-utility?type=finance",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KNDC34LA5R5204194&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KNDC34LA5R5204194-1.jpg",
+    "photoCount": 37,
+    "baseMsrp": 48700,
+    "squishVin": "KNDC34LAR5",
+    "accidentCount": 1,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-11-30",
+    "listedDays": 20,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 25487
+      },
+      {
+        "date": "2026-11-23",
+        "price": 26372
+      },
+      {
+        "date": "2026-11-30",
+        "price": 24574
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.965,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": true,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 24467,
+      "expected": 23243,
+      "adjustments": {
+        "accidents": -0.07,
+        "oneOwner": 0.01,
+        "cpo": 0.01
+      },
+      "dealDelta": 1331,
+      "dealPct": 0.0573,
+      "rating": "high",
+      "dealScore": 0.5,
+      "basis": "pooled",
+      "cohortN": 2,
+      "confidence": 0.35,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 20,
+        "cohortMedianDaysListed": 16,
+        "priceDrop": {
+          "total": 913,
+          "pct": -0.0358,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-16",
+    "trimSite": "Light Long Range",
+    "verifyLog": [
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "site",
+        "host": "nalleyinfinitiatlanta.com",
+        "trim": "Light Long Range",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 17449,
+        "price": null
+      },
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "audinorthatlanta.com",
+        "trim": "Light Long Range",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": 26297
+      }
+    ],
+    "urlOrigin": "search",
+    "trimSearch": "Light Long Range"
   },
   {
     "id": "api-kndc34la5r5618785",
@@ -351,7 +555,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-11-09",
     "listedDays": 11,
@@ -380,11 +584,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "basis": "none",
-      "cohortN": 1,
+      "marketValue": 23717,
+      "expected": 23955,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -345,
+      "dealPct": -0.0144,
+      "rating": "fair",
+      "dealScore": 1.0,
+      "basis": "pooled",
+      "cohortN": 2,
+      "confidence": 0.35,
+      "ratingConfident": false,
       "signals": {
         "listedDays": 11,
-        "cohortMedianDaysListed": 11,
+        "cohortMedianDaysListed": 16,
         "priceDrop": {
           "total": 1018,
           "pct": -0.0413,
@@ -410,7 +625,8 @@
       }
     ],
     "urlOrigin": "search",
-    "stock": "R5618785P"
+    "stock": "R5618785P",
+    "exitReason": "unseen"
   },
   {
     "id": "api-kndc34la6r5200770",
@@ -429,7 +645,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2024,
     "mileage": 29798,
-    "price": 24897,
+    "price": 24198,
     "priceBasis": "listing",
     "dealer": "Platinum Cars Marietta",
     "dealerId": "d_357a45061ffa3b8b",
@@ -445,7 +661,7 @@
     "url": "https://www.autolist.com/kia-ev6#vin=KNDC34LA6R5200770",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KNDC34LA6R5200770&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KNDC34LA6R5200770-1.jpg",
-    "photoCount": 1,
+    "photoCount": 84,
     "baseMsrp": 45950,
     "squishVin": "KNDC34LAR5",
     "accidentCount": 0,
@@ -455,8 +671,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-11-09",
-    "listedDays": 85,
+    "lastSeen": "2026-11-30",
+    "listedDays": 107,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -469,6 +685,18 @@
       {
         "date": "2026-11-09",
         "price": 24897
+      },
+      {
+        "date": "2026-11-16",
+        "price": 24660
+      },
+      {
+        "date": "2026-11-23",
+        "price": 24760
+      },
+      {
+        "date": "2026-11-30",
+        "price": 24198
       }
     ],
     "sellerType": "independent",
@@ -489,7 +717,409 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-11-09"
+    "searchedAt": "2026-12-01"
+  },
+  {
+    "id": "api-kndc34la6r5620948",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Wind",
+    "trimFeed": "Wind",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Wind 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 19460,
+    "price": 23994,
+    "priceBasis": "listing",
+    "dealer": "KIA of Alpharetta",
+    "dealerId": "d_0bdad7242290f461",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Alpharetta",
+    "cpo": "unknown",
+    "cpoFeed": true,
+    "exteriorColor": "White",
+    "interiorColor": "Black",
+    "vin": "KNDC34LA6R5620948",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. CPO per source.",
+    "url": "https://jacksonautomotive.com/certified/Kia/2024-Kia-EV6-17d12e96ac18397944d540f22158a0d2.htm",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KNDC34LA6R5620948&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KNDC34LA6R5620948-1.jpg",
+    "photoCount": 3,
+    "baseMsrp": 48700,
+    "squishVin": "KNDC34LAR5",
+    "accidentCount": 1,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-11-30",
+    "lastSeen": "2026-11-30",
+    "listedDays": 5,
+    "priceHistory": [
+      {
+        "date": "2026-11-30",
+        "price": 23994
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.35,
+    "trimVerifiedBy": "feed",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-01"
+  },
+  {
+    "id": "api-kndc34la7r5178536",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Light Long Range",
+    "trimFeed": "Light Long Range",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Light Long Range 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "0.0L",
+    "year": 2024,
+    "mileage": 6802,
+    "price": 30998,
+    "priceBasis": "listing",
+    "dealer": "CarMax Southlake",
+    "dealerId": "d_8a5eb62381ed2263",
+    "distanceMi": 15,
+    "state": "GA",
+    "city": "Stockbridge",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Blue",
+    "interiorColor": "Gray",
+    "vin": "KNDC34LA7R5178536",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.carmax.com/car/29199211",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KNDC34LA7R5178536&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KNDC34LA7R5178536-1.jpg",
+    "photoCount": 32,
+    "baseMsrp": 45950,
+    "squishVin": "KNDC34LAR5",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Corporate Fleet",
+    "flagged": true,
+    "gone": true,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-11-16",
+    "listedDays": 7,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 30998
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.35,
+    "trimVerifiedBy": "feed",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-11-16",
+    "exitReason": "unseen"
+  },
+  {
+    "id": "api-kndc34la9r5175914",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Light",
+    "trimFeed": "Wind",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Wind 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 19250,
+    "price": 24396,
+    "priceBasis": "listing",
+    "dealer": "EchoPark Automotive Atlanta Duluth",
+    "dealerId": "d_bb9c5094e1906d91",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Duluth",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Red",
+    "interiorColor": "Black",
+    "vin": "KNDC34LA9R5175914",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://sonicvipservices.com/used/Kia/2024-Kia-EV6-d681669cac18421ecaa4a6f51b1e8128.htm",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KNDC34LA9R5175914&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KNDC34LA9R5175914-1.jpg",
+    "photoCount": 30,
+    "baseMsrp": 48700,
+    "squishVin": "KNDC34LAR5",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-12-01",
+    "listedDays": 21,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 23997
+      },
+      {
+        "date": "2026-11-23",
+        "price": 24386
+      },
+      {
+        "date": "2026-11-30",
+        "price": 24396
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.65,
+    "trimVerifiedBy": "search",
+    "trimFlagged": true,
+    "trimConflict": true,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSearch": "GT-Line",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "autostoday.com",
+        "trim": "Light",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 19250,
+        "price": 24496
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "Light Long Range",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 19250,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "GT-Line",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
+  },
+  {
+    "id": "api-kndc34la9r5206272",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Light",
+    "trimFeed": "Wind",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Wind 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 15638,
+    "price": 20704,
+    "priceBasis": "listing",
+    "dealer": "ALM Kia South",
+    "dealerId": "d_525e1e1bc608ea3a",
+    "distanceMi": 15,
+    "state": "GA",
+    "city": "Union City",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Red",
+    "interiorColor": "Black",
+    "vin": "KNDC34LA9R5206272",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.almchevysouth.com/inventory/used-2024-kia-ev6-light-rwd-4d-sport-utility-kndc34la9r5206272/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KNDC34LA9R5206272&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KNDC34LA9R5206272-1.jpg",
+    "photoCount": 3,
+    "baseMsrp": 48700,
+    "squishVin": "KNDC34LAR5",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-23",
+    "lastSeen": "2026-12-01",
+    "listedDays": 11,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 23704
+      },
+      {
+        "date": "2026-11-30",
+        "price": 20704
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.988,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": true,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 22897,
+      "expected": 23126,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -2422,
+      "dealPct": -0.1047,
+      "rating": "great",
+      "dealScore": 1.0,
+      "basis": "pooled",
+      "cohortN": 3,
+      "confidence": 0.375,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 11,
+        "cohortMedianDaysListed": 24,
+        "priceDrop": {
+          "total": 3000,
+          "pct": -0.1266,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSite": "Light",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "site",
+        "host": "almchevysouth.com",
+        "trim": "Light",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": 22460
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "carsaver.com",
+        "trim": "Light Long Range",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "almfordmarietta.com",
+        "trim": "Light",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": 22460
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "hyundaiathens.com",
+        "trim": "Light",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": 22460
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "R5206272",
+    "trimSearch": "Light"
   },
   {
     "id": "api-kndc34laxr5214218",
@@ -524,7 +1154,7 @@
     "url": "https://www.evolutioncars.com/used-kia/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KNDC34LAXR5214218&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KNDC34LAXR5214218-1.jpg",
-    "photoCount": 38,
+    "photoCount": 114,
     "baseMsrp": 45950,
     "squishVin": "KNDC34LAR5",
     "accidentCount": null,
@@ -532,10 +1162,10 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-11-09",
-    "listedDays": 95,
+    "lastSeen": "2026-11-16",
+    "listedDays": 102,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -566,20 +1196,20 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 22440,
-      "expected": 22440,
+      "marketValue": 23488,
+      "expected": 23488,
       "adjustments": {},
-      "dealDelta": 0,
-      "dealPct": 0.0,
+      "dealDelta": -1048,
+      "dealPct": -0.0446,
       "rating": "fair",
-      "dealScore": 0.667,
+      "dealScore": 0.75,
       "basis": "pooled",
-      "cohortN": 3,
-      "confidence": 0.375,
+      "cohortN": 4,
+      "confidence": 0.4,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 95,
-        "cohortMedianDaysListed": 9,
+        "listedDays": 102,
+        "cohortMedianDaysListed": 27,
         "priceDrop": {
           "total": 1208,
           "pct": -0.0511,
@@ -638,7 +1268,8 @@
       }
     ],
     "stock": "R5214218A",
-    "trimSearch": "Wind"
+    "trimSearch": "Wind",
+    "exitReason": "unseen"
   },
   {
     "id": "api-kndc34lb3r5620124",
@@ -711,22 +1342,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26819,
-      "expected": 27087,
+      "marketValue": 26449,
+      "expected": 26713,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": -96,
-      "dealPct": -0.0036,
+      "dealDelta": 278,
+      "dealPct": 0.0104,
       "rating": "fair",
-      "dealScore": 0.5,
+      "dealScore": 0.333,
       "basis": "pooled",
-      "cohortN": 2,
-      "confidence": 0.35,
+      "cohortN": 3,
+      "confidence": 0.375,
       "ratingConfident": false,
       "signals": {
         "listedDays": 24,
-        "cohortMedianDaysListed": 38,
+        "cohortMedianDaysListed": 24,
         "priceDrop": {
           "total": 2999,
           "pct": -0.1,
@@ -782,7 +1413,7 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 17752,
-    "price": 22800,
+    "price": 22300,
     "priceBasis": "listing",
     "dealer": "Bmvw",
     "dealerId": "d_9a1299f922cbf553",
@@ -798,7 +1429,7 @@
     "url": "https://bmvw.com/vdp/24311651/Used-2024-Kia-EV6-for-sale-in-Union-City-GA",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KNDC34LB9R5217927&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KNDC34LB9R5217927-1.jpg",
-    "photoCount": 1,
+    "photoCount": 25,
     "baseMsrp": 42600,
     "squishVin": "KNDC34LBR5",
     "accidentCount": 0,
@@ -808,8 +1439,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-11-09",
-    "listedDays": 51,
+    "lastSeen": "2026-11-30",
+    "listedDays": 72,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -818,6 +1449,10 @@
       {
         "date": "2026-11-02",
         "price": 22800
+      },
+      {
+        "date": "2026-11-23",
+        "price": 22300
       }
     ],
     "sellerType": "independent",
@@ -836,26 +1471,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 22972,
-      "expected": 23202,
+      "marketValue": 22300,
+      "expected": 22523,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -402,
-      "dealPct": -0.0173,
+      "dealDelta": -223,
+      "dealPct": -0.0099,
       "rating": "fair",
-      "dealScore": 1.0,
+      "dealScore": 0.667,
       "basis": "pooled",
-      "cohortN": 2,
-      "confidence": 0.35,
+      "cohortN": 3,
+      "confidence": 0.375,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 51,
-        "cohortMedianDaysListed": 38,
+        "listedDays": 72,
+        "cohortMedianDaysListed": 24,
         "priceDrop": {
-          "total": 1000,
-          "pct": -0.042,
-          "drops": 1
+          "total": 1500,
+          "pct": -0.063,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -897,7 +1532,7 @@
     "seenBy": [
       "auto.dev"
     ],
-    "trim": "GT-Line",
+    "trim": "Wind",
     "trimFeed": "Wind",
     "powertrain": "electric",
     "powertrainFeed": "electric",
@@ -907,12 +1542,12 @@
     "drivetrain": "AWD",
     "engine": "0.0L 0Cyl Electric",
     "year": 2024,
-    "mileage": 39337,
-    "price": 26398,
+    "mileage": 40185,
+    "price": 24898,
     "priceBasis": "listing",
     "dealer": "Enterprise Car Sales Duluth",
     "dealerId": "d_9e8f03998b4783a1",
-    "distanceMi": 21,
+    "distanceMi": 22,
     "state": "GA",
     "city": "Duluth",
     "cpo": "none",
@@ -920,11 +1555,11 @@
     "exteriorColor": "Steel Gray",
     "interiorColor": null,
     "vin": "KNDC3DLC3R5188014",
-    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. Relisted; back in feed.",
     "url": "https://www.autolist.com/kia-ev6#vin=KNDC3DLC3R5188014",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KNDC3DLC3R5188014&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KNDC3DLC3R5188014-1.jpg",
-    "photoCount": 21,
+    "photoCount": 63,
     "baseMsrp": 52600,
     "squishVin": "KNDC3DLCR5",
     "accidentCount": 0,
@@ -934,12 +1569,20 @@
     "flagged": true,
     "gone": true,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-10-26",
-    "listedDays": 54,
+    "lastSeen": "2026-11-24",
+    "listedDays": 109,
     "priceHistory": [
       {
         "date": "2026-10-21",
         "price": 26398
+      },
+      {
+        "date": "2026-11-16",
+        "price": 25398
+      },
+      {
+        "date": "2026-11-23",
+        "price": 24898
       }
     ],
     "sellerType": "independent",
@@ -951,17 +1594,17 @@
     "powertrainConflict": false,
     "plantCountry": "South Korea",
     "plantSource": "vin1",
-    "trimConfidence": 0.65,
+    "trimConfidence": 0.772,
     "trimVerifiedBy": "search",
     "trimFlagged": true,
-    "trimConflict": true,
+    "trimConflict": false,
     "comboConflict": false,
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-10-26",
-    "trimSearch": "GT-Line",
+    "searchedAt": "2026-11-24",
+    "trimSearch": "Wind",
     "verifyLog": [
       {
         "date": "2026-10-21",
@@ -973,6 +1616,17 @@
         "strength": "snippet",
         "mileage": null,
         "price": 208
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "Wind",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
       }
     ],
     "exitReason": "unseen"
@@ -991,12 +1645,12 @@
     "series": "Wind 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 20765,
-    "price": 24496,
+    "price": 23896,
     "priceBasis": "listing",
-    "dealer": "EchoPark Automotive Atlanta Duluth",
+    "dealer": "EchoPark Automotive Atlanta",
     "dealerId": "d_bb9c5094e1906d91",
     "distanceMi": 21,
     "state": "GA",
@@ -1010,7 +1664,7 @@
     "url": "https://sonicvipservices.com/used/Kia/2024-Kia-EV6-a9d09c6eac1804f1bc7bba620b5a8308.htm",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KNDC3DLC3R5201540&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KNDC3DLC3R5201540-1.jpg",
-    "photoCount": 1,
+    "photoCount": 30,
     "baseMsrp": 52600,
     "squishVin": "KNDC3DLCR5",
     "accidentCount": 0,
@@ -1018,14 +1672,22 @@
     "oneOwner": false,
     "usageType": "Multiple Use",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 4,
+    "lastSeen": "2026-11-23",
+    "listedDays": 32,
     "priceHistory": [
       {
         "date": "2026-11-09",
         "price": 24496
+      },
+      {
+        "date": "2026-11-16",
+        "price": 24196
+      },
+      {
+        "date": "2026-11-23",
+        "price": 23896
       }
     ],
     "sellerType": "independent",
@@ -1045,7 +1707,7 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-11-09",
+    "searchedAt": "2026-11-24",
     "trimSearch": "Wind",
     "verifyLog": [
       {
@@ -1059,7 +1721,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-kndc3dlc5r5163812",
@@ -1230,6 +1893,111 @@
     "exitReason": "unseen"
   },
   {
+    "id": "api-kndc44la1r5223435",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "GT-Line",
+    "trimFeed": "GT-Line",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "GT-Line 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 34898,
+    "price": 29989,
+    "priceBasis": "listing",
+    "dealer": "Jim Ellis Kia of Kennesaw",
+    "dealerId": "d_1b8ed951babf1982",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Kennesaw",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Red",
+    "interiorColor": "Black",
+    "vin": "KNDC44LA1R5223435",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://jimelliskiaofkennesaw.com/inventory/Used-2024-Kia-EV6-GT-Line-KNDC44LA1R5223435",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KNDC44LA1R5223435&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KNDC44LA1R5223435-1.jpg",
+    "photoCount": 36,
+    "baseMsrp": 52900,
+    "squishVin": "KNDC44LAR5",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-11-30",
+    "listedDays": 17,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 29191
+      },
+      {
+        "date": "2026-11-30",
+        "price": 29989
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.935,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 29561,
+      "expected": 29561,
+      "adjustments": {},
+      "dealDelta": 428,
+      "dealPct": 0.0145,
+      "rating": "fair",
+      "dealScore": 0.5,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 17,
+        "cohortMedianDaysListed": 18,
+        "negotiability": "medium"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-16",
+    "trimSite": "GT-Line",
+    "verifyLog": [
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "site",
+        "host": "jimelliskiaofkennesaw.com",
+        "trim": "GT-Line",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": 29191
+      }
+    ],
+    "urlOrigin": "search"
+  },
+  {
     "id": "api-kndc44la3r5225140",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -1296,22 +2064,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29512,
-      "expected": 29807,
+      "marketValue": 29221,
+      "expected": 29513,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1611,
-      "dealPct": -0.054,
-      "rating": "good",
-      "dealScore": 1.0,
-      "basis": "pooled",
-      "cohortN": 3,
-      "confidence": 0.375,
-      "ratingConfident": false,
+      "dealDelta": -1317,
+      "dealPct": -0.0446,
+      "rating": "fair",
+      "dealScore": 0.833,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
       "signals": {
         "listedDays": 19,
-        "cohortMedianDaysListed": 22,
+        "cohortMedianDaysListed": 18,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -1498,23 +2266,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29512,
-      "expected": 29807,
+      "marketValue": 29240,
+      "expected": 29532,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -295,
-      "dealPct": -0.0099,
+      "dealDelta": -20,
+      "dealPct": -0.0007,
       "rating": "fair",
       "dealScore": 0.667,
-      "basis": "pooled",
-      "cohortN": 3,
-      "confidence": 0.375,
-      "ratingConfident": false,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
       "signals": {
         "listedDays": 30,
-        "cohortMedianDaysListed": 22,
-        "negotiability": "medium"
+        "cohortMedianDaysListed": 18,
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -1550,7 +2318,7 @@
     "exitReason": "unseen"
   },
   {
-    "id": "api-kndc4dlc2r5188728",
+    "id": "api-kndc4dlc1r5164369",
     "discoveredBy": "auto.dev",
     "seenBy": [
       "auto.dev"
@@ -1565,16 +2333,121 @@
     "drivetrain": "AWD",
     "engine": "electric",
     "year": 2024,
-    "mileage": 32420,
-    "price": 29990,
+    "mileage": 51863,
+    "price": 29989,
     "priceBasis": "listing",
-    "dealer": "Ed Voyles KIA Used",
+    "dealer": "Jim Ellis Kia of Kennesaw",
+    "dealerId": "d_1b8ed951babf1982",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Kennesaw",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Black",
+    "interiorColor": "Black",
+    "vin": "KNDC4DLC1R5164369",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://jimelliskiaofkennesaw.com/inventory/Used-2024-Kia-EV6-GT-Line-KNDC4DLC1R5164369",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KNDC4DLC1R5164369&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KNDC4DLC1R5164369-1.jpg",
+    "photoCount": 37,
+    "baseMsrp": 57600,
+    "squishVin": "KNDC4DLCR5",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-11-30",
+    "listedDays": 17,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 29191
+      },
+      {
+        "date": "2026-11-30",
+        "price": 29989
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.935,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 29989,
+      "expected": 29989,
+      "adjustments": {},
+      "dealDelta": 0,
+      "dealPct": 0.0,
+      "rating": "fair",
+      "dealScore": 0.667,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 17,
+        "cohortMedianDaysListed": 18,
+        "negotiability": "medium"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-16",
+    "trimSite": "GT-Line",
+    "verifyLog": [
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "site",
+        "host": "jimelliskiaofkennesaw.com",
+        "trim": "GT-Line",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search"
+  },
+  {
+    "id": "api-kndc4dlc2r5188728",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "GT-Line",
+    "trimFeed": "GT-Line",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "GT-Line 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "Electric",
+    "year": 2024,
+    "mileage": 32420,
+    "price": 29262,
+    "priceBasis": "listing",
+    "dealer": "Ed Voyles Kia",
     "dealerId": "d_d08b6269bf2b4f38",
     "distanceMi": 12,
     "state": "GA",
     "city": "Smyrna",
-    "cpo": "unknown",
-    "cpoFeed": true,
+    "cpo": "none",
+    "cpoFeed": false,
     "exteriorColor": "Black",
     "interiorColor": "Black",
     "vin": "KNDC4DLC2R5188728",
@@ -1582,7 +2455,7 @@
     "url": "https://www.edvoyles.com/inventory/certified-used-2024-kia-ev6-gt-line-awd-sport-utility-kndc4dlc2r5188728/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KNDC4DLC2R5188728&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KNDC4DLC2R5188728-1.jpg",
-    "photoCount": 35,
+    "photoCount": 76,
     "baseMsrp": 57600,
     "squishVin": "KNDC4DLCR5",
     "accidentCount": 1,
@@ -1592,8 +2465,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-11-09",
-    "listedDays": 22,
+    "lastSeen": "2026-11-30",
+    "listedDays": 44,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -1606,6 +2479,18 @@
       {
         "date": "2026-11-09",
         "price": 29990
+      },
+      {
+        "date": "2026-11-16",
+        "price": 31087
+      },
+      {
+        "date": "2026-11-23",
+        "price": 29597
+      },
+      {
+        "date": "2026-11-30",
+        "price": 29262
       }
     ],
     "sellerType": "franchise",
@@ -1624,28 +2509,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29518,
-      "expected": 28042,
+      "marketValue": 29498,
+      "expected": 27728,
       "adjustments": {
         "accidents": -0.07,
-        "oneOwner": 0.01,
-        "cpo": 0.01
+        "oneOwner": 0.01
       },
-      "dealDelta": 1948,
-      "dealPct": 0.0695,
+      "dealDelta": 1534,
+      "dealPct": 0.0553,
       "rating": "high",
       "dealScore": 0.333,
-      "basis": "pooled",
-      "cohortN": 3,
-      "confidence": 0.375,
-      "ratingConfident": false,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
       "signals": {
-        "listedDays": 22,
-        "cohortMedianDaysListed": 22,
+        "listedDays": 44,
+        "cohortMedianDaysListed": 18,
         "priceDrop": {
-          "total": 2607,
-          "pct": -0.08,
-          "drops": 2
+          "total": 3335,
+          "pct": -0.1023,
+          "drops": 4
         },
         "negotiability": "high"
       },
@@ -1682,6 +2566,121 @@
     "powertrainSearch": "electric"
   },
   {
+    "id": "api-kndc4dlc9r5209641",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "GT-Line",
+    "trimFeed": "GT-Line",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "GT-Line 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 11590,
+    "price": 30997,
+    "priceBasis": "listing",
+    "dealer": "KIA of Alpharetta",
+    "dealerId": "d_0bdad7242290f461",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Alpharetta",
+    "cpo": "unknown",
+    "cpoFeed": true,
+    "exteriorColor": "Red",
+    "interiorColor": "Black",
+    "vin": "KNDC4DLC9R5209641",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. CPO per source.",
+    "url": "https://jacksonautomotive.com/certified/Kia/2024-Kia-EV6-17d12fecac18449392bcd32d20ad3f9c.htm",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KNDC4DLC9R5209641&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KNDC4DLC9R5209641-1.jpg",
+    "photoCount": 3,
+    "baseMsrp": 57600,
+    "squishVin": "KNDC4DLCR5",
+    "accidentCount": 1,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-30",
+    "lastSeen": "2026-12-01",
+    "listedDays": 5,
+    "priceHistory": [
+      {
+        "date": "2026-11-30",
+        "price": 30997
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 28973,
+      "expected": 27524,
+      "adjustments": {
+        "accidents": -0.07,
+        "oneOwner": 0.01,
+        "cpo": 0.01
+      },
+      "dealDelta": 3473,
+      "dealPct": 0.1262,
+      "rating": "overpriced",
+      "dealScore": 0.167,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 5,
+        "cohortMedianDaysListed": 18,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSearch": "GT-Line",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "GT-Line",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "GT-Line",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
+  },
+  {
     "id": "api-kndc4dlcxr5220051",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -1700,7 +2699,7 @@
     "mileage": 22090,
     "price": 30998,
     "priceBasis": "listing",
-    "dealer": "CarMax Town Center",
+    "dealer": "CarMax - Town Center",
     "dealerId": "d_18bd36f40629047a",
     "distanceMi": 21,
     "state": "GA",
@@ -1714,18 +2713,18 @@
     "url": "https://www.carmax.com/car/29221238",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KNDC4DLCXR5220051&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KNDC4DLCXR5220051-1.jpg",
-    "photoCount": 29,
+    "photoCount": 60,
     "baseMsrp": 57600,
     "squishVin": "KNDC4DLCR5",
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Lease",
+    "usageType": "Personal Use",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-09",
-    "listedDays": 18,
+    "lastSeen": "2026-11-23",
+    "listedDays": 32,
     "priceHistory": [
       {
         "date": "2026-11-02",
@@ -1753,7 +2752,7 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-11-09",
+    "searchedAt": "2026-11-24",
     "trimSearch": "GT-Line",
     "verifyLog": [
       {
@@ -1767,7 +2766,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-kndc5dle0r5219862",
@@ -1810,7 +2810,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-21",
     "lastSeen": "2026-11-09",
     "listedDays": 57,
@@ -1844,13 +2844,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 37197,
-      "expected": 37569,
+      "marketValue": 35947,
+      "expected": 36306,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -3579,
-      "dealPct": -0.0953,
+      "dealDelta": -2316,
+      "dealPct": -0.0638,
       "rating": "good",
       "dealScore": 1.0,
       "basis": "msrp_curve",
@@ -1917,6 +2917,7 @@
         "price": 155
       }
     ],
-    "trimSearch": "GT"
+    "trimSearch": "GT",
+    "exitReason": "unseen"
   }
 ]

@@ -19,7 +19,7 @@
     "price": 25998,
     "priceBasis": "listing",
     "dealer": "CarMax Roswell",
-    "dealerId": null,
+    "dealerId": "d_a56b21a46c6ecd18",
     "distanceMi": 22,
     "state": "GA",
     "city": "Roswell",
@@ -32,7 +32,7 @@
     "url": "https://www.carmax.com/car/29142607",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDBRJ0RS243891&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GNKDBRJ0RS243891-1.jpg",
-    "photoCount": 1,
+    "photoCount": 32,
     "baseMsrp": 48800,
     "squishVin": "3GNKDBRJRS",
     "accidentCount": 0,
@@ -42,8 +42,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-11-09",
-    "listedDays": 25,
+    "lastSeen": "2026-12-01",
+    "listedDays": 46,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -58,8 +58,8 @@
     "powertrainConflict": false,
     "plantCountry": "Mexico",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
+    "trimConfidence": 0.772,
+    "trimVerifiedBy": "search",
     "trimFlagged": true,
     "trimConflict": false,
     "comboConflict": false,
@@ -67,7 +67,22 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-11-09"
+    "searchedAt": "2026-12-01",
+    "trimSearch": "2LT",
+    "powertrainSearch": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "2LT",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-3gnkdbrj0rs264160",
@@ -110,7 +125,7 @@
     "oneOwner": true,
     "usageType": "Corporate Fleet",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-01",
     "lastSeen": "2026-11-09",
     "listedDays": 23,
@@ -167,7 +182,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-3gnkdbrj1rs222449",
@@ -183,10 +199,10 @@
     "series": "2LT 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric Motor",
     "year": 2024,
     "mileage": 20627,
-    "price": 25475,
+    "price": 28275,
     "priceBasis": "listing",
     "dealer": "Carvilla",
     "dealerId": "d_d1b1a05ac2cd3504",
@@ -202,7 +218,7 @@
     "url": "https://www.carvilla.com/details-2024-chevrolet-blazer_ev-eawd_4dr_lt-used-3gnkdbrj1rs222449.html",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDBRJ1RS222449&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GNKDBRJ1RS222449-1.jpg",
-    "photoCount": 47,
+    "photoCount": 151,
     "baseMsrp": 48800,
     "squishVin": "3GNKDBRJRS",
     "accidentCount": 0,
@@ -212,8 +228,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-11-09",
-    "listedDays": 88,
+    "lastSeen": "2026-11-30",
+    "listedDays": 110,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -222,6 +238,14 @@
       {
         "date": "2026-11-09",
         "price": 25475
+      },
+      {
+        "date": "2026-11-16",
+        "price": 25275
+      },
+      {
+        "date": "2026-11-30",
+        "price": 28275
       }
     ],
     "sellerType": "independent",
@@ -239,27 +263,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25022,
-      "expected": 25272,
+      "marketValue": 24263,
+      "expected": 24506,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 203,
-      "dealPct": 0.008,
-      "rating": "fair",
-      "dealScore": 0.5,
+      "dealDelta": 3769,
+      "dealPct": 0.1538,
+      "rating": "overpriced",
+      "dealScore": 0.1,
       "basis": "cohort",
-      "cohortN": 6,
-      "confidence": 0.75,
+      "cohortN": 10,
+      "confidence": 0.917,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 88,
-        "cohortMedianDaysListed": 58,
-        "priceDrop": {
-          "total": 200,
-          "pct": -0.0078,
-          "drops": 1
-        },
+        "listedDays": 110,
+        "cohortMedianDaysListed": 61,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -323,7 +342,7 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 19360,
-    "price": 23800,
+    "price": 22900,
     "priceBasis": "listing",
     "dealer": "Bmvw",
     "dealerId": "d_9a1299f922cbf553",
@@ -339,7 +358,7 @@
     "url": "https://bmvw.com/vdp/24471991/Used-2024-Chevrolet-Blazer-EV-2LT-for-sale-in-Union-City-GA-30291",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDBRJ2RS186822&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GNKDBRJ2RS186822-1.jpg",
-    "photoCount": 1,
+    "photoCount": 3,
     "baseMsrp": 48800,
     "squishVin": "3GNKDBRJRS",
     "accidentCount": 0,
@@ -349,12 +368,16 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 2,
+    "lastSeen": "2026-11-30",
+    "listedDays": 23,
     "priceHistory": [
       {
         "date": "2026-11-09",
         "price": 23800
+      },
+      {
+        "date": "2026-11-23",
+        "price": 22900
       }
     ],
     "sellerType": "independent",
@@ -372,12 +395,28 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "basis": "none",
-      "cohortN": 1,
+      "marketValue": 24156,
+      "expected": 24398,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -1498,
+      "dealPct": -0.0614,
+      "rating": "good",
+      "dealScore": 1.0,
+      "basis": "msrp_curve",
+      "cohortN": 2,
+      "confidence": 0.204,
+      "ratingConfident": false,
       "signals": {
-        "listedDays": 2,
-        "cohortMedianDaysListed": 2,
-        "negotiability": "low"
+        "listedDays": 23,
+        "cohortMedianDaysListed": 66,
+        "priceDrop": {
+          "total": 900,
+          "pct": -0.0378,
+          "drops": 1
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -401,6 +440,135 @@
     "stock": "186822"
   },
   {
+    "id": "api-3gnkdbrj2rs189851",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "LT",
+    "trimFeed": "2LT",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "2LT 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 24936,
+    "price": 22500,
+    "priceBasis": "listing",
+    "dealer": "Bmvw",
+    "dealerId": "d_9a1299f922cbf553",
+    "distanceMi": 15,
+    "state": "GA",
+    "city": "Union City",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "White",
+    "interiorColor": "Black",
+    "vin": "3GNKDBRJ2RS189851",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://bmvw.com/brochure?dealer=19862&id=24507600&pricetype=Retail",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDBRJ2RS189851&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GNKDBRJ2RS189851-1.jpg",
+    "photoCount": 3,
+    "baseMsrp": 48800,
+    "squishVin": "3GNKDBRJRS",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-23",
+    "lastSeen": "2026-12-01",
+    "listedDays": 11,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 22500
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.988,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": true,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 23691,
+      "expected": 23928,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -1428,
+      "dealPct": -0.0597,
+      "rating": "good",
+      "dealScore": 0.8,
+      "basis": "cohort",
+      "cohortN": 10,
+      "confidence": 0.917,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 11,
+        "cohortMedianDaysListed": 61,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSite": "LT",
+    "powertrainSite": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "site",
+        "host": "bmvw.com",
+        "trim": "LT",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 24936,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "autostoday.com",
+        "trim": "LT",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 24936,
+        "price": 22500
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "LT",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "189851",
+    "trimSearch": "LT",
+    "powertrainSearch": "electric"
+  },
+  {
     "id": "api-3gnkdbrj2rs228325",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -417,7 +585,7 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 20140,
-    "price": 24500,
+    "price": 23500,
     "priceBasis": "listing",
     "dealer": "Bmvw",
     "dealerId": "d_9a1299f922cbf553",
@@ -433,7 +601,7 @@
     "url": "https://bmvw.com/vdp/23948680/Used-2024-Chevrolet-Blazer-EV-for-sale-in-Union-City-GA",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDBRJ2RS228325&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GNKDBRJ2RS228325-1.jpg",
-    "photoCount": 1,
+    "photoCount": 3,
     "baseMsrp": 48800,
     "squishVin": "3GNKDBRJRS",
     "accidentCount": 0,
@@ -443,8 +611,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-11-09",
-    "listedDays": 31,
+    "lastSeen": "2026-11-30",
+    "listedDays": 174,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -453,6 +621,10 @@
       {
         "date": "2026-11-09",
         "price": 24500
+      },
+      {
+        "date": "2026-11-23",
+        "price": 23500
       }
     ],
     "sellerType": "independent",
@@ -470,26 +642,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25072,
-      "expected": 25322,
+      "marketValue": 24328,
+      "expected": 24571,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -822,
-      "dealPct": -0.0325,
+      "dealDelta": -1071,
+      "dealPct": -0.0436,
       "rating": "fair",
-      "dealScore": 0.833,
+      "dealScore": 0.7,
       "basis": "cohort",
-      "cohortN": 6,
-      "confidence": 0.75,
+      "cohortN": 10,
+      "confidence": 0.917,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 31,
-        "cohortMedianDaysListed": 58,
+        "listedDays": 174,
+        "cohortMedianDaysListed": 61,
         "priceDrop": {
-          "total": 1000,
-          "pct": -0.0392,
-          "drops": 1
+          "total": 2000,
+          "pct": -0.0784,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -515,6 +687,208 @@
     "stock": "228325"
   },
   {
+    "id": "api-3gnkdbrj2rs291327",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "LT",
+    "trimFeed": "2LT",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "2LT 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "Electric",
+    "year": 2024,
+    "mileage": 17610,
+    "price": 23998,
+    "priceBasis": "listing",
+    "dealer": "CarMax - Lithia Springs",
+    "dealerId": "d_3b08986731308aca",
+    "distanceMi": 13,
+    "state": "GA",
+    "city": "Lithia Springs",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Black",
+    "interiorColor": "Black",
+    "vin": "3GNKDBRJ2RS291327",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.carmax.com/car/29314478",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDBRJ2RS291327&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GNKDBRJ2RS291327-1.jpg",
+    "photoCount": 2,
+    "baseMsrp": 48800,
+    "squishVin": "3GNKDBRJRS",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-11-30",
+    "lastSeen": "2026-12-01",
+    "listedDays": 4,
+    "priceHistory": [
+      {
+        "date": "2026-11-30",
+        "price": 23998
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.65,
+    "trimVerifiedBy": "search",
+    "trimFlagged": true,
+    "trimConflict": true,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSearch": "RS",
+    "powertrainSearch": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "LT",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "RS",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
+  },
+  {
+    "id": "api-3gnkdbrj3rs225661",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "LT",
+    "trimFeed": "2LT",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "2LT 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "Electric",
+    "year": 2024,
+    "mileage": 24118,
+    "price": 23800,
+    "priceBasis": "listing",
+    "dealer": "BMVW Auto Sales",
+    "dealerId": "d_9a1299f922cbf553",
+    "distanceMi": 15,
+    "state": "GA",
+    "city": "Union City",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Gray",
+    "interiorColor": "Black",
+    "vin": "3GNKDBRJ3RS225661",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://bmvw.com/vdp/24507396/Used-2024-Chevrolet-Blazer-EV-for-sale-in-Union-City-GA",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDBRJ3RS225661&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GNKDBRJ3RS225661-1.jpg",
+    "photoCount": 3,
+    "baseMsrp": 48800,
+    "squishVin": "3GNKDBRJRS",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": true,
+    "firstSeen": "2026-11-23",
+    "lastSeen": "2026-11-24",
+    "listedDays": 5,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 23800
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.9,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": true,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 23800,
+      "expected": 24038,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -238,
+      "dealPct": -0.0099,
+      "rating": "fair",
+      "dealScore": 0.5,
+      "basis": "cohort",
+      "cohortN": 10,
+      "confidence": 0.917,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 5,
+        "cohortMedianDaysListed": 61,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-24",
+    "trimSite": "LT",
+    "powertrainSite": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "site",
+        "host": "bmvw.com",
+        "trim": "LT",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 24118,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "225661",
+    "exitReason": "unseen"
+  },
+  {
     "id": "api-3gnkdbrj3rs228320",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -528,13 +902,13 @@
     "series": "2LT 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 16992,
-    "price": 27838,
+    "price": 26816,
     "priceBasis": "listing",
-    "dealer": "Rick Hendrick Chevrolet of Duluth",
-    "dealerId": "d_15af8e7856ce2d29",
+    "dealer": "Rick Hendrick Chevrolet Duluth",
+    "dealerId": "d_913bdc049ad3b621",
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
@@ -547,7 +921,7 @@
     "url": "https://www.hendrickcadillacmonroe.com/inventory/used-2024-chevrolet-blazer-ev-lt-all-wheel-drive-suv-3gnkdbrj3rs228320/?srsltid=AYCX9vKqaCiMYtr4OXd-jLjJ6xKCMvKY65hQrkRjSOACHziNKezSKl2w",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDBRJ3RS228320&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GNKDBRJ3RS228320-1.jpg",
-    "photoCount": 1,
+    "photoCount": 72,
     "baseMsrp": 48800,
     "squishVin": "3GNKDBRJRS",
     "accidentCount": 0,
@@ -555,10 +929,10 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-11-09",
-    "listedDays": 48,
+    "lastSeen": "2026-11-23",
+    "listedDays": 69,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -571,6 +945,14 @@
       {
         "date": "2026-11-09",
         "price": 27838
+      },
+      {
+        "date": "2026-11-16",
+        "price": 26866
+      },
+      {
+        "date": "2026-11-23",
+        "price": 26816
       }
     ],
     "sellerType": "franchise",
@@ -588,26 +970,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25392,
-      "expected": 25646,
+      "marketValue": 24746,
+      "expected": 24993,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 2192,
-      "dealPct": 0.0855,
+      "dealDelta": 1823,
+      "dealPct": 0.0729,
       "rating": "high",
-      "dealScore": 0.167,
+      "dealScore": 0.3,
       "basis": "cohort",
-      "cohortN": 6,
-      "confidence": 0.75,
+      "cohortN": 10,
+      "confidence": 0.917,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 48,
-        "cohortMedianDaysListed": 58,
+        "listedDays": 69,
+        "cohortMedianDaysListed": 61,
         "priceDrop": {
-          "total": 1086,
-          "pct": -0.0375,
-          "drops": 2
+          "total": 2108,
+          "pct": -0.0729,
+          "drops": 4
         },
         "negotiability": "high"
       },
@@ -654,7 +1036,82 @@
     "urlOrigin": "search",
     "stock": "P17280",
     "trimSearch": "LT",
-    "powertrainSearch": "electric"
+    "powertrainSearch": "electric",
+    "exitReason": "unseen"
+  },
+  {
+    "id": "api-3gnkdbrj4rs202759",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "2LT",
+    "trimFeed": "2LT",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "2LT 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "Integral drive unit with electric motor",
+    "year": 2024,
+    "mileage": 19976,
+    "price": 24875,
+    "priceBasis": "listing",
+    "dealer": "Malcolm Cunningham Chevrolet North Point",
+    "dealerId": "d_987480c7e77c1948",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Alpharetta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Gray",
+    "interiorColor": "Black",
+    "vin": "3GNKDBRJ4RS202759",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.malcolmcunninghamchevroletatlanta.com/used-Alpharetta-2024-Chevrolet-Blazer+EV-LT-3GNKDBRJ4RS202759",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDBRJ4RS202759&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GNKDBRJ4RS202759-1.jpg",
+    "photoCount": 35,
+    "baseMsrp": 48800,
+    "squishVin": "3GNKDBRJRS",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-11-23",
+    "lastSeen": "2026-11-30",
+    "listedDays": 13,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 24276
+      },
+      {
+        "date": "2026-11-30",
+        "price": 24875
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.35,
+    "trimVerifiedBy": "feed",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-01"
   },
   {
     "id": "api-3gnkdbrj4rs246258",
@@ -689,7 +1146,7 @@
     "url": "https://bmvw.com/vdp/24467761/Used-2024-Chevrolet-Blazer-EV-eAWD-4dr-LT-for-sale-in-Union-City-GA-30291",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDBRJ4RS246258&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GNKDBRJ4RS246258-1.jpg",
-    "photoCount": 1,
+    "photoCount": 3,
     "baseMsrp": 48800,
     "squishVin": "3GNKDBRJRS",
     "accidentCount": 0,
@@ -699,8 +1156,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 4,
+    "lastSeen": "2026-11-30",
+    "listedDays": 25,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -724,7 +1181,81 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-11-09"
+    "searchedAt": "2026-12-01"
+  },
+  {
+    "id": "api-3gnkdbrj4rs291152",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "2LT",
+    "trimFeed": "2LT",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "2LT 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "Integral drive unit with electric motor",
+    "year": 2024,
+    "mileage": 20519,
+    "price": 25074,
+    "priceBasis": "listing",
+    "dealer": "Malcolm Cunningham Chevrolet North Point",
+    "dealerId": "d_987480c7e77c1948",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Alpharetta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Blue",
+    "interiorColor": "Black",
+    "vin": "3GNKDBRJ4RS291152",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.malcolmcunninghamchevroletatlanta.com/used-Alpharetta-2024-Chevrolet-Blazer+EV-LT-3GNKDBRJ4RS291152",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDBRJ4RS291152&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GNKDBRJ4RS291152-1.jpg",
+    "photoCount": 25,
+    "baseMsrp": 48800,
+    "squishVin": "3GNKDBRJRS",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-11-23",
+    "lastSeen": "2026-11-30",
+    "listedDays": 12,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 23973
+      },
+      {
+        "date": "2026-11-30",
+        "price": 25074
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.35,
+    "trimVerifiedBy": "feed",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-01"
   },
   {
     "id": "api-3gnkdbrj5rs192369",
@@ -740,12 +1271,12 @@
     "series": "2LT 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "0.0L 0Cyl electric",
+    "engine": "Integral drive unit with electric motor",
     "year": 2024,
     "mileage": 10711,
-    "price": 27153,
+    "price": 27474,
     "priceBasis": "listing",
-    "dealer": "Malcolm Cunningham Chevrolet North Point Used",
+    "dealer": "Malcolm Cunningham Chevrolet North Point",
     "dealerId": "d_987480c7e77c1948",
     "distanceMi": 21,
     "state": "GA",
@@ -759,18 +1290,18 @@
     "url": "https://www.malcolmcunninghamchevroletatlanta.com/sitemap.aspx?srsltid=AYCX9vJn4iUzTp5WbWnhkkwMAsZzashtqsSlkI7V918MJypzvoLgriIz",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDBRJ5RS192369&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GNKDBRJ5RS192369-1.jpg",
-    "photoCount": 30,
+    "photoCount": 96,
     "baseMsrp": 48800,
     "squishVin": "3GNKDBRJRS",
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Lease",
+    "usageType": "Personal Use",
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-11-09",
-    "listedDays": 68,
+    "lastSeen": "2026-11-30",
+    "listedDays": 90,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -779,6 +1310,18 @@
       {
         "date": "2026-11-09",
         "price": 27153
+      },
+      {
+        "date": "2026-11-16",
+        "price": 25278
+      },
+      {
+        "date": "2026-11-23",
+        "price": 25577
+      },
+      {
+        "date": "2026-11-30",
+        "price": 27474
       }
     ],
     "sellerType": "franchise",
@@ -796,22 +1339,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26032,
-      "expected": 26292,
+      "marketValue": 25579,
+      "expected": 25835,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 861,
-      "dealPct": 0.0327,
-      "rating": "fair",
-      "dealScore": 0.333,
+      "dealDelta": 1639,
+      "dealPct": 0.0634,
+      "rating": "high",
+      "dealScore": 0.4,
       "basis": "cohort",
-      "cohortN": 6,
-      "confidence": 0.75,
+      "cohortN": 10,
+      "confidence": 0.917,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 68,
-        "cohortMedianDaysListed": 58,
+        "listedDays": 90,
+        "cohortMedianDaysListed": 61,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -858,6 +1401,92 @@
     "powertrainSearch": "electric"
   },
   {
+    "id": "api-3gnkdbrj5rs233776",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "2LT",
+    "trimFeed": "2LT",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "2LT 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "0.0L 0Cyl Electric",
+    "year": 2024,
+    "mileage": 8899,
+    "price": 26998,
+    "priceBasis": "listing",
+    "dealer": "CarMax Norcross",
+    "dealerId": "d_66a6210ef180e399",
+    "distanceMi": 18,
+    "state": "GA",
+    "city": "Norcross",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Summit White",
+    "interiorColor": "Black leatherette",
+    "vin": "3GNKDBRJ5RS233776",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.carmax.com/car/29248203",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDBRJ5RS233776&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GNKDBRJ5RS233776-1.jpg",
+    "photoCount": 31,
+    "baseMsrp": 48800,
+    "squishVin": "3GNKDBRJRS",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Corporate Fleet",
+    "flagged": true,
+    "gone": true,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-11-16",
+    "listedDays": 5,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 26998
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.772,
+    "trimVerifiedBy": "search",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-11-16",
+    "trimSearch": "2LT",
+    "powertrainSearch": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "2LT",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "exitReason": "unseen"
+  },
+  {
     "id": "api-3gnkdbrj5rs287322",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -874,7 +1503,7 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 11697,
-    "price": 25360,
+    "price": 23254,
     "priceBasis": "listing",
     "dealer": "Honda of Conyers",
     "dealerId": "d_73a38da4df1d6dbb",
@@ -890,7 +1519,7 @@
     "url": "https://www.stonecresthonda.com/used-Conyers-2024-Chevrolet-Blazer+EV-LT-3GNKDBRJ5RS287322",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDBRJ5RS287322&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GNKDBRJ5RS287322-1.jpg",
-    "photoCount": 41,
+    "photoCount": 87,
     "baseMsrp": 48800,
     "squishVin": "3GNKDBRJRS",
     "accidentCount": 0,
@@ -900,8 +1529,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-11-09",
-    "listedDays": 24,
+    "lastSeen": "2026-11-30",
+    "listedDays": 53,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -910,6 +1539,18 @@
       {
         "date": "2026-11-09",
         "price": 25360
+      },
+      {
+        "date": "2026-11-16",
+        "price": 24980
+      },
+      {
+        "date": "2026-11-23",
+        "price": 23241
+      },
+      {
+        "date": "2026-11-30",
+        "price": 23254
       }
     ],
     "sellerType": "independent",
@@ -927,26 +1568,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25932,
-      "expected": 26191,
+      "marketValue": 25448,
+      "expected": 25703,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -831,
-      "dealPct": -0.0317,
-      "rating": "fair",
+      "dealDelta": -2449,
+      "dealPct": -0.0953,
+      "rating": "good",
       "dealScore": 1.0,
       "basis": "cohort",
-      "cohortN": 6,
-      "confidence": 0.75,
+      "cohortN": 10,
+      "confidence": 0.917,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 24,
-        "cohortMedianDaysListed": 58,
+        "listedDays": 53,
+        "cohortMedianDaysListed": 61,
         "priceDrop": {
-          "total": 620,
-          "pct": -0.0239,
-          "drops": 1
+          "total": 2726,
+          "pct": -0.1049,
+          "drops": 3
         },
         "negotiability": "high"
       },
@@ -979,6 +1620,146 @@
         "price": null
       }
     ]
+  },
+  {
+    "id": "api-3gnkdbrj6rs221782",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "2LT",
+    "trimFeed": "2LT",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "2LT 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 20096,
+    "price": 24300,
+    "priceBasis": "listing",
+    "dealer": "Bmvw",
+    "dealerId": "d_9a1299f922cbf553",
+    "distanceMi": 15,
+    "state": "GA",
+    "city": "Union City",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Gray",
+    "interiorColor": "Black",
+    "vin": "3GNKDBRJ6RS221782",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://bmvw.com/vdp/24507578/Used-2024-Chevrolet-Blazer-EV-eAWD-4dr-LT-for-sale-in-Union-City-GA-30291",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDBRJ6RS221782&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GNKDBRJ6RS221782-1.jpg",
+    "photoCount": 3,
+    "baseMsrp": 48800,
+    "squishVin": "3GNKDBRJRS",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-11-30",
+    "lastSeen": "2026-11-30",
+    "listedDays": 6,
+    "priceHistory": [
+      {
+        "date": "2026-11-30",
+        "price": 24300
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.35,
+    "trimVerifiedBy": "feed",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-01"
+  },
+  {
+    "id": "api-3gnkdbrj6rs224469",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "2LT",
+    "trimFeed": "2LT",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "2LT 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 19954,
+    "price": 22800,
+    "priceBasis": "listing",
+    "dealer": "Bmvw",
+    "dealerId": "d_9a1299f922cbf553",
+    "distanceMi": 15,
+    "state": "GA",
+    "city": "Union City",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "White",
+    "interiorColor": "Black",
+    "vin": "3GNKDBRJ6RS224469",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://bmvw.com/vdp/24507388/Used-2024-Chevrolet-Blazer-EV-eAWD-4dr-LT-for-sale-in-Union-City-GA-30291",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDBRJ6RS224469&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GNKDBRJ6RS224469-1.jpg",
+    "photoCount": 3,
+    "baseMsrp": 48800,
+    "squishVin": "3GNKDBRJRS",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-11-23",
+    "lastSeen": "2026-11-30",
+    "listedDays": 11,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 22800
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.35,
+    "trimVerifiedBy": "feed",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-01"
   },
   {
     "id": "api-3gnkdbrj7rs233844",
@@ -1083,7 +1864,7 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 20787,
-    "price": 22438,
+    "price": 22269,
     "priceBasis": "listing",
     "dealer": "Buddy Chevrolet",
     "dealerId": "d_7b6d7d976effa9bc",
@@ -1099,22 +1880,30 @@
     "url": "https://buddychevy.com/used/Chevrolet/2024-Chevrolet-Blazer-EV-053e6eddac1829bdcb8ca515a050a9c2.htm",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDBRJ8RS199977&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GNKDBRJ8RS199977-1.jpg",
-    "photoCount": 1,
+    "photoCount": 37,
     "baseMsrp": 48800,
     "squishVin": "3GNKDBRJRS",
     "accidentCount": 1,
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Personal Use",
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 3,
+    "lastSeen": "2026-11-30",
+    "listedDays": 108,
     "priceHistory": [
       {
         "date": "2026-11-09",
         "price": 22438
+      },
+      {
+        "date": "2026-11-16",
+        "price": 22279
+      },
+      {
+        "date": "2026-11-23",
+        "price": 22269
       }
     ],
     "sellerType": "franchise",
@@ -1125,16 +1914,40 @@
     "powertrainConflict": false,
     "plantCountry": "Mexico",
     "plantSource": "vin1",
-    "trimConfidence": 0.772,
+    "trimConfidence": 0.92,
     "trimVerifiedBy": "search",
-    "trimFlagged": true,
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 24106,
+      "expected": 22660,
+      "adjustments": {
+        "accidents": -0.07,
+        "oneOwner": 0.01
+      },
+      "dealDelta": -391,
+      "dealPct": -0.0173,
+      "rating": "fair",
+      "dealScore": 0.5,
+      "basis": "msrp_curve",
+      "cohortN": 2,
+      "confidence": 0.204,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 108,
+        "cohortMedianDaysListed": 66,
+        "priceDrop": {
+          "total": 169,
+          "pct": -0.0075,
+          "drops": 2
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-11-09",
+    "searchedAt": "2026-11-16",
     "trimSearch": "2LT",
     "powertrainSearch": "electric",
     "verifyLog": [
@@ -1143,6 +1956,28 @@
         "how": "search",
         "tier": "search",
         "host": "edmunds.com",
+        "trim": "2LT",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "autostoday.com",
+        "trim": "LT",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 20787,
+        "price": 22279
+      },
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "truecar.com",
         "trim": "2LT",
         "powertrain": "electric",
         "strength": "snippet",
@@ -1157,7 +1992,7 @@
     "seenBy": [
       "auto.dev"
     ],
-    "trim": "RS",
+    "trim": "LT",
     "trimFeed": "2LT",
     "powertrain": "electric",
     "powertrainFeed": "electric",
@@ -1165,10 +2000,10 @@
     "series": "2LT 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "0.0L 0Cyl electric",
+    "engine": "electric",
     "year": 2024,
     "mileage": 21036,
-    "price": 23296,
+    "price": 22996,
     "priceBasis": "listing",
     "dealer": "EchoPark Automotive Atlanta Duluth",
     "dealerId": "d_bb9c5094e1906d91",
@@ -1180,22 +2015,22 @@
     "exteriorColor": "White",
     "interiorColor": "Black",
     "vin": "3GNKDBRJ8RS217412",
-    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
-    "url": "https://sonicvipservices.com/used/Chevrolet/2024-Chevrolet-Blazer-EV-5a79c125ac182c8c0d72633ab21ebf5d.htm",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. Relisted; back in feed.",
+    "url": "https://www.echopark.com/car/3GNKDBRJ8RS217412?stocknum=PRS217412&atc_ownerid=72950781&utm_source=kbb.com&utm_medium=referral&utm_campaign=kbb_listings",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDBRJ8RS217412&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GNKDBRJ8RS217412-1.jpg",
-    "photoCount": 1,
+    "photoCount": 31,
     "baseMsrp": 48800,
     "squishVin": "3GNKDBRJRS",
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Personal Use",
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-11-09",
-    "listedDays": 20,
+    "lastSeen": "2026-11-30",
+    "listedDays": 53,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -1204,6 +2039,14 @@
       {
         "date": "2026-11-09",
         "price": 23296
+      },
+      {
+        "date": "2026-11-16",
+        "price": 23096
+      },
+      {
+        "date": "2026-11-30",
+        "price": 22996
       }
     ],
     "sellerType": "independent",
@@ -1214,16 +2057,39 @@
     "powertrainConflict": false,
     "plantCountry": "Mexico",
     "plantSource": "vin1",
-    "trimConfidence": 0.65,
-    "trimVerifiedBy": "search",
-    "trimFlagged": true,
+    "trimConfidence": 0.9,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
     "trimConflict": true,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 24209,
+      "expected": 24451,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -1455,
+      "dealPct": -0.0595,
+      "rating": "good",
+      "dealScore": 0.9,
+      "basis": "cohort",
+      "cohortN": 10,
+      "confidence": 0.917,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 53,
+        "cohortMedianDaysListed": 61,
+        "priceDrop": {
+          "total": 490,
+          "pct": -0.0209,
+          "drops": 3
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-11-09",
+    "searchedAt": "2026-11-16",
     "trimSearch": "RS",
     "powertrainSearch": "electric",
     "verifyLog": [
@@ -1237,8 +2103,22 @@
         "strength": "snippet",
         "mileage": null,
         "price": null
+      },
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "site",
+        "host": "echopark.com",
+        "trim": "LT",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
       }
-    ]
+    ],
+    "trimSite": "LT",
+    "powertrainSite": "electric",
+    "urlOrigin": "search"
   },
   {
     "id": "api-3gnkdbrj8rs248403",
@@ -1257,7 +2137,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2024,
     "mileage": 19944,
-    "price": 22379,
+    "price": 22359,
     "priceBasis": "listing",
     "dealer": "Buddy Chevrolet",
     "dealerId": "d_7b6d7d976effa9bc",
@@ -1273,7 +2153,7 @@
     "url": "https://buddychevy.com/used/Chevrolet/2024-Chevrolet-Blazer-EV-b2d70539ac180c97dc3ffb0c7a5b536f.htm",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDBRJ8RS248403&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GNKDBRJ8RS248403-1.jpg",
-    "photoCount": 1,
+    "photoCount": 76,
     "baseMsrp": 48800,
     "squishVin": "3GNKDBRJRS",
     "accidentCount": 0,
@@ -1283,8 +2163,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-11-09",
-    "listedDays": 104,
+    "lastSeen": "2026-11-30",
+    "listedDays": 125,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -1293,6 +2173,14 @@
       {
         "date": "2026-11-09",
         "price": 22379
+      },
+      {
+        "date": "2026-11-16",
+        "price": 22367
+      },
+      {
+        "date": "2026-11-30",
+        "price": 22359
       }
     ],
     "sellerType": "franchise",
@@ -1312,7 +2200,7 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-11-09",
+    "searchedAt": "2026-12-01",
     "trimSearch": "2LT",
     "powertrainSearch": "electric",
     "verifyLog": [
@@ -1328,6 +2216,123 @@
         "price": null
       }
     ]
+  },
+  {
+    "id": "api-3gnkdbrj8rs255478",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "LT",
+    "trimFeed": "2LT",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "2LT 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 16583,
+    "price": 24800,
+    "priceBasis": "listing",
+    "dealer": "Bmvw",
+    "dealerId": "d_9a1299f922cbf553",
+    "distanceMi": 15,
+    "state": "GA",
+    "city": "Union City",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Blue",
+    "interiorColor": "Black",
+    "vin": "3GNKDBRJ8RS255478",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://bmvw.com/vdp/24507513/Used-2024-Chevrolet-Blazer-EV-eAWD-4dr-LT-for-sale-in-Union-City-GA-30291?mode=photos",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDBRJ8RS255478&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GNKDBRJ8RS255478-1.jpg",
+    "photoCount": 3,
+    "baseMsrp": 48800,
+    "squishVin": "3GNKDBRJRS",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-23",
+    "lastSeen": "2026-11-30",
+    "listedDays": 10,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 24800
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.9,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": true,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 24800,
+      "expected": 25048,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -248,
+      "dealPct": -0.0099,
+      "rating": "fair",
+      "dealScore": 0.6,
+      "basis": "cohort",
+      "cohortN": 10,
+      "confidence": 0.917,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 10,
+        "cohortMedianDaysListed": 61,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-24",
+    "trimSite": "LT",
+    "powertrainSite": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "site",
+        "host": "bmvw.com",
+        "trim": "LT",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "2LT",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "trimSearch": "2LT",
+    "powertrainSearch": "electric"
   },
   {
     "id": "api-3gnkdbrj8rs263029",
@@ -1370,7 +2375,7 @@
     "oneOwner": true,
     "usageType": "Lease",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-01",
     "lastSeen": "2026-11-09",
     "listedDays": 16,
@@ -1427,7 +2432,150 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
+  },
+  {
+    "id": "api-3gnkdbrjxrs251688",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "2LT",
+    "trimFeed": "2LT",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "2LT 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "Electric",
+    "year": 2024,
+    "mileage": 11725,
+    "price": 25998,
+    "priceBasis": "listing",
+    "dealer": "CarMax - Norcross",
+    "dealerId": "d_66a6210ef180e399",
+    "distanceMi": 18,
+    "state": "GA",
+    "city": "Norcross",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Riptide Blue Metallic",
+    "interiorColor": "Black leatherette",
+    "vin": "3GNKDBRJXRS251688",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.carmax.com/car/29311799",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDBRJXRS251688&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GNKDBRJXRS251688-1.jpg",
+    "photoCount": 2,
+    "baseMsrp": 48800,
+    "squishVin": "3GNKDBRJRS",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": true,
+    "gone": true,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-11-23",
+    "listedDays": 11,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 25998
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.35,
+    "trimVerifiedBy": "feed",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-11-16",
+    "exitReason": "unseen"
+  },
+  {
+    "id": "api-3gnkdbrjxrs257877",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "2LT",
+    "trimFeed": "2LT",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "2LT 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "0.0L",
+    "year": 2024,
+    "mileage": 19996,
+    "price": 23998,
+    "priceBasis": "listing",
+    "dealer": "CarMax Norcross",
+    "dealerId": "d_66a6210ef180e399",
+    "distanceMi": 18,
+    "state": "GA",
+    "city": "Norcross",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Gray",
+    "interiorColor": "Black",
+    "vin": "3GNKDBRJXRS257877",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.carmax.com/car/29311833",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDBRJXRS257877&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GNKDBRJXRS257877-1.jpg",
+    "photoCount": 28,
+    "baseMsrp": 48800,
+    "squishVin": "3GNKDBRJRS",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": true,
+    "gone": true,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-11-16",
+    "listedDays": 3,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 23998
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.35,
+    "trimVerifiedBy": "feed",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-11-16",
+    "exitReason": "unseen"
   },
   {
     "id": "api-3gnkdbrjxrs277787",
@@ -1443,10 +2591,10 @@
     "series": "2LT 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric Motor",
     "year": 2024,
     "mileage": 20372,
-    "price": 24595,
+    "price": 27395,
     "priceBasis": "listing",
     "dealer": "Carvilla",
     "dealerId": "d_d1b1a05ac2cd3504",
@@ -1462,7 +2610,7 @@
     "url": "https://www.carvilla.com/details-2024-chevrolet-blazer_ev-eawd_4dr_lt-used-3gnkdbrjxrs277787.html",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDBRJXRS277787&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GNKDBRJXRS277787-1.jpg",
-    "photoCount": 43,
+    "photoCount": 131,
     "baseMsrp": 48800,
     "squishVin": "3GNKDBRJRS",
     "accidentCount": 0,
@@ -1472,8 +2620,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-11-09",
-    "listedDays": 88,
+    "lastSeen": "2026-11-30",
+    "listedDays": 110,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -1482,6 +2630,14 @@
       {
         "date": "2026-11-09",
         "price": 24595
+      },
+      {
+        "date": "2026-11-16",
+        "price": 24395
+      },
+      {
+        "date": "2026-11-30",
+        "price": 27395
       }
     ],
     "sellerType": "independent",
@@ -1499,27 +2655,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25048,
-      "expected": 25298,
+      "marketValue": 24297,
+      "expected": 24540,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -703,
-      "dealPct": -0.0278,
-      "rating": "fair",
-      "dealScore": 0.667,
+      "dealDelta": 2855,
+      "dealPct": 0.1163,
+      "rating": "overpriced",
+      "dealScore": 0.2,
       "basis": "cohort",
-      "cohortN": 6,
-      "confidence": 0.75,
+      "cohortN": 10,
+      "confidence": 0.917,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 88,
-        "cohortMedianDaysListed": 58,
-        "priceDrop": {
-          "total": 200,
-          "pct": -0.0081,
-          "drops": 1
-        },
+        "listedDays": 110,
+        "cohortMedianDaysListed": 61,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -1554,6 +2705,184 @@
     "urlOrigin": "search",
     "trimSearch": "LT",
     "powertrainSearch": "electric"
+  },
+  {
+    "id": "api-3gnkdcrj0rs171726",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "RS",
+    "trimFeed": "RS",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "RS 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 18445,
+    "price": 26800,
+    "priceBasis": "listing",
+    "dealer": "Bmvw",
+    "dealerId": "d_9a1299f922cbf553",
+    "distanceMi": 15,
+    "state": "GA",
+    "city": "Union City",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "White",
+    "interiorColor": "Black",
+    "vin": "3GNKDCRJ0RS171726",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://bmvw.com/vdp/24467744/Used-2024-Chevrolet-Blazer-EV-for-sale-in-Union-City-GA-30291",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDCRJ0RS171726&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GNKDCRJ0RS171726-1.jpg",
+    "photoCount": 3,
+    "baseMsrp": 53200,
+    "squishVin": "3GNKDCRJRS",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-11-30",
+    "listedDays": 16,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 26800
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.35,
+    "trimVerifiedBy": "feed",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-01"
+  },
+  {
+    "id": "api-3gnkdcrj1rs166034",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "RS",
+    "trimFeed": "RS",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "RS 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "Integral drive unit with electric motor",
+    "year": 2024,
+    "mileage": 28663,
+    "price": 26770,
+    "priceBasis": "listing",
+    "dealer": "Malcolm Cunningham Chevrolet North Point",
+    "dealerId": "d_987480c7e77c1948",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Alpharetta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Est",
+    "interiorColor": "Black",
+    "vin": "3GNKDCRJ1RS166034",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.malcolmcunninghamchevroletatlanta.com/used-Alpharetta-2024-Chevrolet-Blazer+EV-RS-3GNKDCRJ1RS166034?srsltid=AYCX9vLmHbk4gNClJZ8vI-DyWKUb0pq1Mxl380Ht-kOMsrF9Bm8ypNoe",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDCRJ1RS166034&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GNKDCRJ1RS166034-1.jpg",
+    "photoCount": 36,
+    "baseMsrp": 53200,
+    "squishVin": "3GNKDCRJRS",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-23",
+    "lastSeen": "2026-11-30",
+    "listedDays": 13,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 26525
+      },
+      {
+        "date": "2026-11-30",
+        "price": 26770
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.935,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 26175,
+      "expected": 26436,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": 334,
+      "dealPct": 0.0126,
+      "rating": "fair",
+      "dealScore": 0.375,
+      "basis": "cohort",
+      "cohortN": 8,
+      "confidence": 0.833,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 13,
+        "cohortMedianDaysListed": 18,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-24",
+    "trimSite": "RS",
+    "powertrainSite": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "site",
+        "host": "malcolmcunninghamchevroletatlanta.com",
+        "trim": "RS",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search"
   },
   {
     "id": "api-3gnkdcrj1rs213434",
@@ -1629,14 +2958,14 @@
       "dealDelta": -276,
       "dealPct": -0.0099,
       "rating": "fair",
-      "dealScore": 1.0,
-      "basis": "pooled",
-      "cohortN": 3,
-      "confidence": 0.375,
-      "ratingConfident": false,
+      "dealScore": 0.75,
+      "basis": "cohort",
+      "cohortN": 8,
+      "confidence": 0.833,
+      "ratingConfident": true,
       "signals": {
         "listedDays": 81,
-        "cohortMedianDaysListed": 80,
+        "cohortMedianDaysListed": 18,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -1691,7 +3020,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2024,
     "mileage": 26705,
-    "price": 23957,
+    "price": 23939,
     "priceBasis": "listing",
     "dealer": "Buddy Chevrolet",
     "dealerId": "d_7b6d7d976effa9bc",
@@ -1707,7 +3036,7 @@
     "url": "https://buddychevy.com/used/Chevrolet/2024-Chevrolet-Blazer-EV-2982cc89ac18090df99629c9dc3b9bd3.htm",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDCRJ2RS141028&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GNKDCRJ2RS141028-1.jpg",
-    "photoCount": 1,
+    "photoCount": 76,
     "baseMsrp": 53200,
     "squishVin": "3GNKDCRJRS",
     "accidentCount": 0,
@@ -1717,12 +3046,20 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-11-09",
-    "listedDays": 80,
+    "lastSeen": "2026-11-30",
+    "listedDays": 101,
     "priceHistory": [
       {
         "date": "2026-11-01",
         "price": 23957
+      },
+      {
+        "date": "2026-11-16",
+        "price": 23948
+      },
+      {
+        "date": "2026-11-23",
+        "price": 23939
       }
     ],
     "sellerType": "franchise",
@@ -1740,22 +3077,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23957,
-      "expected": 24197,
+      "marketValue": 26382,
+      "expected": 26646,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -240,
-      "dealPct": -0.0099,
-      "rating": "fair",
-      "dealScore": 0.667,
-      "basis": "pooled",
-      "cohortN": 3,
-      "confidence": 0.375,
-      "ratingConfident": false,
+      "dealDelta": -2707,
+      "dealPct": -0.1016,
+      "rating": "great",
+      "dealScore": 1.0,
+      "basis": "cohort",
+      "cohortN": 8,
+      "confidence": 0.833,
+      "ratingConfident": true,
       "signals": {
-        "listedDays": 80,
-        "cohortMedianDaysListed": 80,
+        "listedDays": 101,
+        "cohortMedianDaysListed": 18,
+        "priceDrop": {
+          "total": 18,
+          "pct": -0.0008,
+          "drops": 2
+        },
         "negotiability": "high"
       },
       "trust": "verified"
@@ -1832,7 +3174,7 @@
     "url": "https://bmvw.com/vdp/24467727/Used-2024-Chevrolet-Blazer-EV-eAWD-4dr-RS-w1RS-for-sale-in-Union-City-GA-30291",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDCRJ2RS200675&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GNKDCRJ2RS200675-1.jpg",
-    "photoCount": 1,
+    "photoCount": 3,
     "baseMsrp": 53200,
     "squishVin": "3GNKDCRJRS",
     "accidentCount": 1,
@@ -1842,8 +3184,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 1,
+    "lastSeen": "2026-11-30",
+    "listedDays": 22,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -1865,24 +3207,24 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26022,
-      "expected": 24460,
+      "marketValue": 27063,
+      "expected": 25439,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 1040,
-      "dealPct": 0.0425,
+      "dealDelta": 61,
+      "dealPct": 0.0024,
       "rating": "fair",
-      "dealScore": 0.333,
-      "basis": "pooled",
-      "cohortN": 3,
-      "confidence": 0.375,
-      "ratingConfident": false,
+      "dealScore": 0.5,
+      "basis": "cohort",
+      "cohortN": 8,
+      "confidence": 0.833,
+      "ratingConfident": true,
       "signals": {
-        "listedDays": 1,
-        "cohortMedianDaysListed": 80,
-        "negotiability": "low"
+        "listedDays": 22,
+        "cohortMedianDaysListed": 18,
+        "negotiability": "medium"
       },
       "trust": "verified"
     },
@@ -1906,7 +3248,7 @@
     "stock": "200675"
   },
   {
-    "id": "api-3gnkdhrk3rs242939",
+    "id": "api-3gnkdcrj3rs172742",
     "discoveredBy": "auto.dev",
     "seenBy": [
       "auto.dev"
@@ -1916,44 +3258,44 @@
     "powertrain": "electric",
     "powertrainFeed": "electric",
     "fuel": "Electric",
-    "series": "RS 4dr SUV (electric DD)",
+    "series": "RS 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
-    "drivetrain": "RWD",
+    "drivetrain": "AWD",
     "engine": "electric",
     "year": 2024,
-    "mileage": 20485,
-    "price": 30995,
+    "mileage": 17935,
+    "price": 26500,
     "priceBasis": "listing",
-    "dealer": "Capital Cadillac",
-    "dealerId": "d_e482135bfe8b4f6d",
-    "distanceMi": 11,
+    "dealer": "Bmvw",
+    "dealerId": "d_9a1299f922cbf553",
+    "distanceMi": 15,
     "state": "GA",
-    "city": "Smyrna",
+    "city": "Union City",
     "cpo": "none",
     "cpoFeed": false,
-    "exteriorColor": "Gray",
+    "exteriorColor": "White",
     "interiorColor": "Black",
-    "vin": "3GNKDHRK3RS242939",
+    "vin": "3GNKDCRJ3RS172742",
     "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
-    "url": "https://www.capitalcadillac.com/used-Smyrna-2024-Chevrolet-Blazer+EV-RS-3GNKDHRK3RS242939",
-    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDHRK3RS242939&partner=FRD_2",
-    "primaryImage": "https://retail.photos.vin/3GNKDHRK3RS242939-1.jpg",
-    "photoCount": 35,
-    "baseMsrp": 54200,
-    "squishVin": "3GNKDHRKRS",
+    "url": "https://bmvw.com/vdp/24508046/Used-2024-Chevrolet-Blazer-EV-eAWD-4dr-RS-w1RS-for-sale-in-Union-City-GA-30291",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDCRJ3RS172742&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GNKDCRJ3RS172742-1.jpg",
+    "photoCount": 3,
+    "baseMsrp": 53200,
+    "squishVin": "3GNKDCRJRS",
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": true,
     "gone": false,
-    "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 9,
+    "firstSeen": "2026-11-30",
+    "lastSeen": "2026-11-30",
+    "listedDays": 4,
     "priceHistory": [
       {
-        "date": "2026-11-09",
-        "price": 30995
+        "date": "2026-11-30",
+        "price": 26500
       }
     ],
     "sellerType": "independent",
@@ -1973,6 +3315,1044 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-11-09"
+    "searchedAt": "2026-12-01"
+  },
+  {
+    "id": "api-3gnkdcrj5rs186514",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "RS",
+    "trimFeed": "RS",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "RS 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 19165,
+    "price": 28474,
+    "priceBasis": "listing",
+    "dealer": "John Thornton Chevrolet",
+    "dealerId": "d_4715720e13782309",
+    "distanceMi": 12,
+    "state": "GA",
+    "city": "Lithia Springs",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Red",
+    "interiorColor": "Black",
+    "vin": "3GNKDCRJ5RS186514",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://johnthornton.com/electric-wholesale-used/Chevrolet/2024-Chevrolet-Blazer-EV-d0267215ac1825ab02ff5b2e95d5e866.htm",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDCRJ5RS186514&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GNKDCRJ5RS186514-1.jpg",
+    "photoCount": 67,
+    "baseMsrp": 53200,
+    "squishVin": "3GNKDCRJRS",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Lease",
+    "flagged": true,
+    "gone": true,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-11-16",
+    "listedDays": 10,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 28474
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.772,
+    "trimVerifiedBy": "search",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-11-16",
+    "trimSearch": "RS",
+    "powertrainSearch": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "RS",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "exitReason": "unseen"
+  },
+  {
+    "id": "api-3gnkdcrj5rs247585",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "RS",
+    "trimFeed": "RS",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "RS 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "Electric",
+    "year": 2024,
+    "mileage": 22784,
+    "price": 27998,
+    "priceBasis": "listing",
+    "dealer": "CarMax Southlake",
+    "dealerId": "d_bb55ff73c2c16ac8",
+    "distanceMi": 15,
+    "state": "GA",
+    "city": "Stockbridge",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Galaxy Gray Metallic",
+    "interiorColor": "Black leatherette/sueded microfiber",
+    "vin": "3GNKDCRJ5RS247585",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.carmax.com/car/29258247",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDCRJ5RS247585&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GNKDCRJ5RS247585-1.jpg",
+    "photoCount": 2,
+    "baseMsrp": 53200,
+    "squishVin": "3GNKDCRJRS",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Lease",
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-11-23",
+    "lastSeen": "2026-12-01",
+    "listedDays": 11,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 27998
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.772,
+    "trimVerifiedBy": "search",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSearch": "RS",
+    "powertrainSearch": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "RS",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
+  },
+  {
+    "id": "api-3gnkdcrj6rs186571",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "RS",
+    "trimFeed": "RS",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "RS 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 56448,
+    "price": 21981,
+    "priceBasis": "listing",
+    "dealer": "Buddy Chevrolet",
+    "dealerId": "d_7b6d7d976effa9bc",
+    "distanceMi": 10,
+    "state": "GA",
+    "city": "Decatur",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Blue",
+    "interiorColor": "Black",
+    "vin": "3GNKDCRJ6RS186571",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "http://details.vast.com/details/cars/ob-48ae10cec45c5264c0c05239af7ac2c3eda678223f9171ac63be6a3107cd3db63b027b96ef83ac88fd6ccb42933d4f3c6bf26f82a637df6dbf6160746a741de2277d559d95d0ea10aef8a2c2e47d9c912c8aaa574a595bb2f0c98f858398007aa3c2e71a1c7d002ab9da7c146cb0477268e37355aae3503246439f13f838cb58de5f4389b1cc2c773ae6b28b499c8f0c7b6ad524e9eb26f1797633f545ec82dae17dfe46c2bf13d50b6d06975724cf63/?pl=75&context=1e0d811633d20dd94c351375e543927eda3d8b1a",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDCRJ6RS186571&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GNKDCRJ6RS186571-1.jpg",
+    "photoCount": 37,
+    "baseMsrp": 53200,
+    "squishVin": "3GNKDCRJRS",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-11-30",
+    "listedDays": 17,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 21990
+      },
+      {
+        "date": "2026-11-30",
+        "price": 21981
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.35,
+    "trimVerifiedBy": "feed",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-11-16"
+  },
+  {
+    "id": "api-3gnkdcrj6rs216863",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "RS",
+    "trimFeed": "RS",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "RS 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 23192,
+    "price": 24800,
+    "priceBasis": "listing",
+    "dealer": "Bmvw",
+    "dealerId": "d_9a1299f922cbf553",
+    "distanceMi": 15,
+    "state": "GA",
+    "city": "Union City",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Black",
+    "interiorColor": "Black",
+    "vin": "3GNKDCRJ6RS216863",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://bmvw.com/vdp/24507305/Used-2024-Chevrolet-Blazer-EV-for-sale-in-Union-City-GA",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDCRJ6RS216863&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GNKDCRJ6RS216863-1.jpg",
+    "photoCount": 3,
+    "baseMsrp": 53200,
+    "squishVin": "3GNKDCRJRS",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-23",
+    "lastSeen": "2026-11-30",
+    "listedDays": 11,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 24800
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.935,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 26755,
+      "expected": 27022,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -2222,
+      "dealPct": -0.0822,
+      "rating": "good",
+      "dealScore": 0.875,
+      "basis": "cohort",
+      "cohortN": 8,
+      "confidence": 0.833,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 11,
+        "cohortMedianDaysListed": 18,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-24",
+    "trimSite": "RS",
+    "powertrainSite": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "site",
+        "host": "bmvw.com",
+        "trim": "RS",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 23192,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "216863"
+  },
+  {
+    "id": "api-3gnkdcrj7rs118506",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "RS",
+    "trimFeed": "RS",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "RS 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "Integral drive unit with electric motor",
+    "year": 2024,
+    "mileage": 21445,
+    "price": 26174,
+    "priceBasis": "listing",
+    "dealer": "Malcolm Cunningham Chevrolet North Point",
+    "dealerId": "d_987480c7e77c1948",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Alpharetta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "White",
+    "interiorColor": "Black",
+    "vin": "3GNKDCRJ7RS118506",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.malcolmcunninghamchevroletatlanta.com/used-Alpharetta-2024-Chevrolet-Blazer+EV-RS-3GNKDCRJ7RS118506",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDCRJ7RS118506&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GNKDCRJ7RS118506-1.jpg",
+    "photoCount": 36,
+    "baseMsrp": 53200,
+    "squishVin": "3GNKDCRJRS",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-11-23",
+    "lastSeen": "2026-11-30",
+    "listedDays": 13,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 24988
+      },
+      {
+        "date": "2026-11-30",
+        "price": 26174
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.35,
+    "trimVerifiedBy": "feed",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-11-24"
+  },
+  {
+    "id": "api-3gnkdcrj8rs145083",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "RS",
+    "trimFeed": "RS",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "RS 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "Integral drive unit with electric motor",
+    "year": 2024,
+    "mileage": 19977,
+    "price": 27996,
+    "priceBasis": "listing",
+    "dealer": "Malcolm Cunningham Chevrolet North Point",
+    "dealerId": "d_987480c7e77c1948",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Alpharetta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Gray",
+    "interiorColor": "Black",
+    "vin": "3GNKDCRJ8RS145083",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.malcolmcunninghamchevroletatlanta.com/used-Alpharetta-2024-Chevrolet-Blazer+EV-RS-3GNKDCRJ8RS145083",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDCRJ8RS145083&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GNKDCRJ8RS145083-1.jpg",
+    "photoCount": 3,
+    "baseMsrp": 53200,
+    "squishVin": "3GNKDCRJRS",
+    "accidentCount": 1,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-11-23",
+    "lastSeen": "2026-11-30",
+    "listedDays": 12,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 26799
+      },
+      {
+        "date": "2026-11-30",
+        "price": 27996
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.35,
+    "trimVerifiedBy": "feed",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-11-24"
+  },
+  {
+    "id": "api-3gnkdcrj8rs167410",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "RS",
+    "trimFeed": "RS",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "RS 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 48806,
+    "price": 21960,
+    "priceBasis": "listing",
+    "dealer": "Classic Cadillac",
+    "dealerId": "d_5f6fbb6d381a7a95",
+    "distanceMi": 15,
+    "state": "GA",
+    "city": "Atlanta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Red",
+    "interiorColor": "Black",
+    "vin": "3GNKDCRJ8RS167410",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://classicsubaruofatlanta.com/electric-used/Chevrolet/2024-Chevrolet-Blazer-EV-for-sale-atlanta-georgia-02fbd746ac180480bf2d8d1bb0c793b7.htm",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDCRJ8RS167410&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GNKDCRJ8RS167410-1.jpg",
+    "photoCount": 61,
+    "baseMsrp": 53200,
+    "squishVin": "3GNKDCRJRS",
+    "accidentCount": 1,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-11-30",
+    "lastSeen": "2026-12-01",
+    "listedDays": 8,
+    "priceHistory": [
+      {
+        "date": "2026-11-30",
+        "price": 21960
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.772,
+    "trimVerifiedBy": "search",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSearch": "RS",
+    "powertrainSearch": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "RS",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
+  },
+  {
+    "id": "api-3gnkdcrjxrs228367",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "RS",
+    "trimFeed": "RS",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "RS 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 29951,
+    "price": 25800,
+    "priceBasis": "listing",
+    "dealer": "Bmvw",
+    "dealerId": "d_9a1299f922cbf553",
+    "distanceMi": 15,
+    "state": "GA",
+    "city": "Union City",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Red",
+    "interiorColor": "Black",
+    "vin": "3GNKDCRJXRS228367",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://bmvw.com/vdp/24507566/Used-2024-Chevrolet-Blazer-EV-for-sale-in-Union-City-GA",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDCRJXRS228367&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GNKDCRJXRS228367-1.jpg",
+    "photoCount": 3,
+    "baseMsrp": 53200,
+    "squishVin": "3GNKDCRJRS",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-30",
+    "lastSeen": "2026-12-01",
+    "listedDays": 6,
+    "priceHistory": [
+      {
+        "date": "2026-11-30",
+        "price": 25800
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.977,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 26038,
+      "expected": 26298,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -498,
+      "dealPct": -0.019,
+      "rating": "fair",
+      "dealScore": 0.75,
+      "basis": "cohort",
+      "cohortN": 8,
+      "confidence": 0.833,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 6,
+        "cohortMedianDaysListed": 18,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSite": "RS",
+    "powertrainSite": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "site",
+        "host": "bmvw.com",
+        "trim": "RS",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 29951,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "RS",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 29951,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "228367",
+    "trimSearch": "RS",
+    "powertrainSearch": "electric"
+  },
+  {
+    "id": "api-3gnkdhrk3rs242939",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "RS",
+    "trimFeed": "RS",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "RS 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "Integral drive unit with electric motor",
+    "year": 2024,
+    "mileage": 20485,
+    "price": 31662,
+    "priceBasis": "listing",
+    "dealer": "Capital Cadillac",
+    "dealerId": "d_e482135bfe8b4f6d",
+    "distanceMi": 11,
+    "state": "GA",
+    "city": "Smyrna",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Gray",
+    "interiorColor": "Black",
+    "vin": "3GNKDHRK3RS242939",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.capitalcadillac.com/used-Smyrna-2024-Chevrolet-Blazer+EV-RS-3GNKDHRK3RS242939",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDHRK3RS242939&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GNKDHRK3RS242939-1.jpg",
+    "photoCount": 41,
+    "baseMsrp": 54200,
+    "squishVin": "3GNKDHRKRS",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-11-09",
+    "lastSeen": "2026-11-30",
+    "listedDays": 30,
+    "priceHistory": [
+      {
+        "date": "2026-11-09",
+        "price": 30995
+      },
+      {
+        "date": "2026-11-30",
+        "price": 31662
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.35,
+    "trimVerifiedBy": "feed",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-11-16"
+  },
+  {
+    "id": "api-3gnkdhrk8rs288881",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "RS",
+    "trimFeed": "RS",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "RS 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "Electric",
+    "year": 2024,
+    "mileage": 40410,
+    "price": 27224,
+    "priceBasis": "listing",
+    "dealer": "Rick Hendrick Chevrolet Duluth",
+    "dealerId": "d_913bdc049ad3b621",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Duluth",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Black",
+    "interiorColor": "Black",
+    "vin": "3GNKDHRK8RS288881",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.hendrickbuickgmcsouthpoint.com/inventory/used-2024-chevrolet-blazer-ev-rs-rear-wheel-drive-suv-3gnkdhrk8rs288881/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDHRK8RS288881&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GNKDHRK8RS288881-1.jpg",
+    "photoCount": 75,
+    "baseMsrp": 54200,
+    "squishVin": "3GNKDHRKRS",
+    "accidentCount": 1,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-23",
+    "lastSeen": "2026-11-30",
+    "listedDays": 40,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 27224
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.992,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 24929,
+      "expected": 23434,
+      "adjustments": {
+        "accidents": -0.07,
+        "oneOwner": 0.01
+      },
+      "dealDelta": 3790,
+      "dealPct": 0.1618,
+      "rating": "overpriced",
+      "dealScore": 0.125,
+      "basis": "cohort",
+      "cohortN": 8,
+      "confidence": 0.833,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 40,
+        "cohortMedianDaysListed": 18,
+        "negotiability": "high"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-24",
+    "trimSite": "RS",
+    "powertrainSite": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "site",
+        "host": "hendrickbuickgmcsouthpoint.com",
+        "trim": "RS",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 40410,
+        "price": null
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "bmwofmckinney.com",
+        "trim": "RS",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 40410,
+        "price": null
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "usedelectricvehicles.com",
+        "trim": "RS",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 40410,
+        "price": null
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "RS",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "Black",
+    "trimSearch": "RS",
+    "powertrainSearch": "electric"
+  },
+  {
+    "id": "api-3gnkdhrkxrs289983",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "RS",
+    "trimFeed": "RS",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "RS 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "Integral drive unit with electric motor",
+    "year": 2024,
+    "mileage": 15496,
+    "price": 30474,
+    "priceBasis": "listing",
+    "dealer": "Malcolm Cunningham Chevrolet North Point",
+    "dealerId": "d_987480c7e77c1948",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Alpharetta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "White",
+    "interiorColor": "Black",
+    "vin": "3GNKDHRKXRS289983",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.malcolmcunninghamchevroletatlanta.com/routevin.aspx?vin=3GNKDHRKXRS289983&stocknum=P6779&atc_ownerid=72344879&utm_source=kbb.com&utm_medium=referral&utm_campaign=kbb_listings&srsltid=AYCX9vKtDN7_vFcVY0QrihafLTJ0ZkJBygNbXLdEUPdYvyaxA1sNJeEz",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDHRKXRS289983&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GNKDHRKXRS289983-1.jpg",
+    "photoCount": 33,
+    "baseMsrp": 54200,
+    "squishVin": "3GNKDHRKRS",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-23",
+    "lastSeen": "2026-11-30",
+    "listedDays": 11,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 29000
+      },
+      {
+        "date": "2026-11-30",
+        "price": 30474
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.935,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 27570,
+      "expected": 27846,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": 2628,
+      "dealPct": 0.0944,
+      "rating": "high",
+      "dealScore": 0.25,
+      "basis": "cohort",
+      "cohortN": 8,
+      "confidence": 0.833,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 11,
+        "cohortMedianDaysListed": 18,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-24",
+    "trimSite": "RS",
+    "powertrainSite": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "site",
+        "host": "malcolmcunninghamchevroletatlanta.com",
+        "trim": "RS",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "2LT",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "P6779",
+    "trimSearch": "2LT",
+    "powertrainSearch": "electric"
   }
 ]

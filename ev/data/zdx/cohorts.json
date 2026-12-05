@@ -1,12 +1,49 @@
 {
-  "generatedAt": "2026-11-10",
+  "generatedAt": "2026-12-01",
   "bands": {
     "great": -0.1,
     "good": -0.05,
     "fair": 0.05,
     "high": 0.1
   },
-  "cohorts": {},
-  "parents": {},
-  "depreciation": {}
+  "cohorts": {
+    "2024|A-Spec|electric": {
+      "year": 2024,
+      "trim": "A-Spec",
+      "powertrain": "electric",
+      "n": 4,
+      "mileageRange": [
+        8797,
+        37885
+      ],
+      "theilSen": {
+        "slope": -0.1698,
+        "intercept": 38610.3
+      },
+      "ols": {
+        "slope": -0.2346,
+        "intercept": 39692.32
+      },
+      "parentKey": "A-Spec|electric",
+      "msrp": 64500
+    }
+  },
+  "parents": {
+    "A-Spec|electric": {
+      "slope": -0.1698,
+      "intercept": 38610.3
+    }
+  },
+  "depreciation": {
+    "A-Spec|electric": [
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 26350,
+        "marketValue": 34136,
+        "msrp": 64500,
+        "retained": 0.529
+      }
+    ]
+  }
 }

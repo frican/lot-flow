@@ -70,22 +70,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 44624,
-      "expected": 45070,
+      "marketValue": 46190,
+      "expected": 46652,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -4570,
-      "dealPct": -0.1014,
+      "dealDelta": -6152,
+      "dealPct": -0.1319,
       "rating": "great",
       "dealScore": 1.0,
       "basis": "pooled",
-      "cohortN": 2,
-      "confidence": 0.35,
+      "cohortN": 3,
+      "confidence": 0.375,
       "ratingConfident": false,
       "signals": {
         "listedDays": 36,
-        "cohortMedianDaysListed": 21,
+        "cohortMedianDaysListed": 36,
         "priceDrop": {
           "total": 1000,
           "pct": -0.0241,
@@ -170,18 +170,18 @@
     "url": "https://iqautos.com/vdp/23670291/Used-2023-BMW-i4-M50-for-sale-in-Atlanta-GA-30060",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY33AW07PFP22721&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/WBY33AW07PFP22721-1.jpg",
-    "photoCount": 85,
+    "photoCount": 87,
     "baseMsrp": 67300,
     "squishVin": "WBY33AW0PF",
     "accidentCount": 1,
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Personal Use",
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 23,
+    "lastSeen": "2026-11-30",
+    "listedDays": 257,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -197,16 +197,35 @@
     "powertrainConflict": false,
     "plantCountry": "Germany",
     "plantSource": "vin1",
-    "trimConfidence": 0.772,
+    "trimConfidence": 0.92,
     "trimVerifiedBy": "search",
-    "trimFlagged": true,
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 44690,
+      "expected": 42009,
+      "adjustments": {
+        "accidents": -0.07,
+        "oneOwner": 0.01
+      },
+      "dealDelta": 2681,
+      "dealPct": 0.0638,
+      "rating": "high",
+      "dealScore": 0.333,
+      "basis": "pooled",
+      "cohortN": 3,
+      "confidence": 0.375,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 257,
+        "cohortMedianDaysListed": 36,
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-11-09",
+    "searchedAt": "2026-11-24",
     "trimSearch": "M50",
     "powertrainSearch": "electric",
     "verifyLog": [
@@ -217,6 +236,28 @@
         "host": "mynextride.com",
         "trim": "M50",
         "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 25237,
+        "price": null
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "iq.dcs-cms.com",
+        "trim": "M50",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 25237,
+        "price": null
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "M50",
+        "powertrain": null,
         "strength": "snippet",
         "mileage": 25237,
         "price": null
@@ -237,18 +278,18 @@
     "series": "M50 4dr Sedan AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2023,
     "mileage": 28291,
-    "price": 45993,
+    "price": 44993,
     "priceBasis": "listing",
-    "dealer": "United BMW",
-    "dealerId": "d_402e8f7e21b09dbe",
-    "distanceMi": 21,
+    "dealer": "United BMW CPO Sales & Service",
+    "dealerId": "d_90454c323969af53",
+    "distanceMi": 22,
     "state": "GA",
     "city": "Alpharetta",
-    "cpo": "unknown",
-    "cpoFeed": true,
+    "cpo": "none",
+    "cpoFeed": false,
     "exteriorColor": "Black",
     "interiorColor": "Black",
     "vin": "WBY33AW07PFR32364",
@@ -256,7 +297,7 @@
     "url": "https://www.unitedbmw.com/inventory/certified-used-2023-bmw-i4-m50-m50-awd-4d-hatchback-wby33aw07pfr32364/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY33AW07PFR32364&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/WBY33AW07PFR32364-1.jpg",
-    "photoCount": 1,
+    "photoCount": 45,
     "baseMsrp": 67300,
     "squishVin": "WBY33AW0PF",
     "accidentCount": 0,
@@ -266,12 +307,16 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 6,
+    "lastSeen": "2026-11-30",
+    "listedDays": 27,
     "priceHistory": [
       {
         "date": "2026-11-09",
         "price": 45993
+      },
+      {
+        "date": "2026-11-30",
+        "price": 44993
       }
     ],
     "sellerType": "franchise",
@@ -289,24 +334,28 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 41869,
-      "expected": 42707,
+      "marketValue": 43326,
+      "expected": 43760,
       "adjustments": {
-        "oneOwner": 0.01,
-        "cpo": 0.01
+        "oneOwner": 0.01
       },
-      "dealDelta": 3286,
-      "dealPct": 0.077,
-      "rating": "high",
-      "dealScore": 0.5,
+      "dealDelta": 1233,
+      "dealPct": 0.0282,
+      "rating": "fair",
+      "dealScore": 0.667,
       "basis": "pooled",
-      "cohortN": 2,
-      "confidence": 0.35,
+      "cohortN": 3,
+      "confidence": 0.375,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 6,
-        "cohortMedianDaysListed": 21,
-        "negotiability": "low"
+        "listedDays": 27,
+        "cohortMedianDaysListed": 36,
+        "priceDrop": {
+          "total": 1000,
+          "pct": -0.0217,
+          "drops": 1
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -373,7 +422,7 @@
     "url": "https://vc-car.com/vdp/24248191/Used-2023-BMW-i4-eDrive35-Gran-Coupe-Premium-Tech-BSM-NAV-LED-HID-for-sale-in-Alpharetta-GA-30075",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY43AW00PFR33943&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/WBY43AW00PFR33943-1.jpg",
-    "photoCount": 66,
+    "photoCount": 68,
     "baseMsrp": 51400,
     "squishVin": "WBY43AW0PF",
     "accidentCount": 0,
@@ -383,8 +432,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 72,
+    "lastSeen": "2026-11-30",
+    "listedDays": 93,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -407,22 +456,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30559,
-      "expected": 30865,
+      "marketValue": 30447,
+      "expected": 30751,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1078,
-      "dealPct": -0.0349,
+      "dealDelta": -964,
+      "dealPct": -0.0314,
       "rating": "fair",
-      "dealScore": 0.882,
+      "dealScore": 0.85,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 20,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 72,
-        "cohortMedianDaysListed": 50,
+        "listedDays": 93,
+        "cohortMedianDaysListed": 66,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -453,6 +502,149 @@
         "price": null
       }
     ]
+  },
+  {
+    "id": "api-wby43aw01pfp73720",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "eDrive35",
+    "trimFeed": "eDrive35",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "eDrive35 4dr Sedan (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "Electric Motor",
+    "year": 2023,
+    "mileage": 35555,
+    "price": 27704,
+    "priceBasis": "listing",
+    "dealer": "ALM KIA South",
+    "dealerId": "d_525e1e1bc608ea3a",
+    "distanceMi": 15,
+    "state": "GA",
+    "city": "Union City",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Black",
+    "interiorColor": "Red",
+    "vin": "WBY43AW01PFP73720",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.almkiasouth.com/inventory/used-2023-bmw-i4-edrive35-rwd-4d-hatchback-wby43aw01pfp73720/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY43AW01PFP73720&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/WBY43AW01PFP73720-1.jpg",
+    "photoCount": 3,
+    "baseMsrp": 51400,
+    "squishVin": "WBY43AW0PF",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-23",
+    "lastSeen": "2026-11-30",
+    "listedDays": 11,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 26204
+      },
+      {
+        "date": "2026-11-30",
+        "price": 27704
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Germany",
+    "plantSource": "vin1",
+    "trimConfidence": 0.992,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 28657,
+      "expected": 28944,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -1240,
+      "dealPct": -0.0428,
+      "rating": "fair",
+      "dealScore": 0.95,
+      "basis": "cohort",
+      "cohortN": 20,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 11,
+        "cohortMedianDaysListed": 66,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-24",
+    "trimSite": "eDrive35",
+    "verifyLog": [
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "site",
+        "host": "almkiasouth.com",
+        "trim": "eDrive35",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": 26460
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "almfordmarietta.com",
+        "trim": "eDrive35",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": 26460
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "almnissannewnan.com",
+        "trim": "eDrive35",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "almhyundai.com",
+        "trim": "eDrive35",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "PFP73720",
+    "trimSearch": "eDrive35",
+    "powertrainSearch": "electric"
   },
   {
     "id": "api-wby43aw01pfp80232",
@@ -487,7 +679,7 @@
     "url": "https://versatilecollections.com/make/BMW",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY43AW01PFP80232&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/WBY43AW01PFP80232-1.jpg",
-    "photoCount": 69,
+    "photoCount": 71,
     "baseMsrp": 51400,
     "squishVin": "WBY43AW0PF",
     "accidentCount": 0,
@@ -495,10 +687,10 @@
     "oneOwner": true,
     "usageType": "Lease",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 75,
+    "lastSeen": "2026-11-16",
+    "listedDays": 83,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -521,22 +713,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 31269,
-      "expected": 31582,
+      "marketValue": 31196,
+      "expected": 31508,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -595,
-      "dealPct": -0.0188,
+      "dealDelta": -521,
+      "dealPct": -0.0165,
       "rating": "fair",
-      "dealScore": 0.706,
+      "dealScore": 0.75,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 20,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 75,
-        "cohortMedianDaysListed": 50,
+        "listedDays": 83,
+        "cohortMedianDaysListed": 66,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -555,7 +747,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-wby43aw01pfr27830",
@@ -590,7 +783,7 @@
     "url": "https://versatilecollections.com/vdp/24320195/Used-2023-BMW-i4-eDrive35-Gran-Coupe-Sports-Premium-Tech-BSM-HID-XM-for-sale-in-Alpharetta-GA-30075",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY43AW01PFR27830&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/WBY43AW01PFR27830-1.jpg",
-    "photoCount": 75,
+    "photoCount": 77,
     "baseMsrp": 51400,
     "squishVin": "WBY43AW0PF",
     "accidentCount": 0,
@@ -600,8 +793,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 50,
+    "lastSeen": "2026-11-30",
+    "listedDays": 71,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -624,23 +817,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30787,
-      "expected": 31095,
+      "marketValue": 30687,
+      "expected": 30994,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -308,
-      "dealPct": -0.0099,
+      "dealDelta": -207,
+      "dealPct": -0.0067,
       "rating": "fair",
-      "dealScore": 0.588,
+      "dealScore": 0.6,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 20,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 50,
-        "cohortMedianDaysListed": 50,
-        "negotiability": "medium"
+        "listedDays": 71,
+        "cohortMedianDaysListed": 66,
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -740,22 +933,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28024,
-      "expected": 28304,
+      "marketValue": 27774,
+      "expected": 28052,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -2063,
-      "dealPct": -0.0729,
+      "dealDelta": -1811,
+      "dealPct": -0.0645,
       "rating": "good",
-      "dealScore": 1.0,
+      "dealScore": 0.95,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 20,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 78,
-        "cohortMedianDaysListed": 50,
+        "cohortMedianDaysListed": 66,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -819,7 +1012,7 @@
     "oneOwner": true,
     "usageType": "Lease",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-22",
     "lastSeen": "2026-11-09",
     "listedDays": 40,
@@ -845,23 +1038,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23589,
-      "expected": 22174,
+      "marketValue": 23098,
+      "expected": 21712,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 3813,
-      "dealPct": 0.172,
+      "dealDelta": 4275,
+      "dealPct": 0.1969,
       "rating": "overpriced",
-      "dealScore": 0.118,
+      "dealScore": 0.1,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 20,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 40,
-        "cohortMedianDaysListed": 50,
+        "cohortMedianDaysListed": 66,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -885,6 +1078,136 @@
         "how": "search",
         "tier": "search",
         "host": "cargurus.com",
+        "trim": "eDrive35",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "exitReason": "unseen"
+  },
+  {
+    "id": "api-wby43aw02pfr29280",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "eDrive35",
+    "trimFeed": "eDrive35",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "eDrive35 4dr Sedan (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "Electric Motor",
+    "year": 2023,
+    "mileage": 31392,
+    "price": 30664,
+    "priceBasis": "listing",
+    "dealer": "ALM Ford Marietta",
+    "dealerId": "d_1bd625e0ea7fbcf7",
+    "distanceMi": 12,
+    "state": "GA",
+    "city": "Marietta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Black",
+    "interiorColor": "Black",
+    "vin": "WBY43AW02PFR29280",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.hyundaimacon.com/inventory/used-2023-bmw-i4-edrive35-rwd-4d-hatchback-wby43aw02pfr29280/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY43AW02PFR29280&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/WBY43AW02PFR29280-1.jpg",
+    "photoCount": 162,
+    "baseMsrp": 51400,
+    "squishVin": "WBY43AW0PF",
+    "accidentCount": 1,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Lease",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-23",
+    "lastSeen": "2026-12-01",
+    "listedDays": 10,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 29420
+      },
+      {
+        "date": "2026-11-30",
+        "price": 30664
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Germany",
+    "plantSource": "vin1",
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 29747,
+      "expected": 27962,
+      "adjustments": {
+        "accidents": -0.07,
+        "oneOwner": 0.01
+      },
+      "dealDelta": 2702,
+      "dealPct": 0.0966,
+      "rating": "high",
+      "dealScore": 0.15,
+      "basis": "cohort",
+      "cohortN": 20,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 10,
+        "cohortMedianDaysListed": 66,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSearch": "eDrive35",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "hyundailumberton.com",
+        "trim": "eDrive35",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "almkiasouth.com",
+        "trim": "eDrive35",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "almkiaperry.com",
         "trim": "eDrive35",
         "powertrain": null,
         "strength": "snippet",
@@ -926,7 +1249,7 @@
     "url": "https://versatilecollections.com/make/BMW",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY43AW03PFP84315&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/WBY43AW03PFP84315-1.jpg",
-    "photoCount": 72,
+    "photoCount": 74,
     "baseMsrp": 51400,
     "squishVin": "WBY43AW0PF",
     "accidentCount": 0,
@@ -936,8 +1259,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 53,
+    "lastSeen": "2026-11-30",
+    "listedDays": 75,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -960,23 +1283,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 31892,
-      "expected": 32211,
+      "marketValue": 31852,
+      "expected": 32171,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1224,
-      "dealPct": -0.038,
+      "dealDelta": -1184,
+      "dealPct": -0.0368,
       "rating": "fair",
-      "dealScore": 0.941,
+      "dealScore": 0.9,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 20,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 53,
-        "cohortMedianDaysListed": 50,
-        "negotiability": "medium"
+        "listedDays": 75,
+        "cohortMedianDaysListed": 66,
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -1112,10 +1435,10 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2023,
     "mileage": 15311,
-    "price": 36491,
+    "price": 36182,
     "priceBasis": "listing",
     "dealer": "NalleyBmwOfDecatur Used",
-    "dealerId": "d_6033ac664aca579f",
+    "dealerId": "d_e1c60727f8759b2c",
     "distanceMi": 7,
     "state": "GA",
     "city": "Decatur",
@@ -1128,7 +1451,7 @@
     "url": "https://www.nalleyinfinitimarietta.com/viewdetails/used/wby43aw03pfr46833/2023-bmw-i4-4d-hatchback?type=finance",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY43AW03PFR46833&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/WBY43AW03PFR46833-1.jpg",
-    "photoCount": 32,
+    "photoCount": 99,
     "baseMsrp": 51400,
     "squishVin": "WBY43AW0PF",
     "accidentCount": 0,
@@ -1136,10 +1459,10 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-09",
-    "listedDays": 12,
+    "lastSeen": "2026-11-16",
+    "listedDays": 19,
     "priceHistory": [
       {
         "date": "2026-11-02",
@@ -1148,6 +1471,10 @@
       {
         "date": "2026-11-09",
         "price": 36491
+      },
+      {
+        "date": "2026-11-16",
+        "price": 36182
       }
     ],
     "sellerType": "independent",
@@ -1165,24 +1492,24 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33888,
-      "expected": 34565,
+      "marketValue": 33956,
+      "expected": 34635,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 1926,
-      "dealPct": 0.0557,
-      "rating": "high",
-      "dealScore": 0.294,
+      "dealDelta": 1547,
+      "dealPct": 0.0447,
+      "rating": "fair",
+      "dealScore": 0.35,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 20,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 12,
-        "cohortMedianDaysListed": 50,
-        "negotiability": "low"
+        "listedDays": 19,
+        "cohortMedianDaysListed": 66,
+        "negotiability": "medium"
       },
       "trust": "verified"
     },
@@ -1223,7 +1550,8 @@
         "price": null
       }
     ],
-    "powertrainSearch": "electric"
+    "powertrainSearch": "electric",
+    "exitReason": "unseen"
   },
   {
     "id": "api-wby43aw04pfp44745",
@@ -1266,7 +1594,7 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-11-09",
     "listedDays": 13,
@@ -1291,22 +1619,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 31661,
-      "expected": 31977,
+      "marketValue": 31608,
+      "expected": 31925,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": 2016,
-      "dealPct": 0.063,
+      "dealDelta": 2068,
+      "dealPct": 0.0648,
       "rating": "high",
-      "dealScore": 0.235,
+      "dealScore": 0.2,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 20,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 13,
-        "cohortMedianDaysListed": 50,
+        "cohortMedianDaysListed": 66,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -1339,7 +1667,8 @@
     ],
     "urlOrigin": "search",
     "stock": "RD30738",
-    "trimSearch": "eDrive35"
+    "trimSearch": "eDrive35",
+    "exitReason": "unseen"
   },
   {
     "id": "api-wby43aw04pfp63652",
@@ -1374,18 +1703,18 @@
     "url": "https://www.atlantaautos.com/inventory/2023-bmw-i4-edrive35-WBY43AW04PFP63652",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY43AW04PFP63652&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/WBY43AW04PFP63652-1.jpg",
-    "photoCount": 1,
+    "photoCount": 2,
     "baseMsrp": 51400,
     "squishVin": "WBY43AW0PF",
-    "accidentCount": null,
-    "ownerCount": null,
-    "oneOwner": null,
-    "usageType": null,
+    "accidentCount": 0,
+    "ownerCount": 2,
+    "oneOwner": false,
+    "usageType": "Personal Use",
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-09",
-    "listedDays": 10,
+    "lastSeen": "2026-11-30",
+    "listedDays": 41,
     "priceHistory": [
       {
         "date": "2026-11-02",
@@ -1407,21 +1736,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24794,
-      "expected": 24794,
-      "adjustments": {},
-      "dealDelta": 6599,
-      "dealPct": 0.2661,
+      "marketValue": 24369,
+      "expected": 24003,
+      "adjustments": {
+        "owners": -0.015
+      },
+      "dealDelta": 7390,
+      "dealPct": 0.3079,
       "rating": "overpriced",
-      "dealScore": 0.059,
+      "dealScore": 0.05,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 20,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 10,
-        "cohortMedianDaysListed": 50,
-        "negotiability": "low"
+        "listedDays": 41,
+        "cohortMedianDaysListed": 66,
+        "negotiability": "medium"
       },
       "trust": "verified"
     },
@@ -1483,7 +1814,7 @@
     "oneOwner": true,
     "usageType": "Lease",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-22",
     "lastSeen": "2026-11-09",
     "listedDays": 73,
@@ -1509,22 +1840,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28424,
-      "expected": 28708,
+      "marketValue": 28196,
+      "expected": 28478,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -721,
-      "dealPct": -0.0251,
+      "dealDelta": -491,
+      "dealPct": -0.0172,
       "rating": "fair",
-      "dealScore": 0.765,
+      "dealScore": 0.7,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 20,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 73,
-        "cohortMedianDaysListed": 50,
+        "cohortMedianDaysListed": 66,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -1567,7 +1898,78 @@
         "price": null
       }
     ],
-    "trimSearch": "eDrive35"
+    "trimSearch": "eDrive35",
+    "exitReason": "unseen"
+  },
+  {
+    "id": "api-wby43aw05pfp75891",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "eDrive35",
+    "trimFeed": "eDrive35",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "eDrive35 4dr Sedan (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "Electric Motor",
+    "year": 2023,
+    "mileage": 20933,
+    "price": 35986,
+    "priceBasis": "listing",
+    "dealer": "BMW of Gwinnett Place",
+    "dealerId": "d_8cf789a59f93fc69",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Duluth",
+    "cpo": "unknown",
+    "cpoFeed": true,
+    "exteriorColor": "Gray Metallic",
+    "interiorColor": "Tacora Red",
+    "vin": "WBY43AW05PFP75891",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. CPO per source.",
+    "url": "https://www.bmwofgwinnettplace.com/inventory/certified-used-2023-bmw-i4-edrive35-rwd-4d-hatchback-wby43aw05pfp75891/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY43AW05PFP75891&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/WBY43AW05PFP75891-1.jpg",
+    "photoCount": 3,
+    "baseMsrp": 51400,
+    "squishVin": "WBY43AW0PF",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-11-30",
+    "lastSeen": "2026-11-30",
+    "listedDays": 2,
+    "priceHistory": [
+      {
+        "date": "2026-11-30",
+        "price": 35986
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Germany",
+    "plantSource": "vin1",
+    "trimConfidence": 0.35,
+    "trimVerifiedBy": "feed",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-01"
   },
   {
     "id": "api-wby43aw05pfr10478",
@@ -1602,7 +2004,7 @@
     "url": "https://versatilecollections.com/make/BMW",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY43AW05PFR10478&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/WBY43AW05PFR10478-1.jpg",
-    "photoCount": 69,
+    "photoCount": 71,
     "baseMsrp": 51400,
     "squishVin": "WBY43AW0PF",
     "accidentCount": 0,
@@ -1612,8 +2014,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 75,
+    "lastSeen": "2026-11-30",
+    "listedDays": 97,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -1636,22 +2038,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28718,
-      "expected": 29006,
+      "marketValue": 28506,
+      "expected": 28791,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -219,
-      "dealPct": -0.0075,
+      "dealDelta": -4,
+      "dealPct": -0.0001,
       "rating": "fair",
-      "dealScore": 0.529,
+      "dealScore": 0.55,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 20,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 75,
-        "cohortMedianDaysListed": 50,
+        "listedDays": 97,
+        "cohortMedianDaysListed": 66,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -1875,7 +2277,7 @@
     "url": "https://www.versatilecollections.com/brochure?dealer=3424&id=24352401&pricetype=Retail",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY43AW06PFR27306&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/WBY43AW06PFR27306-1.jpg",
-    "photoCount": 73,
+    "photoCount": 75,
     "baseMsrp": 51400,
     "squishVin": "WBY43AW0PF",
     "accidentCount": 0,
@@ -1885,8 +2287,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 40,
+    "lastSeen": "2026-11-30",
+    "listedDays": 61,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -1909,23 +2311,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29739,
-      "expected": 29293,
+      "marketValue": 29582,
+      "expected": 29138,
       "adjustments": {
         "owners": -0.015
       },
-      "dealDelta": 494,
-      "dealPct": 0.0169,
+      "dealDelta": 649,
+      "dealPct": 0.0223,
       "rating": "fair",
-      "dealScore": 0.471,
+      "dealScore": 0.45,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 20,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 40,
-        "cohortMedianDaysListed": 50,
-        "negotiability": "medium"
+        "listedDays": 61,
+        "cohortMedianDaysListed": 66,
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -1990,7 +2392,7 @@
     "url": "https://versatilecollections.com/make/BMW",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY43AW06PFR39276&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/WBY43AW06PFR39276-1.jpg",
-    "photoCount": 70,
+    "photoCount": 72,
     "baseMsrp": 51400,
     "squishVin": "WBY43AW0PF",
     "accidentCount": 0,
@@ -2000,8 +2402,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 50,
+    "lastSeen": "2026-11-30",
+    "listedDays": 71,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -2024,23 +2426,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30261,
-      "expected": 30564,
+      "marketValue": 30133,
+      "expected": 30434,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -777,
-      "dealPct": -0.0254,
+      "dealDelta": -647,
+      "dealPct": -0.0213,
       "rating": "fair",
-      "dealScore": 0.824,
+      "dealScore": 0.8,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 20,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 50,
-        "cohortMedianDaysListed": 50,
-        "negotiability": "medium"
+        "listedDays": 71,
+        "cohortMedianDaysListed": 66,
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -2156,6 +2558,139 @@
     "exitReason": "unseen"
   },
   {
+    "id": "api-wby43aw07pfp83877",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "eDrive35",
+    "trimFeed": "eDrive35",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "eDrive35 4dr Sedan (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "electric",
+    "year": 2023,
+    "mileage": 36027,
+    "price": 28196,
+    "priceBasis": "listing",
+    "dealer": "EchoPark Automotive Atlanta Duluth",
+    "dealerId": "d_bb9c5094e1906d91",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Duluth",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "White",
+    "interiorColor": "Black",
+    "vin": "WBY43AW07PFP83877",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://sonicvipservices.com/used/BMW/2023-BMW-i4-eb41ed43ac182797be667a654bd322c1.htm",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY43AW07PFP83877&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/WBY43AW07PFP83877-1.jpg",
+    "photoCount": 32,
+    "baseMsrp": 51400,
+    "squishVin": "WBY43AW0PF",
+    "accidentCount": 0,
+    "ownerCount": 2,
+    "oneOwner": false,
+    "usageType": "Lease",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-23",
+    "lastSeen": "2026-11-30",
+    "listedDays": 26,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 28495
+      },
+      {
+        "date": "2026-11-30",
+        "price": 28196
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Germany",
+    "plantSource": "vin1",
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 28534,
+      "expected": 28106,
+      "adjustments": {
+        "owners": -0.015
+      },
+      "dealDelta": 90,
+      "dealPct": 0.0032,
+      "rating": "fair",
+      "dealScore": 0.5,
+      "basis": "cohort",
+      "cohortN": 20,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 26,
+        "cohortMedianDaysListed": 66,
+        "priceDrop": {
+          "total": 299,
+          "pct": -0.0105,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-24",
+    "trimSearch": "eDrive35",
+    "verifyLog": [
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "visor.vin",
+        "trim": "eDrive35",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "autostoday.com",
+        "trim": "eDrive35",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 36027,
+        "price": 28495
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "eDrive35",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 36027,
+        "price": null
+      }
+    ]
+  },
+  {
     "id": "api-wby43aw07pfr45927",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -2222,22 +2757,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 34529,
-      "expected": 34874,
+      "marketValue": 34632,
+      "expected": 34979,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": 2119,
-      "dealPct": 0.0608,
+      "dealDelta": 2014,
+      "dealPct": 0.0576,
       "rating": "high",
-      "dealScore": 0.176,
+      "dealScore": 0.2,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 20,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 0,
-        "cohortMedianDaysListed": 50,
+        "cohortMedianDaysListed": 66,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -2278,7 +2813,7 @@
     "mileage": 16210,
     "price": 33998,
     "priceBasis": "listing",
-    "dealer": "CarMax Town Center",
+    "dealer": "CarMax - Town Center",
     "dealerId": "d_18bd36f40629047a",
     "distanceMi": 21,
     "state": "GA",
@@ -2292,18 +2827,18 @@
     "url": "https://www.autolist.com/bmw-i4#vin=WBY43AW08PFP40925",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY43AW08PFP40925&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/WBY43AW08PFP40925-1.jpg",
-    "photoCount": 30,
+    "photoCount": 32,
     "baseMsrp": 51400,
     "squishVin": "WBY43AW0PF",
-    "accidentCount": 0,
+    "accidentCount": 1,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Corporate Fleet",
+    "usageType": "Personal Use",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 17,
+    "lastSeen": "2026-11-23",
+    "listedDays": 31,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -2328,8 +2863,8 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-11-09",
-    "trimSearch": "eDrive35",
+    "searchedAt": "2026-11-24",
+    "trimSearch": "M50",
     "verifyLog": [
       {
         "date": "2026-11-09",
@@ -2352,8 +2887,20 @@
         "strength": "snippet",
         "mileage": null,
         "price": 35894
+      },
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "M50",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-wby43aw08pfp80647",
@@ -2512,23 +3059,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29248,
-      "expected": 29833,
+      "marketValue": 29064,
+      "expected": 29645,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 1166,
-      "dealPct": 0.0391,
+      "dealDelta": 1354,
+      "dealPct": 0.0457,
       "rating": "fair",
-      "dealScore": 0.412,
+      "dealScore": 0.4,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 20,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 13,
-        "cohortMedianDaysListed": 50,
+        "cohortMedianDaysListed": 66,
         "priceDrop": {
           "total": 1099,
           "pct": -0.0342,
@@ -2600,7 +3147,7 @@
     "url": "https://versatilecollections.com/make/BMW",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY43AW09PFR29244&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/WBY43AW09PFR29244-1.jpg",
-    "photoCount": 69,
+    "photoCount": 71,
     "baseMsrp": 51400,
     "squishVin": "WBY43AW0PF",
     "accidentCount": 1,
@@ -2610,8 +3157,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 75,
+    "lastSeen": "2026-11-30",
+    "listedDays": 97,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -2634,23 +3181,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30148,
-      "expected": 28340,
+      "marketValue": 30014,
+      "expected": 28213,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 1447,
-      "dealPct": 0.0511,
+      "dealDelta": 1574,
+      "dealPct": 0.0558,
       "rating": "high",
-      "dealScore": 0.353,
+      "dealScore": 0.3,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 20,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 75,
-        "cohortMedianDaysListed": 50,
+        "listedDays": 97,
+        "cohortMedianDaysListed": 66,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -2727,7 +3274,7 @@
     "url": "https://versatilecollections.com/make/BMW",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY43AW09PFR47534&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/WBY43AW09PFR47534-1.jpg",
-    "photoCount": 73,
+    "photoCount": 75,
     "baseMsrp": 51400,
     "squishVin": "WBY43AW0PF",
     "accidentCount": 0,
@@ -2737,8 +3284,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 50,
+    "lastSeen": "2026-11-30",
+    "listedDays": 71,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -2761,23 +3308,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29269,
-      "expected": 29562,
+      "marketValue": 29087,
+      "expected": 29378,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -575,
-      "dealPct": -0.0195,
+      "dealDelta": -391,
+      "dealPct": -0.0133,
       "rating": "fair",
-      "dealScore": 0.647,
+      "dealScore": 0.65,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 20,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 50,
-        "cohortMedianDaysListed": 50,
-        "negotiability": "medium"
+        "listedDays": 71,
+        "cohortMedianDaysListed": 66,
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -2811,10 +3358,10 @@
     "series": "eDrive40 4dr Sedan (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "electric",
+    "engine": "Electric Motor",
     "year": 2023,
     "mileage": 30069,
-    "price": 32288,
+    "price": 36788,
     "priceBasis": "listing",
     "dealer": "Grand Motorcars",
     "dealerId": "d_bb8b4d76abfac3d7",
@@ -2830,18 +3377,18 @@
     "url": "https://www.grandkennesaw.com/details-2023-bmw-i4-edrive40_gran-used-wby73aw00pfr18453.html",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY73AW00PFR18453&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/WBY73AW00PFR18453-1.jpg",
-    "photoCount": 1,
+    "photoCount": 167,
     "baseMsrp": 55900,
     "squishVin": "WBY73AW0PF",
-    "accidentCount": 0,
-    "ownerCount": 1,
-    "oneOwner": true,
+    "accidentCount": 1,
+    "ownerCount": 0,
+    "oneOwner": false,
     "usageType": "Personal Use",
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 92,
+    "lastSeen": "2026-11-30",
+    "listedDays": 151,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -2854,6 +3401,14 @@
       {
         "date": "2026-11-09",
         "price": 32288
+      },
+      {
+        "date": "2026-11-16",
+        "price": 33788
+      },
+      {
+        "date": "2026-11-30",
+        "price": 36788
       }
     ],
     "sellerType": "independent",
@@ -2872,27 +3427,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 34151,
-      "expected": 34493,
+      "marketValue": 34336,
+      "expected": 31933,
       "adjustments": {
-        "oneOwner": 0.01
+        "accidents": -0.07
       },
-      "dealDelta": -2205,
-      "dealPct": -0.0639,
-      "rating": "good",
-      "dealScore": 1.0,
+      "dealDelta": 4855,
+      "dealPct": 0.152,
+      "rating": "overpriced",
+      "dealScore": 0.077,
       "basis": "cohort",
-      "cohortN": 10,
-      "confidence": 0.917,
+      "cohortN": 13,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 92,
-        "cohortMedianDaysListed": 36,
-        "priceDrop": {
-          "total": 634,
-          "pct": -0.0193,
-          "drops": 1
-        },
+        "listedDays": 151,
+        "cohortMedianDaysListed": 29,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -2926,6 +3476,77 @@
     ],
     "trimSearch": "eDrive40",
     "powertrainSearch": "electric"
+  },
+  {
+    "id": "api-wby73aw01pfp69423",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "eDrive40",
+    "trimFeed": "eDrive40",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "eDrive40 4dr Sedan (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "0.0L 0Cyl electric",
+    "year": 2023,
+    "mileage": 42960,
+    "price": 27000,
+    "priceBasis": "listing",
+    "dealer": "Gas Charged Motors",
+    "dealerId": "d_c6dc7bf3edb8e59c",
+    "distanceMi": 16,
+    "state": "GA",
+    "city": "Marietta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Red",
+    "interiorColor": "Brown",
+    "vin": "WBY73AW01PFP69423",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "#5469778668033882350",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY73AW01PFP69423&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/WBY73AW01PFP69423-1.jpg",
+    "photoCount": 58,
+    "baseMsrp": 55900,
+    "squishVin": "WBY73AW0PF",
+    "accidentCount": 1,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Lease",
+    "flagged": true,
+    "gone": true,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-11-16",
+    "listedDays": 10,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 27000
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Germany",
+    "plantSource": "vin1",
+    "trimConfidence": 0.35,
+    "trimVerifiedBy": "feed",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-11-16",
+    "exitReason": "unseen"
   },
   {
     "id": "api-wby73aw01pfr24343",
@@ -2994,22 +3615,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 34276,
-      "expected": 34619,
+      "marketValue": 34457,
+      "expected": 34802,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 156,
-      "dealPct": 0.0045,
+      "dealDelta": -27,
+      "dealPct": -0.0008,
       "rating": "fair",
-      "dealScore": 0.5,
+      "dealScore": 0.538,
       "basis": "cohort",
-      "cohortN": 10,
-      "confidence": 0.917,
+      "cohortN": 13,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 26,
-        "cohortMedianDaysListed": 36,
+        "cohortMedianDaysListed": 29,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -3067,6 +3688,132 @@
     "exitReason": "unseen"
   },
   {
+    "id": "api-wby73aw02pfp45146",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "eDrive40",
+    "trimFeed": "eDrive40",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "eDrive40 4dr Sedan (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "0.0L 0Cyl electric",
+    "year": 2023,
+    "mileage": 31439,
+    "price": 34098,
+    "priceBasis": "listing",
+    "dealer": "Global Imports BMW",
+    "dealerId": "d_da2c46d7beb1242f",
+    "distanceMi": 11,
+    "state": "GA",
+    "city": "Atlanta",
+    "cpo": "unknown",
+    "cpoFeed": true,
+    "exteriorColor": "White",
+    "interiorColor": "Brown",
+    "vin": "WBY73AW02PFP45146",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. CPO per source.",
+    "url": "https://momentumcars.com/certified/BMW/2023-BMW-i4-d674e139ac183f1e9f5905f9f4636000.htm",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY73AW02PFP45146&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/WBY73AW02PFP45146-1.jpg",
+    "photoCount": 46,
+    "baseMsrp": 55900,
+    "squishVin": "WBY73AW0PF",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-23",
+    "lastSeen": "2026-11-30",
+    "listedDays": 16,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 34098
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Germany",
+    "plantSource": "vin1",
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 34118,
+      "expected": 34801,
+      "adjustments": {
+        "oneOwner": 0.01,
+        "cpo": 0.01
+      },
+      "dealDelta": -703,
+      "dealPct": -0.0202,
+      "rating": "fair",
+      "dealScore": 0.769,
+      "basis": "cohort",
+      "cohortN": 13,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 16,
+        "cohortMedianDaysListed": 29,
+        "negotiability": "medium"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-24",
+    "trimSearch": "eDrive40",
+    "powertrainSearch": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "eDrive40",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "cars.com",
+        "trim": "eDrive40",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "eDrive40",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
+  },
+  {
     "id": "api-wby73aw03pfp73022",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -3083,10 +3830,10 @@
     "engine": "electric",
     "year": 2023,
     "mileage": 46915,
-    "price": 32995,
+    "price": 31995,
     "priceBasis": "listing",
     "dealer": "NalleyBmwOfDecatur Used",
-    "dealerId": "d_6033ac664aca579f",
+    "dealerId": "d_24004f6165fda3a1",
     "distanceMi": 7,
     "state": "GA",
     "city": "Decatur",
@@ -3099,7 +3846,7 @@
     "url": "https://www.nalleyinfinitimarietta.com/viewdetails/used/wby73aw03pfp73022/2023-bmw-i4-4d-hatchback?type=finance",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY73AW03PFP73022&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/WBY73AW03PFP73022-1.jpg",
-    "photoCount": 33,
+    "photoCount": 69,
     "baseMsrp": 55900,
     "squishVin": "WBY73AW0PF",
     "accidentCount": 1,
@@ -3109,8 +3856,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-09",
-    "listedDays": 8,
+    "lastSeen": "2026-11-30",
+    "listedDays": 29,
     "priceHistory": [
       {
         "date": "2026-11-02",
@@ -3119,6 +3866,18 @@
       {
         "date": "2026-11-09",
         "price": 32995
+      },
+      {
+        "date": "2026-11-16",
+        "price": 31788
+      },
+      {
+        "date": "2026-11-23",
+        "price": 31994
+      },
+      {
+        "date": "2026-11-30",
+        "price": 31995
       }
     ],
     "sellerType": "independent",
@@ -3136,27 +3895,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 31387,
-      "expected": 27934,
+      "marketValue": 31657,
+      "expected": 28175,
       "adjustments": {
         "accidents": -0.07,
         "owners": -0.04
       },
-      "dealDelta": 5061,
-      "dealPct": 0.1812,
+      "dealDelta": 3820,
+      "dealPct": 0.1356,
       "rating": "overpriced",
-      "dealScore": 0.1,
+      "dealScore": 0.154,
       "basis": "cohort",
-      "cohortN": 10,
-      "confidence": 0.917,
+      "cohortN": 13,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 8,
-        "cohortMedianDaysListed": 36,
+        "listedDays": 29,
+        "cohortMedianDaysListed": 29,
         "priceDrop": {
-          "total": 1583,
-          "pct": -0.0458,
-          "drops": 1
+          "total": 2583,
+          "pct": -0.0747,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -3201,6 +3960,136 @@
     ]
   },
   {
+    "id": "api-wby73aw03pfr10864",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "eDrive40",
+    "trimFeed": "eDrive40",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "eDrive40 4dr Sedan (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "0.0L 0Cyl Electric",
+    "year": 2023,
+    "mileage": 51890,
+    "price": 28990,
+    "priceBasis": "listing",
+    "dealer": "Malones Automotive",
+    "dealerId": "d_6d6750d19d48a302",
+    "distanceMi": 15,
+    "state": "GA",
+    "city": "Marietta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Black Sapphire Metallic",
+    "interiorColor": "Cognac Perforated SensaTec leatherette",
+    "vin": "WBY73AW03PFR10864",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.malonesauto.com/used-Marietta-2023-BMW-i4-eDrive40+NE+M+18+SV+NAV-WBY73AW03PFR10864",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY73AW03PFR10864&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/WBY73AW03PFR10864-1.jpg",
+    "photoCount": 11,
+    "baseMsrp": 55900,
+    "squishVin": "WBY73AW0PF",
+    "accidentCount": 1,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Corporate Fleet",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-11-30",
+    "listedDays": 18,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 29997
+      },
+      {
+        "date": "2026-11-23",
+        "price": 29500
+      },
+      {
+        "date": "2026-11-30",
+        "price": 28990
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Germany",
+    "plantSource": "vin1",
+    "trimConfidence": 0.977,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 30866,
+      "expected": 29014,
+      "adjustments": {
+        "accidents": -0.07,
+        "oneOwner": 0.01
+      },
+      "dealDelta": -24,
+      "dealPct": -0.0008,
+      "rating": "fair",
+      "dealScore": 0.538,
+      "basis": "cohort",
+      "cohortN": 13,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 18,
+        "cohortMedianDaysListed": 29,
+        "priceDrop": {
+          "total": 1007,
+          "pct": -0.0336,
+          "drops": 2
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-16",
+    "trimSite": "eDrive40",
+    "verifyLog": [
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "site",
+        "host": "malonesauto.com",
+        "trim": "eDrive40",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "eDrive40",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "7772",
+    "trimSearch": "eDrive40"
+  },
+  {
     "id": "api-wby73aw03pfr19824",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -3216,12 +4105,12 @@
     "drivetrain": "RWD",
     "engine": "0.0L 0Cyl electric",
     "year": 2023,
-    "mileage": 38930,
-    "price": 33995,
+    "mileage": 39352,
+    "price": 33385,
     "priceBasis": "listing",
-    "dealer": "Nomadic Exotics",
-    "dealerId": "d_4e1e03d3109fda35",
-    "distanceMi": 5,
+    "dealer": "Gravity Autos Marietta",
+    "dealerId": "d_3b66ca0374fad654",
+    "distanceMi": 13,
     "state": "GA",
     "city": "Atlanta",
     "cpo": "none",
@@ -3229,30 +4118,34 @@
     "exteriorColor": "White",
     "interiorColor": "Red",
     "vin": "WBY73AW03PFR19824",
-    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
-    "url": "https://www.autolist.com/bmw-i4#vin=WBY73AW03PFR19824",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. Relisted; back in feed.",
+    "url": "https://www.gravityautosmarietta.com/inventory/2023-bmw-i4-edrive40-WBY73AW03PFR19824",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY73AW03PFR19824&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/WBY73AW03PFR19824-1.jpg",
-    "photoCount": 33,
+    "photoCount": 1,
     "baseMsrp": 55900,
     "squishVin": "WBY73AW0PF",
     "accidentCount": null,
     "ownerCount": null,
     "oneOwner": null,
     "usageType": null,
-    "flagged": true,
+    "flagged": false,
     "gone": true,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-10-26",
-    "listedDays": 64,
+    "lastSeen": "2026-11-16",
+    "listedDays": 89,
     "priceHistory": [
       {
         "date": "2026-10-22",
         "price": 33995
+      },
+      {
+        "date": "2026-11-16",
+        "price": 33385
       }
     ],
     "sellerType": "independent",
-    "urlOrigin": "stored",
+    "urlOrigin": "search",
     "powertrainVin": "electric",
     "powertrainConfidence": 1.0,
     "powertrainVerifiedBy": "single",
@@ -3260,16 +4153,37 @@
     "powertrainConflict": false,
     "plantCountry": "Germany",
     "plantSource": "vin1",
-    "trimConfidence": 0.772,
-    "trimVerifiedBy": "search",
-    "trimFlagged": true,
+    "trimConfidence": 0.992,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 32860,
+      "expected": 32860,
+      "adjustments": {},
+      "dealDelta": 525,
+      "dealPct": 0.016,
+      "rating": "fair",
+      "dealScore": 0.462,
+      "basis": "cohort",
+      "cohortN": 13,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 89,
+        "cohortMedianDaysListed": 29,
+        "priceDrop": {
+          "total": 610,
+          "pct": -0.0179,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-10-26",
+    "searchedAt": "2026-11-16",
     "trimSearch": "eDrive40",
     "verifyLog": [
       {
@@ -3282,8 +4196,32 @@
         "strength": "snippet",
         "mileage": null,
         "price": null
+      },
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "site",
+        "host": "gravityautosmarietta.com",
+        "trim": "eDrive40",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "preview.cruz.com",
+        "trim": "eDrive40",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
       }
     ],
+    "trimSite": "eDrive40",
+    "powertrainSite": "electric",
     "exitReason": "unseen"
   },
   {
@@ -3353,22 +4291,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 36594,
-      "expected": 36960,
+      "marketValue": 36704,
+      "expected": 37071,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 133,
-      "dealPct": 0.0036,
+      "dealDelta": 22,
+      "dealPct": 0.0006,
       "rating": "fair",
-      "dealScore": 0.6,
+      "dealScore": 0.462,
       "basis": "cohort",
-      "cohortN": 10,
-      "confidence": 0.917,
+      "cohortN": 13,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 16,
-        "cohortMedianDaysListed": 36,
+        "cohortMedianDaysListed": 29,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -3422,8 +4360,8 @@
     "price": 37493,
     "priceBasis": "listing",
     "dealer": "United BMW",
-    "dealerId": "d_402e8f7e21b09dbe",
-    "distanceMi": 21,
+    "dealerId": "d_90454c323969af53",
+    "distanceMi": 22,
     "state": "GA",
     "city": "Alpharetta",
     "cpo": "none",
@@ -3435,7 +4373,7 @@
     "url": "https://www.unitedbmw.com/inventory/certified-used-2023-bmw-i4-edrive40-rwd-4d-hatchback-wby73aw04pfp69786/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY73AW04PFP69786&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/WBY73AW04PFP69786-1.jpg",
-    "photoCount": 1,
+    "photoCount": 45,
     "baseMsrp": 55900,
     "squishVin": "WBY73AW0PF",
     "accidentCount": null,
@@ -3445,8 +4383,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 1,
+    "lastSeen": "2026-12-01",
+    "listedDays": 23,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -3461,8 +4399,8 @@
     "powertrainConflict": false,
     "plantCountry": "Germany",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
+    "trimConfidence": 0.772,
+    "trimVerifiedBy": "search",
     "trimFlagged": true,
     "trimConflict": false,
     "comboConflict": false,
@@ -3470,7 +4408,21 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-11-09"
+    "searchedAt": "2026-12-01",
+    "trimSearch": "eDrive40",
+    "verifyLog": [
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "vingurus.com",
+        "trim": "eDrive40",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-wby73aw05pfr18478",
@@ -3486,10 +4438,10 @@
     "series": "eDrive40 4dr Sedan (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2023,
     "mileage": 31615,
-    "price": 32893,
+    "price": 31295,
     "priceBasis": "listing",
     "dealer": "Grand Motorcars Kennesaw",
     "dealerId": "d_0eadbace9cc2ac88",
@@ -3505,18 +4457,18 @@
     "url": "https://www.grandkennesaw.com/used-bmw-i4/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY73AW05PFR18478&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/WBY73AW05PFR18478-1.jpg",
-    "photoCount": 1,
+    "photoCount": 144,
     "baseMsrp": 55900,
     "squishVin": "WBY73AW0PF",
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Personal Use",
+    "usageType": "Lease",
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 92,
+    "lastSeen": "2026-11-30",
+    "listedDays": 117,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -3529,6 +4481,14 @@
       {
         "date": "2026-11-09",
         "price": 32893
+      },
+      {
+        "date": "2026-11-16",
+        "price": 32593
+      },
+      {
+        "date": "2026-11-30",
+        "price": 31295
       }
     ],
     "sellerType": "independent",
@@ -3547,26 +4507,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33898,
-      "expected": 34237,
+      "marketValue": 34090,
+      "expected": 34431,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1344,
-      "dealPct": -0.0392,
-      "rating": "fair",
-      "dealScore": 0.9,
+      "dealDelta": -3136,
+      "dealPct": -0.0911,
+      "rating": "good",
+      "dealScore": 1.0,
       "basis": "cohort",
-      "cohortN": 10,
-      "confidence": 0.917,
+      "cohortN": 13,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 92,
-        "cohortMedianDaysListed": 36,
+        "listedDays": 117,
+        "cohortMedianDaysListed": 29,
         "priceDrop": {
-          "total": 1900,
-          "pct": -0.0546,
-          "drops": 2
+          "total": 3498,
+          "pct": -0.1005,
+          "drops": 4
         },
         "negotiability": "high"
       },
@@ -3656,23 +4616,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 34872,
-      "expected": 32780,
+      "marketValue": 35035,
+      "expected": 32933,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 1303,
-      "dealPct": 0.0398,
+      "dealDelta": 1150,
+      "dealPct": 0.0349,
       "rating": "fair",
-      "dealScore": 0.3,
+      "dealScore": 0.308,
       "basis": "cohort",
-      "cohortN": 10,
-      "confidence": 0.917,
+      "cohortN": 13,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 19,
-        "cohortMedianDaysListed": 36,
+        "cohortMedianDaysListed": 29,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -3867,23 +4827,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 34542,
-      "expected": 34887,
+      "marketValue": 34715,
+      "expected": 35062,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -999,
-      "dealPct": -0.0286,
+      "dealDelta": -1174,
+      "dealPct": -0.0335,
       "rating": "fair",
-      "dealScore": 0.8,
+      "dealScore": 0.846,
       "basis": "cohort",
-      "cohortN": 10,
-      "confidence": 0.917,
+      "cohortN": 13,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 45,
-        "cohortMedianDaysListed": 36,
-        "negotiability": "medium"
+        "cohortMedianDaysListed": 29,
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -3935,7 +4895,7 @@
     "engine": "electric",
     "year": 2023,
     "mileage": 22510,
-    "price": 34893,
+    "price": 34693,
     "priceBasis": "listing",
     "dealer": "Gravity Autos Sandy Springs",
     "dealerId": "d_f6dfdfc088cf7f90",
@@ -3951,7 +4911,7 @@
     "url": "https://www.gravityautos.com/inventory/2023-bmw-i4-edrive40-WBY73AW08PFR37039",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY73AW08PFR37039&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/WBY73AW08PFR37039-1.jpg",
-    "photoCount": 1,
+    "photoCount": 59,
     "baseMsrp": 55900,
     "squishVin": "WBY73AW0PF",
     "accidentCount": 0,
@@ -3959,10 +4919,10 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 48,
+    "lastSeen": "2026-11-23",
+    "listedDays": 73,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -3971,6 +4931,10 @@
       {
         "date": "2026-11-09",
         "price": 34893
+      },
+      {
+        "date": "2026-11-16",
+        "price": 34693
       }
     ],
     "sellerType": "independent",
@@ -3989,26 +4953,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 35392,
-      "expected": 35746,
+      "marketValue": 35538,
+      "expected": 35894,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -853,
-      "dealPct": -0.0239,
+      "dealDelta": -1201,
+      "dealPct": -0.0335,
       "rating": "fair",
-      "dealScore": 0.7,
+      "dealScore": 0.923,
       "basis": "cohort",
-      "cohortN": 10,
-      "confidence": 0.917,
+      "cohortN": 13,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 48,
-        "cohortMedianDaysListed": 36,
+        "listedDays": 73,
+        "cohortMedianDaysListed": 29,
         "priceDrop": {
-          "total": 700,
-          "pct": -0.0197,
-          "drops": 1
+          "total": 900,
+          "pct": -0.0253,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -4052,7 +5016,8 @@
         "price": null
       }
     ],
-    "trimSearch": "eDrive40"
+    "trimSearch": "eDrive40",
+    "exitReason": "unseen"
   },
   {
     "id": "api-wby73aw0xpfp07387",
@@ -4121,22 +5086,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 34752,
-      "expected": 35100,
+      "marketValue": 34919,
+      "expected": 35268,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 1155,
-      "dealPct": 0.0329,
+      "dealDelta": 987,
+      "dealPct": 0.028,
       "rating": "fair",
-      "dealScore": 0.4,
+      "dealScore": 0.308,
       "basis": "cohort",
-      "cohortN": 10,
-      "confidence": 0.917,
+      "cohortN": 13,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 26,
-        "cohortMedianDaysListed": 36,
+        "cohortMedianDaysListed": 29,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -4236,23 +5201,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 34213,
-      "expected": 32161,
+      "marketValue": 34396,
+      "expected": 32333,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 3832,
-      "dealPct": 0.1192,
+      "dealDelta": 3660,
+      "dealPct": 0.1132,
       "rating": "overpriced",
-      "dealScore": 0.2,
+      "dealScore": 0.154,
       "basis": "cohort",
-      "cohortN": 10,
-      "confidence": 0.917,
+      "cohortN": 13,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 74,
-        "cohortMedianDaysListed": 36,
+        "cohortMedianDaysListed": 29,
         "negotiability": "high"
       },
       "trust": "verified"

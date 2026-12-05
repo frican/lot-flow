@@ -112,9 +112,9 @@
     "engine": "Electric",
     "year": 2025,
     "mileage": 9861,
-    "price": 33998,
+    "price": 31998,
     "priceBasis": "listing",
-    "dealer": "CarMax Norcross",
+    "dealer": "CarMax - Norcross",
     "dealerId": "d_66a6210ef180e399",
     "distanceMi": 18,
     "state": "GA",
@@ -128,22 +128,30 @@
     "url": "https://www.carmax.com/car/29281309",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2VRPE81SC012239&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V2VRPE81SC012239-1.jpg",
-    "photoCount": 29,
+    "photoCount": 31,
     "baseMsrp": 50195,
     "squishVin": "1V2VRPE8SC",
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Lease",
+    "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 17,
+    "lastSeen": "2026-11-23",
+    "listedDays": 31,
     "priceHistory": [
       {
         "date": "2026-11-09",
         "price": 33998
+      },
+      {
+        "date": "2026-11-16",
+        "price": 32998
+      },
+      {
+        "date": "2026-11-23",
+        "price": 31998
       }
     ],
     "sellerType": "independent",
@@ -161,23 +169,28 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33415,
-      "expected": 33749,
+      "marketValue": 32965,
+      "expected": 33295,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 249,
-      "dealPct": 0.0074,
+      "dealDelta": -1297,
+      "dealPct": -0.0389,
       "rating": "fair",
-      "dealScore": 0.5,
+      "dealScore": 0.8,
       "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
+      "cohortN": 5,
+      "confidence": 0.425,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 17,
-        "cohortMedianDaysListed": 42,
-        "negotiability": "medium"
+        "listedDays": 31,
+        "cohortMedianDaysListed": 47,
+        "priceDrop": {
+          "total": 2000,
+          "pct": -0.0588,
+          "drops": 2
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -217,7 +230,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-1v2vrpe83sc014512",
@@ -236,10 +250,10 @@
     "engine": "Electric",
     "year": 2025,
     "mileage": 9663,
-    "price": 33998,
+    "price": 32998,
     "priceBasis": "listing",
     "dealer": "CarMax Norcross",
-    "dealerId": "d_66a6210ef180e399",
+    "dealerId": "d_fc7bf8fa1d8a7dd5",
     "distanceMi": 18,
     "state": "GA",
     "city": "Norcross",
@@ -252,22 +266,26 @@
     "url": "https://www.carmax.com/car/29281308",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2VRPE83SC014512&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V2VRPE83SC014512-1.jpg",
-    "photoCount": 28,
+    "photoCount": 30,
     "baseMsrp": 50195,
     "squishVin": "1V2VRPE8SC",
     "accidentCount": 0,
     "ownerCount": 0,
     "oneOwner": false,
     "usageType": "Personal Use",
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 17,
+    "lastSeen": "2026-11-30",
+    "listedDays": 38,
     "priceHistory": [
       {
         "date": "2026-11-09",
         "price": 33998
+      },
+      {
+        "date": "2026-11-16",
+        "price": 32998
       }
     ],
     "sellerType": "independent",
@@ -278,16 +296,73 @@
     "powertrainConflict": false,
     "plantCountry": "United States",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
-    "trimFlagged": true,
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 32998,
+      "expected": 32998,
+      "adjustments": {},
+      "dealDelta": 0,
+      "dealPct": 0.0,
+      "rating": "fair",
+      "dealScore": 0.2,
+      "basis": "pooled",
+      "cohortN": 5,
+      "confidence": 0.425,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 38,
+        "cohortMedianDaysListed": 47,
+        "priceDrop": {
+          "total": 1000,
+          "pct": -0.0294,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-11-09"
+    "searchedAt": "2026-11-24",
+    "trimSearch": "Pro S",
+    "verifyLog": [
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "carmax.com",
+        "trim": "Pro S",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 9663,
+        "price": null
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "Pro S",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 9663,
+        "price": null
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "Pro S",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-1v2vrpe89sc016510",
@@ -306,7 +381,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2025,
     "mileage": 7224,
-    "price": 32500,
+    "price": 30900,
     "priceBasis": "listing",
     "dealer": "Stone Mountain Volkswagen",
     "dealerId": "d_b6808c61f14482d4",
@@ -322,7 +397,7 @@
     "url": "https://www.stonemountainvw.com/inventory/certified-used-2025-volkswagen-id-4-pro-s-rwd-4d-sport-utility-1v2vrpe89sc016510/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2VRPE89SC016510&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V2VRPE89SC016510-1.jpg",
-    "photoCount": 37,
+    "photoCount": 113,
     "baseMsrp": 50195,
     "squishVin": "1V2VRPE8SC",
     "accidentCount": 0,
@@ -332,8 +407,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 44,
+    "lastSeen": "2026-11-30",
+    "listedDays": 65,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -346,6 +421,14 @@
       {
         "date": "2026-11-09",
         "price": 32500
+      },
+      {
+        "date": "2026-11-16",
+        "price": 31900
+      },
+      {
+        "date": "2026-11-23",
+        "price": 30900
       }
     ],
     "sellerType": "franchise",
@@ -364,26 +447,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 34136,
-      "expected": 34477,
+      "marketValue": 33404,
+      "expected": 33739,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1977,
-      "dealPct": -0.0573,
+      "dealDelta": -2839,
+      "dealPct": -0.0841,
       "rating": "good",
       "dealScore": 1.0,
       "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
+      "cohortN": 5,
+      "confidence": 0.425,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 44,
-        "cohortMedianDaysListed": 42,
+        "listedDays": 65,
+        "cohortMedianDaysListed": 47,
         "priceDrop": {
-          "total": 2400,
-          "pct": -0.0688,
-          "drops": 2
+          "total": 4000,
+          "pct": -0.1146,
+          "drops": 4
         },
         "negotiability": "high"
       },
@@ -472,22 +555,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 34188,
-      "expected": 34530,
+      "marketValue": 33436,
+      "expected": 33771,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -630,
-      "dealPct": -0.0182,
+      "dealDelta": 129,
+      "dealPct": 0.0038,
       "rating": "fair",
-      "dealScore": 0.75,
+      "dealScore": 0.0,
       "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
+      "cohortN": 5,
+      "confidence": 0.425,
       "ratingConfident": false,
       "signals": {
         "listedDays": 70,
-        "cohortMedianDaysListed": 42,
+        "cohortMedianDaysListed": 47,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -545,18 +628,18 @@
     "series": "AWD Pro S 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "0.0L 0Cyl electric",
+    "engine": "Electric Motor",
     "year": 2025,
     "mileage": 5480,
-    "price": 34900,
+    "price": 33900,
     "priceBasis": "listing",
     "dealer": "Stone Mountain Volkswagen",
     "dealerId": "d_b6808c61f14482d4",
     "distanceMi": 21,
     "state": "GA",
     "city": "Snellville",
-    "cpo": "none",
-    "cpoFeed": false,
+    "cpo": "unknown",
+    "cpoFeed": true,
     "exteriorColor": "Black",
     "interiorColor": "Black",
     "vin": "1V2WSPE82SC018463",
@@ -564,7 +647,7 @@
     "url": "https://www.stonemountainvw.com/inventory/certified-used-2025-volkswagen-id-4-pro-s-awd-4d-sport-utility-1v2wspe82sc018463/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2WSPE82SC018463&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V2WSPE82SC018463-1.jpg",
-    "photoCount": 37,
+    "photoCount": 112,
     "baseMsrp": 54095,
     "squishVin": "1V2WSPE8SC",
     "accidentCount": 0,
@@ -572,10 +655,10 @@
     "oneOwner": false,
     "usageType": "Vehicle Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 40,
+    "lastSeen": "2026-11-16",
+    "listedDays": 47,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -588,6 +671,10 @@
       {
         "date": "2026-11-09",
         "price": 34900
+      },
+      {
+        "date": "2026-11-16",
+        "price": 33900
       }
     ],
     "sellerType": "franchise",
@@ -606,24 +693,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 34612,
-      "expected": 34612,
-      "adjustments": {},
-      "dealDelta": 288,
-      "dealPct": 0.0083,
+      "marketValue": 33695,
+      "expected": 34032,
+      "adjustments": {
+        "cpo": 0.01
+      },
+      "dealDelta": -132,
+      "dealPct": -0.0039,
       "rating": "fair",
-      "dealScore": 0.25,
+      "dealScore": 0.4,
       "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
+      "cohortN": 5,
+      "confidence": 0.425,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 40,
-        "cohortMedianDaysListed": 42,
+        "listedDays": 47,
+        "cohortMedianDaysListed": 47,
         "priceDrop": {
-          "total": 1700,
-          "pct": -0.0464,
-          "drops": 2
+          "total": 2700,
+          "pct": -0.0738,
+          "drops": 3
         },
         "negotiability": "high"
       },
@@ -668,6 +757,7 @@
       }
     ],
     "stock": "P6098",
-    "trimSearch": "Pro S"
+    "trimSearch": "Pro S",
+    "exitReason": "unseen"
   }
 ]

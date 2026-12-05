@@ -40,7 +40,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-01",
     "lastSeen": "2026-11-09",
     "listedDays": 43,
@@ -69,8 +69,19 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "basis": "none",
+      "marketValue": 24000,
+      "expected": 24240,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -240,
+      "dealPct": -0.0099,
+      "rating": "fair",
+      "dealScore": 1.0,
+      "basis": "msrp_curve",
       "cohortN": 1,
+      "confidence": 0.19,
+      "ratingConfident": false,
       "signals": {
         "listedDays": 43,
         "cohortMedianDaysListed": 43,
@@ -106,6 +117,7 @@
     ],
     "urlOrigin": "search",
     "stock": "130006",
-    "trimSearch": "Premier"
+    "trimSearch": "Premier",
+    "exitReason": "unseen"
   }
 ]

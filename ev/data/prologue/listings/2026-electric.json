@@ -23,8 +23,8 @@
     "distanceMi": 11,
     "state": "GA",
     "city": "Atlanta",
-    "cpo": "unknown",
-    "cpoFeed": true,
+    "cpo": "none",
+    "cpoFeed": false,
     "exteriorColor": "White",
     "interiorColor": "Gray",
     "vin": "3GPKHWRM0TS501024",
@@ -32,7 +32,7 @@
     "url": "https://curryhondaga.com/certified/Honda/2026-Honda-Prologue--3b3b8a11ac180dd880c597ead66e83ff.htm",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHWRM0TS501024&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GPKHWRM0TS501024-1.jpg",
-    "photoCount": 1,
+    "photoCount": 74,
     "baseMsrp": 44200,
     "squishVin": "3GPKHWRMTS",
     "accidentCount": 0,
@@ -42,8 +42,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-11-09",
-    "listedDays": 69,
+    "lastSeen": "2026-11-30",
+    "listedDays": 90,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -73,23 +73,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29011,
-      "expected": 29591,
+      "marketValue": 33610,
+      "expected": 33946,
       "adjustments": {
-        "oneOwner": 0.01,
-        "cpo": 0.01
+        "oneOwner": 0.01
       },
-      "dealDelta": 2307,
-      "dealPct": 0.0779,
-      "rating": "high",
+      "dealDelta": -2048,
+      "dealPct": -0.0603,
+      "rating": "good",
       "dealScore": 1.0,
-      "basis": "msrp_curve",
-      "cohortN": 1,
-      "confidence": 0.19,
+      "basis": "pooled",
+      "cohortN": 2,
+      "confidence": 0.35,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 69,
-        "cohortMedianDaysListed": 69,
+        "listedDays": 90,
+        "cohortMedianDaysListed": 50,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -113,6 +112,139 @@
         "how": "search",
         "tier": "search",
         "host": "edmunds.com",
+        "trim": "Touring",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
+  },
+  {
+    "id": "api-3gpkhwrm2ts508721",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Touring",
+    "trimFeed": "Touring",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Touring 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "FWD",
+    "engine": "Electric",
+    "year": 2026,
+    "mileage": 5209,
+    "price": 35958,
+    "priceBasis": "listing",
+    "dealer": "Gwinnett Place Honda",
+    "dealerId": "d_67dd54f93f030d18",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Duluth",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Gray",
+    "interiorColor": "Gray",
+    "vin": "3GPKHWRM2TS508721",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.mallofgamini.com/inventory/used-2026-honda-prologue-touring-2wd-fwd-suv-3gpkhwrm2ts508721/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHWRM2TS508721&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GPKHWRM2TS508721-1.jpg",
+    "photoCount": 81,
+    "baseMsrp": 44200,
+    "squishVin": "3GPKHWRMTS",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-23",
+    "lastSeen": "2026-12-01",
+    "listedDays": 10,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 36994
+      },
+      {
+        "date": "2026-11-30",
+        "price": 35958
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 34578,
+      "expected": 34923,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": 1035,
+      "dealPct": 0.0296,
+      "rating": "fair",
+      "dealScore": 0.5,
+      "basis": "pooled",
+      "cohortN": 2,
+      "confidence": 0.35,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 10,
+        "cohortMedianDaysListed": 50,
+        "priceDrop": {
+          "total": 1036,
+          "pct": -0.028,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSearch": "Touring",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "toyotaofwilmington.com",
+        "trim": "Touring",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 5209,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "hendrickhonda.com",
+        "trim": "Touring",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "hendrickbuickgmcrichmond.com",
         "trim": "Touring",
         "powertrain": null,
         "strength": "snippet",
@@ -162,7 +294,7 @@
     "oneOwner": true,
     "usageType": "Corporate Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-11-09",
     "listedDays": 188,
@@ -229,7 +361,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "new-inventory"
   },
   {
     "id": "api-3gpkhwrm8ts515012",
@@ -302,6 +435,76 @@
     "exitReason": "new-inventory"
   },
   {
+    "id": "api-3gpkhzrj2ts506104",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Elite",
+    "trimFeed": "Elite",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Elite 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "0.0L",
+    "year": 2026,
+    "mileage": 21,
+    "price": 42998,
+    "priceBasis": "listing",
+    "dealer": "CarMax Southlake",
+    "dealerId": "d_bb55ff73c2c16ac8",
+    "distanceMi": 15,
+    "state": "GA",
+    "city": "Stockbridge",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Red",
+    "interiorColor": "Gray",
+    "vin": "3GPKHZRJ2TS506104",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.carmax.com/car/29101568",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHZRJ2TS506104&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GPKHZRJ2TS506104-1.jpg",
+    "photoCount": 32,
+    "baseMsrp": 50400,
+    "squishVin": "3GPKHZRJTS",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Corporate Use",
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-11-30",
+    "lastSeen": "2026-11-30",
+    "listedDays": 6,
+    "priceHistory": [
+      {
+        "date": "2026-11-30",
+        "price": 42998
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.35,
+    "trimVerifiedBy": "feed",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-01"
+  },
+  {
     "id": "api-3gpkhzrj9ts501188",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -334,7 +537,7 @@
     "url": "https://curryhondaga.com/certified/Honda/2026-Honda-Prologue--a6f11eaaac1804415d9b37e055b5abb0.htm",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHZRJ9TS501188&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GPKHZRJ9TS501188-1.jpg",
-    "photoCount": 1,
+    "photoCount": 38,
     "baseMsrp": 50400,
     "squishVin": "3GPKHZRJTS",
     "accidentCount": 1,
@@ -344,8 +547,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-11-09",
-    "listedDays": 54,
+    "lastSeen": "2026-11-30",
+    "listedDays": 75,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -369,6 +572,6 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-11-09"
+    "searchedAt": "2026-12-01"
   }
 ]

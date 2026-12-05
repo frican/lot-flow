@@ -16,7 +16,7 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 14914,
-    "price": 23787,
+    "price": 22187,
     "priceBasis": "listing",
     "dealer": "Versatile Collection",
     "dealerId": "d_0ace63eb219d3d6e",
@@ -28,26 +28,30 @@
     "exteriorColor": "Black",
     "interiorColor": "Black",
     "vin": "1V25MPE83RC005429",
-    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. Relisted; back in feed.",
     "url": "https://versatilecollections.com/vdp/23847851/Used-2024-Volkswagen-ID4-S-Sports-Tech-Panoramic-Leather-Massage-Seats-HID-for-sale-in-Alpharetta-GA-30075",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V25MPE83RC005429&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V25MPE83RC005429-1.jpg",
-    "photoCount": 66,
+    "photoCount": 68,
     "baseMsrp": 44855,
     "squishVin": "1V25MPE8RC",
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Personal Use",
+    "usageType": "Lease",
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-09",
-    "listedDays": 92,
+    "lastSeen": "2026-11-30",
+    "listedDays": 209,
     "priceHistory": [
       {
         "date": "2026-11-02",
         "price": 23787
+      },
+      {
+        "date": "2026-11-30",
+        "price": 22187
       }
     ],
     "sellerType": "independent",
@@ -65,22 +69,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24386,
-      "expected": 24630,
+      "marketValue": 23547,
+      "expected": 23783,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -843,
-      "dealPct": -0.0342,
-      "rating": "fair",
+      "dealDelta": -1596,
+      "dealPct": -0.0671,
+      "rating": "good",
       "dealScore": 1.0,
-      "basis": "pooled",
-      "cohortN": 2,
-      "confidence": 0.35,
-      "ratingConfident": false,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
       "signals": {
-        "listedDays": 92,
-        "cohortMedianDaysListed": 66,
+        "listedDays": 209,
+        "cohortMedianDaysListed": 44,
+        "priceDrop": {
+          "total": 1600,
+          "pct": -0.0673,
+          "drops": 1
+        },
         "negotiability": "high"
       },
       "trust": "verified"
@@ -124,6 +133,102 @@
     ],
     "urlOrigin": "search",
     "trimSearch": "S"
+  },
+  {
+    "id": "api-1v25mpe86rc014531",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "S",
+    "trimFeed": "S",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "S 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "0.0L 0Cyl Electric",
+    "year": 2024,
+    "mileage": 17910,
+    "price": 23998,
+    "priceBasis": "listing",
+    "dealer": "CarMax - Southlake",
+    "dealerId": "d_8a5eb62381ed2263",
+    "distanceMi": 15,
+    "state": "GA",
+    "city": "Stockbridge",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "White",
+    "interiorColor": "Black",
+    "vin": "1V25MPE86RC014531",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.carmax.com/car/29281307",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V25MPE86RC014531&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/1V25MPE86RC014531-1.jpg",
+    "photoCount": 28,
+    "baseMsrp": 44855,
+    "squishVin": "1V25MPE8RC",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": true,
+    "gone": true,
+    "firstSeen": "2026-11-23",
+    "lastSeen": "2026-11-24",
+    "listedDays": 60,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 23998
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "United States",
+    "plantSource": "vin1",
+    "trimConfidence": 0.772,
+    "trimVerifiedBy": "search",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-11-24",
+    "trimSearch": "Pro S",
+    "verifyLog": [
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "S",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "truecar.com",
+        "trim": "Pro S",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-1v25mpe87rc017342",
@@ -196,22 +301,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24399,
-      "expected": 24643,
+      "marketValue": 23579,
+      "expected": 23815,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 355,
-      "dealPct": 0.0144,
+      "dealDelta": 1183,
+      "dealPct": 0.0497,
       "rating": "fair",
-      "dealScore": 0.5,
-      "basis": "pooled",
-      "cohortN": 2,
-      "confidence": 0.35,
-      "ratingConfident": false,
+      "dealScore": 0.167,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
       "signals": {
         "listedDays": 40,
-        "cohortMedianDaysListed": 66,
+        "cohortMedianDaysListed": 44,
         "priceDrop": {
           "total": 1000,
           "pct": -0.0385,
@@ -273,6 +378,241 @@
     "exitReason": "unseen"
   },
   {
+    "id": "api-1v25mpe88rc014319",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "S",
+    "trimFeed": "S",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "S 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "Electric Motor",
+    "year": 2024,
+    "mileage": 16836,
+    "price": 23751,
+    "priceBasis": "listing",
+    "dealer": "Jim Ellis Volkswagen of Chamblee",
+    "dealerId": "d_a69b1a85b004d494",
+    "distanceMi": 11,
+    "state": "GA",
+    "city": "Atlanta",
+    "cpo": "unknown",
+    "cpoFeed": true,
+    "exteriorColor": "Deep Black Pearl",
+    "interiorColor": "Gray w/Blue Bolsters",
+    "vin": "1V25MPE88RC014319",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. CPO per source.",
+    "url": "https://www.jimellis.com/electric-vehicles-volkswagen.htm",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V25MPE88RC014319&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/1V25MPE88RC014319-1.jpg",
+    "photoCount": 46,
+    "baseMsrp": 44855,
+    "squishVin": "1V25MPE8RC",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-23",
+    "lastSeen": "2026-11-30",
+    "listedDays": 13,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 23751
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "United States",
+    "plantSource": "vin1",
+    "trimConfidence": 0.935,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 22863,
+      "expected": 23091,
+      "adjustments": {
+        "cpo": 0.01
+      },
+      "dealDelta": 660,
+      "dealPct": 0.0286,
+      "rating": "fair",
+      "dealScore": 0.5,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 13,
+        "cohortMedianDaysListed": 44,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-24",
+    "trimSite": "S",
+    "powertrainSite": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "site",
+        "host": "jimellis.com",
+        "trim": "S",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "V7688"
+  },
+  {
+    "id": "api-1v25mpe88rc015535",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "S",
+    "trimFeed": "S",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "S 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 20662,
+    "price": 21500,
+    "priceBasis": "listing",
+    "dealer": "Jim Ellis Volkswagen of Kennesaw",
+    "dealerId": "d_16ea90711e9e2b44",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Kennesaw",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Pure Gray",
+    "interiorColor": "Black w/Gray Bolsters",
+    "vin": "1V25MPE88RC015535",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. CPO per source.",
+    "url": "https://www.jimellisvolkswagenkennesaw.com/inventory/used-2024-volkswagen-id-4-s-rear-wheel-drive-sport-utility-1v25mpe88rc015535/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V25MPE88RC015535&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/1V25MPE88RC015535-1.jpg",
+    "photoCount": 103,
+    "baseMsrp": 44855,
+    "squishVin": "1V25MPE8RC",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-11-30",
+    "listedDays": 21,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 23699
+      },
+      {
+        "date": "2026-11-23",
+        "price": 22699
+      },
+      {
+        "date": "2026-11-30",
+        "price": 21500
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "United States",
+    "plantSource": "vin1",
+    "trimConfidence": 0.977,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 21500,
+      "expected": 21715,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -215,
+      "dealPct": -0.0099,
+      "rating": "fair",
+      "dealScore": 0.667,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 21,
+        "cohortMedianDaysListed": 44,
+        "priceDrop": {
+          "total": 2199,
+          "pct": -0.0928,
+          "drops": 2
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-16",
+    "trimSite": "S",
+    "verifyLog": [
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "site",
+        "host": "jimellisvolkswagenkennesaw.com",
+        "trim": "S",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 20662,
+        "price": null
+      },
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "usedelectricvehicles.com",
+        "trim": "S",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 20662,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "KP8018",
+    "trimSearch": "S",
+    "powertrainSearch": "electric"
+  },
+  {
     "id": "api-1v25mpe8xrc010854",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -289,10 +629,10 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 15002,
-    "price": 23545,
+    "price": 22987,
     "priceBasis": "listing",
     "dealer": "Hoover Volkswagen Lithia Springs",
-    "dealerId": "d_dc7c89d9f36bc8bb",
+    "dealerId": "d_dc5628df82ca266b",
     "distanceMi": 12,
     "state": "GA",
     "city": "Lithia Springs",
@@ -305,18 +645,18 @@
     "url": "https://hoovervwlithiasprings.com/used/Volkswagen/2024-Volkswagen-ID.4-3a0f30bcac180e504b60456cba959a9c.htm",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V25MPE8XRC010854&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V25MPE8XRC010854-1.jpg",
-    "photoCount": 32,
+    "photoCount": 65,
     "baseMsrp": 44855,
     "squishVin": "1V25MPE8RC",
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Personal Use",
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 25,
+    "lastSeen": "2026-11-30",
+    "listedDays": 48,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -329,6 +669,14 @@
       {
         "date": "2026-11-09",
         "price": 23545
+      },
+      {
+        "date": "2026-11-23",
+        "price": 24381
+      },
+      {
+        "date": "2026-11-30",
+        "price": 22987
       }
     ],
     "sellerType": "franchise",
@@ -340,16 +688,65 @@
     "powertrainConflict": false,
     "plantCountry": "United States",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
-    "trimFlagged": true,
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 23516,
+      "expected": 23751,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -764,
+      "dealPct": -0.0322,
+      "rating": "fair",
+      "dealScore": 0.833,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 48,
+        "cohortMedianDaysListed": 44,
+        "priceDrop": {
+          "total": 1085,
+          "pct": -0.0451,
+          "drops": 2
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-11-02"
+    "searchedAt": "2026-11-24",
+    "trimSearch": "S",
+    "powertrainSearch": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "usedelectricvehicles.com",
+        "trim": "S",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 15002,
+        "price": null
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "S",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 15002,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-1v2bmpe80rc011496",
@@ -368,7 +765,7 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 19534,
-    "price": 20541,
+    "price": 19992,
     "priceBasis": "listing",
     "dealer": "Nalley Volkswagen",
     "dealerId": "d_1f16ed20138a9923",
@@ -384,7 +781,7 @@
     "url": "https://www.nalleyinfinitiatlanta.com/viewdetails/used/1v2bmpe80rc011496/2024-volkswagen-id-d-4-sport-utility",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2BMPE80RC011496&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V2BMPE80RC011496-1.jpg",
-    "photoCount": 1,
+    "photoCount": 44,
     "baseMsrp": 39735,
     "squishVin": "1V2BMPE8RC",
     "accidentCount": 0,
@@ -394,8 +791,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-09",
-    "listedDays": 10,
+    "lastSeen": "2026-11-30",
+    "listedDays": 33,
     "priceHistory": [
       {
         "date": "2026-11-02",
@@ -404,6 +801,18 @@
       {
         "date": "2026-11-09",
         "price": 20541
+      },
+      {
+        "date": "2026-11-16",
+        "price": 19992
+      },
+      {
+        "date": "2026-11-23",
+        "price": 20592
+      },
+      {
+        "date": "2026-11-30",
+        "price": 19992
       }
     ],
     "sellerType": "franchise",
@@ -421,23 +830,28 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21414,
-      "expected": 21628,
+      "marketValue": 20717,
+      "expected": 20924,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1087,
-      "dealPct": -0.0503,
-      "rating": "good",
+      "dealDelta": -932,
+      "dealPct": -0.0445,
+      "rating": "fair",
       "dealScore": 1.0,
       "basis": "pooled",
-      "cohortN": 2,
-      "confidence": 0.35,
+      "cohortN": 3,
+      "confidence": 0.375,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 10,
-        "cohortMedianDaysListed": 25,
-        "negotiability": "low"
+        "listedDays": 33,
+        "cohortMedianDaysListed": 33,
+        "priceDrop": {
+          "total": 308,
+          "pct": -0.0152,
+          "drops": 2
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -464,7 +878,7 @@
     "seenBy": [
       "auto.dev"
     ],
-    "trim": "Standard",
+    "trim": "S",
     "trimFeed": "Standard",
     "powertrain": "electric",
     "powertrainFeed": "electric",
@@ -475,7 +889,7 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 28640,
-    "price": 18987,
+    "price": 18487,
     "priceBasis": "listing",
     "dealer": "Versatile Collection",
     "dealerId": "d_0ace63eb219d3d6e",
@@ -487,26 +901,30 @@
     "exteriorColor": "Gray",
     "interiorColor": "Gray",
     "vin": "1V2BMPE81RC001866",
-    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. Relisted; back in feed.",
     "url": "https://vc-car.com/vdp/23938242/Used-2024-Volkswagen-ID4-Standard-RWD-BSM-Lane-Assist-Camera-Heating-Seats-for-sale-in-Alpharetta-GA-30075",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2BMPE81RC001866&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V2BMPE81RC001866-1.jpg",
-    "photoCount": 61,
+    "photoCount": 63,
     "baseMsrp": 39735,
     "squishVin": "1V2BMPE8RC",
     "accidentCount": 1,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Personal Use",
-    "flagged": true,
+    "usageType": "Corporate Fleet",
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 92,
+    "lastSeen": "2026-12-01",
+    "listedDays": 183,
     "priceHistory": [
       {
         "date": "2026-11-09",
         "price": 18987
+      },
+      {
+        "date": "2026-11-30",
+        "price": 18487
       }
     ],
     "sellerType": "independent",
@@ -517,17 +935,41 @@
     "powertrainConflict": false,
     "plantCountry": "United States",
     "plantSource": "vin1",
-    "trimConfidence": 0.772,
+    "trimConfidence": 0.878,
     "trimVerifiedBy": "search",
-    "trimFlagged": true,
-    "trimConflict": false,
+    "trimFlagged": false,
+    "trimConflict": true,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 18659,
+      "expected": 17539,
+      "adjustments": {
+        "accidents": -0.07,
+        "oneOwner": 0.01
+      },
+      "dealDelta": 948,
+      "dealPct": 0.054,
+      "rating": "high",
+      "dealScore": 0.333,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 183,
+        "cohortMedianDaysListed": 44,
+        "priceDrop": {
+          "total": 500,
+          "pct": -0.0263,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-11-09",
-    "trimSearch": "Pro S",
+    "searchedAt": "2026-12-01",
+    "trimSearch": "S",
     "verifyLog": [
       {
         "date": "2026-11-09",
@@ -550,8 +992,158 @@
         "strength": "snippet",
         "mileage": null,
         "price": 1363
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "S",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 28640,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "S",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
       }
     ]
+  },
+  {
+    "id": "api-1v2bmpe86rc007968",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Standard",
+    "trimFeed": "Standard",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Standard 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 18118,
+    "price": 20890,
+    "priceBasis": "listing",
+    "dealer": "Volkswagen of Marietta",
+    "dealerId": "d_7598e74d64540c1f",
+    "distanceMi": 12,
+    "state": "GA",
+    "city": "Marietta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Gray",
+    "interiorColor": "Gray",
+    "vin": "1V2BMPE86RC007968",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.volkswagenofmarietta.com/inventory/certified-used-2024-volkswagen-id-4-standard-rwd-4d-sport-utility-1v2bmpe86rc007968/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2BMPE86RC007968&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/1V2BMPE86RC007968-1.jpg",
+    "photoCount": 6,
+    "baseMsrp": 39735,
+    "squishVin": "1V2BMPE8RC",
+    "accidentCount": 1,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-30",
+    "lastSeen": "2026-12-01",
+    "listedDays": 5,
+    "priceHistory": [
+      {
+        "date": "2026-11-30",
+        "price": 20890
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "United States",
+    "plantSource": "vin1",
+    "trimConfidence": 0.992,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 21084,
+      "expected": 19819,
+      "adjustments": {
+        "accidents": -0.07,
+        "oneOwner": 0.01
+      },
+      "dealDelta": 1071,
+      "dealPct": 0.054,
+      "rating": "high",
+      "dealScore": 0.667,
+      "basis": "pooled",
+      "cohortN": 3,
+      "confidence": 0.375,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 5,
+        "cohortMedianDaysListed": 33,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSite": "Standard",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "site",
+        "host": "volkswagenofmarietta.com",
+        "trim": "Standard",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 18118,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "Standard",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "trucks.com",
+        "trim": "Standard",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 20015,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "M2115",
+    "trimSearch": "Standard"
   },
   {
     "id": "api-1v2bmpe86rc017447",
@@ -620,23 +1212,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21125,
-      "expected": 21336,
+      "marketValue": 20352,
+      "expected": 20556,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 662,
-      "dealPct": 0.031,
-      "rating": "fair",
-      "dealScore": 0.5,
+      "dealDelta": 1442,
+      "dealPct": 0.0701,
+      "rating": "high",
+      "dealScore": 0.0,
       "basis": "pooled",
-      "cohortN": 2,
-      "confidence": 0.35,
+      "cohortN": 3,
+      "confidence": 0.375,
       "ratingConfident": false,
       "signals": {
         "listedDays": 40,
-        "cohortMedianDaysListed": 25,
-        "negotiability": "high"
+        "cohortMedianDaysListed": 33,
+        "negotiability": "medium"
       },
       "trust": "verified"
     },
@@ -694,14 +1286,14 @@
     "series": "Pro 4dr SUV (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "0.0L 0Cyl electric",
+    "engine": "0.0L 0Cyl Electric",
     "year": 2024,
     "mileage": 6059,
-    "price": 24900,
+    "price": 23900,
     "priceBasis": "listing",
     "dealer": "Stone Mountain Volkswagen",
     "dealerId": "d_b6808c61f14482d4",
-    "distanceMi": 21,
+    "distanceMi": 20,
     "state": "GA",
     "city": "Snellville",
     "cpo": "none",
@@ -713,7 +1305,7 @@
     "url": "https://www.stonemountainvw.com/inventory/certified-used-2024-volkswagen-id-4-pro-rwd-4d-sport-utility-1v2crpe86rc023271/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2CRPE86RC023271&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V2CRPE86RC023271-1.jpg",
-    "photoCount": 33,
+    "photoCount": 69,
     "baseMsrp": 44875,
     "squishVin": "1V2CRPE8RC",
     "accidentCount": 0,
@@ -721,14 +1313,22 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 18,
+    "lastSeen": "2026-11-23",
+    "listedDays": 32,
     "priceHistory": [
       {
         "date": "2026-11-09",
         "price": 24900
+      },
+      {
+        "date": "2026-11-16",
+        "price": 24400
+      },
+      {
+        "date": "2026-11-23",
+        "price": 23900
       }
     ],
     "sellerType": "franchise",
@@ -746,13 +1346,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25130,
-      "expected": 25381,
+      "marketValue": 24620,
+      "expected": 24866,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -481,
-      "dealPct": -0.019,
+      "dealDelta": -966,
+      "dealPct": -0.0388,
       "rating": "fair",
       "dealScore": 1.0,
       "basis": "msrp_curve",
@@ -760,9 +1360,14 @@
       "confidence": 0.19,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 18,
-        "cohortMedianDaysListed": 18,
-        "negotiability": "medium"
+        "listedDays": 32,
+        "cohortMedianDaysListed": 32,
+        "priceDrop": {
+          "total": 1000,
+          "pct": -0.0402,
+          "drops": 2
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -805,6 +1410,7 @@
     ],
     "urlOrigin": "search",
     "stock": "P6306",
-    "trimSearch": "Pro"
+    "trimSearch": "Pro",
+    "exitReason": "unseen"
   }
 ]

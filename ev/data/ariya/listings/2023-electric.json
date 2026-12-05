@@ -13,13 +13,13 @@
     "series": "Engage 4dr SUV (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "FWD",
-    "engine": "0.0L 0Cyl electric",
+    "engine": "0.0L 0Cyl Electric",
     "year": 2023,
     "mileage": 10739,
-    "price": 23999,
+    "price": 23899,
     "priceBasis": "listing",
     "dealer": "Motorpoint Roswell",
-    "dealerId": "d_4a6c296ec7cf3467",
+    "dealerId": "d_8ffa51eb19b48557",
     "distanceMi": 20,
     "state": "GA",
     "city": "Roswell",
@@ -32,18 +32,18 @@
     "url": "https://www.motorpointroswell.com/details-2023-nissan-ariya-engage_fwd-used-jn1af0ba1pm400311.html",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1AF0BA1PM400311&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1AF0BA1PM400311-1.jpg",
-    "photoCount": 1,
+    "photoCount": 40,
     "baseMsrp": 43190,
     "squishVin": "JN1AF0BAPM",
-    "accidentCount": null,
-    "ownerCount": null,
-    "oneOwner": null,
-    "usageType": null,
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 59,
+    "lastSeen": "2026-11-23",
+    "listedDays": 74,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -52,6 +52,10 @@
       {
         "date": "2026-11-09",
         "price": 23999
+      },
+      {
+        "date": "2026-11-16",
+        "price": 23899
       }
     ],
     "sellerType": "independent",
@@ -70,20 +74,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20597,
-      "expected": 20597,
-      "adjustments": {},
-      "dealDelta": 3402,
-      "dealPct": 0.1651,
+      "marketValue": 19678,
+      "expected": 19875,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": 4024,
+      "dealPct": 0.2025,
       "rating": "overpriced",
-      "dealScore": 0.1,
+      "dealScore": 0.071,
       "basis": "cohort",
-      "cohortN": 10,
-      "confidence": 0.917,
+      "cohortN": 14,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 59,
-        "cohortMedianDaysListed": 12,
+        "listedDays": 74,
+        "cohortMedianDaysListed": 26,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -102,7 +108,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-jn1af0ba1pm404326",
@@ -171,20 +178,20 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 18170,
-      "expected": 18170,
+      "marketValue": 18284,
+      "expected": 18284,
       "adjustments": {},
-      "dealDelta": -170,
-      "dealPct": -0.0093,
+      "dealDelta": -284,
+      "dealPct": -0.0155,
       "rating": "fair",
-      "dealScore": 0.6,
+      "dealScore": 0.571,
       "basis": "cohort",
-      "cohortN": 10,
-      "confidence": 0.917,
+      "cohortN": 14,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 97,
-        "cohortMedianDaysListed": 12,
+        "cohortMedianDaysListed": 26,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -269,7 +276,7 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-11-09",
     "listedDays": 17,
@@ -296,7 +303,8 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-11-09"
+    "searchedAt": "2026-11-09",
+    "exitReason": "unseen"
   },
   {
     "id": "api-jn1af0ba2pm406277",
@@ -365,22 +373,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 19655,
-      "expected": 19851,
+      "marketValue": 19137,
+      "expected": 19328,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": -990,
-      "dealPct": -0.0499,
+      "dealDelta": -467,
+      "dealPct": -0.0242,
       "rating": "fair",
-      "dealScore": 1.0,
+      "dealScore": 0.643,
       "basis": "cohort",
-      "cohortN": 10,
-      "confidence": 0.917,
+      "cohortN": 14,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 0,
-        "cohortMedianDaysListed": 12,
+        "cohortMedianDaysListed": 26,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -419,7 +427,7 @@
     "engine": "electric",
     "year": 2023,
     "mileage": 59548,
-    "price": 16495,
+    "price": 16490,
     "priceBasis": "listing",
     "dealer": "Evolution Cars",
     "dealerId": "d_0223dca411c85f30",
@@ -435,7 +443,7 @@
     "url": "https://www.evolutioncars.com/details-2023-nissan-ariya-engage_fwd-used-jn1af0ba3pm406157.html",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1AF0BA3PM406157&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1AF0BA3PM406157-1.jpg",
-    "photoCount": 1,
+    "photoCount": 80,
     "baseMsrp": 43190,
     "squishVin": "JN1AF0BAPM",
     "accidentCount": null,
@@ -445,12 +453,20 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-09",
-    "listedDays": 12,
+    "lastSeen": "2026-11-30",
+    "listedDays": 34,
     "priceHistory": [
       {
         "date": "2026-11-02",
         "price": 16495
+      },
+      {
+        "date": "2026-11-23",
+        "price": 19788
+      },
+      {
+        "date": "2026-11-30",
+        "price": 16490
       }
     ],
     "sellerType": "independent",
@@ -468,21 +484,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 17385,
-      "expected": 17385,
+      "marketValue": 17833,
+      "expected": 17833,
       "adjustments": {},
-      "dealDelta": -890,
-      "dealPct": -0.0512,
+      "dealDelta": -1343,
+      "dealPct": -0.0753,
       "rating": "good",
-      "dealScore": 0.9,
+      "dealScore": 0.929,
       "basis": "cohort",
-      "cohortN": 10,
-      "confidence": 0.917,
+      "cohortN": 14,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 12,
-        "cohortMedianDaysListed": 12,
-        "negotiability": "low"
+        "listedDays": 34,
+        "cohortMedianDaysListed": 26,
+        "priceDrop": {
+          "total": 5,
+          "pct": -0.0003,
+          "drops": 1
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -597,20 +618,20 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 19202,
-      "expected": 19202,
+      "marketValue": 18877,
+      "expected": 18877,
       "adjustments": {},
-      "dealDelta": 170,
-      "dealPct": 0.0088,
+      "dealDelta": 495,
+      "dealPct": 0.0262,
       "rating": "fair",
-      "dealScore": 0.5,
+      "dealScore": 0.286,
       "basis": "cohort",
-      "cohortN": 10,
-      "confidence": 0.917,
+      "cohortN": 14,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 91,
-        "cohortMedianDaysListed": 12,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
           "total": 337,
           "pct": -0.0171,
@@ -676,7 +697,7 @@
     "state": "GA",
     "city": "Marietta",
     "cpo": "manufacturer",
-    "cpoFeed": true,
+    "cpoFeed": false,
     "exteriorColor": "Blue",
     "interiorColor": "Gray",
     "vin": "JN1AF0BA5PM400330",
@@ -684,7 +705,7 @@
     "url": "https://www.nissansouthmorrow.com/inventory/used-2023-nissan-ariya-engage-jn1af0ba5pm400330-in-morrow-ga",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1AF0BA5PM400330&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1AF0BA5PM400330-1.jpg",
-    "photoCount": 8,
+    "photoCount": 64,
     "baseMsrp": 43190,
     "squishVin": "JN1AF0BAPM",
     "accidentCount": 0,
@@ -692,10 +713,10 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 2,
+    "lastSeen": "2026-11-16",
+    "listedDays": 9,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -717,23 +738,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 19194,
-      "expected": 19962,
+      "marketValue": 18872,
+      "expected": 19627,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.03
       },
-      "dealDelta": -223,
-      "dealPct": -0.0112,
+      "dealDelta": 112,
+      "dealPct": 0.0057,
       "rating": "fair",
-      "dealScore": 0.7,
+      "dealScore": 0.429,
       "basis": "cohort",
-      "cohortN": 10,
-      "confidence": 0.917,
+      "cohortN": 14,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 2,
-        "cohortMedianDaysListed": 12,
+        "listedDays": 9,
+        "cohortMedianDaysListed": 26,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -762,7 +783,8 @@
       "Heated Seats",
       "Heated Steering Wheel",
       "Ventilated Seats"
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-jn1af0ba5pm400733",
@@ -778,10 +800,10 @@
     "series": "Engage 4dr SUV (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "FWD",
-    "engine": "0.0L 0Cyl electric",
+    "engine": "0.0L 0Cyl Electric",
     "year": 2023,
     "mileage": 28016,
-    "price": 18570,
+    "price": 17669,
     "priceBasis": "listing",
     "dealer": "Next Drive",
     "dealerId": "d_1d0baa4fd7adc21a",
@@ -797,7 +819,7 @@
     "url": "https://www.nextdriveatl.com/inventory/nissan/ariya/400733/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1AF0BA5PM400733&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1AF0BA5PM400733-1.jpg",
-    "photoCount": 41,
+    "photoCount": 83,
     "baseMsrp": 43190,
     "squishVin": "JN1AF0BAPM",
     "accidentCount": 1,
@@ -805,10 +827,10 @@
     "oneOwner": false,
     "usageType": "Multiple Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-09",
-    "listedDays": 13,
+    "lastSeen": "2026-11-23",
+    "listedDays": 27,
     "priceHistory": [
       {
         "date": "2026-11-02",
@@ -817,6 +839,14 @@
       {
         "date": "2026-11-09",
         "price": 18570
+      },
+      {
+        "date": "2026-11-16",
+        "price": 16970
+      },
+      {
+        "date": "2026-11-23",
+        "price": 17669
       }
     ],
     "sellerType": "independent",
@@ -834,27 +864,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 19460,
-      "expected": 17806,
+      "marketValue": 19025,
+      "expected": 17408,
       "adjustments": {
         "accidents": -0.07,
         "owners": -0.015
       },
-      "dealDelta": 764,
-      "dealPct": 0.0429,
+      "dealDelta": 261,
+      "dealPct": 0.015,
       "rating": "fair",
-      "dealScore": 0.4,
+      "dealScore": 0.357,
       "basis": "cohort",
-      "cohortN": 10,
-      "confidence": 0.917,
+      "cohortN": 14,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 13,
-        "cohortMedianDaysListed": 12,
+        "listedDays": 27,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
-          "total": 699,
-          "pct": -0.0363,
-          "drops": 1
+          "total": 1600,
+          "pct": -0.083,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -901,7 +931,8 @@
     "urlOrigin": "search",
     "stock": "Number",
     "trimSearch": "Engage",
-    "powertrainSearch": "electric"
+    "powertrainSearch": "electric",
+    "exitReason": "unseen"
   },
   {
     "id": "api-jn1af0ba5pm404264",
@@ -981,6 +1012,279 @@
         "tier": "search",
         "host": "capitalone.com",
         "trim": "Engage",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "exitReason": "unseen"
+  },
+  {
+    "id": "api-jn1af0ba6pm402460",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Engage",
+    "trimFeed": "Engage",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Engage 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "FWD",
+    "engine": "0.0L 0Cyl electric",
+    "year": 2023,
+    "mileage": 16940,
+    "price": 18896,
+    "priceBasis": "listing",
+    "dealer": "EchoPark Automotive Atlanta Duluth",
+    "dealerId": "d_bb9c5094e1906d91",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Duluth",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Black",
+    "interiorColor": "Gray",
+    "vin": "JN1AF0BA6PM402460",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://sonicvipservices.com/used/Nissan/2023-Nissan-Ariya-cbc33472ac1825abd56b25679afcba93.htm",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1AF0BA6PM402460&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/JN1AF0BA6PM402460-1.jpg",
+    "photoCount": 64,
+    "baseMsrp": 43190,
+    "squishVin": "JN1AF0BAPM",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-12-01",
+    "listedDays": 26,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 18996
+      },
+      {
+        "date": "2026-11-23",
+        "price": 18796
+      },
+      {
+        "date": "2026-11-30",
+        "price": 18896
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Japan",
+    "plantSource": "vin1",
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 19444,
+      "expected": 19638,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -742,
+      "dealPct": -0.0378,
+      "rating": "fair",
+      "dealScore": 0.857,
+      "basis": "cohort",
+      "cohortN": 14,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 26,
+        "cohortMedianDaysListed": 26,
+        "priceDrop": {
+          "total": 100,
+          "pct": -0.0053,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSearch": "Engage",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "autostoday.com",
+        "trim": "Engage",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 16940,
+        "price": 18996
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "Engage",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "Engage",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
+  },
+  {
+    "id": "api-jn1af0ba6pm403804",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Engage",
+    "trimFeed": "Engage",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Engage 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "FWD",
+    "engine": "Electric",
+    "year": 2023,
+    "mileage": 29822,
+    "price": 19255,
+    "priceBasis": "listing",
+    "dealer": "MIKE REZI NISSAN ATLANTA",
+    "dealerId": "d_7ace36a98b8b7702",
+    "distanceMi": 13,
+    "state": "GA",
+    "city": "Atlanta",
+    "cpo": "unknown",
+    "cpoFeed": true,
+    "exteriorColor": "Black Diamond Pearl",
+    "interiorColor": "Charcoal leatherette",
+    "vin": "JN1AF0BA6PM403804",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. CPO per source.",
+    "url": "https://www.nissanusa.com/shopping-tools/search-inventory/certified-pre-owned/vehicle-details/JN1AF0BA6PM403804",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1AF0BA6PM403804&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/JN1AF0BA6PM403804-1.jpg",
+    "photoCount": 4,
+    "baseMsrp": 43190,
+    "squishVin": "JN1AF0BAPM",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Lease",
+    "flagged": false,
+    "gone": true,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-11-24",
+    "listedDays": 10,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 20303
+      },
+      {
+        "date": "2026-11-23",
+        "price": 19255
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Japan",
+    "plantSource": "vin1",
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 18957,
+      "expected": 19336,
+      "adjustments": {
+        "oneOwner": 0.01,
+        "cpo": 0.01
+      },
+      "dealDelta": -81,
+      "dealPct": -0.0042,
+      "rating": "fair",
+      "dealScore": 0.571,
+      "basis": "cohort",
+      "cohortN": 14,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 10,
+        "cohortMedianDaysListed": 26,
+        "priceDrop": {
+          "total": 1048,
+          "pct": -0.0516,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-24",
+    "trimSearch": "Evolve+",
+    "powertrainSearch": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "cars.com",
+        "trim": "Engage",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "autostoday.com",
+        "trim": "Engage",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "Evolve+",
         "powertrain": null,
         "strength": "snippet",
         "mileage": null,
@@ -1087,7 +1391,7 @@
     "exitReason": "unseen"
   },
   {
-    "id": "api-jn1af0ba9pm407717",
+    "id": "api-jn1af0ba8pm406199",
     "discoveredBy": "auto.dev",
     "seenBy": [
       "auto.dev"
@@ -1100,44 +1404,44 @@
     "series": "Engage 4dr SUV (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "FWD",
-    "engine": "0.0L 0Cyl electric",
+    "engine": "electric",
     "year": 2023,
-    "mileage": 39660,
-    "price": 19445,
+    "mileage": 30137,
+    "price": 18942,
     "priceBasis": "listing",
-    "dealer": "Mike Rezi Nissan Atlanta",
-    "dealerId": "d_7ace36a98b8b7702",
-    "distanceMi": 14,
+    "dealer": "BMW of Gwinnett Place",
+    "dealerId": "d_8cf789a59f93fc69",
+    "distanceMi": 21,
     "state": "GA",
-    "city": "Atlanta",
-    "cpo": "unknown",
-    "cpoFeed": true,
-    "exteriorColor": "Black",
+    "city": "Duluth",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Gray",
     "interiorColor": "Black",
-    "vin": "JN1AF0BA9PM407717",
-    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. CPO per source.",
-    "url": "https://www.nissanusa.com/shopping-tools/search-inventory/certified-pre-owned/vehicle-details/JN1AF0BA9PM407717",
-    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1AF0BA9PM407717&partner=FRD_2",
-    "primaryImage": "https://retail.photos.vin/JN1AF0BA9PM407717-1.jpg",
-    "photoCount": 1,
+    "vin": "JN1AF0BA8PM406199",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.bmwofgwinnettplace.com/inventory/used-2023-nissan-ariya-engage-fwd-4d-sport-utility-jn1af0ba8pm406199/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1AF0BA8PM406199&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/JN1AF0BA8PM406199-1.jpg",
+    "photoCount": 3,
     "baseMsrp": 43190,
     "squishVin": "JN1AF0BAPM",
-    "accidentCount": 0,
-    "ownerCount": 1,
-    "oneOwner": true,
-    "usageType": "Lease",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
     "flagged": true,
     "gone": false,
-    "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 5,
+    "firstSeen": "2026-11-30",
+    "lastSeen": "2026-12-01",
+    "listedDays": 1,
     "priceHistory": [
       {
-        "date": "2026-11-09",
-        "price": 19445
+        "date": "2026-11-30",
+        "price": 18942
       }
     ],
-    "sellerType": "franchise",
+    "sellerType": "independent",
     "powertrainVin": "electric",
     "powertrainConfidence": 1.0,
     "powertrainVerifiedBy": "single",
@@ -1154,7 +1458,120 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-11-09",
+    "searchedAt": "2026-12-01",
+    "trimSearch": "Engage",
+    "powertrainSearch": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "cars.com",
+        "trim": "Engage",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
+  },
+  {
+    "id": "api-jn1af0ba9pm407717",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Engage",
+    "trimFeed": "Engage",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Engage 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "FWD",
+    "engine": "0.0L 0Cyl Electric",
+    "year": 2023,
+    "mileage": 39660,
+    "price": 19045,
+    "priceBasis": "listing",
+    "dealer": "Mike Rezi Nissan",
+    "dealerId": "d_7ace36a98b8b7702",
+    "distanceMi": 13,
+    "state": "GA",
+    "city": "Atlanta",
+    "cpo": "unknown",
+    "cpoFeed": true,
+    "exteriorColor": "Black",
+    "interiorColor": "Black",
+    "vin": "JN1AF0BA9PM407717",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. CPO per source.",
+    "url": "https://www.nissanusa.com/shopping-tools/search-inventory/certified-pre-owned/vehicle-details/JN1AF0BA9PM407717",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1AF0BA9PM407717&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/JN1AF0BA9PM407717-1.jpg",
+    "photoCount": 4,
+    "baseMsrp": 43190,
+    "squishVin": "JN1AF0BAPM",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Lease",
+    "flagged": false,
+    "gone": true,
+    "firstSeen": "2026-11-09",
+    "lastSeen": "2026-11-16",
+    "listedDays": 12,
+    "priceHistory": [
+      {
+        "date": "2026-11-09",
+        "price": 19445
+      },
+      {
+        "date": "2026-11-16",
+        "price": 19045
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Japan",
+    "plantSource": "vin1",
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 18585,
+      "expected": 18957,
+      "adjustments": {
+        "oneOwner": 0.01,
+        "cpo": 0.01
+      },
+      "dealDelta": 88,
+      "dealPct": 0.0047,
+      "rating": "fair",
+      "dealScore": 0.5,
+      "basis": "cohort",
+      "cohortN": 14,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 12,
+        "cohortMedianDaysListed": 26,
+        "priceDrop": {
+          "total": 400,
+          "pct": -0.0206,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-16",
     "trimSearch": "Engage",
     "powertrainSearch": "electric",
     "verifyLog": [
@@ -1168,8 +1585,31 @@
         "strength": "snippet",
         "mileage": null,
         "price": null
+      },
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "usedelectricvehicles.com",
+        "trim": "Engage",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 39660,
+        "price": null
+      },
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "pointev.com",
+        "trim": "Engage",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-jn1af0ba9pm408141",
@@ -1188,7 +1628,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2023,
     "mileage": 38898,
-    "price": 17500,
+    "price": 16750,
     "priceBasis": "listing",
     "dealer": "Gas Charged Motors",
     "dealerId": "d_c6dc7bf3edb8e59c",
@@ -1201,25 +1641,29 @@
     "interiorColor": "Gray",
     "vin": "JN1AF0BA9PM408141",
     "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
-    "url": "https://www.autolist.com/nissan-ariya#vin=JN1AF0BA9PM408141",
+    "url": "https://gaschargedmotors.com/nissan",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1AF0BA9PM408141&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1AF0BA9PM408141-1.jpg",
-    "photoCount": 1,
+    "photoCount": 54,
     "baseMsrp": 43190,
     "squishVin": "JN1AF0BAPM",
     "accidentCount": null,
     "ownerCount": null,
     "oneOwner": null,
     "usageType": null,
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-09",
-    "listedDays": 19,
+    "lastSeen": "2026-11-30",
+    "listedDays": 40,
     "priceHistory": [
       {
         "date": "2026-11-02",
         "price": 17500
+      },
+      {
+        "date": "2026-11-23",
+        "price": 16750
       }
     ],
     "sellerType": "independent",
@@ -1230,16 +1674,53 @@
     "powertrainConflict": false,
     "plantCountry": "Japan",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
-    "trimFlagged": true,
+    "trimConfidence": 0.935,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 18614,
+      "expected": 18614,
+      "adjustments": {},
+      "dealDelta": -1864,
+      "dealPct": -0.1001,
+      "rating": "great",
+      "dealScore": 1.0,
+      "basis": "cohort",
+      "cohortN": 14,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 40,
+        "cohortMedianDaysListed": 26,
+        "priceDrop": {
+          "total": 750,
+          "pct": -0.0429,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-11-09"
+    "searchedAt": "2026-11-24",
+    "trimSite": "Engage",
+    "verifyLog": [
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "site",
+        "host": "gaschargedmotors.com",
+        "trim": "Engage",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "PM408141"
   },
   {
     "id": "api-jn1af0ba9pm408463",
@@ -1379,23 +1860,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 18916,
-      "expected": 19294,
+      "marketValue": 18712,
+      "expected": 19086,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -880,
-      "dealPct": -0.0456,
+      "dealDelta": -672,
+      "dealPct": -0.0352,
       "rating": "fair",
-      "dealScore": 0.8,
+      "dealScore": 0.857,
       "basis": "cohort",
-      "cohortN": 10,
-      "confidence": 0.917,
+      "cohortN": 14,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 5,
-        "cohortMedianDaysListed": 12,
+        "cohortMedianDaysListed": 26,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -1461,7 +1942,7 @@
     "engine": "electric",
     "year": 2023,
     "mileage": 29696,
-    "price": 20970,
+    "price": 20749,
     "priceBasis": "listing",
     "dealer": "Mike Rezi Nissan Atlanta",
     "dealerId": "d_7ace36a98b8b7702",
@@ -1477,18 +1958,18 @@
     "url": "https://www.mikerezinissan.com/vehicle/Used/2023/Nissan/Ariya/JN1BF0AA8PM410386/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1BF0AA8PM410386&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1BF0AA8PM410386-1.jpg",
-    "photoCount": 1,
+    "photoCount": 38,
     "baseMsrp": 47190,
     "squishVin": "JN1BF0AAPM",
     "accidentCount": 1,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Lease",
+    "usageType": "Personal Use",
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-09",
-    "listedDays": 9,
+    "lastSeen": "2026-11-30",
+    "listedDays": 32,
     "priceHistory": [
       {
         "date": "2026-11-02",
@@ -1497,6 +1978,18 @@
       {
         "date": "2026-11-09",
         "price": 20970
+      },
+      {
+        "date": "2026-11-16",
+        "price": 21128
+      },
+      {
+        "date": "2026-11-23",
+        "price": 20080
+      },
+      {
+        "date": "2026-11-30",
+        "price": 20749
       }
     ],
     "sellerType": "franchise",
@@ -1514,15 +2007,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21282,
-      "expected": 20218,
+      "marketValue": 20864,
+      "expected": 19821,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 752,
-      "dealPct": 0.0372,
+      "dealDelta": 928,
+      "dealPct": 0.0468,
       "rating": "fair",
       "dealScore": 1.0,
       "basis": "msrp_curve",
@@ -1530,9 +2023,9 @@
       "confidence": 0.19,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 9,
-        "cohortMedianDaysListed": 9,
-        "negotiability": "low"
+        "listedDays": 32,
+        "cohortMedianDaysListed": 32,
+        "negotiability": "medium"
       },
       "trust": "verified"
     },
@@ -1590,6 +2083,77 @@
     "powertrainSearch": "electric"
   },
   {
+    "id": "api-jn1bf0ba1pm408641",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Premiere",
+    "trimFeed": "Premiere",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Premiere 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "FWD",
+    "engine": "0.0L",
+    "year": 2023,
+    "mileage": 33324,
+    "price": 23998,
+    "priceBasis": "listing",
+    "dealer": "CarMax Town Center",
+    "dealerId": "d_18bd36f40629047a",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Kennesaw",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "White",
+    "interiorColor": "Gray",
+    "vin": "JN1BF0BA1PM408641",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.carmax.com/car/29143040",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1BF0BA1PM408641&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/JN1BF0BA1PM408641-1.jpg",
+    "photoCount": 2,
+    "baseMsrp": 54690,
+    "squishVin": "JN1BF0BAPM",
+    "accidentCount": 1,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": true,
+    "gone": true,
+    "firstSeen": "2026-11-23",
+    "lastSeen": "2026-11-23",
+    "listedDays": 11,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 23998
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Japan",
+    "plantSource": "vin1",
+    "trimConfidence": 0.35,
+    "trimVerifiedBy": "feed",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-11-24",
+    "exitReason": "unseen"
+  },
+  {
     "id": "api-jn1bf0ba1pm409742",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -1606,7 +2170,7 @@
     "engine": "electric",
     "year": 2023,
     "mileage": 11203,
-    "price": 24555,
+    "price": 23999,
     "priceBasis": "listing",
     "dealer": "Stone Mountain Nissan",
     "dealerId": "d_13e1cb244fbae71f",
@@ -1622,7 +2186,7 @@
     "url": "https://www.stonemountainnissan.com/inventory/used-2023-nissan-ariya-evolve-fwd-4d-sport-utility-jn1bf0ba1pm409742/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1BF0BA1PM409742&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1BF0BA1PM409742-1.jpg",
-    "photoCount": 1,
+    "photoCount": 15,
     "baseMsrp": 54690,
     "squishVin": "JN1BF0BAPM",
     "accidentCount": 0,
@@ -1632,12 +2196,16 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 18,
+    "lastSeen": "2026-11-30",
+    "listedDays": 39,
     "priceHistory": [
       {
         "date": "2026-11-09",
         "price": 24555
+      },
+      {
+        "date": "2026-11-30",
+        "price": 23999
       }
     ],
     "sellerType": "franchise",
@@ -1655,23 +2223,28 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25729,
-      "expected": 25987,
+      "marketValue": 25287,
+      "expected": 25540,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1432,
-      "dealPct": -0.0551,
+      "dealDelta": -1541,
+      "dealPct": -0.0603,
       "rating": "good",
-      "dealScore": 0.857,
+      "dealScore": 0.889,
       "basis": "cohort",
-      "cohortN": 7,
-      "confidence": 0.792,
+      "cohortN": 9,
+      "confidence": 0.875,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 18,
-        "cohortMedianDaysListed": 18,
-        "negotiability": "medium"
+        "listedDays": 39,
+        "cohortMedianDaysListed": 30,
+        "priceDrop": {
+          "total": 556,
+          "pct": -0.0226,
+          "drops": 1
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -1743,7 +2316,7 @@
     "engine": "electric",
     "year": 2023,
     "mileage": 30546,
-    "price": 24790,
+    "price": 23990,
     "priceBasis": "listing",
     "dealer": "Town Center Nissan",
     "dealerId": "d_b2031324d870d50c",
@@ -1759,7 +2332,7 @@
     "url": "https://www.towncenternissan.com/inventory/used-2023-nissan-ariya-evolve-jn1bf0ba2pm406235-in-kennesaw-ga?srsltid=AYCX9vLUm9MZLC-sgiSgW9ee7-6CCr5qVebfNc5qCNUyfGZGvC2ioEgf",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1BF0BA2PM406235&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1BF0BA2PM406235-1.jpg",
-    "photoCount": 1,
+    "photoCount": 33,
     "baseMsrp": 54690,
     "squishVin": "JN1BF0BAPM",
     "accidentCount": 0,
@@ -1769,8 +2342,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-09",
-    "listedDays": 8,
+    "lastSeen": "2026-11-30",
+    "listedDays": 30,
     "priceHistory": [
       {
         "date": "2026-11-02",
@@ -1779,6 +2352,14 @@
       {
         "date": "2026-11-09",
         "price": 24790
+      },
+      {
+        "date": "2026-11-16",
+        "price": 25689
+      },
+      {
+        "date": "2026-11-30",
+        "price": 23990
       }
     ],
     "sellerType": "franchise",
@@ -1796,26 +2377,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24202,
-      "expected": 23839,
+      "marketValue": 23538,
+      "expected": 23185,
       "adjustments": {
         "owners": -0.015
       },
-      "dealDelta": 951,
-      "dealPct": 0.0399,
+      "dealDelta": 805,
+      "dealPct": 0.0347,
       "rating": "fair",
-      "dealScore": 0.286,
+      "dealScore": 0.444,
       "basis": "cohort",
-      "cohortN": 7,
-      "confidence": 0.792,
+      "cohortN": 9,
+      "confidence": 0.875,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 8,
-        "cohortMedianDaysListed": 18,
+        "listedDays": 30,
+        "cohortMedianDaysListed": 30,
         "priceDrop": {
-          "total": 200,
-          "pct": -0.008,
-          "drops": 1
+          "total": 1000,
+          "pct": -0.04,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -1856,10 +2437,10 @@
     "engine": "electric",
     "year": 2023,
     "mileage": 51439,
-    "price": 22196,
+    "price": 20695,
     "priceBasis": "listing",
     "dealer": "Dyer & Dyer Volvo Cars",
-    "dealerId": "d_ca9aba984b97739a",
+    "dealerId": "d_988e91d3909f5846",
     "distanceMi": 11,
     "state": "GA",
     "city": "Chamblee",
@@ -1872,7 +2453,7 @@
     "url": "https://www.volvocarsnorthpoint.com/used/Nissan/2023-Nissan-ARIYA-near-Atlanta-1be14d7eac183210c430dfaa26d476e1.htm",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1BF0BA5PM403443&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1BF0BA5PM403443-1.jpg",
-    "photoCount": 1,
+    "photoCount": 33,
     "baseMsrp": 54690,
     "squishVin": "JN1BF0BAPM",
     "accidentCount": 0,
@@ -1882,8 +2463,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 31,
+    "lastSeen": "2026-11-30",
+    "listedDays": 54,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -1896,6 +2477,18 @@
       {
         "date": "2026-11-09",
         "price": 22196
+      },
+      {
+        "date": "2026-11-16",
+        "price": 21196
+      },
+      {
+        "date": "2026-11-23",
+        "price": 19996
+      },
+      {
+        "date": "2026-11-30",
+        "price": 20695
       }
     ],
     "sellerType": "independent",
@@ -1917,12 +2510,12 @@
       "basis": "none",
       "cohortN": 2,
       "signals": {
-        "listedDays": 31,
-        "cohortMedianDaysListed": 30,
+        "listedDays": 54,
+        "cohortMedianDaysListed": 54,
         "priceDrop": {
-          "total": 2,
-          "pct": -0.0001,
-          "drops": 1
+          "total": 1503,
+          "pct": -0.0677,
+          "drops": 3
         },
         "negotiability": "high"
       },
@@ -2023,24 +2616,24 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24450,
-      "expected": 23227,
+      "marketValue": 23822,
+      "expected": 22631,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 1627,
-      "dealPct": 0.07,
+      "dealDelta": 2223,
+      "dealPct": 0.0982,
       "rating": "high",
-      "dealScore": 0.143,
+      "dealScore": 0.0,
       "basis": "cohort",
-      "cohortN": 7,
-      "confidence": 0.792,
+      "cohortN": 9,
+      "confidence": 0.875,
       "ratingConfident": true,
       "signals": {
         "listedDays": 74,
-        "cohortMedianDaysListed": 18,
+        "cohortMedianDaysListed": 30,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -2090,7 +2683,7 @@
     "engine": "electric",
     "year": 2023,
     "mileage": 37473,
-    "price": 23053,
+    "price": 23040,
     "priceBasis": "listing",
     "dealer": "Ed Voyles Chrysler Dodge Jeep Ram",
     "dealerId": "d_1f7e497d9b76e3e1",
@@ -2106,18 +2699,18 @@
     "url": "https://www.edvoyleschryslerjeep.net/inventory/used-2023-nissan-ariya-empower-fwd-sport-utility-jn1bf0ba6pm404021/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1BF0BA6PM404021&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1BF0BA6PM404021-1.jpg",
-    "photoCount": 1,
+    "photoCount": 90,
     "baseMsrp": 54690,
     "squishVin": "JN1BF0BAPM",
     "accidentCount": 1,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Lease",
+    "usageType": "Personal Use",
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 30,
+    "lastSeen": "2026-11-30",
+    "listedDays": 54,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -2130,6 +2723,18 @@
       {
         "date": "2026-11-09",
         "price": 23053
+      },
+      {
+        "date": "2026-11-16",
+        "price": 21701
+      },
+      {
+        "date": "2026-11-23",
+        "price": 22798
+      },
+      {
+        "date": "2026-11-30",
+        "price": 23040
       }
     ],
     "sellerType": "independent",
@@ -2151,12 +2756,12 @@
       "basis": "none",
       "cohortN": 2,
       "signals": {
-        "listedDays": 30,
-        "cohortMedianDaysListed": 30,
+        "listedDays": 54,
+        "cohortMedianDaysListed": 54,
         "priceDrop": {
-          "total": 600,
-          "pct": -0.0254,
-          "drops": 2
+          "total": 613,
+          "pct": -0.0259,
+          "drops": 3
         },
         "negotiability": "high"
       },
@@ -2190,6 +2795,118 @@
     ],
     "stock": "470-649-1100",
     "trimSearch": "Empower+"
+  },
+  {
+    "id": "api-jn1bf0ba6pm410417",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Premiere",
+    "trimFeed": "Evolve+",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Evolve+ 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "FWD",
+    "engine": "electric",
+    "year": 2023,
+    "mileage": 12360,
+    "price": 25249,
+    "priceBasis": "listing",
+    "dealer": "Nissan South Morrow",
+    "dealerId": "d_547f042e51002c85",
+    "distanceMi": 13,
+    "state": "GA",
+    "city": "Morrow",
+    "cpo": "manufacturer",
+    "cpoFeed": true,
+    "exteriorColor": "Black",
+    "interiorColor": "Gray",
+    "vin": "JN1BF0BA6PM410417",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. Relisted; back in feed.",
+    "url": "https://www.nissansouthmorrow.com/inventory/used-2023-nissan-ariya-premiere-jn1bf0ba6pm410417-in-morrow-ga",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1BF0BA6PM410417&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/JN1BF0BA6PM410417-1.jpg",
+    "photoCount": 23,
+    "baseMsrp": 50190,
+    "squishVin": "JN1BF0BAPM",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-11-30",
+    "listedDays": 18,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 25452
+      },
+      {
+        "date": "2026-11-30",
+        "price": 25249
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Japan",
+    "plantSource": "vin1",
+    "trimConfidence": 0.9,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": true,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "basis": "none",
+      "cohortN": 1,
+      "signals": {
+        "listedDays": 18,
+        "cohortMedianDaysListed": 18,
+        "priceDrop": {
+          "total": 203,
+          "pct": -0.008,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
+    },
+    "trimSite": "Premiere",
+    "powertrainSite": "electric",
+    "cpoSite": "manufacturer",
+    "verifyLog": [
+      {
+        "date": "2026-11-16",
+        "how": "stored",
+        "tier": "site",
+        "host": "nissansouthmorrow.com",
+        "trim": "Premiere",
+        "powertrain": "electric",
+        "strength": "jsonld",
+        "mileage": 12360,
+        "price": 25452
+      }
+    ],
+    "urlOrigin": "stored",
+    "options": [
+      "Adaptive Cruise",
+      "Blind Spot Monitor",
+      "Head-Up Display",
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "Power Liftgate",
+      "Surround View",
+      "Ventilated Seats"
+    ]
   },
   {
     "id": "api-jn1bf0ba6pm410997",
@@ -2232,7 +2949,7 @@
     "oneOwner": true,
     "usageType": "Lease",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-11-09",
     "listedDays": 12,
@@ -2261,23 +2978,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23807,
-      "expected": 24284,
+      "marketValue": 23087,
+      "expected": 23548,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -338,
-      "dealPct": -0.0139,
+      "dealDelta": 398,
+      "dealPct": 0.0169,
       "rating": "fair",
-      "dealScore": 0.429,
+      "dealScore": 0.556,
       "basis": "cohort",
-      "cohortN": 7,
-      "confidence": 0.792,
+      "cohortN": 9,
+      "confidence": 0.875,
       "ratingConfident": true,
       "signals": {
         "listedDays": 12,
-        "cohortMedianDaysListed": 18,
+        "cohortMedianDaysListed": 30,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -2310,7 +3027,8 @@
     ],
     "urlOrigin": "search",
     "stock": "P410997M",
-    "trimSearch": "Evolve+"
+    "trimSearch": "Evolve+",
+    "exitReason": "unseen"
   },
   {
     "id": "api-jn1bf0ba6pm411535",
@@ -2329,7 +3047,7 @@
     "engine": "electric",
     "year": 2023,
     "mileage": 36688,
-    "price": 23717,
+    "price": 22983,
     "priceBasis": "listing",
     "dealer": "Mike Rezi Nissan Atlanta",
     "dealerId": "d_7ace36a98b8b7702",
@@ -2345,7 +3063,7 @@
     "url": "https://www.mikerezinissan.com/vehicle/Used/2023/Nissan/Ariya/JN1BF0BA6PM411535/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1BF0BA6PM411535&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1BF0BA6PM411535-1.jpg",
-    "photoCount": 1,
+    "photoCount": 40,
     "baseMsrp": 54690,
     "squishVin": "JN1BF0BAPM",
     "accidentCount": 0,
@@ -2355,8 +3073,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 18,
+    "lastSeen": "2026-11-30",
+    "listedDays": 41,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -2369,6 +3087,18 @@
       {
         "date": "2026-11-09",
         "price": 23717
+      },
+      {
+        "date": "2026-11-16",
+        "price": 23478
+      },
+      {
+        "date": "2026-11-23",
+        "price": 22430
+      },
+      {
+        "date": "2026-11-30",
+        "price": 22983
       }
     ],
     "sellerType": "franchise",
@@ -2387,24 +3117,29 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23717,
-      "expected": 24191,
+      "marketValue": 22983,
+      "expected": 23443,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -474,
+      "dealDelta": -460,
       "dealPct": -0.0196,
       "rating": "fair",
-      "dealScore": 0.571,
+      "dealScore": 0.667,
       "basis": "cohort",
-      "cohortN": 7,
-      "confidence": 0.792,
+      "cohortN": 9,
+      "confidence": 0.875,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 18,
-        "cohortMedianDaysListed": 18,
-        "negotiability": "medium"
+        "listedDays": 41,
+        "cohortMedianDaysListed": 30,
+        "priceDrop": {
+          "total": 125,
+          "pct": -0.0054,
+          "drops": 3
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -2479,7 +3214,7 @@
     "oneOwner": true,
     "usageType": "Lease",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-11-09",
     "listedDays": 4,
@@ -2532,7 +3267,144 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
+  },
+  {
+    "id": "api-jn1bf0ba8pm410287",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Evolve+",
+    "trimFeed": "Premiere",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Premiere 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "FWD",
+    "engine": "0.0L 0Cyl electric",
+    "year": 2023,
+    "mileage": 30239,
+    "price": 21486,
+    "priceBasis": "listing",
+    "dealer": "EchoPark Automotive Atlanta Duluth",
+    "dealerId": "d_bb9c5094e1906d91",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Duluth",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Gun Metallic",
+    "interiorColor": "Charcoal leatherette",
+    "vin": "JN1BF0BA8PM410287",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.echopark.com/car/JN1BF0BA8PM410287",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1BF0BA8PM410287&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/JN1BF0BA8PM410287-1.jpg",
+    "photoCount": 68,
+    "baseMsrp": 54690,
+    "squishVin": "JN1BF0BAPM",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-23",
+    "lastSeen": "2026-12-01",
+    "listedDays": 26,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 21496
+      },
+      {
+        "date": "2026-11-30",
+        "price": 21486
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Japan",
+    "plantSource": "vin1",
+    "trimConfidence": 0.988,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": true,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 23566,
+      "expected": 23802,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -2316,
+      "dealPct": -0.0973,
+      "rating": "good",
+      "dealScore": 1.0,
+      "basis": "cohort",
+      "cohortN": 9,
+      "confidence": 0.875,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 26,
+        "cohortMedianDaysListed": 30,
+        "priceDrop": {
+          "total": 10,
+          "pct": -0.0005,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSite": "Evolve+",
+    "powertrainSite": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "site",
+        "host": "echopark.com",
+        "trim": "Evolve+",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 30239,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "Evolve+",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 30239,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "Evolve+",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "trimSearch": "Evolve+"
   },
   {
     "id": "api-jn1bf0ba8pm410760",
@@ -2601,23 +3473,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 22997,
-      "expected": 23457,
+      "marketValue": 22159,
+      "expected": 22602,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -1634,
-      "dealPct": -0.0697,
-      "rating": "good",
-      "dealScore": 1.0,
+      "dealDelta": -779,
+      "dealPct": -0.0345,
+      "rating": "fair",
+      "dealScore": 0.667,
       "basis": "cohort",
-      "cohortN": 7,
-      "confidence": 0.792,
+      "cohortN": 9,
+      "confidence": 0.875,
       "ratingConfident": true,
       "signals": {
         "listedDays": 20,
-        "cohortMedianDaysListed": 18,
+        "cohortMedianDaysListed": 30,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -2668,7 +3540,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2023,
     "mileage": 21392,
-    "price": 24273,
+    "price": 23997,
     "priceBasis": "listing",
     "dealer": "Conyers Mitsubishi",
     "dealerId": "d_b4e484ddef810258",
@@ -2684,18 +3556,18 @@
     "url": "https://www.autolist.com/nissan-ariya#vin=JN1BF0BAXPM410291",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1BF0BAXPM410291&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1BF0BAXPM410291-1.jpg",
-    "photoCount": 1,
+    "photoCount": 37,
     "baseMsrp": 54690,
     "squishVin": "JN1BF0BAPM",
-    "accidentCount": null,
-    "ownerCount": null,
-    "oneOwner": null,
-    "usageType": null,
+    "accidentCount": 1,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 68,
+    "lastSeen": "2026-11-30",
+    "listedDays": 90,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -2704,6 +3576,14 @@
       {
         "date": "2026-11-09",
         "price": 24273
+      },
+      {
+        "date": "2026-11-23",
+        "price": 25295
+      },
+      {
+        "date": "2026-11-30",
+        "price": 23997
       }
     ],
     "sellerType": "independent",
@@ -2722,24 +3602,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24925,
-      "expected": 24925,
-      "adjustments": {},
-      "dealDelta": -652,
-      "dealPct": -0.0262,
+      "marketValue": 24366,
+      "expected": 22904,
+      "adjustments": {
+        "accidents": -0.07,
+        "oneOwner": 0.01
+      },
+      "dealDelta": 1093,
+      "dealPct": 0.0477,
       "rating": "fair",
-      "dealScore": 0.714,
+      "dealScore": 0.333,
       "basis": "cohort",
-      "cohortN": 7,
-      "confidence": 0.792,
+      "cohortN": 9,
+      "confidence": 0.875,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 68,
-        "cohortMedianDaysListed": 18,
+        "listedDays": 90,
+        "cohortMedianDaysListed": 30,
         "priceDrop": {
-          "total": 717,
-          "pct": -0.0287,
-          "drops": 1
+          "total": 993,
+          "pct": -0.0397,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -2790,7 +3673,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2023,
     "mileage": 40018,
-    "price": 20690,
+    "price": 20205,
     "priceBasis": "listing",
     "dealer": "Mike Rezi Nissan Atlanta",
     "dealerId": "d_7ace36a98b8b7702",
@@ -2806,7 +3689,7 @@
     "url": "https://www.mikerezinissan.com/vehicle/Used/2023/Nissan/Ariya/JN1CF0BB1PM705020/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1CF0BB1PM705020&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1CF0BB1PM705020-1.jpg",
-    "photoCount": 1,
+    "photoCount": 9,
     "baseMsrp": 47190,
     "squishVin": "JN1CF0BBPM",
     "accidentCount": 0,
@@ -2816,12 +3699,20 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 3,
+    "lastSeen": "2026-11-30",
+    "listedDays": 25,
     "priceHistory": [
       {
         "date": "2026-11-09",
         "price": 20690
+      },
+      {
+        "date": "2026-11-23",
+        "price": 19604
+      },
+      {
+        "date": "2026-11-30",
+        "price": 20205
       }
     ],
     "sellerType": "franchise",
@@ -2839,24 +3730,29 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 18671,
-      "expected": 19044,
+      "marketValue": 18571,
+      "expected": 18943,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 1646,
-      "dealPct": 0.0864,
+      "dealDelta": 1262,
+      "dealPct": 0.0666,
       "rating": "high",
-      "dealScore": 0.3,
+      "dealScore": 0.143,
       "basis": "cohort",
-      "cohortN": 10,
-      "confidence": 0.917,
+      "cohortN": 14,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 3,
-        "cohortMedianDaysListed": 12,
-        "negotiability": "low"
+        "listedDays": 25,
+        "cohortMedianDaysListed": 26,
+        "priceDrop": {
+          "total": 485,
+          "pct": -0.0234,
+          "drops": 1
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -2905,13 +3801,13 @@
     "cpo": "none",
     "cpoFeed": false,
     "exteriorColor": "Gray",
-    "interiorColor": null,
+    "interiorColor": "Black",
     "vin": "JN1CF0BB1PM709780",
     "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
     "url": "http://details.vast.com/details/cars/ob-48ae10cec45c5264c0c05239af7ac2c3eda678223f9171ac63be6a3107cd3db63b027b96ef83ac88fd6ccb42933d4f3c6bf26f82a637df6dbf6160746a741de293ff1efb7cf7f59f6215685c98e328269d528b4511b4bcde8b88ff18766e20e1b8318d71c863a869245912964e37adcd9070332450dd313ace4f4c03c424b8cfde5f4389b1cc2c773ae6b28b499c8f0c7b6ad524e9eb26f1797633f545ec82dae17dfe46c2bf13d50b6d06975724cf63/?pl=6&context=1e0d811633d20dd94c351375e543927eda3d8b1a",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1CF0BB1PM709780&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1CF0BB1PM709780-1.jpg",
-    "photoCount": 18,
+    "photoCount": 19,
     "baseMsrp": 47190,
     "squishVin": "JN1CF0BBPM",
     "accidentCount": null,
@@ -2919,10 +3815,10 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 1,
+    "lastSeen": "2026-11-16",
+    "listedDays": 8,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -2937,8 +3833,8 @@
     "powertrainConflict": false,
     "plantCountry": "Japan",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
+    "trimConfidence": 0.772,
+    "trimVerifiedBy": "search",
     "trimFlagged": true,
     "trimConflict": false,
     "comboConflict": false,
@@ -2946,7 +3842,23 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-11-09"
+    "searchedAt": "2026-11-16",
+    "trimSearch": "Engage",
+    "powertrainSearch": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "secondchanceauto.org",
+        "trim": "Engage",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 47712,
+        "price": 19995
+      }
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-jn1cf0bb8pm702650",
@@ -3015,22 +3927,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 16797,
-      "expected": 16965,
+      "marketValue": 17496,
+      "expected": 17670,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 1811,
-      "dealPct": 0.1067,
-      "rating": "overpriced",
-      "dealScore": 0.2,
+      "dealDelta": 1106,
+      "dealPct": 0.0626,
+      "rating": "high",
+      "dealScore": 0.143,
       "basis": "cohort",
-      "cohortN": 10,
-      "confidence": 0.917,
+      "cohortN": 14,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 71,
-        "cohortMedianDaysListed": 12,
+        "cohortMedianDaysListed": 26,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -3168,9 +4080,9 @@
     "engine": "electric",
     "year": 2023,
     "mileage": 26983,
-    "price": 20167,
+    "price": 20882,
     "priceBasis": "listing",
-    "dealer": "INFINITI of South Atlanta",
+    "dealer": "Infiniti of South Atlanta",
     "dealerId": "d_8fcdc6c587ddd988",
     "distanceMi": 15,
     "state": "GA",
@@ -3184,7 +4096,7 @@
     "url": "https://www.infinitiatlanta.com/used-Union+City-2023-Nissan-Ariya-ENGAGE++e+4ORCE-JN1DF0BB0PM701822",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1DF0BB0PM701822&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1DF0BB0PM701822-1.jpg",
-    "photoCount": 1,
+    "photoCount": 7,
     "baseMsrp": 54190,
     "squishVin": "JN1DF0BBPM",
     "accidentCount": 0,
@@ -3194,8 +4106,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 33,
+    "lastSeen": "2026-11-30",
+    "listedDays": 55,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -3208,6 +4120,14 @@
       {
         "date": "2026-11-09",
         "price": 20167
+      },
+      {
+        "date": "2026-11-23",
+        "price": 19888
+      },
+      {
+        "date": "2026-11-30",
+        "price": 20882
       }
     ],
     "sellerType": "independent",
@@ -3226,13 +4146,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20251,
-      "expected": 20453,
+      "marketValue": 20882,
+      "expected": 21091,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -286,
-      "dealPct": -0.014,
+      "dealDelta": -209,
+      "dealPct": -0.0099,
       "rating": "fair",
       "dealScore": 1.0,
       "basis": "pooled",
@@ -3240,12 +4160,12 @@
       "confidence": 0.375,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 33,
-        "cohortMedianDaysListed": 33,
+        "listedDays": 55,
+        "cohortMedianDaysListed": 55,
         "priceDrop": {
-          "total": 1421,
-          "pct": -0.0658,
-          "drops": 2
+          "total": 706,
+          "pct": -0.0327,
+          "drops": 3
         },
         "negotiability": "high"
       },
@@ -3279,6 +4199,223 @@
     ],
     "stock": "PD701822",
     "trimSearch": "Engage+"
+  },
+  {
+    "id": "api-jn1df0bb1pm708147",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Evolve+",
+    "trimFeed": "Evolve+",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Evolve+ e-4ORCE 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "0.0L 0Cyl electric",
+    "year": 2023,
+    "mileage": 26898,
+    "price": 25085,
+    "priceBasis": "listing",
+    "dealer": "Mike Rezi Nissan Atlanta",
+    "dealerId": "d_7ace36a98b8b7702",
+    "distanceMi": 14,
+    "state": "GA",
+    "city": "ATLANTA",
+    "cpo": "unknown",
+    "cpoFeed": true,
+    "exteriorColor": "Gray",
+    "interiorColor": "Gray",
+    "vin": "JN1DF0BB1PM708147",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. CPO per source.",
+    "url": "https://www.nissanusa.com/shopping-tools/search-inventory/certified-pre-owned/vehicle-details/JN1DF0BB1PM708147",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1DF0BB1PM708147&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/JN1DF0BB1PM708147-1.jpg",
+    "photoCount": 9,
+    "baseMsrp": 54190,
+    "squishVin": "JN1DF0BBPM",
+    "accidentCount": 0,
+    "ownerCount": 2,
+    "oneOwner": false,
+    "usageType": "Lease",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-23",
+    "lastSeen": "2026-12-01",
+    "listedDays": 11,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 24243
+      },
+      {
+        "date": "2026-11-30",
+        "price": 25085
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Japan",
+    "plantSource": "vin1",
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 23868,
+      "expected": 23749,
+      "adjustments": {
+        "owners": -0.015,
+        "cpo": 0.01
+      },
+      "dealDelta": 1336,
+      "dealPct": 0.0563,
+      "rating": "high",
+      "dealScore": 0.222,
+      "basis": "cohort",
+      "cohortN": 9,
+      "confidence": 0.875,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 11,
+        "cohortMedianDaysListed": 30,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSearch": "Evolve+",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "Evolve+",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "Evolve+",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
+  },
+  {
+    "id": "api-jn1df0bb7pm703678",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Venture+",
+    "trimFeed": "Evolve+",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Evolve+ e-4ORCE 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "Electric",
+    "year": 2023,
+    "mileage": 18015,
+    "price": 25998,
+    "priceBasis": "listing",
+    "dealer": "CarMax Southlake",
+    "dealerId": "d_bb55ff73c2c16ac8",
+    "distanceMi": 15,
+    "state": "GA",
+    "city": "Stockbridge",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Everest White Pearl TriCoat",
+    "interiorColor": "Light Gray leatherette",
+    "vin": "JN1DF0BB7PM703678",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.carmax.com/car/29258219",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1DF0BB7PM703678&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/JN1DF0BB7PM703678-1.jpg",
+    "photoCount": 2,
+    "baseMsrp": 54190,
+    "squishVin": "JN1DF0BBPM",
+    "accidentCount": 1,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Lease",
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-12-01",
+    "listedDays": 15,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 23998
+      },
+      {
+        "date": "2026-11-23",
+        "price": 25998
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Japan",
+    "plantSource": "vin1",
+    "trimConfidence": 0.65,
+    "trimVerifiedBy": "search",
+    "trimFlagged": true,
+    "trimConflict": true,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSearch": "Venture+",
+    "verifyLog": [
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "Platinum+",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "Venture+",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-jn1df0bb8pm701860",
@@ -3347,23 +4484,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 13040,
-      "expected": 13300,
+      "marketValue": 17706,
+      "expected": 18060,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 5551,
-      "dealPct": 0.4173,
-      "rating": "overpriced",
-      "dealScore": 0.333,
+      "dealDelta": 791,
+      "dealPct": 0.0438,
+      "rating": "fair",
+      "dealScore": 0.0,
       "basis": "pooled",
       "cohortN": 3,
       "confidence": 0.375,
       "ratingConfident": false,
       "signals": {
         "listedDays": 29,
-        "cohortMedianDaysListed": 33,
+        "cohortMedianDaysListed": 55,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -3393,6 +4530,90 @@
       "Ventilated Seats"
     ],
     "exitReason": "unseen"
+  },
+  {
+    "id": "api-jn1df0bb8pm701888",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Engage+",
+    "trimFeed": "Evolve+",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Evolve+ e-4ORCE 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "0.0L",
+    "year": 2023,
+    "mileage": 28452,
+    "price": 22998,
+    "priceBasis": "listing",
+    "dealer": "CarMax Southlake",
+    "dealerId": "d_bb55ff73c2c16ac8",
+    "distanceMi": 15,
+    "state": "GA",
+    "city": "Stockbridge",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Black Diamond Pearl",
+    "interiorColor": "Charcoal leatherette",
+    "vin": "JN1DF0BB8PM701888",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.carmax.com/car/29143216",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1DF0BB8PM701888&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/JN1DF0BB8PM701888-1.jpg",
+    "photoCount": 30,
+    "baseMsrp": 54190,
+    "squishVin": "JN1DF0BBPM",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-11-23",
+    "lastSeen": "2026-11-30",
+    "listedDays": 14,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 22998
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Japan",
+    "plantSource": "vin1",
+    "trimConfidence": 0.65,
+    "trimVerifiedBy": "search",
+    "trimFlagged": true,
+    "trimConflict": true,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSearch": "Engage+",
+    "verifyLog": [
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "Engage+",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-jn1df0bbxpm703285",
@@ -3427,7 +4648,7 @@
     "url": "https://www.hyundailumberton.com/inventory/used-2023-nissan-ariya-engage-e-4orce-awd-4d-sport-utility-jn1df0bbxpm703285/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1DF0BBXPM703285&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1DF0BBXPM703285-1.jpg",
-    "photoCount": 1,
+    "photoCount": 80,
     "baseMsrp": 54190,
     "squishVin": "JN1DF0BBPM",
     "accidentCount": 0,
@@ -3437,8 +4658,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 35,
+    "lastSeen": "2026-11-30",
+    "listedDays": 81,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -3446,6 +4667,14 @@
       },
       {
         "date": "2026-11-09",
+        "price": 20704
+      },
+      {
+        "date": "2026-11-16",
+        "price": 19460
+      },
+      {
+        "date": "2026-11-23",
         "price": 20704
       }
     ],
@@ -3465,13 +4694,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20704,
-      "expected": 20393,
+      "marketValue": 21082,
+      "expected": 20765,
       "adjustments": {
         "owners": -0.015
       },
-      "dealDelta": 311,
-      "dealPct": 0.0152,
+      "dealDelta": -61,
+      "dealPct": -0.003,
       "rating": "fair",
       "dealScore": 0.667,
       "basis": "pooled",
@@ -3479,12 +4708,12 @@
       "confidence": 0.375,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 35,
-        "cohortMedianDaysListed": 33,
+        "listedDays": 81,
+        "cohortMedianDaysListed": 55,
         "priceDrop": {
           "total": 500,
           "pct": -0.0236,
-          "drops": 1
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -3534,7 +4763,7 @@
     "seenBy": [
       "auto.dev"
     ],
-    "trim": "Evolve+",
+    "trim": "Engage+",
     "trimFeed": "Engage+",
     "powertrain": "electric",
     "powertrainFeed": "electric",
@@ -3548,7 +4777,7 @@
     "price": 25998,
     "priceBasis": "listing",
     "dealer": "CarMax Norcross",
-    "dealerId": "d_66a6210ef180e399",
+    "dealerId": "d_fc7bf8fa1d8a7dd5",
     "distanceMi": 18,
     "state": "GA",
     "city": "Norcross",
@@ -3561,7 +4790,7 @@
     "url": "https://www.carmax.com/car/29174100",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1DF0BBXPM706543&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1DF0BBXPM706543-1.jpg",
-    "photoCount": 29,
+    "photoCount": 31,
     "baseMsrp": 51190,
     "squishVin": "JN1DF0BBPM",
     "accidentCount": 0,
@@ -3571,8 +4800,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-09",
-    "listedDays": 16,
+    "lastSeen": "2026-12-01",
+    "listedDays": 37,
     "priceHistory": [
       {
         "date": "2026-11-02",
@@ -3591,17 +4820,17 @@
     "powertrainConflict": false,
     "plantCountry": "Japan",
     "plantSource": "vin1",
-    "trimConfidence": 0.65,
+    "trimConfidence": 0.772,
     "trimVerifiedBy": "search",
     "trimFlagged": true,
-    "trimConflict": true,
+    "trimConflict": false,
     "comboConflict": false,
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-11-09",
-    "trimSearch": "Evolve+",
+    "searchedAt": "2026-12-01",
+    "trimSearch": "Engage+",
     "verifyLog": [
       {
         "date": "2026-11-02",
@@ -3620,6 +4849,28 @@
         "tier": "search",
         "host": "edmunds.com",
         "trim": "Evolve+",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "jdpower.com",
+        "trim": "Engage",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "Engage+",
         "powertrain": null,
         "strength": "snippet",
         "mileage": null,
@@ -3668,7 +4919,7 @@
     "oneOwner": true,
     "usageType": "Lease",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-11-09",
     "listedDays": 9,
@@ -3697,14 +4948,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27161,
-      "expected": 27705,
+      "marketValue": 26929,
+      "expected": 27468,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -291,
-      "dealPct": -0.0105,
+      "dealDelta": -54,
+      "dealPct": -0.002,
       "rating": "fair",
       "dealScore": 0.545,
       "basis": "cohort",
@@ -3713,7 +4964,7 @@
       "ratingConfident": true,
       "signals": {
         "listedDays": 9,
-        "cohortMedianDaysListed": 27,
+        "cohortMedianDaysListed": 34,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -3769,7 +5020,8 @@
     "urlOrigin": "search",
     "stock": "P703571J",
     "trimSearch": "Platinum+",
-    "powertrainSearch": "electric"
+    "powertrainSearch": "electric",
+    "exitReason": "unseen"
   },
   {
     "id": "api-jn1df0cd0pm705353",
@@ -3788,7 +5040,7 @@
     "engine": "electric",
     "year": 2023,
     "mileage": 35832,
-    "price": 26989,
+    "price": 25898,
     "priceBasis": "listing",
     "dealer": "Nissan South Morrow",
     "dealerId": "d_547f042e51002c85",
@@ -3804,7 +5056,7 @@
     "url": "https://www.nissansouthmorrow.com/inventory/used-2023-nissan-ariya-platinum-e-4orce-jn1df0cd0pm705353-in-morrow-ga?srsltid=AYCX9vKQus9vbHeXgVcGDyragb9If8a_yLfKoG4DV__BvNU7Gm3yxQMJ",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1DF0CD0PM705353&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1DF0CD0PM705353-1.jpg",
-    "photoCount": 37,
+    "photoCount": 76,
     "baseMsrp": 60190,
     "squishVin": "JN1DF0CDPM",
     "accidentCount": 0,
@@ -3814,12 +5066,20 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 8,
+    "lastSeen": "2026-11-30",
+    "listedDays": 29,
     "priceHistory": [
       {
         "date": "2026-11-09",
         "price": 26989
+      },
+      {
+        "date": "2026-11-16",
+        "price": 26162
+      },
+      {
+        "date": "2026-11-23",
+        "price": 25898
       }
     ],
     "sellerType": "franchise",
@@ -3837,24 +5097,29 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26067,
-      "expected": 26588,
+      "marketValue": 25898,
+      "expected": 26416,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 401,
-      "dealPct": 0.0151,
+      "dealDelta": -518,
+      "dealPct": -0.0196,
       "rating": "fair",
-      "dealScore": 0.182,
+      "dealScore": 0.727,
       "basis": "cohort",
       "cohortN": 11,
       "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 8,
-        "cohortMedianDaysListed": 27,
-        "negotiability": "low"
+        "listedDays": 29,
+        "cohortMedianDaysListed": 34,
+        "priceDrop": {
+          "total": 1091,
+          "pct": -0.0404,
+          "drops": 2
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -3927,7 +5192,7 @@
     "engine": "electric",
     "year": 2023,
     "mileage": 19480,
-    "price": 28200,
+    "price": 27187,
     "priceBasis": "listing",
     "dealer": "Nissan of Marietta",
     "dealerId": "d_e49515de8347c042",
@@ -3943,7 +5208,7 @@
     "url": "https://www.mynissanmarietta.com/inventory/used-2023-nissan-ariya-platinum-e-4orce-jn1df0cd3pm702141-in-marietta-ga",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1DF0CD3PM702141&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1DF0CD3PM702141-1.jpg",
-    "photoCount": 34,
+    "photoCount": 70,
     "baseMsrp": 60190,
     "squishVin": "JN1DF0CDPM",
     "accidentCount": 1,
@@ -3953,8 +5218,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 92,
+    "lastSeen": "2026-11-30",
+    "listedDays": 113,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -3963,6 +5228,14 @@
       {
         "date": "2026-11-09",
         "price": 28200
+      },
+      {
+        "date": "2026-11-16",
+        "price": 27798
+      },
+      {
+        "date": "2026-11-23",
+        "price": 27187
       }
     ],
     "sellerType": "franchise",
@@ -3981,28 +5254,28 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28200,
-      "expected": 27354,
+      "marketValue": 27907,
+      "expected": 27070,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "cpo": 0.03
       },
-      "dealDelta": 846,
-      "dealPct": 0.0309,
+      "dealDelta": 117,
+      "dealPct": 0.0043,
       "rating": "fair",
-      "dealScore": 0.091,
+      "dealScore": 0.273,
       "basis": "cohort",
       "cohortN": 11,
       "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 92,
-        "cohortMedianDaysListed": 27,
+        "listedDays": 113,
+        "cohortMedianDaysListed": 34,
         "priceDrop": {
-          "total": 348,
-          "pct": -0.0122,
-          "drops": 1
+          "total": 1361,
+          "pct": -0.0477,
+          "drops": 3
         },
         "negotiability": "high"
       },
@@ -4046,15 +5319,15 @@
     "powertrain": "electric",
     "powertrainFeed": "electric",
     "fuel": "Electric",
-    "series": "Platinum+ e-4ORCE 4dr SUV AWD (electric DD)",
+    "series": "Platinum+ e-4ORCE 4dr SUV AWD w/20\" Wheels (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
     "engine": "electric",
     "year": 2023,
     "mileage": 29523,
-    "price": 24988,
+    "price": 26782,
     "priceBasis": "listing",
-    "dealer": "INFINITI of South Atlanta",
+    "dealer": "Infiniti of South Atlanta",
     "dealerId": "d_8fcdc6c587ddd988",
     "distanceMi": 15,
     "state": "GA",
@@ -4068,7 +5341,7 @@
     "url": "https://www.infinitiatlanta.com/used-Union+City-2023-Nissan-Ariya-PLATINUM++e+4ORCE-JN1DF0CD3PM702978",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1DF0CD3PM702978&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1DF0CD3PM702978-1.jpg",
-    "photoCount": 1,
+    "photoCount": 67,
     "baseMsrp": 60190,
     "squishVin": "JN1DF0CDPM",
     "accidentCount": 0,
@@ -4078,8 +5351,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 54,
+    "lastSeen": "2026-11-30",
+    "listedDays": 94,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -4092,6 +5365,14 @@
       {
         "date": "2026-11-09",
         "price": 24988
+      },
+      {
+        "date": "2026-11-16",
+        "price": 25991
+      },
+      {
+        "date": "2026-11-30",
+        "price": 26782
       }
     ],
     "sellerType": "independent",
@@ -4103,8 +5384,8 @@
     "powertrainConflict": false,
     "plantCountry": "Japan",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
+    "trimConfidence": 0.772,
+    "trimVerifiedBy": "search",
     "trimFlagged": true,
     "trimConflict": false,
     "comboConflict": false,
@@ -4112,7 +5393,21 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-11-09"
+    "searchedAt": "2026-12-01",
+    "trimSearch": "Platinum+",
+    "verifyLog": [
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "carsandtrucksai.com",
+        "trim": "Platinum+",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 29523,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-jn1df0cd3pm710367",
@@ -4155,7 +5450,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-22",
     "lastSeen": "2026-11-09",
     "listedDays": 37,
@@ -4212,7 +5507,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-jn1df0cd4pm708904",
@@ -4231,7 +5527,7 @@
     "engine": "electric",
     "year": 2023,
     "mileage": 20495,
-    "price": 28990,
+    "price": 28790,
     "priceBasis": "listing",
     "dealer": "Town Center Nissan",
     "dealerId": "d_b2031324d870d50c",
@@ -4247,7 +5543,7 @@
     "url": "https://www.towncenternissan.com/inventory/used-2023-nissan-ariya-platinum-jn1df0cd4pm708904-in-kennesaw-ga",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1DF0CD4PM708904&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1DF0CD4PM708904-1.jpg",
-    "photoCount": 1,
+    "photoCount": 62,
     "baseMsrp": 60190,
     "squishVin": "JN1DF0CDPM",
     "accidentCount": 0,
@@ -4257,8 +5553,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-09",
-    "listedDays": 10,
+    "lastSeen": "2026-11-30",
+    "listedDays": 32,
     "priceHistory": [
       {
         "date": "2026-11-02",
@@ -4267,6 +5563,14 @@
       {
         "date": "2026-11-09",
         "price": 28990
+      },
+      {
+        "date": "2026-11-16",
+        "price": 29889
+      },
+      {
+        "date": "2026-11-30",
+        "price": 28790
       }
     ],
     "sellerType": "franchise",
@@ -4284,27 +5588,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28068,
-      "expected": 28629,
+      "marketValue": 27782,
+      "expected": 28338,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 361,
-      "dealPct": 0.0126,
+      "dealDelta": 452,
+      "dealPct": 0.0159,
       "rating": "fair",
-      "dealScore": 0.273,
+      "dealScore": 0.182,
       "basis": "cohort",
       "cohortN": 11,
       "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 10,
-        "cohortMedianDaysListed": 27,
+        "listedDays": 32,
+        "cohortMedianDaysListed": 34,
         "priceDrop": {
-          "total": 1899,
-          "pct": -0.0615,
-          "drops": 1
+          "total": 2099,
+          "pct": -0.068,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -4352,12 +5656,12 @@
     "series": "Platinum+ e-4ORCE 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2023,
-    "mileage": 39306,
-    "price": 24887,
+    "mileage": 39398,
+    "price": 24886,
     "priceBasis": "listing",
-    "dealer": "Nissan of Lithia Springs",
+    "dealer": "NISSAN OF LITHIA SPRINGS",
     "dealerId": "d_94da6c6e4c469e2e",
     "distanceMi": 13,
     "state": "GA",
@@ -4371,7 +5675,7 @@
     "url": "https://www.mynissanmarietta.com/inventory/used-2023-nissan-ariya-platinum-e-4orce-jn1df0cd5pm701461-in-marietta-ga",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1DF0CD5PM701461&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1DF0CD5PM701461-1.jpg",
-    "photoCount": 35,
+    "photoCount": 79,
     "baseMsrp": 60190,
     "squishVin": "JN1DF0CDPM",
     "accidentCount": 0,
@@ -4379,10 +5683,10 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 65,
+    "lastSeen": "2026-11-16",
+    "listedDays": 72,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -4395,6 +5699,10 @@
       {
         "date": "2026-11-09",
         "price": 24887
+      },
+      {
+        "date": "2026-11-16",
+        "price": 24886
       }
     ],
     "sellerType": "franchise",
@@ -4413,27 +5721,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25613,
-      "expected": 26638,
+      "marketValue": 25460,
+      "expected": 26478,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.03
       },
-      "dealDelta": -1751,
-      "dealPct": -0.0657,
+      "dealDelta": -1592,
+      "dealPct": -0.0601,
       "rating": "good",
-      "dealScore": 0.909,
+      "dealScore": 0.818,
       "basis": "cohort",
       "cohortN": 11,
       "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 65,
-        "cohortMedianDaysListed": 27,
+        "listedDays": 72,
+        "cohortMedianDaysListed": 34,
         "priceDrop": {
-          "total": 1801,
+          "total": 1802,
           "pct": -0.0675,
-          "drops": 2
+          "drops": 3
         },
         "negotiability": "high"
       },
@@ -4464,7 +5772,8 @@
       "Power Liftgate",
       "Surround View",
       "Ventilated Seats"
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-jn1df0cd5pm701721",
@@ -4483,7 +5792,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2023,
     "mileage": 43690,
-    "price": 25892,
+    "price": 25364,
     "priceBasis": "listing",
     "dealer": "Mike Rezi Nissan Atlanta",
     "dealerId": "d_7ace36a98b8b7702",
@@ -4499,7 +5808,7 @@
     "url": "https://www.nissanusa.com/shopping-tools/search-inventory/certified-pre-owned/vehicle-details/JN1DF0CD5PM701721",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1DF0CD5PM701721&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1DF0CD5PM701721-1.jpg",
-    "photoCount": 1,
+    "photoCount": 40,
     "baseMsrp": 60190,
     "squishVin": "JN1DF0CDPM",
     "accidentCount": 0,
@@ -4509,8 +5818,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-09",
-    "listedDays": 17,
+    "lastSeen": "2026-11-30",
+    "listedDays": 39,
     "priceHistory": [
       {
         "date": "2026-11-02",
@@ -4519,6 +5828,18 @@
       {
         "date": "2026-11-09",
         "price": 25892
+      },
+      {
+        "date": "2026-11-16",
+        "price": 25204
+      },
+      {
+        "date": "2026-11-23",
+        "price": 24156
+      },
+      {
+        "date": "2026-11-30",
+        "price": 25364
       }
     ],
     "sellerType": "franchise",
@@ -4536,24 +5857,29 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25041,
-      "expected": 25542,
+      "marketValue": 24932,
+      "expected": 25431,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 350,
-      "dealPct": 0.0137,
+      "dealDelta": -67,
+      "dealPct": -0.0026,
       "rating": "fair",
-      "dealScore": 0.364,
+      "dealScore": 0.636,
       "basis": "cohort",
       "cohortN": 11,
       "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 17,
-        "cohortMedianDaysListed": 27,
-        "negotiability": "medium"
+        "listedDays": 39,
+        "cohortMedianDaysListed": 34,
+        "priceDrop": {
+          "total": 85,
+          "pct": -0.0033,
+          "drops": 2
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -4632,12 +5958,12 @@
     "series": "Platinum+ e-4ORCE 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2023,
     "mileage": 35549,
-    "price": 24888,
+    "price": 23888,
     "priceBasis": "listing",
-    "dealer": "INFINITI of South Atlanta",
+    "dealer": "Infiniti of South Atlanta",
     "dealerId": "d_8fcdc6c587ddd988",
     "distanceMi": 15,
     "state": "GA",
@@ -4651,7 +5977,7 @@
     "url": "https://www.infinitiatlanta.com/sitemap.aspx",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1DF0CD6PM702991&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1DF0CD6PM702991-1.jpg",
-    "photoCount": 1,
+    "photoCount": 59,
     "baseMsrp": 60190,
     "squishVin": "JN1DF0CDPM",
     "accidentCount": 0,
@@ -4659,10 +5985,10 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 54,
+    "lastSeen": "2026-11-23",
+    "listedDays": 76,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -4675,6 +6001,10 @@
       {
         "date": "2026-11-09",
         "price": 24888
+      },
+      {
+        "date": "2026-11-16",
+        "price": 23888
       }
     ],
     "sellerType": "independent",
@@ -4693,26 +6023,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26103,
-      "expected": 26365,
+      "marketValue": 25933,
+      "expected": 26192,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1477,
-      "dealPct": -0.056,
+      "dealDelta": -2304,
+      "dealPct": -0.088,
       "rating": "good",
-      "dealScore": 0.818,
+      "dealScore": 0.909,
       "basis": "cohort",
       "cohortN": 11,
       "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 54,
-        "cohortMedianDaysListed": 27,
+        "listedDays": 76,
+        "cohortMedianDaysListed": 34,
         "priceDrop": {
-          "total": 1699,
-          "pct": -0.0639,
-          "drops": 2
+          "total": 2699,
+          "pct": -0.1015,
+          "drops": 3
         },
         "negotiability": "high"
       },
@@ -4756,7 +6086,8 @@
       }
     ],
     "trimSite": "Engage+",
-    "powertrainSearch": "electric"
+    "powertrainSearch": "electric",
+    "exitReason": "unseen"
   },
   {
     "id": "api-jn1df0cd6pm705650",
@@ -4775,10 +6106,10 @@
     "engine": "electric",
     "year": 2023,
     "mileage": 41365,
-    "price": 24204,
+    "price": 24498,
     "priceBasis": "listing",
-    "dealer": "Nissan of Lithia Springs",
-    "dealerId": "d_94da6c6e4c469e2e",
+    "dealer": "Nissan South Morrow",
+    "dealerId": "d_547f042e51002c85",
     "distanceMi": 13,
     "state": "GA",
     "city": "Lithia Springs",
@@ -4791,7 +6122,7 @@
     "url": "https://www.mynissanmarietta.com/inventory/used-2023-nissan-ariya-platinum-e-4orce-jn1df0cd6pm705650-in-marietta-ga",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1DF0CD6PM705650&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1DF0CD6PM705650-1.jpg",
-    "photoCount": 33,
+    "photoCount": 80,
     "baseMsrp": 60190,
     "squishVin": "JN1DF0CDPM",
     "accidentCount": 1,
@@ -4801,8 +6132,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-09",
-    "listedDays": 92,
+    "lastSeen": "2026-11-30",
+    "listedDays": 113,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -4815,6 +6146,14 @@
       {
         "date": "2026-11-09",
         "price": 24204
+      },
+      {
+        "date": "2026-11-16",
+        "price": 24683
+      },
+      {
+        "date": "2026-11-23",
+        "price": 24498
       }
     ],
     "sellerType": "franchise",
@@ -4833,28 +6172,28 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25345,
-      "expected": 24584,
+      "marketValue": 25218,
+      "expected": 24462,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "cpo": 0.03
       },
-      "dealDelta": -380,
-      "dealPct": -0.0155,
+      "dealDelta": 36,
+      "dealPct": 0.0015,
       "rating": "fair",
-      "dealScore": 0.636,
+      "dealScore": 0.455,
       "basis": "cohort",
       "cohortN": 11,
       "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 92,
-        "cohortMedianDaysListed": 27,
+        "listedDays": 113,
+        "cohortMedianDaysListed": 34,
         "priceDrop": {
-          "total": 1767,
-          "pct": -0.068,
-          "drops": 2
+          "total": 1473,
+          "pct": -0.0567,
+          "drops": 3
         },
         "negotiability": "high"
       },
@@ -4928,7 +6267,7 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-22",
     "lastSeen": "2026-11-09",
     "listedDays": 27,
@@ -4962,11 +6301,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25972,
-      "expected": 25972,
+      "marketValue": 25809,
+      "expected": 25809,
       "adjustments": {},
-      "dealDelta": -3272,
-      "dealPct": -0.126,
+      "dealDelta": -3109,
+      "dealPct": -0.1205,
       "rating": "great",
       "dealScore": 1.0,
       "basis": "cohort",
@@ -4975,7 +6314,7 @@
       "ratingConfident": true,
       "signals": {
         "listedDays": 27,
-        "cohortMedianDaysListed": 27,
+        "cohortMedianDaysListed": 34,
         "priceDrop": {
           "total": 800,
           "pct": -0.034,
@@ -5011,7 +6350,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-jn1df0cd8pm701227",
@@ -5120,7 +6460,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2023,
     "mileage": 28051,
-    "price": 27048,
+    "price": 27148,
     "priceBasis": "listing",
     "dealer": "Mike Rezi Nissan Atlanta",
     "dealerId": "d_7ace36a98b8b7702",
@@ -5136,18 +6476,18 @@
     "url": "https://www.mikerezinissan.com/vehicle/JN1DF0CD8PM705939/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1DF0CD8PM705939&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1DF0CD8PM705939-1.jpg",
-    "photoCount": 1,
+    "photoCount": 42,
     "baseMsrp": 60190,
     "squishVin": "JN1DF0CDPM",
-    "accidentCount": 0,
+    "accidentCount": 1,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Lease",
+    "usageType": "Personal Use",
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-09",
-    "listedDays": 12,
+    "lastSeen": "2026-11-30",
+    "listedDays": 34,
     "priceHistory": [
       {
         "date": "2026-11-02",
@@ -5156,6 +6496,18 @@
       {
         "date": "2026-11-09",
         "price": 27048
+      },
+      {
+        "date": "2026-11-16",
+        "price": 26347
+      },
+      {
+        "date": "2026-11-23",
+        "price": 25299
+      },
+      {
+        "date": "2026-11-30",
+        "price": 27148
       }
     ],
     "sellerType": "franchise",
@@ -5173,24 +6525,25 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27082,
-      "expected": 27623,
+      "marketValue": 26854,
+      "expected": 25511,
       "adjustments": {
+        "accidents": -0.07,
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -575,
-      "dealPct": -0.0208,
-      "rating": "fair",
-      "dealScore": 0.727,
+      "dealDelta": 1637,
+      "dealPct": 0.0642,
+      "rating": "high",
+      "dealScore": 0.091,
       "basis": "cohort",
       "cohortN": 11,
       "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 12,
-        "cohortMedianDaysListed": 27,
-        "negotiability": "low"
+        "listedDays": 34,
+        "cohortMedianDaysListed": 34,
+        "negotiability": "medium"
       },
       "trust": "verified"
     },
@@ -5313,23 +6666,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24643,
-      "expected": 25629,
+      "marketValue": 24558,
+      "expected": 25540,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.03
       },
-      "dealDelta": 265,
-      "dealPct": 0.0103,
+      "dealDelta": 354,
+      "dealPct": 0.0139,
       "rating": "fair",
-      "dealScore": 0.455,
+      "dealScore": 0.182,
       "basis": "cohort",
       "cohortN": 11,
       "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
         "listedDays": 34,
-        "cohortMedianDaysListed": 27,
+        "cohortMedianDaysListed": 34,
         "negotiability": "medium"
       },
       "trust": "verified"

@@ -16,7 +16,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2026,
     "mileage": 10760,
-    "price": 112326,
+    "price": 112308,
     "priceBasis": "listing",
     "dealer": "Buddy Chevrolet",
     "dealerId": "d_7b6d7d976effa9bc",
@@ -32,7 +32,7 @@
     "url": "https://buddychevy.com/used/CADILLAC/2026-CADILLAC-Escalade-IQL-622adf0fac184f13ed91f8cbdfd250d0.htm",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1GYLELKL2TU100714&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1GYLELKL2TU100714-1.jpg",
-    "photoCount": 1,
+    "photoCount": 76,
     "baseMsrp": 130905,
     "squishVin": "1GYLELKLTU",
     "accidentCount": 0,
@@ -42,12 +42,20 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 69,
+    "lastSeen": "2026-11-30",
+    "listedDays": 90,
     "priceHistory": [
       {
         "date": "2026-11-09",
         "price": 112326
+      },
+      {
+        "date": "2026-11-16",
+        "price": 112317
+      },
+      {
+        "date": "2026-11-23",
+        "price": 112308
       }
     ],
     "sellerType": "independent",
@@ -65,11 +73,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "basis": "none",
-      "cohortN": 2,
+      "marketValue": 114162,
+      "expected": 115303,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -2995,
+      "dealPct": -0.026,
+      "rating": "fair",
+      "dealScore": 1.0,
+      "basis": "pooled",
+      "cohortN": 3,
+      "confidence": 0.375,
+      "ratingConfident": false,
       "signals": {
-        "listedDays": 69,
-        "cohortMedianDaysListed": 80,
+        "listedDays": 90,
+        "cohortMedianDaysListed": 90,
+        "priceDrop": {
+          "total": 18,
+          "pct": -0.0002,
+          "drops": 2
+        },
         "negotiability": "high"
       },
       "trust": "verified"
@@ -116,18 +140,18 @@
     "series": "Sport 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric drive unit",
     "year": 2026,
     "mileage": 2874,
-    "price": 124897,
+    "price": 123377,
     "priceBasis": "listing",
-    "dealer": "Heritage Mitsubishi Morrow",
+    "dealer": "Heritage Cadillac/Mitsubishi",
     "dealerId": "d_3a9a68f198a5f420",
     "distanceMi": 13,
     "state": "GA",
     "city": "Morrow",
-    "cpo": "none",
-    "cpoFeed": false,
+    "cpo": "unknown",
+    "cpoFeed": true,
     "exteriorColor": "White",
     "interiorColor": "Black",
     "vin": "1GYLELKL5TU104014",
@@ -135,7 +159,7 @@
     "url": "https://www.heritagecadillac.net/used-Atlanta-2026-Cadillac-ESCALADE+IQL-Sport-1GYLELKL5TU104014",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1GYLELKL5TU104014&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1GYLELKL5TU104014-1.jpg",
-    "photoCount": 36,
+    "photoCount": 90,
     "baseMsrp": 130905,
     "squishVin": "1GYLELKLTU",
     "accidentCount": 0,
@@ -145,15 +169,19 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 92,
+    "lastSeen": "2026-11-30",
+    "listedDays": 432,
     "priceHistory": [
       {
         "date": "2026-11-09",
         "price": 124897
+      },
+      {
+        "date": "2026-11-23",
+        "price": 123377
       }
     ],
-    "sellerType": "independent",
+    "sellerType": "franchise",
     "powertrainVin": "electric",
     "powertrainConfidence": 1.0,
     "powertrainVerifiedBy": "single",
@@ -168,11 +196,28 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "basis": "none",
-      "cohortN": 2,
+      "marketValue": 123377,
+      "expected": 125845,
+      "adjustments": {
+        "oneOwner": 0.01,
+        "cpo": 0.01
+      },
+      "dealDelta": -2468,
+      "dealPct": -0.0196,
+      "rating": "fair",
+      "dealScore": 0.667,
+      "basis": "pooled",
+      "cohortN": 3,
+      "confidence": 0.375,
+      "ratingConfident": false,
       "signals": {
-        "listedDays": 92,
-        "cohortMedianDaysListed": 80,
+        "listedDays": 432,
+        "cohortMedianDaysListed": 90,
+        "priceDrop": {
+          "total": 1520,
+          "pct": -0.0122,
+          "drops": 1
+        },
         "negotiability": "high"
       },
       "trust": "verified"
@@ -228,6 +273,254 @@
     "urlOrigin": "search",
     "stock": "25792A",
     "trimSearch": "Sport",
+    "powertrainSearch": "electric"
+  },
+  {
+    "id": "api-1gylelkl8tu103262",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Sport",
+    "trimFeed": "Sport",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Sport 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "electric",
+    "year": 2026,
+    "mileage": 16579,
+    "price": 106380,
+    "priceBasis": "listing",
+    "dealer": "Buddy Chevrolet",
+    "dealerId": "d_7b6d7d976effa9bc",
+    "distanceMi": 10,
+    "state": "GA",
+    "city": "Decatur",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Black",
+    "interiorColor": "Black",
+    "vin": "1GYLELKL8TU103262",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://buddychevy.com/used/CADILLAC/2026-CADILLAC-Escalade-IQL-f90197d0ac1856dad6c2d57f1d01abfd.htm",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1GYLELKL8TU103262&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/1GYLELKL8TU103262-1.jpg",
+    "photoCount": 8,
+    "baseMsrp": 130905,
+    "squishVin": "1GYLELKLTU",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-23",
+    "lastSeen": "2026-12-01",
+    "listedDays": 11,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 108380
+      },
+      {
+        "date": "2026-11-30",
+        "price": 106380
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "United States",
+    "plantSource": "vin1",
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 107361,
+      "expected": 108435,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -2055,
+      "dealPct": -0.019,
+      "rating": "fair",
+      "dealScore": 0.333,
+      "basis": "pooled",
+      "cohortN": 3,
+      "confidence": 0.375,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 11,
+        "cohortMedianDaysListed": 90,
+        "priceDrop": {
+          "total": 2000,
+          "pct": -0.0185,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSearch": "Sport",
+    "powertrainSearch": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "usedelectricvehicles.com",
+        "trim": "Sport",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "Sport",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "truecar.com",
+        "trim": "Sport",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
+  },
+  {
+    "id": "api-1gylemklxtu103298",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Premium Sport",
+    "trimFeed": "Premium Sport",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Premium Sport 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "electric",
+    "year": 2026,
+    "mileage": 13545,
+    "price": 129990,
+    "priceBasis": "listing",
+    "dealer": "Buddy Chevrolet",
+    "dealerId": "d_7b6d7d976effa9bc",
+    "distanceMi": 10,
+    "state": "GA",
+    "city": "Decatur",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "White",
+    "interiorColor": "Black",
+    "vin": "1GYLEMKLXTU103298",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://buddychevy.com/used/CADILLAC/2026-CADILLAC-Escalade-IQL-f9019b26ac180398ef4fc52e8aca4e3e.htm",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1GYLEMKLXTU103298&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/1GYLEMKLXTU103298-1.jpg",
+    "photoCount": 8,
+    "baseMsrp": 151205,
+    "squishVin": "1GYLEMKLTU",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-23",
+    "lastSeen": "2026-11-30",
+    "listedDays": 11,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 129990
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "United States",
+    "plantSource": "vin1",
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "basis": "none",
+      "cohortN": 1,
+      "signals": {
+        "listedDays": 11,
+        "cohortMedianDaysListed": 11,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-24",
+    "trimSearch": "Sport",
+    "verifyLog": [
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "Premium Sport",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 13545,
+        "price": null
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "Premium Sport",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "Sport",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
     "powertrainSearch": "electric"
   }
 ]

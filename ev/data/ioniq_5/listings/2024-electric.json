@@ -40,7 +40,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-21",
     "lastSeen": "2026-11-09",
     "listedDays": 83,
@@ -89,7 +89,7 @@
       "ratingConfident": false,
       "signals": {
         "listedDays": 83,
-        "cohortMedianDaysListed": 38,
+        "cohortMedianDaysListed": 45,
         "priceDrop": {
           "total": 656,
           "pct": -0.0278,
@@ -126,7 +126,8 @@
         "price": null
       }
     ],
-    "trimSearch": "SE Standard Range"
+    "trimSearch": "SE Standard Range",
+    "exitReason": "unseen"
   },
   {
     "id": "api-km8km4db6ru318769",
@@ -144,8 +145,8 @@
     "drivetrain": "RWD",
     "engine": "0.0L 0Cyl electric",
     "year": 2024,
-    "mileage": 21985,
-    "price": 22273,
+    "mileage": 20249,
+    "price": 23371,
     "priceBasis": "listing",
     "dealer": "Hyundai of Kennesaw",
     "dealerId": "d_5f6ca56e352c6171",
@@ -161,18 +162,18 @@
     "url": "https://www.hyundaiofkennesaw.com/used-Kennesaw-2024-Hyundai-IONIQ+5-SE+Standard+Range-KM8KM4DB6RU318769",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KM4DB6RU318769&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KM8KM4DB6RU318769-1.jpg",
-    "photoCount": 34,
+    "photoCount": 6,
     "baseMsrp": 41800,
     "squishVin": "KM8KM4DBRU",
-    "accidentCount": null,
-    "ownerCount": null,
-    "oneOwner": null,
-    "usageType": null,
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-11-09",
-    "listedDays": 38,
+    "lastSeen": "2026-11-16",
+    "listedDays": 45,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -185,6 +186,10 @@
       {
         "date": "2026-11-09",
         "price": 22273
+      },
+      {
+        "date": "2026-11-16",
+        "price": 23371
       }
     ],
     "sellerType": "franchise",
@@ -203,25 +208,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 22363,
-      "expected": 22587,
+      "marketValue": 22655,
+      "expected": 23108,
       "adjustments": {
+        "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -314,
-      "dealPct": -0.0139,
+      "dealDelta": 263,
+      "dealPct": 0.0114,
       "rating": "fair",
-      "dealScore": 1.0,
+      "dealScore": 0.333,
       "basis": "pooled",
       "cohortN": 3,
       "confidence": 0.375,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 38,
-        "cohortMedianDaysListed": 38,
+        "listedDays": 45,
+        "cohortMedianDaysListed": 45,
         "priceDrop": {
-          "total": 3782,
-          "pct": -0.1452,
+          "total": 2684,
+          "pct": -0.103,
           "drops": 2
         },
         "negotiability": "high"
@@ -255,7 +261,8 @@
         "price": 25220
       }
     ],
-    "trimSearch": "SE Standard Range"
+    "trimSearch": "SE Standard Range",
+    "exitReason": "unseen"
   },
   {
     "id": "api-km8km4dbxru233109",
@@ -298,7 +305,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-11-09",
     "listedDays": 3,
@@ -323,22 +330,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21225,
-      "expected": 21438,
+      "marketValue": 21945,
+      "expected": 22165,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 58,
-      "dealPct": 0.0027,
+      "dealDelta": -669,
+      "dealPct": -0.0302,
       "rating": "fair",
-      "dealScore": 0.333,
+      "dealScore": 1.0,
       "basis": "pooled",
       "cohortN": 3,
       "confidence": 0.375,
       "ratingConfident": false,
       "signals": {
         "listedDays": 3,
-        "cohortMedianDaysListed": 38,
+        "cohortMedianDaysListed": 45,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -369,7 +376,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-km8km4de3ru305469",
@@ -412,7 +420,7 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-11-09",
     "listedDays": 2,
@@ -439,7 +447,8 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-11-09"
+    "searchedAt": "2026-11-09",
+    "exitReason": "unseen"
   },
   {
     "id": "api-km8km4de5ru303111",
@@ -514,6 +523,236 @@
     "exitReason": "unseen"
   },
   {
+    "id": "api-km8km4de5ru331006",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "SE",
+    "trimFeed": "SE",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "SE 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 16984,
+    "price": 26514,
+    "priceBasis": "listing",
+    "dealer": "Rick Case Hyundai of Duluth",
+    "dealerId": "d_7bc05942db596f12",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Duluth",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Gray",
+    "interiorColor": "Black",
+    "vin": "KM8KM4DE5RU331006",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://express.rickcasegenesisroswell.com/express/used/KM8KM4DE5RU331006",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KM4DE5RU331006&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KM4DE5RU331006-1.jpg",
+    "photoCount": 32,
+    "baseMsrp": 45850,
+    "squishVin": "KM8KM4DERU",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": true,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-11-16",
+    "listedDays": 6,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 26514
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.977,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 26284,
+      "expected": 26547,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -33,
+      "dealPct": -0.0013,
+      "rating": "fair",
+      "dealScore": 0.5,
+      "basis": "pooled",
+      "cohortN": 2,
+      "confidence": 0.35,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 6,
+        "cohortMedianDaysListed": 10,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-16",
+    "trimSite": "SE",
+    "verifyLog": [
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "site",
+        "host": "express.rickcasegenesisroswell.com",
+        "trim": "SE",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "pointev.com",
+        "trim": "SE",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "Y331006",
+    "trimSearch": "SE",
+    "powertrainSearch": "electric",
+    "exitReason": "unseen"
+  },
+  {
+    "id": "api-km8km4de9ru332627",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "SE",
+    "trimFeed": "SE",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "SE 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 18380,
+    "price": 25798,
+    "priceBasis": "listing",
+    "dealer": "Jim Ellis Hyundai Jim Ellis Auto Dealerships Commercial Division",
+    "dealerId": "d_a9774011dfd1b527",
+    "distanceMi": 12,
+    "state": "GA",
+    "city": "Atlanta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Lucid Blue",
+    "interiorColor": "Gray",
+    "vin": "KM8KM4DE9RU332627",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.jimellishyundai.com/inventory/used-2024-hyundai-ioniq-5-se-rear-wheel-drive-sport-utility-km8km4de9ru332627/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KM4DE9RU332627&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KM4DE9RU332627-1.jpg",
+    "photoCount": 108,
+    "baseMsrp": 45850,
+    "squishVin": "KM8KM4DERU",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": false,
+    "gone": true,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-11-23",
+    "listedDays": 13,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 26793
+      },
+      {
+        "date": "2026-11-23",
+        "price": 25798
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.935,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 26028,
+      "expected": 26028,
+      "adjustments": {},
+      "dealDelta": -230,
+      "dealPct": -0.0088,
+      "rating": "fair",
+      "dealScore": 1.0,
+      "basis": "pooled",
+      "cohortN": 2,
+      "confidence": 0.35,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 13,
+        "cohortMedianDaysListed": 10,
+        "priceDrop": {
+          "total": 995,
+          "pct": -0.0371,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-16",
+    "trimSite": "SE",
+    "verifyLog": [
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "site",
+        "host": "jimellishyundai.com",
+        "trim": "SE",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": 26793
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "H11498",
+    "exitReason": "unseen"
+  },
+  {
     "id": "api-km8kmddf4ru241256",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -530,7 +769,7 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 38470,
-    "price": 22486,
+    "price": 22296,
     "priceBasis": "listing",
     "dealer": "EchoPark Automotive Atlanta Duluth",
     "dealerId": "d_bb9c5094e1906d91",
@@ -546,7 +785,7 @@
     "url": "https://sonicvipservices.com/used/Hyundai/2024-Hyundai-IONIQ-5-937e39b5ac182aa76ad6c60042c68f08.htm",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KMDDF4RU241256&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KM8KMDDF4RU241256-1.jpg",
-    "photoCount": 1,
+    "photoCount": 30,
     "baseMsrp": 49350,
     "squishVin": "KM8KMDDFRU",
     "accidentCount": 0,
@@ -556,8 +795,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-09",
-    "listedDays": 8,
+    "lastSeen": "2026-12-01",
+    "listedDays": 40,
     "priceHistory": [
       {
         "date": "2026-11-02",
@@ -566,76 +805,14 @@
       {
         "date": "2026-11-09",
         "price": 22486
-      }
-    ],
-    "sellerType": "independent",
-    "powertrainVin": "electric",
-    "powertrainConfidence": 1.0,
-    "powertrainVerifiedBy": "single",
-    "powertrainFlagged": false,
-    "powertrainConflict": false,
-    "plantCountry": "South Korea",
-    "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
-    "trimFlagged": true,
-    "trimConflict": false,
-    "comboConflict": false,
-    "cohortReady": false,
-    "valuation": {
-      "basis": "not-ready"
-    },
-    "searchedAt": "2026-11-09"
-  },
-  {
-    "id": "api-km8kn4de0ru246264",
-    "discoveredBy": "auto.dev",
-    "seenBy": [
-      "auto.dev"
-    ],
-    "trim": "SEL",
-    "trimFeed": "SEL",
-    "powertrain": "electric",
-    "powertrainFeed": "electric",
-    "fuel": "Electric",
-    "series": "SEL 4dr SUV (electric DD)",
-    "transmission": "Direct Drive",
-    "drivetrain": "RWD",
-    "engine": "0.0L 0Cyl electric",
-    "year": 2024,
-    "mileage": 24641,
-    "price": 22500,
-    "priceBasis": "listing",
-    "dealer": "Gas Charged Motors",
-    "dealerId": "d_c6dc7bf3edb8e59c",
-    "distanceMi": 16,
-    "state": "GA",
-    "city": "Marietta",
-    "cpo": "none",
-    "cpoFeed": false,
-    "exteriorColor": "Black",
-    "interiorColor": "Gray",
-    "vin": "KM8KN4DE0RU246264",
-    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
-    "url": "https://www.autolist.com/hyundai-ioniq+5#vin=KM8KN4DE0RU246264",
-    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KN4DE0RU246264&partner=FRD_2",
-    "primaryImage": "https://retail.photos.vin/KM8KN4DE0RU246264-1.jpg",
-    "photoCount": 1,
-    "baseMsrp": 47400,
-    "squishVin": "KM8KN4DERU",
-    "accidentCount": null,
-    "ownerCount": null,
-    "oneOwner": null,
-    "usageType": null,
-    "flagged": true,
-    "gone": false,
-    "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 14,
-    "priceHistory": [
+      },
       {
-        "date": "2026-11-09",
-        "price": 22500
+        "date": "2026-11-23",
+        "price": 22396
+      },
+      {
+        "date": "2026-11-30",
+        "price": 22296
       }
     ],
     "sellerType": "independent",
@@ -655,7 +832,127 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-11-09",
+    "searchedAt": "2026-12-01",
+    "trimSearch": "SEL",
+    "verifyLog": [
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "SE",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 38470,
+        "price": null
+      }
+    ]
+  },
+  {
+    "id": "api-km8kn4de0ru246264",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "SEL",
+    "trimFeed": "SEL",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "SEL 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "0.0L 0Cyl electric",
+    "year": 2024,
+    "mileage": 24641,
+    "price": 22000,
+    "priceBasis": "listing",
+    "dealer": "Gas Charged Motors",
+    "dealerId": "d_c6dc7bf3edb8e59c",
+    "distanceMi": 16,
+    "state": "GA",
+    "city": "Marietta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Black",
+    "interiorColor": "Gray",
+    "vin": "KM8KN4DE0RU246264",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://gaschargedmotors.com/inventory/used-2024-hyundai-ioniq-5-sel-km8kn4de0ru246264-in-marietta-ga",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KN4DE0RU246264&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KN4DE0RU246264-1.jpg",
+    "photoCount": 51,
+    "baseMsrp": 47400,
+    "squishVin": "KM8KN4DERU",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-09",
+    "lastSeen": "2026-11-30",
+    "listedDays": 35,
+    "priceHistory": [
+      {
+        "date": "2026-11-09",
+        "price": 22500
+      },
+      {
+        "date": "2026-11-16",
+        "price": 22000
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.992,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 24011,
+      "expected": 24011,
+      "adjustments": {},
+      "dealDelta": -2011,
+      "dealPct": -0.0837,
+      "rating": "good",
+      "dealScore": 0.853,
+      "basis": "cohort",
+      "cohortN": 34,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 35,
+        "cohortMedianDaysListed": 25,
+        "priceDrop": {
+          "total": 500,
+          "pct": -0.0222,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-24",
     "trimSearch": "SEL",
     "verifyLog": [
       {
@@ -668,8 +965,33 @@
         "strength": "snippet",
         "mileage": null,
         "price": null
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "site",
+        "host": "gaschargedmotors.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "lotbird.com",
+        "trim": "SEL",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
       }
-    ]
+    ],
+    "trimSite": "SEL",
+    "urlOrigin": "search",
+    "powertrainSearch": "electric"
   },
   {
     "id": "api-km8kn4de0ru268376",
@@ -712,7 +1034,7 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-11-09",
     "listedDays": 4,
@@ -737,20 +1059,20 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25256,
-      "expected": 25256,
+      "marketValue": 25459,
+      "expected": 25459,
       "adjustments": {},
-      "dealDelta": -2756,
-      "dealPct": -0.1091,
+      "dealDelta": -2959,
+      "dealPct": -0.1162,
       "rating": "great",
-      "dealScore": 1.0,
+      "dealScore": 0.971,
       "basis": "cohort",
-      "cohortN": 15,
+      "cohortN": 34,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 4,
-        "cohortMedianDaysListed": 16,
+        "cohortMedianDaysListed": 25,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -781,7 +1103,274 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
+  },
+  {
+    "id": "api-km8kn4de0ru271343",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "SEL",
+    "trimFeed": "SEL",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "SEL 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "0.0L 0Cyl electric",
+    "year": 2024,
+    "mileage": 27035,
+    "price": 24957,
+    "priceBasis": "listing",
+    "dealer": "Magnetism Motors",
+    "dealerId": "d_417190c5d06cba6a",
+    "distanceMi": 23,
+    "state": "GA",
+    "city": "Lawrenceville",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Black",
+    "interiorColor": "Black",
+    "vin": "KM8KN4DE0RU271343",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.magnetismmotors.com/used-hyundai/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KN4DE0RU271343&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KN4DE0RU271343-1.jpg",
+    "photoCount": 49,
+    "baseMsrp": 47400,
+    "squishVin": "KM8KN4DERU",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-11-30",
+    "listedDays": 37,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 24957
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.977,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 23753,
+      "expected": 23991,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": 966,
+      "dealPct": 0.0403,
+      "rating": "fair",
+      "dealScore": 0.353,
+      "basis": "cohort",
+      "cohortN": 34,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 37,
+        "cohortMedianDaysListed": 25,
+        "negotiability": "medium"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-16",
+    "trimSite": "SEL",
+    "verifyLog": [
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "site",
+        "host": "magnetismmotors.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": 24957
+      },
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "RU271343",
+    "trimSearch": "SEL"
+  },
+  {
+    "id": "api-km8kn4de0ru305409",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "SEL",
+    "trimFeed": "SEL",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "SEL 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 17368,
+    "price": 25957,
+    "priceBasis": "listing",
+    "dealer": "Magnetism Motors",
+    "dealerId": "d_417190c5d06cba6a",
+    "distanceMi": 23,
+    "state": "GA",
+    "city": "Lawrenceville",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Gold",
+    "interiorColor": "Black",
+    "vin": "KM8KN4DE0RU305409",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.magnetismmotors.com/details-2024-hyundai-ioniq_5-sel-used-km8kn4de0ru305409.html",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KN4DE0RU305409&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KN4DE0RU305409-1.jpg",
+    "photoCount": 2,
+    "baseMsrp": 47400,
+    "squishVin": "KM8KN4DERU",
+    "accidentCount": 1,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-12-01",
+    "listedDays": 37,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 25957
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.992,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 24792,
+      "expected": 23304,
+      "adjustments": {
+        "accidents": -0.07,
+        "oneOwner": 0.01
+      },
+      "dealDelta": 2653,
+      "dealPct": 0.1138,
+      "rating": "overpriced",
+      "dealScore": 0.118,
+      "basis": "cohort",
+      "cohortN": 34,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 37,
+        "cohortMedianDaysListed": 25,
+        "negotiability": "medium"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSearch": "SEL",
+    "powertrainSearch": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "SEL",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": 24997
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "site",
+        "host": "magnetismmotors.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "jdpower.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "cars.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "trimSite": "SEL",
+    "urlOrigin": "search"
   },
   {
     "id": "api-km8kn4de0ru318693",
@@ -872,7 +1461,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2024,
     "mileage": 24281,
-    "price": 21000,
+    "price": 20500,
     "priceBasis": "listing",
     "dealer": "Gas Charged Motors",
     "dealerId": "d_c6dc7bf3edb8e59c",
@@ -888,7 +1477,7 @@
     "url": "https://www.autolist.com/hyundai-ioniq+5#vin=KM8KN4DE1RU251344",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KN4DE1RU251344&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KM8KN4DE1RU251344-1.jpg",
-    "photoCount": 1,
+    "photoCount": 57,
     "baseMsrp": 47400,
     "squishVin": "KM8KN4DERU",
     "accidentCount": null,
@@ -896,14 +1485,18 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 17,
+    "lastSeen": "2026-11-16",
+    "listedDays": 24,
     "priceHistory": [
       {
         "date": "2026-11-09",
         "price": 21000
+      },
+      {
+        "date": "2026-11-16",
+        "price": 20500
       }
     ],
     "sellerType": "independent",
@@ -923,7 +1516,8 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-11-09"
+    "searchedAt": "2026-11-16",
+    "exitReason": "unseen"
   },
   {
     "id": "api-km8kn4de1ru298986",
@@ -992,23 +1586,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25043,
-      "expected": 23540,
+      "marketValue": 24546,
+      "expected": 23073,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": -540,
-      "dealPct": -0.023,
+      "dealDelta": -73,
+      "dealPct": -0.0032,
       "rating": "fair",
-      "dealScore": 0.8,
+      "dealScore": 0.588,
       "basis": "cohort",
-      "cohortN": 15,
+      "cohortN": 34,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 10,
-        "cohortMedianDaysListed": 16,
+        "cohortMedianDaysListed": 25,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -1031,6 +1625,123 @@
     ],
     "stock": "298986",
     "exitReason": "unseen"
+  },
+  {
+    "id": "api-km8kn4de1ru316872",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "SEL",
+    "trimFeed": "SEL",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "SEL 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 16739,
+    "price": 25957,
+    "priceBasis": "listing",
+    "dealer": "Magnetism Motors",
+    "dealerId": "d_417190c5d06cba6a",
+    "distanceMi": 23,
+    "state": "GA",
+    "city": "Lawrenceville",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Gray",
+    "interiorColor": "Gray",
+    "vin": "KM8KN4DE1RU316872",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.magnetismmotors.com/used-hyundai/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KN4DE1RU316872&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KN4DE1RU316872-1.jpg",
+    "photoCount": 2,
+    "baseMsrp": 47400,
+    "squishVin": "KM8KN4DERU",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-11-30",
+    "listedDays": 37,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 25957
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.977,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 24859,
+      "expected": 25108,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": 849,
+      "dealPct": 0.0338,
+      "rating": "fair",
+      "dealScore": 0.412,
+      "basis": "cohort",
+      "cohortN": 34,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 37,
+        "cohortMedianDaysListed": 25,
+        "negotiability": "medium"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-16",
+    "trimSite": "SEL",
+    "verifyLog": [
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "site",
+        "host": "magnetismmotors.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "pointev.com",
+        "trim": "SEL",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "RU316872",
+    "trimSearch": "SEL",
+    "powertrainSearch": "electric"
   },
   {
     "id": "api-km8kn4de1ru320226",
@@ -1099,22 +1810,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24621,
-      "expected": 24867,
+      "marketValue": 22733,
+      "expected": 22961,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -229,
-      "dealPct": -0.0092,
-      "rating": "fair",
-      "dealScore": 0.6,
+      "dealDelta": 1677,
+      "dealPct": 0.0731,
+      "rating": "high",
+      "dealScore": 0.147,
       "basis": "cohort",
-      "cohortN": 15,
+      "cohortN": 34,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 22,
-        "cohortMedianDaysListed": 16,
+        "cohortMedianDaysListed": 25,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -1204,22 +1915,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25106,
-      "expected": 25357,
+      "marketValue": 24815,
+      "expected": 25063,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": 649,
-      "dealPct": 0.0256,
+      "dealDelta": 943,
+      "dealPct": 0.0376,
       "rating": "fair",
-      "dealScore": 0.2,
+      "dealScore": 0.353,
       "basis": "cohort",
-      "cohortN": 15,
+      "cohortN": 34,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 39,
-        "cohortMedianDaysListed": 16,
+        "cohortMedianDaysListed": 25,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -1255,7 +1966,7 @@
     "exitReason": "unseen"
   },
   {
-    "id": "api-km8kn4de2ru233449",
+    "id": "api-km8kn4de1ru333865",
     "discoveredBy": "auto.dev",
     "seenBy": [
       "auto.dev"
@@ -1268,45 +1979,45 @@
     "series": "SEL 4dr SUV (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "0.0L 0Cyl electric",
+    "engine": "electric",
     "year": 2024,
-    "mileage": 21774,
-    "price": 24990,
+    "mileage": 15900,
+    "price": 25584,
     "priceBasis": "listing",
-    "dealer": "Potamkin Hyundai",
-    "dealerId": "d_a231e6b45e6ae710",
-    "distanceMi": 18,
+    "dealer": "Jim Ellis Hyundai Jim Ellis Auto Dealerships Commercial Division",
+    "dealerId": "d_a9774011dfd1b527",
+    "distanceMi": 12,
     "state": "GA",
-    "city": "Lilburn",
+    "city": "Atlanta",
     "cpo": "none",
     "cpoFeed": false,
-    "exteriorColor": "Lucid Blue",
+    "exteriorColor": "Atlas White",
     "interiorColor": "Gray",
-    "vin": "KM8KN4DE2RU233449",
+    "vin": "KM8KN4DE1RU333865",
     "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
-    "url": "https://www.potamkinatlanta.com/inventory/used-2024-hyundai-ioniq-5-sel-rwd-sport-utility-km8kn4de2ru233449/?srsltid=AYCX9vIYA8ldF3pNONZ0oL8NxpMR5Dz92BpQvy9524COmTcUoQ0PZQCt",
-    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KN4DE2RU233449&partner=FRD_2",
-    "primaryImage": "https://retail.photos.vin/KM8KN4DE2RU233449-1.jpg",
-    "photoCount": 1,
+    "url": "https://www.jimellishyundai.com/inventory/used-2024-hyundai-ioniq-5-sel-rear-wheel-drive-sport-utility-km8kn4de1ru333865/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KN4DE1RU333865&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KN4DE1RU333865-1.jpg",
+    "photoCount": 111,
     "baseMsrp": 47400,
     "squishVin": "KM8KN4DERU",
-    "accidentCount": 0,
-    "ownerCount": 1,
-    "oneOwner": true,
-    "usageType": "Personal Use",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
     "flagged": false,
-    "gone": false,
-    "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-09",
-    "listedDays": 12,
+    "gone": true,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-11-23",
+    "listedDays": 16,
     "priceHistory": [
       {
-        "date": "2026-11-02",
-        "price": 26138
+        "date": "2026-11-16",
+        "price": 27193
       },
       {
-        "date": "2026-11-09",
-        "price": 24990
+        "date": "2026-11-23",
+        "price": 25584
       }
     ],
     "sellerType": "franchise",
@@ -1324,26 +2035,159 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24990,
-      "expected": 25240,
-      "adjustments": {
-        "oneOwner": 0.01
-      },
-      "dealDelta": -250,
-      "dealPct": -0.0099,
+      "marketValue": 24949,
+      "expected": 24949,
+      "adjustments": {},
+      "dealDelta": 635,
+      "dealPct": 0.0254,
       "rating": "fair",
-      "dealScore": 0.667,
+      "dealScore": 0.471,
       "basis": "cohort",
-      "cohortN": 15,
+      "cohortN": 34,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 12,
-        "cohortMedianDaysListed": 16,
+        "listedDays": 16,
+        "cohortMedianDaysListed": 25,
         "priceDrop": {
-          "total": 1148,
-          "pct": -0.0439,
+          "total": 1609,
+          "pct": -0.0592,
           "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-16",
+    "trimSite": "SEL",
+    "verifyLog": [
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "site",
+        "host": "jimellishyundai.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 15893,
+        "price": 27193
+      },
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "usedelectricvehicles.com",
+        "trim": "SEL",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 15893,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "H11495",
+    "trimSearch": "SEL",
+    "powertrainSearch": "electric",
+    "exitReason": "unseen"
+  },
+  {
+    "id": "api-km8kn4de2ru233449",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "SEL",
+    "trimFeed": "SEL",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "SEL 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "0.0L 0Cyl electric",
+    "year": 2024,
+    "mileage": 21774,
+    "price": 23990,
+    "priceBasis": "listing",
+    "dealer": "Potamkin Hyundai",
+    "dealerId": "d_a231e6b45e6ae710",
+    "distanceMi": 18,
+    "state": "GA",
+    "city": "Lilburn",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Lucid Blue",
+    "interiorColor": "Gray",
+    "vin": "KM8KN4DE2RU233449",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.potamkinatlanta.com/inventory/used-2024-hyundai-ioniq-5-sel-rwd-sport-utility-km8kn4de2ru233449/?srsltid=AYCX9vIYA8ldF3pNONZ0oL8NxpMR5Dz92BpQvy9524COmTcUoQ0PZQCt",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KN4DE2RU233449&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KN4DE2RU233449-1.jpg",
+    "photoCount": 35,
+    "baseMsrp": 47400,
+    "squishVin": "KM8KN4DERU",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": true,
+    "firstSeen": "2026-11-02",
+    "lastSeen": "2026-11-23",
+    "listedDays": 26,
+    "priceHistory": [
+      {
+        "date": "2026-11-02",
+        "price": 26138
+      },
+      {
+        "date": "2026-11-09",
+        "price": 24990
+      },
+      {
+        "date": "2026-11-16",
+        "price": 25138
+      },
+      {
+        "date": "2026-11-23",
+        "price": 23990
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.977,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 24318,
+      "expected": 24562,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -572,
+      "dealPct": -0.0233,
+      "rating": "fair",
+      "dealScore": 0.735,
+      "basis": "cohort",
+      "cohortN": 34,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 26,
+        "cohortMedianDaysListed": 25,
+        "priceDrop": {
+          "total": 2148,
+          "pct": -0.0822,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -1376,7 +2220,8 @@
       }
     ],
     "urlOrigin": "search",
-    "trimSearch": "SEL"
+    "trimSearch": "SEL",
+    "exitReason": "unseen"
   },
   {
     "id": "api-km8kn4de3ru233251",
@@ -1395,7 +2240,7 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 30640,
-    "price": 22600,
+    "price": 22085,
     "priceBasis": "listing",
     "dealer": "VC Cars Gwinnett",
     "dealerId": "d_553e6638aa79596a",
@@ -1411,18 +2256,18 @@
     "url": "https://vccarsg.com/vdp/24276578/Used-2024-Hyundai-Ioniq-5-SEL-for-sale-in-Duluth-GA-30096",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KN4DE3RU233251&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KM8KN4DE3RU233251-1.jpg",
-    "photoCount": 37,
+    "photoCount": 76,
     "baseMsrp": 47400,
     "squishVin": "KM8KN4DERU",
     "accidentCount": 1,
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Personal Use",
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-11-09",
-    "listedDays": 61,
+    "lastSeen": "2026-11-30",
+    "listedDays": 83,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -1431,6 +2276,18 @@
       {
         "date": "2026-11-09",
         "price": 22600
+      },
+      {
+        "date": "2026-11-16",
+        "price": 23649
+      },
+      {
+        "date": "2026-11-23",
+        "price": 22600
+      },
+      {
+        "date": "2026-11-30",
+        "price": 22085
       }
     ],
     "sellerType": "independent",
@@ -1442,16 +2299,40 @@
     "powertrainConflict": false,
     "plantCountry": "South Korea",
     "plantSource": "vin1",
-    "trimConfidence": 0.772,
+    "trimConfidence": 0.92,
     "trimVerifiedBy": "search",
-    "trimFlagged": true,
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 23366,
+      "expected": 21964,
+      "adjustments": {
+        "accidents": -0.07,
+        "oneOwner": 0.01
+      },
+      "dealDelta": 121,
+      "dealPct": 0.0055,
+      "rating": "fair",
+      "dealScore": 0.529,
+      "basis": "cohort",
+      "cohortN": 34,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 83,
+        "cohortMedianDaysListed": 25,
+        "priceDrop": {
+          "total": 1564,
+          "pct": -0.0661,
+          "drops": 3
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-11-09",
+    "searchedAt": "2026-11-24",
     "trimSearch": "SEL",
     "verifyLog": [
       {
@@ -1464,8 +2345,31 @@
         "strength": "snippet",
         "mileage": null,
         "price": null
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "SEL",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 30640,
+        "price": null
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "truecar.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
       }
-    ]
+    ],
+    "powertrainSearch": "electric"
   },
   {
     "id": "api-km8kn4de3ru265181",
@@ -1580,7 +2484,7 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-21",
     "lastSeen": "2026-11-09",
     "listedDays": 30,
@@ -1614,20 +2518,20 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25298,
-      "expected": 25298,
+      "marketValue": 25641,
+      "expected": 25641,
       "adjustments": {},
-      "dealDelta": 319,
-      "dealPct": 0.0126,
+      "dealDelta": -24,
+      "dealPct": -0.0009,
       "rating": "fair",
-      "dealScore": 0.333,
+      "dealScore": 0.588,
       "basis": "cohort",
-      "cohortN": 15,
+      "cohortN": 34,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 30,
-        "cohortMedianDaysListed": 16,
+        "cohortMedianDaysListed": 25,
         "priceDrop": {
           "total": 726,
           "pct": -0.0276,
@@ -1652,7 +2556,110 @@
         "price": 27087
       }
     ],
-    "stock": "H11463"
+    "stock": "H11463",
+    "exitReason": "unseen"
+  },
+  {
+    "id": "api-km8kn4de3ru330871",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "SEL",
+    "trimFeed": "SEL",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "SEL 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "0.0L 0Cyl electric",
+    "year": 2024,
+    "mileage": 18430,
+    "price": 25482,
+    "priceBasis": "listing",
+    "dealer": "Jim Ellis Hyundai Jim Ellis Auto Dealerships Commercial Division",
+    "dealerId": "d_a9774011dfd1b527",
+    "distanceMi": 12,
+    "state": "GA",
+    "city": "Atlanta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Green",
+    "interiorColor": "Black",
+    "vin": "KM8KN4DE3RU330871",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.jimellishyundai.com/inventory/used-2024-hyundai-ioniq-5-sel-rear-wheel-drive-sport-utility-km8kn4de3ru330871/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KN4DE3RU330871&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KN4DE3RU330871-1.jpg",
+    "photoCount": 28,
+    "baseMsrp": 47400,
+    "squishVin": "KM8KN4DERU",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-30",
+    "lastSeen": "2026-12-01",
+    "listedDays": 7,
+    "priceHistory": [
+      {
+        "date": "2026-11-30",
+        "price": 25482
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.935,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 24677,
+      "expected": 24677,
+      "adjustments": {},
+      "dealDelta": 805,
+      "dealPct": 0.0326,
+      "rating": "fair",
+      "dealScore": 0.412,
+      "basis": "cohort",
+      "cohortN": 34,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 7,
+        "cohortMedianDaysListed": 25,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSite": "SEL",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "site",
+        "host": "jimellishyundai.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": 24995
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "H11510"
   },
   {
     "id": "api-km8kn4de4ru266811",
@@ -1695,7 +2702,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-11-09",
     "listedDays": 5,
@@ -1722,7 +2729,160 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-11-09"
+    "searchedAt": "2026-11-09",
+    "exitReason": "unseen"
+  },
+  {
+    "id": "api-km8kn4de4ru331186",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "SEL",
+    "trimFeed": "SEL",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "SEL 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 12051,
+    "price": 25790,
+    "priceBasis": "listing",
+    "dealer": "Potamkin Hyundai",
+    "dealerId": "d_a231e6b45e6ae710",
+    "distanceMi": 18,
+    "state": "GA",
+    "city": "Lilburn",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Cyber Gray",
+    "interiorColor": "Black",
+    "vin": "KM8KN4DE4RU331186",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.potamkinatlanta.com/inventory/used-2024-hyundai-ioniq-5-sel-rwd-sport-utility-km8kn4de4ru331186/?srsltid=AY6E960iJtXiKcpXOWPQqNQcBx-f65SpVuw4AYquOzzF5ABF4s09sZNC",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KN4DE4RU331186&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KN4DE4RU331186-1.jpg",
+    "photoCount": 37,
+    "baseMsrp": 47400,
+    "squishVin": "KM8KN4DERU",
+    "accidentCount": 1,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-12-01",
+    "listedDays": 23,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 27138
+      },
+      {
+        "date": "2026-11-23",
+        "price": 25990
+      },
+      {
+        "date": "2026-11-30",
+        "price": 25790
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.992,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 25363,
+      "expected": 23841,
+      "adjustments": {
+        "accidents": -0.07,
+        "oneOwner": 0.01
+      },
+      "dealDelta": 1949,
+      "dealPct": 0.0818,
+      "rating": "high",
+      "dealScore": 0.147,
+      "basis": "cohort",
+      "cohortN": 34,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 23,
+        "cohortMedianDaysListed": 25,
+        "priceDrop": {
+          "total": 1348,
+          "pct": -0.0497,
+          "drops": 2
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSearch": "SEL",
+    "verifyLog": [
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "carsaver.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "site",
+        "host": "potamkinatlanta.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "pointev.com",
+        "trim": "SEL",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "SEL",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "trimSite": "SEL",
+    "urlOrigin": "search",
+    "powertrainSearch": "electric"
   },
   {
     "id": "api-km8kn4de5ru325994",
@@ -1741,7 +2901,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2024,
     "mileage": 18704,
-    "price": 21000,
+    "price": 20500,
     "priceBasis": "listing",
     "dealer": "Gas Charged Motors",
     "dealerId": "d_c6dc7bf3edb8e59c",
@@ -1757,7 +2917,7 @@
     "url": "https://www.autolist.com/hyundai-ioniq+5#vin=KM8KN4DE5RU325994",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KN4DE5RU325994&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KM8KN4DE5RU325994-1.jpg",
-    "photoCount": 1,
+    "photoCount": 53,
     "baseMsrp": 47400,
     "squishVin": "KM8KN4DERU",
     "accidentCount": null,
@@ -1765,14 +2925,18 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 12,
+    "lastSeen": "2026-11-16",
+    "listedDays": 19,
     "priceHistory": [
       {
         "date": "2026-11-09",
         "price": 21000
+      },
+      {
+        "date": "2026-11-16",
+        "price": 20500
       }
     ],
     "sellerType": "independent",
@@ -1792,7 +2956,144 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-11-09"
+    "searchedAt": "2026-11-16",
+    "exitReason": "unseen"
+  },
+  {
+    "id": "api-km8kn4de6ru249024",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "SEL",
+    "trimFeed": "SEL",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "SEL 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "0.0L 0Cyl electric",
+    "year": 2024,
+    "mileage": 22674,
+    "price": 22000,
+    "priceBasis": "listing",
+    "dealer": "Gas Charged Motors",
+    "dealerId": "d_c6dc7bf3edb8e59c",
+    "distanceMi": 16,
+    "state": "GA",
+    "city": "Marietta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Blue",
+    "interiorColor": "Gray",
+    "vin": "KM8KN4DE6RU249024",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://gaschargedmotors.com/hyundai/ioniq-5",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KN4DE6RU249024&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KN4DE6RU249024-1.jpg",
+    "photoCount": 52,
+    "baseMsrp": 47400,
+    "squishVin": "KM8KN4DERU",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-12-01",
+    "listedDays": 24,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 22000
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.992,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 24222,
+      "expected": 24222,
+      "adjustments": {},
+      "dealDelta": -2222,
+      "dealPct": -0.0917,
+      "rating": "good",
+      "dealScore": 0.882,
+      "basis": "cohort",
+      "cohortN": 34,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 24,
+        "cohortMedianDaysListed": 25,
+        "negotiability": "medium"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSite": "SEL",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "site",
+        "host": "gaschargedmotors.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "vinassessment.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "jdpower.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "cars.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "RU249024",
+    "trimSearch": "SEL"
   },
   {
     "id": "api-km8kn4de6ru285635",
@@ -1861,23 +3162,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25088,
-      "expected": 25339,
+      "marketValue": 24738,
+      "expected": 24986,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -2655,
-      "dealPct": -0.1048,
-      "rating": "great",
-      "dealScore": 0.933,
+      "dealDelta": -2302,
+      "dealPct": -0.0921,
+      "rating": "good",
+      "dealScore": 0.882,
       "basis": "cohort",
-      "cohortN": 15,
+      "cohortN": 34,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 36,
-        "cohortMedianDaysListed": 16,
-        "negotiability": "high"
+        "cohortMedianDaysListed": 25,
+        "negotiability": "medium"
       },
       "trust": "verified"
     },
@@ -2026,7 +3327,7 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-21",
     "lastSeen": "2026-11-09",
     "listedDays": 30,
@@ -2060,20 +3361,20 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25237,
-      "expected": 25237,
+      "marketValue": 25378,
+      "expected": 25378,
       "adjustments": {},
-      "dealDelta": 17,
-      "dealPct": 0.0007,
+      "dealDelta": -124,
+      "dealPct": -0.0049,
       "rating": "fair",
-      "dealScore": 0.467,
+      "dealScore": 0.618,
       "basis": "cohort",
-      "cohortN": 15,
+      "cohortN": 34,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 30,
-        "cohortMedianDaysListed": 16,
+        "cohortMedianDaysListed": 25,
         "priceDrop": {
           "total": 1539,
           "pct": -0.0574,
@@ -2098,7 +3399,8 @@
         "price": 27021
       }
     ],
-    "stock": "Fee"
+    "stock": "Fee",
+    "exitReason": "unseen"
   },
   {
     "id": "api-km8kn4de6ru327012",
@@ -2117,7 +3419,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2024,
     "mileage": 12660,
-    "price": 22500,
+    "price": 22000,
     "priceBasis": "listing",
     "dealer": "Gas Charged Motors",
     "dealerId": "d_c6dc7bf3edb8e59c",
@@ -2130,25 +3432,29 @@
     "interiorColor": "Black",
     "vin": "KM8KN4DE6RU327012",
     "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
-    "url": "https://www.autolist.com/hyundai-ioniq+5#vin=KM8KN4DE6RU327012",
+    "url": "https://gaschargedmotors.com/inventory/used-2024-hyundai-ioniq-5-sel-long-range-km8kn4de6ru327012-in-marietta-ga",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KN4DE6RU327012&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KM8KN4DE6RU327012-1.jpg",
-    "photoCount": 1,
+    "photoCount": 50,
     "baseMsrp": 47400,
     "squishVin": "KM8KN4DERU",
     "accidentCount": null,
     "ownerCount": null,
     "oneOwner": null,
     "usageType": null,
-    "flagged": true,
-    "gone": false,
+    "flagged": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 12,
+    "lastSeen": "2026-11-24",
+    "listedDays": 26,
     "priceHistory": [
       {
         "date": "2026-11-09",
         "price": 22500
+      },
+      {
+        "date": "2026-11-16",
+        "price": 22000
       }
     ],
     "sellerType": "independent",
@@ -2159,16 +3465,37 @@
     "powertrainConflict": false,
     "plantCountry": "South Korea",
     "plantSource": "vin1",
-    "trimConfidence": 0.772,
-    "trimVerifiedBy": "search",
-    "trimFlagged": true,
+    "trimConfidence": 0.977,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 25297,
+      "expected": 25297,
+      "adjustments": {},
+      "dealDelta": -3297,
+      "dealPct": -0.1303,
+      "rating": "great",
+      "dealScore": 1.0,
+      "basis": "cohort",
+      "cohortN": 34,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 26,
+        "cohortMedianDaysListed": 25,
+        "priceDrop": {
+          "total": 500,
+          "pct": -0.0222,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-11-09",
+    "searchedAt": "2026-11-24",
     "trimSearch": "SEL",
     "verifyLog": [
       {
@@ -2181,11 +3508,224 @@
         "strength": "snippet",
         "mileage": null,
         "price": null
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "site",
+        "host": "gaschargedmotors.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "trimSite": "SEL",
+    "urlOrigin": "search",
+    "exitReason": "unseen"
+  },
+  {
+    "id": "api-km8kn4de7ru246083",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Limited",
+    "trimFeed": "SEL",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "SEL 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "0.0L 0Cyl electric",
+    "year": 2024,
+    "mileage": 29035,
+    "price": 20000,
+    "priceBasis": "listing",
+    "dealer": "Gas Charged Motors",
+    "dealerId": "d_c6dc7bf3edb8e59c",
+    "distanceMi": 16,
+    "state": "GA",
+    "city": "Marietta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Blue",
+    "interiorColor": "Gray",
+    "vin": "KM8KN4DE7RU246083",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "#-8840815696547813257",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KN4DE7RU246083&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KN4DE7RU246083-1.jpg",
+    "photoCount": 52,
+    "baseMsrp": 47400,
+    "squishVin": "KM8KN4DERU",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": true,
+    "gone": true,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-11-24",
+    "listedDays": 17,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 20000
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.65,
+    "trimVerifiedBy": "search",
+    "trimFlagged": true,
+    "trimConflict": true,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-11-24",
+    "trimSearch": "Limited",
+    "verifyLog": [
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "Limited",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "exitReason": "unseen"
+  },
+  {
+    "id": "api-km8kn4de7ru279309",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "SEL",
+    "trimFeed": "SEL",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "SEL 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "Electric Motor",
+    "year": 2024,
+    "mileage": 20344,
+    "price": 23764,
+    "priceBasis": "listing",
+    "dealer": "ALM Hyundai West",
+    "dealerId": "d_30a10eb0419e477e",
+    "distanceMi": 14,
+    "state": "GA",
+    "city": "Lithia Springs",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Blue",
+    "interiorColor": "Black",
+    "vin": "KM8KN4DE7RU279309",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.hyundaimacon.com/inventory/used-2024-hyundai-ioniq-5-sel-rwd-4d-sport-utility-km8kn4de7ru279309/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KN4DE7RU279309&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KN4DE7RU279309-1.jpg",
+    "photoCount": 20,
+    "baseMsrp": 47400,
+    "squishVin": "KM8KN4DERU",
+    "accidentCount": 1,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Corporate Fleet",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-30",
+    "lastSeen": "2026-12-01",
+    "listedDays": 17,
+    "priceHistory": [
+      {
+        "date": "2026-11-30",
+        "price": 23764
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 24472,
+      "expected": 23004,
+      "adjustments": {
+        "accidents": -0.07,
+        "oneOwner": 0.01
+      },
+      "dealDelta": 760,
+      "dealPct": 0.0331,
+      "rating": "fair",
+      "dealScore": 0.412,
+      "basis": "cohort",
+      "cohortN": 34,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 17,
+        "cohortMedianDaysListed": 25,
+        "negotiability": "medium"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSearch": "SEL",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
       }
     ]
   },
   {
-    "id": "api-km8kn4de7ru300112",
+    "id": "api-km8kn4de7ru294800",
     "discoveredBy": "auto.dev",
     "seenBy": [
       "auto.dev"
@@ -2200,39 +3740,43 @@
     "drivetrain": "RWD",
     "engine": "0.0L 0Cyl electric",
     "year": 2024,
-    "mileage": 29310,
-    "price": 21000,
+    "mileage": 20893,
+    "price": 24196,
     "priceBasis": "listing",
-    "dealer": "Gas Charged Motors",
-    "dealerId": "d_c6dc7bf3edb8e59c",
-    "distanceMi": 16,
+    "dealer": "EchoPark Automotive Atlanta Duluth",
+    "dealerId": "d_bb9c5094e1906d91",
+    "distanceMi": 21,
     "state": "GA",
-    "city": "Marietta",
+    "city": "Duluth",
     "cpo": "none",
     "cpoFeed": false,
-    "exteriorColor": "Gray",
+    "exteriorColor": "Blue",
     "interiorColor": "Black",
-    "vin": "KM8KN4DE7RU300112",
+    "vin": "KM8KN4DE7RU294800",
     "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
-    "url": "https://www.autolist.com/hyundai-ioniq+5#vin=KM8KN4DE7RU300112",
-    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KN4DE7RU300112&partner=FRD_2",
-    "primaryImage": "https://retail.photos.vin/KM8KN4DE7RU300112-1.jpg",
-    "photoCount": 1,
+    "url": "https://sonicvipservices.com/used/Hyundai/2024-Hyundai-IONIQ-5-ccc97752ac183240e7a60a6f726693f6.htm",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KN4DE7RU294800&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KN4DE7RU294800-1.jpg",
+    "photoCount": 64,
     "baseMsrp": 47400,
     "squishVin": "KM8KN4DERU",
-    "accidentCount": null,
-    "ownerCount": null,
-    "oneOwner": null,
-    "usageType": null,
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
     "flagged": true,
-    "gone": false,
-    "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 17,
+    "gone": true,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-11-23",
+    "listedDays": 19,
     "priceHistory": [
       {
-        "date": "2026-11-09",
-        "price": 21000
+        "date": "2026-11-16",
+        "price": 24496
+      },
+      {
+        "date": "2026-11-23",
+        "price": 24196
       }
     ],
     "sellerType": "independent",
@@ -2252,7 +3796,265 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-11-09"
+    "searchedAt": "2026-11-24",
+    "exitReason": "unseen"
+  },
+  {
+    "id": "api-km8kn4de7ru300112",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "SEL",
+    "trimFeed": "SEL",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "SEL 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "0.0L 0Cyl electric",
+    "year": 2024,
+    "mileage": 29324,
+    "price": 21000,
+    "priceBasis": "listing",
+    "dealer": "Gas Charged Motors",
+    "dealerId": "d_c6dc7bf3edb8e59c",
+    "distanceMi": 16,
+    "state": "GA",
+    "city": "Marietta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Gray",
+    "interiorColor": "Black",
+    "vin": "KM8KN4DE7RU300112",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. Relisted; back in feed.",
+    "url": "https://gaschargedmotors.com/inventory/used-2024-hyundai-ioniq-5-sel-long-range-km8kn4de7ru300112-in-marietta-ga?stocknum=RU300112&atc_ownerid=75875911&utm_source=autotrader.com&utm_medium=referral&utm_campaign=autotrader_listings",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KN4DE7RU300112&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KN4DE7RU300112-1.jpg",
+    "photoCount": 53,
+    "baseMsrp": 47400,
+    "squishVin": "KM8KN4DERU",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-09",
+    "lastSeen": "2026-12-01",
+    "listedDays": 38,
+    "priceHistory": [
+      {
+        "date": "2026-11-09",
+        "price": 21000
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.992,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 23508,
+      "expected": 23508,
+      "adjustments": {},
+      "dealDelta": -2508,
+      "dealPct": -0.1067,
+      "rating": "great",
+      "dealScore": 0.912,
+      "basis": "cohort",
+      "cohortN": 34,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 38,
+        "cohortMedianDaysListed": 25,
+        "negotiability": "high"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSite": "SEL",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "site",
+        "host": "gaschargedmotors.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "autostoday.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 29310,
+        "price": 22000
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "jdpower.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 29310,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "trimSearch": "SEL"
+  },
+  {
+    "id": "api-km8kn4de7ru330940",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "SEL",
+    "trimFeed": "SEL",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "SEL 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "0.0L 0Cyl electric",
+    "year": 2024,
+    "mileage": 21052,
+    "price": 24196,
+    "priceBasis": "listing",
+    "dealer": "EchoPark Automotive Atlanta Duluth",
+    "dealerId": "d_bb9c5094e1906d91",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Duluth",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Blue",
+    "interiorColor": "Gray",
+    "vin": "KM8KN4DE7RU330940",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://sonicvipservices.com/used/Hyundai/2024-Hyundai-IONIQ-5-f633a7d4ac185c6baa6b7e460e69f8c4.htm",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KN4DE7RU330940&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KN4DE7RU330940-1.jpg",
+    "photoCount": 64,
+    "baseMsrp": 47400,
+    "squishVin": "KM8KN4DERU",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-23",
+    "lastSeen": "2026-12-01",
+    "listedDays": 14,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 24496
+      },
+      {
+        "date": "2026-11-30",
+        "price": 24196
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 24396,
+      "expected": 24640,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -444,
+      "dealPct": -0.018,
+      "rating": "fair",
+      "dealScore": 0.706,
+      "basis": "cohort",
+      "cohortN": 34,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 14,
+        "cohortMedianDaysListed": 25,
+        "priceDrop": {
+          "total": 300,
+          "pct": -0.0122,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSearch": "SEL",
+    "verifyLog": [
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "cars.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 21052,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "SE",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-km8kn4de7ru333868",
@@ -2320,23 +4122,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24906,
-      "expected": 23412,
+      "marketValue": 23958,
+      "expected": 22521,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 79,
-      "dealPct": 0.0034,
+      "dealDelta": 970,
+      "dealPct": 0.0431,
       "rating": "fair",
-      "dealScore": 0.4,
+      "dealScore": 0.324,
       "basis": "cohort",
-      "cohortN": 15,
+      "cohortN": 34,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 6,
-        "cohortMedianDaysListed": 16,
+        "cohortMedianDaysListed": 25,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -2413,7 +4215,7 @@
     "oneOwner": true,
     "usageType": "Lease",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-11-09",
     "listedDays": 12,
@@ -2442,22 +4244,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25292,
-      "expected": 25545,
+      "marketValue": 25614,
+      "expected": 25870,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 445,
-      "dealPct": 0.0174,
+      "dealDelta": 120,
+      "dealPct": 0.0046,
       "rating": "fair",
-      "dealScore": 0.267,
+      "dealScore": 0.559,
       "basis": "cohort",
-      "cohortN": 15,
+      "cohortN": 34,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 12,
-        "cohortMedianDaysListed": 16,
+        "cohortMedianDaysListed": 25,
         "priceDrop": {
           "total": 1148,
           "pct": -0.0423,
@@ -2495,6 +4297,235 @@
     ],
     "urlOrigin": "search",
     "stock": "336477K",
+    "trimSearch": "SEL",
+    "powertrainSearch": "electric",
+    "exitReason": "unseen"
+  },
+  {
+    "id": "api-km8kn4de8ru269176",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "SEL",
+    "trimFeed": "SEL",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "SEL 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "0.0L 0Cyl electric",
+    "year": 2024,
+    "mileage": 7182,
+    "price": 26793,
+    "priceBasis": "listing",
+    "dealer": "Jim Ellis Hyundai Jim Ellis Auto Dealerships Commercial Division",
+    "dealerId": "d_a9774011dfd1b527",
+    "distanceMi": 12,
+    "state": "GA",
+    "city": "Atlanta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Blue",
+    "interiorColor": "Gray",
+    "vin": "KM8KN4DE8RU269176",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.jimellishyundai.com/inventory/used-2024-hyundai-ioniq-5-sel-rear-wheel-drive-sport-utility-km8kn4de8ru269176/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KN4DE8RU269176&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KN4DE8RU269176-1.jpg",
+    "photoCount": 21,
+    "baseMsrp": 47400,
+    "squishVin": "KM8KN4DERU",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-30",
+    "lastSeen": "2026-12-01",
+    "listedDays": 6,
+    "priceHistory": [
+      {
+        "date": "2026-11-30",
+        "price": 26793
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.935,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 25885,
+      "expected": 25885,
+      "adjustments": {},
+      "dealDelta": 908,
+      "dealPct": 0.0351,
+      "rating": "fair",
+      "dealScore": 0.382,
+      "basis": "cohort",
+      "cohortN": 34,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 6,
+        "cohortMedianDaysListed": 25,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSite": "SEL",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "site",
+        "host": "jimellishyundai.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 7182,
+        "price": 26793
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "H11512"
+  },
+  {
+    "id": "api-km8kn4de8ru307571",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "SEL",
+    "trimFeed": "SEL",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "SEL 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 25661,
+    "price": 25171,
+    "priceBasis": "listing",
+    "dealer": "Rick Case Hyundai of Duluth",
+    "dealerId": "d_e6613fd079182646",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Duluth",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "White",
+    "interiorColor": "Black",
+    "vin": "KM8KN4DE8RU307571",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.rickcasekiaduluth.com/electric-used/Hyundai/2024-Hyundai-IONIQ-5-c176d9fbac1812ae70a5a85587be6bf8.htm",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KN4DE8RU307571&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KN4DE8RU307571-1.jpg",
+    "photoCount": 30,
+    "baseMsrp": 47400,
+    "squishVin": "KM8KN4DERU",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-11-30",
+    "listedDays": 21,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 26170
+      },
+      {
+        "date": "2026-11-23",
+        "price": 25171
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.977,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 23901,
+      "expected": 24140,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": 1031,
+      "dealPct": 0.0427,
+      "rating": "fair",
+      "dealScore": 0.265,
+      "basis": "cohort",
+      "cohortN": 34,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 21,
+        "cohortMedianDaysListed": 25,
+        "priceDrop": {
+          "total": 999,
+          "pct": -0.0382,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-16",
+    "trimSite": "SEL",
+    "powertrainSite": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "site",
+        "host": "rickcasekiaduluth.com",
+        "trim": "SEL",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": 24991
+      },
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "pointev.com",
+        "trim": "SEL",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
     "trimSearch": "SEL",
     "powertrainSearch": "electric"
   },
@@ -2571,6 +4602,120 @@
     "exitReason": "unseen"
   },
   {
+    "id": "api-km8kn4de9ru248577",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "SEL",
+    "trimFeed": "SEL",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "SEL 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "0.0L 0Cyl electric",
+    "year": 2024,
+    "mileage": 12570,
+    "price": 23500,
+    "priceBasis": "listing",
+    "dealer": "Gas Charged Motors",
+    "dealerId": "d_c6dc7bf3edb8e59c",
+    "distanceMi": 16,
+    "state": "GA",
+    "city": "Marietta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Gray",
+    "interiorColor": "Gray",
+    "vin": "KM8KN4DE9RU248577",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://gaschargedmotors.com/inventory/page/2",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KN4DE9RU248577&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KN4DE9RU248577-1.jpg",
+    "photoCount": 53,
+    "baseMsrp": 47400,
+    "squishVin": "KM8KN4DERU",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-12-01",
+    "listedDays": 24,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 23500
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.977,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 25307,
+      "expected": 25307,
+      "adjustments": {},
+      "dealDelta": -1807,
+      "dealPct": -0.0714,
+      "rating": "good",
+      "dealScore": 0.824,
+      "basis": "cohort",
+      "cohortN": 34,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 24,
+        "cohortMedianDaysListed": 25,
+        "negotiability": "medium"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSite": "SEL",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "site",
+        "host": "gaschargedmotors.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "jdpower.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "RU248577",
+    "trimSearch": "SEL"
+  },
+  {
     "id": "api-km8kn4de9ru257828",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -2641,20 +4786,20 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24985,
-      "expected": 24985,
+      "marketValue": 24297,
+      "expected": 24297,
       "adjustments": {},
-      "dealDelta": -220,
-      "dealPct": -0.0088,
+      "dealDelta": 468,
+      "dealPct": 0.0193,
       "rating": "fair",
-      "dealScore": 0.533,
+      "dealScore": 0.5,
       "basis": "cohort",
-      "cohortN": 15,
+      "cohortN": 34,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 22,
-        "cohortMedianDaysListed": 16,
+        "cohortMedianDaysListed": 25,
         "priceDrop": {
           "total": 311,
           "pct": -0.0124,
@@ -2683,6 +4828,245 @@
     "exitReason": "unseen"
   },
   {
+    "id": "api-km8kn4de9ru268926",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "SEL",
+    "trimFeed": "SEL",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "SEL 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "0.0L",
+    "year": 2024,
+    "mileage": 604,
+    "price": 29998,
+    "priceBasis": "listing",
+    "dealer": "CarMax Southlake",
+    "dealerId": "d_8a5eb62381ed2263",
+    "distanceMi": 15,
+    "state": "GA",
+    "city": "Stockbridge",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Black",
+    "interiorColor": "Black",
+    "vin": "KM8KN4DE9RU268926",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.carmax.com/car/29101034",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KN4DE9RU268926&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KN4DE9RU268926-1.jpg",
+    "photoCount": 30,
+    "baseMsrp": 47400,
+    "squishVin": "KM8KN4DERU",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": false,
+    "gone": true,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-11-16",
+    "listedDays": 3,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 29998
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 26592,
+      "expected": 26592,
+      "adjustments": {},
+      "dealDelta": 3406,
+      "dealPct": 0.1281,
+      "rating": "overpriced",
+      "dealScore": 0.029,
+      "basis": "cohort",
+      "cohortN": 34,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 3,
+        "cohortMedianDaysListed": 25,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-16",
+    "trimSearch": "SEL",
+    "verifyLog": [
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "autohelperbot.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": 714
+      },
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "truecar.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "exitReason": "unseen"
+  },
+  {
+    "id": "api-km8kn4de9ru284317",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "SEL",
+    "trimFeed": "SEL",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "SEL 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 24572,
+    "price": 24957,
+    "priceBasis": "listing",
+    "dealer": "Magnetism Motors",
+    "dealerId": "d_417190c5d06cba6a",
+    "distanceMi": 23,
+    "state": "GA",
+    "city": "Lawrenceville",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "White",
+    "interiorColor": "Black",
+    "vin": "KM8KN4DE9RU284317",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.magnetismmotors.com/used-hyundai/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KN4DE9RU284317&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KN4DE9RU284317-1.jpg",
+    "photoCount": 2,
+    "baseMsrp": 47400,
+    "squishVin": "KM8KN4DERU",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-23",
+    "lastSeen": "2026-12-01",
+    "listedDays": 37,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 24957
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.977,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 24018,
+      "expected": 24258,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": 699,
+      "dealPct": 0.0288,
+      "rating": "fair",
+      "dealScore": 0.441,
+      "basis": "cohort",
+      "cohortN": 34,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 37,
+        "cohortMedianDaysListed": 25,
+        "negotiability": "medium"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSite": "SEL",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "site",
+        "host": "magnetismmotors.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": 24957
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "cars.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "RU284317",
+    "trimSearch": "SEL"
+  },
+  {
     "id": "api-km8kn4de9ru306199",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -2699,7 +5083,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2024,
     "mileage": 51316,
-    "price": 20000,
+    "price": 19500,
     "priceBasis": "listing",
     "dealer": "Gas Charged Motors",
     "dealerId": "d_c6dc7bf3edb8e59c",
@@ -2712,21 +5096,21 @@
     "interiorColor": "Black",
     "vin": "KM8KN4DE9RU306199",
     "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
-    "url": "https://www.autolist.com/hyundai-ioniq+5#vin=KM8KN4DE9RU306199",
+    "url": "https://gaschargedmotors.com/inventory/used-2024-hyundai-ioniq-5-sel-km8kn4de9ru306199-in-marietta-ga",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KN4DE9RU306199&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KM8KN4DE9RU306199-1.jpg",
-    "photoCount": 1,
+    "photoCount": 51,
     "baseMsrp": 47400,
     "squishVin": "KM8KN4DERU",
     "accidentCount": null,
     "ownerCount": null,
     "oneOwner": null,
     "usageType": null,
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-11-09",
-    "listedDays": 89,
+    "lastSeen": "2026-11-30",
+    "listedDays": 110,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -2735,10 +5119,14 @@
       {
         "date": "2026-11-09",
         "price": 20000
+      },
+      {
+        "date": "2026-11-16",
+        "price": 19500
       }
     ],
     "sellerType": "independent",
-    "urlOrigin": "stored",
+    "urlOrigin": "search",
     "powertrainVin": "electric",
     "powertrainConfidence": 1.0,
     "powertrainVerifiedBy": "single",
@@ -2746,16 +5134,63 @@
     "powertrainConflict": false,
     "plantCountry": "South Korea",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
-    "trimFlagged": true,
+    "trimConfidence": 0.977,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 21146,
+      "expected": 21146,
+      "adjustments": {},
+      "dealDelta": -1646,
+      "dealPct": -0.0778,
+      "rating": "good",
+      "dealScore": 0.824,
+      "basis": "cohort",
+      "cohortN": 34,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 110,
+        "cohortMedianDaysListed": 25,
+        "priceDrop": {
+          "total": 1500,
+          "pct": -0.0714,
+          "drops": 2
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-11-09"
+    "searchedAt": "2026-11-24",
+    "trimSite": "SEL",
+    "verifyLog": [
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "site",
+        "host": "gaschargedmotors.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "cars.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "trimSearch": "SEL"
   },
   {
     "id": "api-km8kn4dexru240228",
@@ -2777,7 +5212,7 @@
     "price": 28998,
     "priceBasis": "listing",
     "dealer": "CarMax Lithia Springs",
-    "dealerId": null,
+    "dealerId": "d_3b08986731308aca",
     "distanceMi": 13,
     "state": "GA",
     "city": "Lithia Springs",
@@ -2790,7 +5225,7 @@
     "url": "https://www.carmax.com/car/29199271",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KN4DEXRU240228&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KM8KN4DEXRU240228-1.jpg",
-    "photoCount": 1,
+    "photoCount": 30,
     "baseMsrp": 47400,
     "squishVin": "KM8KN4DERU",
     "accidentCount": 0,
@@ -2800,8 +5235,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 6,
+    "lastSeen": "2026-12-01",
+    "listedDays": 27,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -2816,8 +5251,8 @@
     "powertrainConflict": false,
     "plantCountry": "South Korea",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
+    "trimConfidence": 0.772,
+    "trimVerifiedBy": "search",
     "trimFlagged": true,
     "trimConflict": false,
     "comboConflict": false,
@@ -2825,7 +5260,32 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-11-09"
+    "searchedAt": "2026-12-01",
+    "trimSearch": "SEL",
+    "verifyLog": [
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "N",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 5657,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-km8kn4dexru248894",
@@ -2915,7 +5375,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2024,
     "mileage": 44446,
-    "price": 22486,
+    "price": 21396,
     "priceBasis": "listing",
     "dealer": "EchoPark Automotive Atlanta Duluth",
     "dealerId": "d_bb9c5094e1906d91",
@@ -2931,7 +5391,7 @@
     "url": "https://sonicvipservices.com/used/Hyundai/2024-Hyundai-IONIQ-5-84c2896fac183a39cb575a2fd98def31.htm",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KN4DEXRU262391&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KM8KN4DEXRU262391-1.jpg",
-    "photoCount": 1,
+    "photoCount": 66,
     "baseMsrp": 47400,
     "squishVin": "KM8KN4DERU",
     "accidentCount": 0,
@@ -2941,8 +5401,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-09",
-    "listedDays": 11,
+    "lastSeen": "2026-11-30",
+    "listedDays": 41,
     "priceHistory": [
       {
         "date": "2026-11-02",
@@ -2951,6 +5411,18 @@
       {
         "date": "2026-11-09",
         "price": 22486
+      },
+      {
+        "date": "2026-11-16",
+        "price": 22196
+      },
+      {
+        "date": "2026-11-23",
+        "price": 21896
+      },
+      {
+        "date": "2026-11-30",
+        "price": 21396
       }
     ],
     "sellerType": "independent",
@@ -2968,23 +5440,28 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24423,
-      "expected": 24667,
+      "marketValue": 21884,
+      "expected": 22103,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -2181,
-      "dealPct": -0.0884,
-      "rating": "good",
-      "dealScore": 0.867,
+      "dealDelta": -707,
+      "dealPct": -0.032,
+      "rating": "fair",
+      "dealScore": 0.765,
       "basis": "cohort",
-      "cohortN": 15,
+      "cohortN": 34,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 11,
-        "cohortMedianDaysListed": 16,
-        "negotiability": "low"
+        "listedDays": 41,
+        "cohortMedianDaysListed": 25,
+        "priceDrop": {
+          "total": 601,
+          "pct": -0.0273,
+          "drops": 3
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -3119,7 +5596,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2024,
     "mileage": 36785,
-    "price": 21000,
+    "price": 20500,
     "priceBasis": "listing",
     "dealer": "Gas Charged Motors",
     "dealerId": "d_c6dc7bf3edb8e59c",
@@ -3135,7 +5612,7 @@
     "url": "https://www.autolist.com/hyundai-ioniq+5#vin=KM8KN4DEXRU295326",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KN4DEXRU295326&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KM8KN4DEXRU295326-1.jpg",
-    "photoCount": 1,
+    "photoCount": 53,
     "baseMsrp": 47400,
     "squishVin": "KM8KN4DERU",
     "accidentCount": null,
@@ -3143,14 +5620,18 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 17,
+    "lastSeen": "2026-11-23",
+    "listedDays": 31,
     "priceHistory": [
       {
         "date": "2026-11-09",
         "price": 21000
+      },
+      {
+        "date": "2026-11-16",
+        "price": 20500
       }
     ],
     "sellerType": "independent",
@@ -3170,7 +5651,8 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-11-09"
+    "searchedAt": "2026-11-24",
+    "exitReason": "unseen"
   },
   {
     "id": "api-km8kn4dexru315915",
@@ -3362,10 +5844,10 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2024,
     "mileage": 23902,
-    "price": 25218,
+    "price": 24874,
     "priceBasis": "listing",
     "dealer": "NalleyHyundai Used",
-    "dealerId": "d_83a2544bc104bd73",
+    "dealerId": "d_36a8d6f228c20728",
     "distanceMi": 17,
     "state": "GA",
     "city": "Lithonia",
@@ -3378,7 +5860,7 @@
     "url": "https://www.autolist.com/hyundai-ioniq+5#vin=KM8KNDDF0RU300378",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KNDDF0RU300378&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KM8KNDDF0RU300378-1.jpg",
-    "photoCount": 34,
+    "photoCount": 104,
     "baseMsrp": 50900,
     "squishVin": "KM8KNDDFRU",
     "accidentCount": null,
@@ -3388,8 +5870,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-11-09",
-    "listedDays": 33,
+    "lastSeen": "2026-11-30",
+    "listedDays": 54,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -3402,6 +5884,18 @@
       {
         "date": "2026-11-09",
         "price": 25218
+      },
+      {
+        "date": "2026-11-16",
+        "price": 24910
+      },
+      {
+        "date": "2026-11-23",
+        "price": 25655
+      },
+      {
+        "date": "2026-11-30",
+        "price": 24874
       }
     ],
     "sellerType": "independent",
@@ -3422,7 +5916,7 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-11-09"
+    "searchedAt": "2026-12-01"
   },
   {
     "id": "api-km8knddf0ru328374",
@@ -3465,7 +5959,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-11-09",
     "listedDays": 16,
@@ -3490,22 +5984,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25159,
-      "expected": 25411,
+      "marketValue": 25045,
+      "expected": 25295,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -411,
-      "dealPct": -0.0162,
+      "dealDelta": -295,
+      "dealPct": -0.0117,
       "rating": "fair",
-      "dealScore": 0.733,
+      "dealScore": 0.706,
       "basis": "cohort",
-      "cohortN": 15,
+      "cohortN": 34,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 16,
-        "cohortMedianDaysListed": 16,
+        "cohortMedianDaysListed": 25,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -3550,7 +6044,8 @@
     ],
     "urlOrigin": "search",
     "trimSearch": "SE",
-    "powertrainSearch": "electric"
+    "powertrainSearch": "electric",
+    "exitReason": "unseen"
   },
   {
     "id": "api-km8knddf1ru281677",
@@ -3569,7 +6064,7 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 23752,
-    "price": 26500,
+    "price": 25803,
     "priceBasis": "listing",
     "dealer": "Rick Case Hyundai Roswell Used",
     "dealerId": "d_3506a7b858d63182",
@@ -3585,7 +6080,7 @@
     "url": "https://gwinnettplacekia.com/used/Hyundai/2024-Hyundai-IONIQ-5-9dd8b6e7ac185c3a4b66caaaf7e66b3e.htm",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KNDDF1RU281677&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KM8KNDDF1RU281677-1.jpg",
-    "photoCount": 30,
+    "photoCount": 61,
     "baseMsrp": 50900,
     "squishVin": "KM8KNDDFRU",
     "accidentCount": 1,
@@ -3595,12 +6090,16 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 7,
+    "lastSeen": "2026-11-30",
+    "listedDays": 28,
     "priceHistory": [
       {
         "date": "2026-11-09",
         "price": 26500
+      },
+      {
+        "date": "2026-11-23",
+        "price": 25803
       }
     ],
     "sellerType": "franchise",
@@ -3618,24 +6117,29 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24941,
-      "expected": 23444,
+      "marketValue": 24106,
+      "expected": 22660,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 3056,
-      "dealPct": 0.1303,
+      "dealDelta": 3143,
+      "dealPct": 0.1387,
       "rating": "overpriced",
-      "dealScore": 0.067,
+      "dealScore": 0.059,
       "basis": "cohort",
-      "cohortN": 15,
+      "cohortN": 34,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 7,
-        "cohortMedianDaysListed": 16,
-        "negotiability": "low"
+        "listedDays": 28,
+        "cohortMedianDaysListed": 25,
+        "priceDrop": {
+          "total": 697,
+          "pct": -0.0263,
+          "drops": 1
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -3667,6 +6171,90 @@
     ]
   },
   {
+    "id": "api-km8knddf3ru300990",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "N",
+    "trimFeed": "SEL",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "SEL 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 15129,
+    "price": 28375,
+    "priceBasis": "listing",
+    "dealer": "Jim Ellis Hyundai Jim Ellis Auto Dealerships Commercial Division",
+    "dealerId": "d_a9774011dfd1b527",
+    "distanceMi": 12,
+    "state": "GA",
+    "city": "Atlanta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Gray",
+    "interiorColor": "Gray",
+    "vin": "KM8KNDDF3RU300990",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.jimellishyundai.com/inventory/used-2024-hyundai-ioniq-5-sel-all-wheel-drive-sport-utility-km8knddf3ru300990/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KNDDF3RU300990&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KNDDF3RU300990-1.jpg",
+    "photoCount": 114,
+    "baseMsrp": 50900,
+    "squishVin": "KM8KNDDFRU",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-11-30",
+    "lastSeen": "2026-12-01",
+    "listedDays": 9,
+    "priceHistory": [
+      {
+        "date": "2026-11-30",
+        "price": 28375
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.65,
+    "trimVerifiedBy": "search",
+    "trimFlagged": true,
+    "trimConflict": true,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSearch": "N",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "N",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 15129,
+        "price": null
+      }
+    ]
+  },
+  {
     "id": "api-km8knddf4ru240072",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -3683,7 +6271,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2024,
     "mileage": 27700,
-    "price": 24196,
+    "price": 23496,
     "priceBasis": "listing",
     "dealer": "EchoPark Automotive Atlanta Duluth",
     "dealerId": "d_bb9c5094e1906d91",
@@ -3699,7 +6287,7 @@
     "url": "https://www.autolist.com/hyundai-ioniq+5#vin=KM8KNDDF4RU240072",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KNDDF4RU240072&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KM8KNDDF4RU240072-1.jpg",
-    "photoCount": 1,
+    "photoCount": 97,
     "baseMsrp": 50900,
     "squishVin": "KM8KNDDFRU",
     "accidentCount": 0,
@@ -3709,8 +6297,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-11-09",
-    "listedDays": 31,
+    "lastSeen": "2026-12-01",
+    "listedDays": 61,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -3723,6 +6311,18 @@
       {
         "date": "2026-11-09",
         "price": 24196
+      },
+      {
+        "date": "2026-11-16",
+        "price": 24096
+      },
+      {
+        "date": "2026-11-23",
+        "price": 23996
+      },
+      {
+        "date": "2026-11-30",
+        "price": 23496
       }
     ],
     "sellerType": "independent",
@@ -3734,8 +6334,8 @@
     "powertrainConflict": false,
     "plantCountry": "South Korea",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
+    "trimConfidence": 0.772,
+    "trimVerifiedBy": "search",
     "trimFlagged": true,
     "trimConflict": false,
     "comboConflict": false,
@@ -3743,7 +6343,32 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-11-09"
+    "searchedAt": "2026-12-01",
+    "trimSearch": "Limited",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "Limited",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-km8knddf5ru282203",
@@ -3762,10 +6387,10 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2024,
     "mileage": 27566,
-    "price": 26103,
+    "price": 26663,
     "priceBasis": "listing",
     "dealer": "NalleyHyundai Used",
-    "dealerId": "d_83a2544bc104bd73",
+    "dealerId": "d_36a8d6f228c20728",
     "distanceMi": 17,
     "state": "GA",
     "city": "Lithonia",
@@ -3778,7 +6403,7 @@
     "url": "https://www.nalleyinfinitimarietta.com/viewdetails/used/km8knddf5ru282203/2024-hyundai-ioniq-5-sport-utility?type=finance",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KNDDF5RU282203&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KM8KNDDF5RU282203-1.jpg",
-    "photoCount": 34,
+    "photoCount": 71,
     "baseMsrp": 50900,
     "squishVin": "KM8KNDDFRU",
     "accidentCount": null,
@@ -3786,10 +6411,10 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-11-09",
-    "listedDays": 33,
+    "lastSeen": "2026-11-23",
+    "listedDays": 47,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -3802,6 +6427,14 @@
       {
         "date": "2026-11-09",
         "price": 26103
+      },
+      {
+        "date": "2026-11-16",
+        "price": 26258
+      },
+      {
+        "date": "2026-11-23",
+        "price": 26663
       }
     ],
     "sellerType": "independent",
@@ -3820,25 +6453,25 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24845,
-      "expected": 25094,
+      "marketValue": 23696,
+      "expected": 23933,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": 1009,
-      "dealPct": 0.0402,
-      "rating": "fair",
-      "dealScore": 0.133,
+      "dealDelta": 2730,
+      "dealPct": 0.1141,
+      "rating": "overpriced",
+      "dealScore": 0.118,
       "basis": "cohort",
-      "cohortN": 15,
+      "cohortN": 34,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 33,
-        "cohortMedianDaysListed": 16,
+        "listedDays": 47,
+        "cohortMedianDaysListed": 25,
         "priceDrop": {
-          "total": 1033,
-          "pct": -0.0381,
+          "total": 473,
+          "pct": -0.0174,
           "drops": 2
         },
         "negotiability": "high"
@@ -3860,10 +6493,11 @@
         "price": null
       }
     ],
-    "stock": "NHYPRU282203"
+    "stock": "NHYPRU282203",
+    "exitReason": "unseen"
   },
   {
-    "id": "api-km8kr4de1ru253051",
+    "id": "api-km8kr4de0ru243725",
     "discoveredBy": "auto.dev",
     "seenBy": [
       "auto.dev"
@@ -3876,41 +6510,41 @@
     "series": "Limited 4dr SUV (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "0.0L 0Cyl electric",
+    "engine": "electric",
     "year": 2024,
-    "mileage": 18103,
-    "price": 32990,
+    "mileage": 39087,
+    "price": 34793,
     "priceBasis": "listing",
-    "dealer": "Potamkin Hyundai",
-    "dealerId": "d_a231e6b45e6ae710",
-    "distanceMi": 18,
+    "dealer": "Jim Ellis Hyundai Jim Ellis Auto Dealerships Commercial Division",
+    "dealerId": "d_a9774011dfd1b527",
+    "distanceMi": 12,
     "state": "GA",
-    "city": "Lilburn",
+    "city": "Atlanta",
     "cpo": "none",
     "cpoFeed": false,
-    "exteriorColor": "Atlas White",
+    "exteriorColor": "Black",
     "interiorColor": "Gray",
-    "vin": "KM8KR4DE1RU253051",
+    "vin": "KM8KR4DE0RU243725",
     "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
-    "url": "https://www.potamkinatlanta.com/inventory/used-2024-hyundai-ioniq-5-limited-rwd-sport-utility-km8kr4de1ru253051/",
-    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KR4DE1RU253051&partner=FRD_2",
-    "primaryImage": "https://retail.photos.vin/KM8KR4DE1RU253051-1.jpg",
-    "photoCount": 1,
+    "url": "https://www.jimellishyundai.com/inventory/used-2024-hyundai-ioniq-5-limited-rear-wheel-drive-sport-utility-km8kr4de0ru243725/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KR4DE0RU243725&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KR4DE0RU243725-1.jpg",
+    "photoCount": 24,
     "baseMsrp": 53500,
     "squishVin": "KM8KR4DERU",
-    "accidentCount": 1,
-    "ownerCount": 1,
-    "oneOwner": true,
-    "usageType": "Personal Use",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
     "flagged": true,
     "gone": false,
-    "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 4,
+    "firstSeen": "2026-11-30",
+    "lastSeen": "2026-11-30",
+    "listedDays": 7,
     "priceHistory": [
       {
-        "date": "2026-11-09",
-        "price": 32990
+        "date": "2026-11-30",
+        "price": 34793
       }
     ],
     "sellerType": "franchise",
@@ -3930,7 +6564,402 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-11-09"
+    "searchedAt": "2026-12-01"
+  },
+  {
+    "id": "api-km8kr4de1ru253051",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Limited",
+    "trimFeed": "Limited",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Limited 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "0.0L 0Cyl electric",
+    "year": 2024,
+    "mileage": 18172,
+    "price": 32990,
+    "priceBasis": "listing",
+    "dealer": "Potamkin Hyundai",
+    "dealerId": "d_a231e6b45e6ae710",
+    "distanceMi": 18,
+    "state": "GA",
+    "city": "Lilburn",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Atlas White",
+    "interiorColor": "Gray",
+    "vin": "KM8KR4DE1RU253051",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.potamkinatlanta.com/inventory/used-2024-hyundai-ioniq-5-limited-rwd-sport-utility-km8kr4de1ru253051/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KR4DE1RU253051&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KR4DE1RU253051-1.jpg",
+    "photoCount": 39,
+    "baseMsrp": 53500,
+    "squishVin": "KM8KR4DERU",
+    "accidentCount": 1,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-09",
+    "lastSeen": "2026-11-30",
+    "listedDays": 27,
+    "priceHistory": [
+      {
+        "date": "2026-11-09",
+        "price": 32990
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 32935,
+      "expected": 30959,
+      "adjustments": {
+        "accidents": -0.07,
+        "oneOwner": 0.01
+      },
+      "dealDelta": 2031,
+      "dealPct": 0.0656,
+      "rating": "high",
+      "dealScore": 0.222,
+      "basis": "cohort",
+      "cohortN": 9,
+      "confidence": 0.875,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 27,
+        "cohortMedianDaysListed": 17,
+        "negotiability": "high"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-24",
+    "trimSearch": "Limited",
+    "verifyLog": [
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "carsaver.com",
+        "trim": "Limited",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "Limited",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-24",
+        "how": "search",
+        "tier": "search",
+        "host": "cars.com",
+        "trim": "Limited",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "powertrainSearch": "electric"
+  },
+  {
+    "id": "api-km8kr4de1ru302376",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Limited",
+    "trimFeed": "Limited",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Limited 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 14926,
+    "price": 34461,
+    "priceBasis": "listing",
+    "dealer": "Hyundai of Kennesaw",
+    "dealerId": "d_5f6ca56e352c6171",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Kennesaw",
+    "cpo": "unknown",
+    "cpoFeed": true,
+    "exteriorColor": "Shooting Star (Matte Gray)",
+    "interiorColor": "Dark Green",
+    "vin": "KM8KR4DE1RU302376",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. CPO per source.",
+    "url": "https://www.hyundaiofkennesaw.com/api/vhcliaa/inventory/19315/window-sticker?sv=SwBNADgASwBSADQARABFADEAUgBVADMAMAAyADMANwA2AA%3D%3D&make=Hyundai&vehicleType=U&dealerCode=GA038",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KR4DE1RU302376&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KR4DE1RU302376-1.jpg",
+    "photoCount": 55,
+    "baseMsrp": 53500,
+    "squishVin": "KM8KR4DERU",
+    "accidentCount": 0,
+    "ownerCount": 2,
+    "oneOwner": false,
+    "usageType": "Lease",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-12-01",
+    "listedDays": 17,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 35227
+      },
+      {
+        "date": "2026-11-23",
+        "price": 33363
+      },
+      {
+        "date": "2026-11-30",
+        "price": 34461
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.992,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 34004,
+      "expected": 33834,
+      "adjustments": {
+        "owners": -0.015,
+        "cpo": 0.01
+      },
+      "dealDelta": 627,
+      "dealPct": 0.0185,
+      "rating": "fair",
+      "dealScore": 0.444,
+      "basis": "cohort",
+      "cohortN": 9,
+      "confidence": 0.875,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 17,
+        "cohortMedianDaysListed": 17,
+        "priceDrop": {
+          "total": 766,
+          "pct": -0.0217,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSearch": "Limited",
+    "verifyLog": [
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "krauseautogroup.com",
+        "trim": "Limited",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "site",
+        "host": "hyundaiofkennesaw.com",
+        "trim": "Limited",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "oldcar.com",
+        "trim": "Limited",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 14918,
+        "price": 35227
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "autostoday.com",
+        "trim": "Limited",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "trimSite": "Limited",
+    "urlOrigin": "search"
+  },
+  {
+    "id": "api-km8kr4de1ru309523",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Limited",
+    "trimFeed": "Limited",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Limited 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 22187,
+    "price": 31614,
+    "priceBasis": "listing",
+    "dealer": "Hyundai of Kennesaw",
+    "dealerId": "d_5f6ca56e352c6171",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Kennesaw",
+    "cpo": "unknown",
+    "cpoFeed": true,
+    "exteriorColor": "Shooting Star (Matte Gray)",
+    "interiorColor": "Black leatherette",
+    "vin": "KM8KR4DE1RU309523",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://express.genesisofkennesaw.com/express/used/KM8KR4DE1RU309523",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KR4DE1RU309523&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KR4DE1RU309523-1.jpg",
+    "photoCount": 19,
+    "baseMsrp": 53500,
+    "squishVin": "KM8KR4DERU",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Lease",
+    "flagged": false,
+    "gone": true,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-11-23",
+    "listedDays": 8,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 31614
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.935,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 31614,
+      "expected": 32246,
+      "adjustments": {
+        "oneOwner": 0.01,
+        "cpo": 0.01
+      },
+      "dealDelta": -632,
+      "dealPct": -0.0196,
+      "rating": "fair",
+      "dealScore": 0.667,
+      "basis": "cohort",
+      "cohortN": 9,
+      "confidence": 0.875,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 8,
+        "cohortMedianDaysListed": 17,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-16",
+    "trimSite": "Limited",
+    "verifyLog": [
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "site",
+        "host": "express.genesisofkennesaw.com",
+        "trim": "Limited",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "HKP309523",
+    "trimSearch": "SEL",
+    "exitReason": "unseen"
   },
   {
     "id": "api-km8kr4de3ru301939",
@@ -3949,7 +6978,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2024,
     "mileage": 20861,
-    "price": 31120,
+    "price": 31423,
     "priceBasis": "listing",
     "dealer": "Hyundai of Kennesaw",
     "dealerId": "d_5f6ca56e352c6171",
@@ -3965,18 +6994,18 @@
     "url": "https://www.autolist.com/hyundai-ioniq+5#vin=KM8KR4DE3RU301939",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KR4DE3RU301939&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KM8KR4DE3RU301939-1.jpg",
-    "photoCount": 35,
+    "photoCount": 90,
     "baseMsrp": 53500,
     "squishVin": "KM8KR4DERU",
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Lease",
+    "usageType": "Personal Use",
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-11-09",
-    "listedDays": 30,
+    "lastSeen": "2026-11-30",
+    "listedDays": 52,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -3989,6 +7018,18 @@
       {
         "date": "2026-11-09",
         "price": 31120
+      },
+      {
+        "date": "2026-11-16",
+        "price": 30629
+      },
+      {
+        "date": "2026-11-23",
+        "price": 30325
+      },
+      {
+        "date": "2026-11-30",
+        "price": 31423
       }
     ],
     "sellerType": "franchise",
@@ -4007,27 +7048,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 31623,
-      "expected": 32255,
+      "marketValue": 32050,
+      "expected": 32691,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -1135,
-      "dealPct": -0.0352,
+      "dealDelta": -1268,
+      "dealPct": -0.0388,
       "rating": "fair",
-      "dealScore": 1.0,
-      "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
-      "ratingConfident": false,
+      "dealScore": 0.889,
+      "basis": "cohort",
+      "cohortN": 9,
+      "confidence": 0.875,
+      "ratingConfident": true,
       "signals": {
-        "listedDays": 30,
+        "listedDays": 52,
         "cohortMedianDaysListed": 17,
         "priceDrop": {
-          "total": 2113,
-          "pct": -0.0636,
-          "drops": 1
+          "total": 1810,
+          "pct": -0.0545,
+          "drops": 3
         },
         "negotiability": "high"
       },
@@ -4126,17 +7167,17 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29106,
-      "expected": 29106,
+      "marketValue": 29039,
+      "expected": 29039,
       "adjustments": {},
-      "dealDelta": 5637,
-      "dealPct": 0.1937,
+      "dealDelta": 5704,
+      "dealPct": 0.1964,
       "rating": "overpriced",
-      "dealScore": 0.25,
-      "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
-      "ratingConfident": false,
+      "dealScore": 0.111,
+      "basis": "cohort",
+      "cohortN": 9,
+      "confidence": 0.875,
+      "ratingConfident": true,
       "signals": {
         "listedDays": 7,
         "cohortMedianDaysListed": 17,
@@ -4247,6 +7288,94 @@
     "exitReason": "unseen"
   },
   {
+    "id": "api-km8kr4de5ru316703",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Limited",
+    "trimFeed": "Limited",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Limited 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 23997,
+    "price": 33171,
+    "priceBasis": "listing",
+    "dealer": "Rick Case Hyundai of Duluth",
+    "dealerId": "d_e6613fd079182646",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Duluth",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Gray",
+    "interiorColor": "Gray",
+    "vin": "KM8KR4DE5RU316703",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://rickcasekiaduluth.com/electric-used/Hyundai/2024-Hyundai-IONIQ-5-cc335fe6ac1832860c70232414cd4751.htm",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KR4DE5RU316703&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KR4DE5RU316703-1.jpg",
+    "photoCount": 30,
+    "baseMsrp": 53500,
+    "squishVin": "KM8KR4DERU",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-11-30",
+    "listedDays": 19,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 36170
+      },
+      {
+        "date": "2026-11-23",
+        "price": 33171
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.772,
+    "trimVerifiedBy": "search",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSearch": "Limited",
+    "verifyLog": [
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "autostoday.com",
+        "trim": "Limited",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
+  },
+  {
     "id": "api-km8kr4de6ru300218",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -4333,6 +7462,76 @@
     "exitReason": "unseen"
   },
   {
+    "id": "api-km8kr4de7ru300468",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Limited",
+    "trimFeed": "Limited",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Limited 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 16868,
+    "price": 34583,
+    "priceBasis": "listing",
+    "dealer": "Jim Ellis Hyundai Jim Ellis Auto Dealerships Commercial Division",
+    "dealerId": "d_a9774011dfd1b527",
+    "distanceMi": 12,
+    "state": "GA",
+    "city": "Atlanta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Gold",
+    "interiorColor": "Black",
+    "vin": "KM8KR4DE7RU300468",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.jimellishyundai.com/inventory/used-2024-hyundai-ioniq-5-limited-rear-wheel-drive-sport-utility-km8kr4de7ru300468/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KR4DE7RU300468&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KR4DE7RU300468-1.jpg",
+    "photoCount": 117,
+    "baseMsrp": 53500,
+    "squishVin": "KM8KR4DERU",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-11-30",
+    "lastSeen": "2026-11-30",
+    "listedDays": 11,
+    "priceHistory": [
+      {
+        "date": "2026-11-30",
+        "price": 34583
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.35,
+    "trimVerifiedBy": "feed",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-01"
+  },
+  {
     "id": "api-km8kr4de8ru233881",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -4403,17 +7602,17 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32844,
-      "expected": 32844,
+      "marketValue": 33512,
+      "expected": 33512,
       "adjustments": {},
-      "dealDelta": 18,
-      "dealPct": 0.0005,
+      "dealDelta": -650,
+      "dealPct": -0.0194,
       "rating": "fair",
-      "dealScore": 0.75,
-      "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
-      "ratingConfident": false,
+      "dealScore": 0.778,
+      "basis": "cohort",
+      "cohortN": 9,
+      "confidence": 0.875,
+      "ratingConfident": true,
       "signals": {
         "listedDays": 13,
         "cohortMedianDaysListed": 17,
@@ -4484,7 +7683,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2024,
     "mileage": 38044,
-    "price": 25000,
+    "price": 24500,
     "priceBasis": "listing",
     "dealer": "Gas Charged Motors",
     "dealerId": "d_c6dc7bf3edb8e59c",
@@ -4497,25 +7696,29 @@
     "interiorColor": "Gray",
     "vin": "KM8KR4DE8RU290081",
     "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
-    "url": "https://www.autolist.com/hyundai-ioniq+5#vin=KM8KR4DE8RU290081",
+    "url": "https://gaschargedmotors.com/inventory/used-2024-hyundai-ioniq-5-limited-km8kr4de8ru290081-in-marietta-ga",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KR4DE8RU290081&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KM8KR4DE8RU290081-1.jpg",
-    "photoCount": 1,
+    "photoCount": 58,
     "baseMsrp": 53500,
     "squishVin": "KM8KR4DERU",
     "accidentCount": null,
     "ownerCount": null,
     "oneOwner": null,
     "usageType": null,
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 19,
+    "lastSeen": "2026-12-01",
+    "listedDays": 40,
     "priceHistory": [
       {
         "date": "2026-11-09",
         "price": 25000
+      },
+      {
+        "date": "2026-11-16",
+        "price": 24500
       }
     ],
     "sellerType": "independent",
@@ -4526,16 +7729,200 @@
     "powertrainConflict": false,
     "plantCountry": "South Korea",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
-    "trimFlagged": true,
+    "trimConfidence": 0.992,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 26395,
+      "expected": 26395,
+      "adjustments": {},
+      "dealDelta": -1895,
+      "dealPct": -0.0718,
+      "rating": "good",
+      "dealScore": 1.0,
+      "basis": "cohort",
+      "cohortN": 9,
+      "confidence": 0.875,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 40,
+        "cohortMedianDaysListed": 17,
+        "priceDrop": {
+          "total": 500,
+          "pct": -0.02,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-11-09"
+    "searchedAt": "2026-12-01",
+    "trimSite": "Limited",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "site",
+        "host": "gaschargedmotors.com",
+        "trim": "Limited",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "iseecars.com",
+        "trim": "Limited",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 38044,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "jdpower.com",
+        "trim": "Limited",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "trimSearch": "SEL"
+  },
+  {
+    "id": "api-km8kr4de8ru308563",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Limited",
+    "trimFeed": "Limited",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Limited 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 12016,
+    "price": 34674,
+    "priceBasis": "listing",
+    "dealer": "Jim Ellis Hyundai Jim Ellis Auto Dealerships Commercial Division",
+    "dealerId": "d_a9774011dfd1b527",
+    "distanceMi": 12,
+    "state": "GA",
+    "city": "Atlanta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Gray",
+    "interiorColor": "Black",
+    "vin": "KM8KR4DE8RU308563",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.jimellishyundai.com/inventory/used-2024-hyundai-ioniq-5-limited-rear-wheel-drive-sport-utility-km8kr4de8ru308563/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KR4DE8RU308563&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KR4DE8RU308563-1.jpg",
+    "photoCount": 52,
+    "baseMsrp": 53500,
+    "squishVin": "KM8KR4DERU",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-30",
+    "lastSeen": "2026-12-01",
+    "listedDays": 10,
+    "priceHistory": [
+      {
+        "date": "2026-11-30",
+        "price": 34674
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.935,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 34961,
+      "expected": 34961,
+      "adjustments": {},
+      "dealDelta": -287,
+      "dealPct": -0.0082,
+      "rating": "fair",
+      "dealScore": 0.556,
+      "basis": "cohort",
+      "cohortN": 9,
+      "confidence": 0.875,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 10,
+        "cohortMedianDaysListed": 17,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSite": "Limited",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "site",
+        "host": "jimellishyundai.com",
+        "trim": "Limited",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "N",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 12016,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "H11505",
+    "trimSearch": "N"
   },
   {
     "id": "api-km8kr4dexru316695",
@@ -4557,7 +7944,7 @@
     "price": 33870,
     "priceBasis": "listing",
     "dealer": "Rick Case Hyundai of Duluth",
-    "dealerId": "d_7bc05942db596f12",
+    "dealerId": "d_e6613fd079182646",
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
@@ -4570,7 +7957,7 @@
     "url": "https://express.rickcasemazda.com/express/used/KM8KR4DEXRU316695",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KR4DEXRU316695&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KM8KR4DEXRU316695-1.jpg",
-    "photoCount": 1,
+    "photoCount": 31,
     "baseMsrp": 53500,
     "squishVin": "KM8KR4DERU",
     "accidentCount": 1,
@@ -4580,8 +7967,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-11-09",
-    "listedDays": 21,
+    "lastSeen": "2026-11-30",
+    "listedDays": 42,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -4612,25 +7999,25 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33888,
-      "expected": 32194,
+      "marketValue": 34761,
+      "expected": 33023,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 1676,
-      "dealPct": 0.0521,
-      "rating": "high",
-      "dealScore": 0.5,
-      "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
-      "ratingConfident": false,
+      "dealDelta": 847,
+      "dealPct": 0.0256,
+      "rating": "fair",
+      "dealScore": 0.444,
+      "basis": "cohort",
+      "cohortN": 9,
+      "confidence": 0.875,
+      "ratingConfident": true,
       "signals": {
-        "listedDays": 21,
+        "listedDays": 42,
         "cohortMedianDaysListed": 17,
-        "negotiability": "medium"
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -4650,6 +8037,102 @@
       }
     ],
     "stock": "Y316695"
+  },
+  {
+    "id": "api-km8krddf0ru268889",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Limited",
+    "trimFeed": "Limited",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Limited 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "0.0L 0Cyl Electric",
+    "year": 2024,
+    "mileage": 7115,
+    "price": 36998,
+    "priceBasis": "listing",
+    "dealer": "CarMax Norcross",
+    "dealerId": "d_66a6210ef180e399",
+    "distanceMi": 18,
+    "state": "GA",
+    "city": "Norcross",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Atlas White",
+    "interiorColor": "Gray leatherette",
+    "vin": "KM8KRDDF0RU268889",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.carmax.com/car/29247584",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KM8KRDDF0RU268889&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KM8KRDDF0RU268889-1.jpg",
+    "photoCount": 60,
+    "baseMsrp": 57400,
+    "squishVin": "KM8KRDDFRU",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Corporate Fleet",
+    "flagged": true,
+    "gone": true,
+    "firstSeen": "2026-11-16",
+    "lastSeen": "2026-11-16",
+    "listedDays": 32,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 36998
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.772,
+    "trimVerifiedBy": "search",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-11-16",
+    "trimSearch": "SEL",
+    "verifyLog": [
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "truecar.com",
+        "trim": "Limited",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-km8krddf2ru293454",

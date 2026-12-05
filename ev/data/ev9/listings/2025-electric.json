@@ -5,7 +5,7 @@
     "seenBy": [
       "auto.dev"
     ],
-    "trim": "Light Long Range",
+    "trim": "Wind",
     "trimFeed": "Wind",
     "powertrain": "electric",
     "powertrainFeed": "electric",
@@ -32,18 +32,18 @@
     "url": "https://www.autolist.com/kia-ev9#vin=5XYAFFS57SG003697",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=5XYAFFS57SG003697&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/5XYAFFS57SG003697-1.jpg",
-    "photoCount": 1,
+    "photoCount": 56,
     "baseMsrp": 63900,
     "squishVin": "5XYAFFS5SG",
     "accidentCount": null,
     "ownerCount": null,
     "oneOwner": null,
     "usageType": null,
-    "flagged": true,
-    "gone": false,
+    "flagged": false,
+    "gone": true,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-09",
-    "listedDays": 21,
+    "lastSeen": "2026-11-16",
+    "listedDays": 28,
     "priceHistory": [
       {
         "date": "2026-11-02",
@@ -58,17 +58,33 @@
     "powertrainConflict": false,
     "plantCountry": "United States",
     "plantSource": "vin1",
-    "trimConfidence": 0.65,
+    "trimConfidence": 0.92,
     "trimVerifiedBy": "search",
-    "trimFlagged": true,
-    "trimConflict": true,
+    "trimFlagged": false,
+    "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 39646,
+      "expected": 39646,
+      "adjustments": {},
+      "dealDelta": -4146,
+      "dealPct": -0.1046,
+      "rating": "great",
+      "dealScore": 1.0,
+      "basis": "msrp_curve",
+      "cohortN": 1,
+      "confidence": 0.19,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 28,
+        "cohortMedianDaysListed": 28,
+        "negotiability": "medium"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-11-09",
-    "trimSearch": "Light Long Range",
+    "searchedAt": "2026-11-16",
+    "trimSearch": "Wind",
     "verifyLog": [
       {
         "date": "2026-11-09",
@@ -80,8 +96,31 @@
         "strength": "snippet",
         "mileage": null,
         "price": null
+      },
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "Wind",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-16",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "Wind",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-kndaefs50s6055663",
@@ -154,13 +193,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 45187,
-      "expected": 45639,
+      "marketValue": 44891,
+      "expected": 45339,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 1153,
-      "dealPct": 0.0253,
+      "dealDelta": 1453,
+      "dealPct": 0.032,
       "rating": "fair",
       "dealScore": 1.0,
       "basis": "msrp_curve",
