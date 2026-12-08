@@ -42,8 +42,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-12-01",
-    "listedDays": 75,
+    "lastSeen": "2026-12-07",
+    "listedDays": 82,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -78,22 +78,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23749,
-      "expected": 22325,
+      "marketValue": 24050,
+      "expected": 22607,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 745,
-      "dealPct": 0.0334,
+      "dealDelta": 463,
+      "dealPct": 0.0205,
       "rating": "fair",
-      "dealScore": 0.667,
+      "dealScore": 0.5,
       "basis": "pooled",
-      "cohortN": 3,
-      "confidence": 0.375,
+      "cohortN": 4,
+      "confidence": 0.4,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 75,
+        "listedDays": 82,
         "cohortMedianDaysListed": 25,
         "priceDrop": {
           "total": 1049,
@@ -163,7 +163,10 @@
         "price": null
       }
     ],
-    "powertrainSearch": "electric"
+    "powertrainSearch": "electric",
+    "options": [
+      "Heated Steering Wheel"
+    ]
   },
   {
     "id": "api-kndc34la4p5603787",
@@ -198,7 +201,7 @@
     "url": "http://details.vast.com/details/cars/ob-48ae10cec45c5264c0c05239af7ac2c3eda678223f9171ac63be6a3107cd3db63b027b96ef83ac88fd6ccb42933d4f3c6bf26f82a637df6dbf6160746a741de26bdfc2613af50e392fabf34bd6747af8478bf1b56a2f34d1206e1432eb27e764a87beb52310c10f751d4059c5354bc9cebe376e6b8d9456e387fcda8adb8ca08fb7f16011f22412ebedeee38685f0721f74c31246e538ff42db94d2ceb09e6950fb15e40f90d9a2a0fa486f173a58cc4/?pl=51&context=1e0d811633d20dd94c351375e543927eda3d8b1a",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KNDC34LA4P5603787&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KNDC34LA4P5603787-1.jpg",
-    "photoCount": 37,
+    "photoCount": 35,
     "baseMsrp": 48700,
     "squishVin": "KNDC34LAP5",
     "accidentCount": 0,
@@ -208,8 +211,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-11-30",
-    "listedDays": 17,
+    "lastSeen": "2026-12-08",
+    "listedDays": 24,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -241,7 +244,7 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-01",
+    "searchedAt": "2026-12-08",
     "trimSearch": "Wind",
     "verifyLog": [
       {
@@ -249,6 +252,101 @@
         "how": "search",
         "tier": "search",
         "host": "autostoday.com",
+        "trim": "Wind",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "Light Long Range",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
+  },
+  {
+    "id": "api-kndc34la6p5105347",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Wind",
+    "trimFeed": "Wind",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Wind 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "electric",
+    "year": 2023,
+    "mileage": 52307,
+    "price": 21496,
+    "priceBasis": "listing",
+    "dealer": "EchoPark Automotive Atlanta Duluth",
+    "dealerId": "d_bb9c5094e1906d91",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Duluth",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Gray",
+    "interiorColor": "Black",
+    "vin": "KNDC34LA6P5105347",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://sonicvipservices.com/used/Kia/2023-Kia-EV6-426e5058ac184e8ee10f99eb004f8c5e.htm",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KNDC34LA6P5105347&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KNDC34LA6P5105347-1.jpg",
+    "photoCount": 30,
+    "baseMsrp": 48700,
+    "squishVin": "KNDC34LAP5",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-08",
+    "listedDays": 16,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 21496
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.772,
+    "trimVerifiedBy": "search",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-08",
+    "trimSearch": "Wind",
+    "verifyLog": [
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
         "trim": "Wind",
         "powertrain": null,
         "strength": "snippet",
@@ -327,18 +425,18 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21384,
-      "expected": 21598,
+      "marketValue": 21587,
+      "expected": 21803,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -214,
-      "dealPct": -0.0099,
+      "dealDelta": -419,
+      "dealPct": -0.0192,
       "rating": "fair",
-      "dealScore": 1.0,
+      "dealScore": 0.75,
       "basis": "pooled",
-      "cohortN": 3,
-      "confidence": 0.375,
+      "cohortN": 4,
+      "confidence": 0.4,
       "ratingConfident": false,
       "signals": {
         "listedDays": 18,
@@ -392,7 +490,7 @@
     "seenBy": [
       "auto.dev"
     ],
-    "trim": "Wind",
+    "trim": "Light Long Range",
     "trimFeed": "Wind",
     "powertrain": "electric",
     "powertrainFeed": "electric",
@@ -426,11 +524,11 @@
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Lease",
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-11-30",
-    "listedDays": 14,
+    "lastSeen": "2026-12-08",
+    "listedDays": 21,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -445,16 +543,49 @@
     "powertrainConflict": false,
     "plantCountry": "South Korea",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
-    "trimFlagged": true,
-    "trimConflict": false,
+    "trimConfidence": 0.878,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": true,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "basis": "none",
+      "cohortN": 1,
+      "signals": {
+        "listedDays": 21,
+        "cohortMedianDaysListed": 21,
+        "negotiability": "medium"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-12-01"
+    "searchedAt": "2026-12-08",
+    "trimSearch": "Light Long Range",
+    "verifyLog": [
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "Light Long Range",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "cars.com",
+        "trim": "Light Long Range",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "powertrainSearch": "electric"
   },
   {
     "id": "api-kndc34laxp5127545",
@@ -499,8 +630,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-30",
-    "listedDays": 25,
+    "lastSeen": "2026-12-07",
+    "listedDays": 32,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -530,19 +661,19 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24217,
-      "expected": 24217,
+      "marketValue": 24537,
+      "expected": 24537,
       "adjustments": {},
-      "dealDelta": 772,
-      "dealPct": 0.0319,
+      "dealDelta": 452,
+      "dealPct": 0.0184,
       "rating": "fair",
-      "dealScore": 0.667,
+      "dealScore": 0.75,
       "basis": "pooled",
-      "cohortN": 3,
-      "confidence": 0.375,
+      "cohortN": 4,
+      "confidence": 0.4,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 25,
+        "listedDays": 32,
         "cohortMedianDaysListed": 25,
         "priceDrop": {
           "total": 1202,
@@ -613,39 +744,39 @@
     "mileage": 42734,
     "price": 23057,
     "priceBasis": "listing",
-    "dealer": "NalleyKia Used",
-    "dealerId": "d_e8a80e56605a2226",
+    "dealer": "Nalley Kia",
+    "dealerId": "d_9bbdd0489fe70682",
     "distanceMi": 17,
     "state": "GA",
     "city": "Lithonia",
-    "cpo": "none",
-    "cpoFeed": false,
+    "cpo": "unknown",
+    "cpoFeed": true,
     "exteriorColor": "Glacier",
     "interiorColor": "Black",
     "vin": "KNDC34LAXP5606919",
     "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
-    "url": "https://nalleylexusroswell.com/used/Kia/2023-Kia-EV6-24b5062aac184fb1c89987992bd9ce1b.htm",
+    "url": "https://www.nalleyinfinitiatlanta.com/viewdetails/cpo/kndc34laxp5606919/2023-kia-ev6-sport-utility",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KNDC34LAXP5606919&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KNDC34LAXP5606919-1.jpg",
-    "photoCount": 5,
+    "photoCount": 40,
     "baseMsrp": 48700,
     "squishVin": "KNDC34LAP5",
     "accidentCount": 1,
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Personal Use",
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-11-30",
-    "listedDays": 2,
+    "lastSeen": "2026-12-08",
+    "listedDays": 9,
     "priceHistory": [
       {
         "date": "2026-11-30",
         "price": 23057
       }
     ],
-    "sellerType": "independent",
+    "sellerType": "franchise",
     "powertrainVin": "electric",
     "powertrainConfidence": 1.0,
     "powertrainVerifiedBy": "single",
@@ -653,16 +784,64 @@
     "powertrainConflict": false,
     "plantCountry": "South Korea",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
-    "trimFlagged": true,
+    "trimConfidence": 0.977,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 21506,
+      "expected": 20431,
+      "adjustments": {
+        "accidents": -0.07,
+        "oneOwner": 0.01,
+        "cpo": 0.01
+      },
+      "dealDelta": 2626,
+      "dealPct": 0.1286,
+      "rating": "overpriced",
+      "dealScore": 0.25,
+      "basis": "pooled",
+      "cohortN": 4,
+      "confidence": 0.4,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 9,
+        "cohortMedianDaysListed": 25,
+        "negotiability": "low"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-12-01"
+    "searchedAt": "2026-12-08",
+    "trimSite": "Wind",
+    "powertrainSite": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "site",
+        "host": "nalleyinfinitiatlanta.com",
+        "trim": "Wind",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "Wind",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "trimSearch": "Wind"
   },
   {
     "id": "api-kndc44la6p5098526",
@@ -734,22 +913,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29132,
-      "expected": 29423,
+      "marketValue": 25992,
+      "expected": 26252,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -6923,
-      "dealPct": -0.2353,
+      "dealDelta": -3752,
+      "dealPct": -0.1429,
       "rating": "great",
-      "dealScore": 1.0,
-      "basis": "pooled",
-      "cohortN": 5,
-      "confidence": 0.425,
-      "ratingConfident": false,
+      "dealScore": 0.833,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
       "signals": {
         "listedDays": 12,
-        "cohortMedianDaysListed": 17,
+        "cohortMedianDaysListed": 38,
         "priceDrop": {
           "total": 1199,
           "pct": -0.0506,
@@ -844,20 +1023,20 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 31484,
-      "expected": 31484,
+      "marketValue": 29865,
+      "expected": 29865,
       "adjustments": {},
-      "dealDelta": -3293,
-      "dealPct": -0.1046,
-      "rating": "great",
-      "dealScore": 0.8,
-      "basis": "pooled",
-      "cohortN": 5,
-      "confidence": 0.425,
-      "ratingConfident": false,
+      "dealDelta": -1674,
+      "dealPct": -0.056,
+      "rating": "good",
+      "dealScore": 0.667,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
       "signals": {
         "listedDays": 4,
-        "cohortMedianDaysListed": 17,
+        "cohortMedianDaysListed": 38,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -886,7 +1065,7 @@
     "seenBy": [
       "auto.dev"
     ],
-    "trim": "GT",
+    "trim": "GT-Line",
     "trimFeed": "GT-Line",
     "powertrain": "electric",
     "powertrainFeed": "electric",
@@ -920,11 +1099,11 @@
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Personal Use",
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-11-30",
-    "listedDays": 82,
+    "lastSeen": "2026-12-08",
+    "listedDays": 89,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -952,17 +1131,41 @@
     "powertrainConflict": false,
     "plantCountry": "South Korea",
     "plantSource": "vin1",
-    "trimConfidence": 0.65,
+    "trimConfidence": 0.92,
     "trimVerifiedBy": "search",
-    "trimFlagged": true,
-    "trimConflict": true,
+    "trimFlagged": false,
+    "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 22987,
+      "expected": 21608,
+      "adjustments": {
+        "accidents": -0.07,
+        "oneOwner": 0.01
+      },
+      "dealDelta": -623,
+      "dealPct": -0.0288,
+      "rating": "fair",
+      "dealScore": 0.667,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 89,
+        "cohortMedianDaysListed": 38,
+        "priceDrop": {
+          "total": 1049,
+          "pct": -0.0476,
+          "drops": 2
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-12-01",
-    "trimSearch": "Wind",
+    "searchedAt": "2026-12-08",
+    "trimSearch": "GT-Line",
     "verifyLog": [
       {
         "date": "2026-11-02",
@@ -992,6 +1195,39 @@
         "tier": "search",
         "host": "truecar.com",
         "trim": "Wind",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "vccarsg.com",
+        "trim": "GT-Line",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "GT-Line",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "GT-Line",
         "powertrain": null,
         "strength": "snippet",
         "mileage": null,
@@ -1070,24 +1306,24 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 31032,
-      "expected": 31652,
+      "marketValue": 29119,
+      "expected": 29702,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -164,
-      "dealPct": -0.0052,
-      "rating": "fair",
-      "dealScore": 0.4,
-      "basis": "pooled",
-      "cohortN": 5,
-      "confidence": 0.425,
-      "ratingConfident": false,
+      "dealDelta": 1786,
+      "dealPct": 0.0601,
+      "rating": "high",
+      "dealScore": 0.333,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
       "signals": {
         "listedDays": 51,
-        "cohortMedianDaysListed": 17,
-        "negotiability": "high"
+        "cohortMedianDaysListed": 38,
+        "negotiability": "medium"
       },
       "trust": "verified"
     },
@@ -1137,7 +1373,7 @@
     "engine": "electric",
     "year": 2023,
     "mileage": 31230,
-    "price": 29989,
+    "price": 28989,
     "priceBasis": "listing",
     "dealer": "Jim Ellis Kia of Kennesaw",
     "dealerId": "d_1b8ed951babf1982",
@@ -1163,8 +1399,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-11-30",
-    "listedDays": 17,
+    "lastSeen": "2026-12-07",
+    "listedDays": 24,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -1173,6 +1409,10 @@
       {
         "date": "2026-11-30",
         "price": 29989
+      },
+      {
+        "date": "2026-12-07",
+        "price": 28989
       }
     ],
     "sellerType": "franchise",
@@ -1190,21 +1430,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29437,
-      "expected": 29437,
+      "marketValue": 26495,
+      "expected": 26495,
       "adjustments": {},
-      "dealDelta": 552,
-      "dealPct": 0.0187,
-      "rating": "fair",
-      "dealScore": 0.2,
-      "basis": "pooled",
-      "cohortN": 5,
-      "confidence": 0.425,
-      "ratingConfident": false,
+      "dealDelta": 2494,
+      "dealPct": 0.0941,
+      "rating": "high",
+      "dealScore": 0.167,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
       "signals": {
-        "listedDays": 17,
-        "cohortMedianDaysListed": 17,
-        "negotiability": "medium"
+        "listedDays": 24,
+        "cohortMedianDaysListed": 38,
+        "priceDrop": {
+          "total": 202,
+          "pct": -0.0069,
+          "drops": 1
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -1304,23 +1549,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29795,
-      "expected": 30093,
+      "marketValue": 27084,
+      "expected": 27355,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -298,
-      "dealPct": -0.0099,
-      "rating": "fair",
-      "dealScore": 0.6,
-      "basis": "pooled",
-      "cohortN": 5,
-      "confidence": 0.425,
-      "ratingConfident": false,
+      "dealDelta": 2440,
+      "dealPct": 0.0892,
+      "rating": "high",
+      "dealScore": 0.167,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
       "signals": {
         "listedDays": 53,
-        "cohortMedianDaysListed": 17,
-        "negotiability": "high"
+        "cohortMedianDaysListed": 38,
+        "negotiability": "medium"
       },
       "trust": "verified"
     },
@@ -1373,7 +1618,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2023,
     "mileage": 59189,
-    "price": 25083,
+    "price": 24993,
     "priceBasis": "listing",
     "dealer": "Gravity Autos Sandy Springs",
     "dealerId": "d_f6dfdfc088cf7f90",
@@ -1389,7 +1634,7 @@
     "url": "https://www.gravityautossandysprings.com/inventory/2023-kia-ev6-gt-KNDC5DLE0P5141158",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KNDC5DLE0P5141158&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KNDC5DLE0P5141158-1.jpg",
-    "photoCount": 161,
+    "photoCount": 53,
     "baseMsrp": 61600,
     "squishVin": "KNDC5DLEP5",
     "accidentCount": 1,
@@ -1399,8 +1644,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-11-30",
-    "listedDays": 78,
+    "lastSeen": "2026-12-07",
+    "listedDays": 85,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -1421,6 +1666,10 @@
       {
         "date": "2026-11-30",
         "price": 25083
+      },
+      {
+        "date": "2026-12-07",
+        "price": 24993
       }
     ],
     "sellerType": "independent",
@@ -1439,14 +1688,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30660,
-      "expected": 28054,
+      "marketValue": 30708,
+      "expected": 28098,
       "adjustments": {
         "accidents": -0.07,
         "owners": -0.015
       },
-      "dealDelta": -2971,
-      "dealPct": -0.1059,
+      "dealDelta": -3105,
+      "dealPct": -0.1105,
       "rating": "great",
       "dealScore": 1.0,
       "basis": "cohort",
@@ -1454,12 +1703,12 @@
       "confidence": 0.75,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 78,
-        "cohortMedianDaysListed": 29,
+        "listedDays": 85,
+        "cohortMedianDaysListed": 32,
         "priceDrop": {
-          "total": 2000,
-          "pct": -0.0738,
-          "drops": 3
+          "total": 2090,
+          "pct": -0.0772,
+          "drops": 4
         },
         "negotiability": "high"
       },
@@ -1480,6 +1729,18 @@
         "mileage": null,
         "price": null
       }
+    ],
+    "options": [
+      "Adaptive Cruise",
+      "Blind Spot Monitor",
+      "Head-Up Display",
+      "Heat Pump",
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "Meridian Audio",
+      "Power Liftgate",
+      "Surround View",
+      "Vehicle-to-Load"
     ]
   },
   {
@@ -1548,22 +1809,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28800,
-      "expected": 29088,
+      "marketValue": 28591,
+      "expected": 28877,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -288,
-      "dealPct": -0.0099,
+      "dealDelta": -77,
+      "dealPct": -0.0027,
       "rating": "fair",
-      "dealScore": 0.667,
+      "dealScore": 0.5,
       "basis": "cohort",
       "cohortN": 6,
       "confidence": 0.75,
       "ratingConfident": true,
       "signals": {
         "listedDays": 9,
-        "cohortMedianDaysListed": 29,
+        "cohortMedianDaysListed": 32,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -1629,7 +1890,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-11-30",
     "listedDays": 31,
@@ -1658,22 +1919,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28801,
-      "expected": 29089,
+      "marketValue": 28593,
+      "expected": 28879,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -2189,
-      "dealPct": -0.0753,
+      "dealDelta": -1979,
+      "dealPct": -0.0685,
       "rating": "good",
-      "dealScore": 0.833,
+      "dealScore": 0.667,
       "basis": "cohort",
       "cohortN": 6,
       "confidence": 0.75,
       "ratingConfident": true,
       "signals": {
         "listedDays": 31,
-        "cohortMedianDaysListed": 29,
+        "cohortMedianDaysListed": 32,
         "priceDrop": {
           "total": 900,
           "pct": -0.0324,
@@ -1712,7 +1973,8 @@
     ],
     "urlOrigin": "search",
     "stock": "092993",
-    "trimSearch": "GT"
+    "trimSearch": "GT",
+    "exitReason": "unseen"
   },
   {
     "id": "api-kndc5dle7p5133459",
@@ -1755,7 +2017,7 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-16",
     "lastSeen": "2026-11-30",
     "listedDays": 17,
@@ -1784,20 +2046,20 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29610,
-      "expected": 29610,
+      "marketValue": 29513,
+      "expected": 29513,
       "adjustments": {},
-      "dealDelta": 379,
-      "dealPct": 0.0128,
+      "dealDelta": 476,
+      "dealPct": 0.0161,
       "rating": "fair",
-      "dealScore": 0.5,
+      "dealScore": 0.333,
       "basis": "cohort",
       "cohortN": 6,
       "confidence": 0.75,
       "ratingConfident": true,
       "signals": {
         "listedDays": 17,
-        "cohortMedianDaysListed": 29,
+        "cohortMedianDaysListed": 32,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -1817,7 +2079,8 @@
         "price": null
       }
     ],
-    "urlOrigin": "search"
+    "urlOrigin": "search",
+    "exitReason": "unseen"
   },
   {
     "id": "api-kndc5dle9p5123693",
@@ -1862,8 +2125,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-30",
-    "listedDays": 27,
+    "lastSeen": "2026-12-07",
+    "listedDays": 34,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -1897,15 +2160,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29391,
-      "expected": 27921,
+      "marketValue": 29264,
+      "expected": 27801,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 5166,
-      "dealPct": 0.185,
+      "dealDelta": 5286,
+      "dealPct": 0.1902,
       "rating": "overpriced",
       "dealScore": 0.167,
       "basis": "cohort",
@@ -1913,8 +2176,8 @@
       "confidence": 0.75,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 27,
-        "cohortMedianDaysListed": 29,
+        "listedDays": 34,
+        "cohortMedianDaysListed": 32,
         "priceDrop": {
           "total": 2000,
           "pct": -0.057,
@@ -1982,12 +2245,12 @@
     "accidentCount": 0,
     "ownerCount": 3,
     "oneOwner": false,
-    "usageType": "Personal Use",
+    "usageType": "Corporate Fleet",
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-30",
-    "listedDays": 40,
+    "lastSeen": "2026-12-07",
+    "listedDays": 47,
     "priceHistory": [
       {
         "date": "2026-11-02",
@@ -2021,13 +2284,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29393,
-      "expected": 28511,
+      "marketValue": 29266,
+      "expected": 28388,
       "adjustments": {
         "owners": -0.03
       },
-      "dealDelta": 882,
-      "dealPct": 0.0309,
+      "dealDelta": 1005,
+      "dealPct": 0.0354,
       "rating": "fair",
       "dealScore": 0.333,
       "basis": "cohort",
@@ -2035,8 +2298,8 @@
       "confidence": 0.75,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 40,
-        "cohortMedianDaysListed": 29,
+        "listedDays": 47,
+        "cohortMedianDaysListed": 32,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -2068,6 +2331,15 @@
       }
     ],
     "urlOrigin": "search",
-    "trimSearch": "Light Long Range"
+    "trimSearch": "Light Long Range",
+    "options": [
+      "Adaptive Cruise",
+      "Blind Spot Monitor",
+      "Head-Up Display",
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "Power Liftgate",
+      "Surround View"
+    ]
   }
 ]

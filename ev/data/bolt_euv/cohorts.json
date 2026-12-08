@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01",
+  "generatedAt": "2026-12-08",
   "bands": {
     "great": -0.1,
     "good": -0.05,
@@ -31,12 +31,12 @@
         59501
       ],
       "theilSen": {
-        "slope": 0.0131,
-        "intercept": 18316.71
+        "slope": 0.0163,
+        "intercept": 17935.9
       },
       "ols": {
-        "slope": 0.006,
-        "intercept": 18216.37
+        "slope": 0.0083,
+        "intercept": 17945.01
       },
       "parentKey": "LT|electric",
       "msrp": 27800
@@ -45,25 +45,31 @@
       "year": 2023,
       "trim": "Premier",
       "powertrain": "electric",
-      "n": 2,
+      "n": 3,
       "mileageRange": [
         27490,
         69130
       ],
-      "theilSen": null,
-      "ols": null,
+      "theilSen": {
+        "slope": -0.1086,
+        "intercept": 26982.69
+      },
+      "ols": {
+        "slope": -0.1087,
+        "intercept": 27019.09
+      },
       "parentKey": "Premier|electric",
       "msrp": 32300
     }
   },
   "parents": {
     "Premier|electric": {
-      "slope": -0.0022,
-      "intercept": 24279.41
+      "slope": -0.0532,
+      "intercept": 24973.94
     },
     "LT|electric": {
-      "slope": 0.0131,
-      "intercept": 18316.71
+      "slope": 0.0163,
+      "intercept": 17935.9
     }
   },
   "depreciation": {
@@ -72,17 +78,17 @@
         "year": 2022,
         "age": 4,
         "medianMileage": 128068,
-        "marketValue": 24000,
+        "marketValue": 23726,
         "msrp": 37500,
-        "retained": 0.64
+        "retained": 0.633
       },
       {
         "year": 2023,
         "age": 3,
-        "medianMileage": 48310,
-        "marketValue": 22494,
+        "medianMileage": 46771,
+        "marketValue": 21998,
         "msrp": 32300,
-        "retained": 0.696
+        "retained": 0.681
       }
     ],
     "LT|electric": [
@@ -90,9 +96,9 @@
         "year": 2023,
         "age": 3,
         "medianMileage": 46963,
-        "marketValue": 18932,
+        "marketValue": 18700,
         "msrp": 27800,
-        "retained": 0.681
+        "retained": 0.673
       }
     ]
   }

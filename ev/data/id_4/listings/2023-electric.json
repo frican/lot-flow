@@ -23,7 +23,7 @@
     "distanceMi": 20,
     "state": "GA",
     "city": "Alpharetta",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Black",
     "interiorColor": "Unspecified",
@@ -40,7 +40,7 @@
     "oneOwner": true,
     "usageType": "Corporate Fleet",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-11-30",
     "listedDays": 234,
@@ -69,22 +69,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21917,
-      "expected": 22137,
+      "marketValue": 21862,
+      "expected": 22299,
       "adjustments": {
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": -350,
-      "dealPct": -0.0158,
+      "dealDelta": -512,
+      "dealPct": -0.023,
       "rating": "fair",
-      "dealScore": 0.818,
+      "dealScore": 0.667,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 12,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 234,
-        "cohortMedianDaysListed": 53,
+        "cohortMedianDaysListed": 46,
         "priceDrop": {
           "total": 697,
           "pct": -0.031,
@@ -119,6 +120,12 @@
         "mileage": null,
         "price": null
       }
+    ],
+    "exitReason": "unseen",
+    "cpoSite": "dealer",
+    "options": [
+      "Adaptive Cruise",
+      "Panoramic Roof"
     ]
   },
   {
@@ -162,7 +169,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-12-01",
     "listedDays": 234,
@@ -240,7 +247,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-1v25mpe83pc017643",
@@ -266,7 +274,7 @@
     "distanceMi": 20,
     "state": "GA",
     "city": "Alpharetta",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Black",
     "interiorColor": "Black",
@@ -283,7 +291,7 @@
     "oneOwner": true,
     "usageType": "Corporate Fleet",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-11-30",
     "listedDays": 53,
@@ -312,22 +320,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20612,
-      "expected": 20818,
+      "marketValue": 20344,
+      "expected": 20751,
       "adjustments": {
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": -431,
-      "dealPct": -0.0207,
+      "dealDelta": -364,
+      "dealPct": -0.0175,
       "rating": "fair",
-      "dealScore": 0.909,
+      "dealScore": 0.583,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 12,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 53,
-        "cohortMedianDaysListed": 53,
+        "cohortMedianDaysListed": 46,
         "priceDrop": {
           "total": 600,
           "pct": -0.0286,
@@ -376,7 +385,13 @@
       }
     ],
     "urlOrigin": "search",
-    "trimSearch": "Pro S"
+    "trimSearch": "Pro S",
+    "exitReason": "unseen",
+    "cpoSite": "dealer",
+    "options": [
+      "Adaptive Cruise",
+      "Panoramic Roof"
+    ]
   },
   {
     "id": "api-1v25mpe83pc017786",
@@ -419,7 +434,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-01",
     "listedDays": 32,
@@ -444,22 +459,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20085,
-      "expected": 20286,
+      "marketValue": 19731,
+      "expected": 19928,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -288,
-      "dealPct": -0.0142,
+      "dealDelta": 70,
+      "dealPct": 0.0035,
       "rating": "fair",
-      "dealScore": 0.545,
+      "dealScore": 0.25,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 12,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 32,
-        "cohortMedianDaysListed": 53,
+        "cohortMedianDaysListed": 46,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -501,7 +516,8 @@
         "price": 20800
       }
     ],
-    "powertrainSearch": "electric"
+    "powertrainSearch": "electric",
+    "exitReason": "unseen"
   },
   {
     "id": "api-1v25mpe83pc018050",
@@ -613,7 +629,7 @@
     "distanceMi": 20,
     "state": "GA",
     "city": "Alpharetta",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Red",
     "interiorColor": "Black",
@@ -630,7 +646,7 @@
     "oneOwner": true,
     "usageType": "Corporate Fleet",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-12-01",
     "listedDays": 247,
@@ -659,23 +675,24 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21543,
-      "expected": 20251,
+      "marketValue": 21427,
+      "expected": 20355,
       "adjustments": {
         "accidents": -0.07,
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": 1236,
-      "dealPct": 0.0611,
+      "dealDelta": 1132,
+      "dealPct": 0.0556,
       "rating": "high",
-      "dealScore": 0.182,
+      "dealScore": 0.167,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 12,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 247,
-        "cohortMedianDaysListed": 53,
+        "cohortMedianDaysListed": 46,
         "priceDrop": {
           "total": 300,
           "pct": -0.0138,
@@ -745,7 +762,13 @@
       }
     ],
     "trimSite": "S",
-    "urlOrigin": "search"
+    "urlOrigin": "search",
+    "exitReason": "unseen",
+    "cpoSite": "dealer",
+    "options": [
+      "Adaptive Cruise",
+      "Panoramic Roof"
+    ]
   },
   {
     "id": "api-1v25mpe83pc027153",
@@ -761,14 +784,14 @@
     "series": "S 4dr SUV (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "0.0L 0Cyl electric",
+    "engine": "0.0L 0Cyl Electric",
     "year": 2023,
     "mileage": 31746,
-    "price": 19900,
+    "price": 19700,
     "priceBasis": "listing",
     "dealer": "Stone Mountain Volkswagen",
     "dealerId": "d_b6808c61f14482d4",
-    "distanceMi": 21,
+    "distanceMi": 20,
     "state": "GA",
     "city": "Snellville",
     "cpo": "none",
@@ -780,7 +803,7 @@
     "url": "https://www.stonemountainvw.com/inventory/certified-used-2023-volkswagen-id-4-s-rwd-4d-sport-utility-1v25mpe83pc027153/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V25MPE83PC027153&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V25MPE83PC027153-1.jpg",
-    "photoCount": 65,
+    "photoCount": 64,
     "baseMsrp": 43995,
     "squishVin": "1V25MPE8PC",
     "accidentCount": 0,
@@ -790,8 +813,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-11-30",
-    "listedDays": 18,
+    "lastSeen": "2026-12-07",
+    "listedDays": 25,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -800,6 +823,10 @@
       {
         "date": "2026-11-30",
         "price": 19900
+      },
+      {
+        "date": "2026-12-07",
+        "price": 19700
       }
     ],
     "sellerType": "franchise",
@@ -817,26 +844,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20028,
-      "expected": 20229,
+      "marketValue": 19664,
+      "expected": 19861,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -329,
-      "dealPct": -0.0162,
+      "dealDelta": -161,
+      "dealPct": -0.0081,
       "rating": "fair",
-      "dealScore": 0.636,
+      "dealScore": 0.417,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 12,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 18,
-        "cohortMedianDaysListed": 53,
+        "listedDays": 25,
+        "cohortMedianDaysListed": 46,
         "priceDrop": {
-          "total": 3000,
-          "pct": -0.131,
-          "drops": 1
+          "total": 3200,
+          "pct": -0.1397,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -944,22 +971,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21125,
-      "expected": 21336,
+      "marketValue": 20940,
+      "expected": 21150,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -338,
-      "dealPct": -0.0159,
+      "dealDelta": -152,
+      "dealPct": -0.0072,
       "rating": "fair",
-      "dealScore": 0.727,
+      "dealScore": 0.333,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 12,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 39,
-        "cohortMedianDaysListed": 53,
+        "cohortMedianDaysListed": 46,
         "priceDrop": {
           "total": 2000,
           "pct": -0.087,
@@ -1021,7 +1048,7 @@
     "distanceMi": 20,
     "state": "GA",
     "city": "Alpharetta",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Gray",
     "interiorColor": "Black",
@@ -1038,7 +1065,7 @@
     "oneOwner": true,
     "usageType": "Corporate Fleet",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-12-01",
     "listedDays": 124,
@@ -1067,22 +1094,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20933,
-      "expected": 21142,
+      "marketValue": 20716,
+      "expected": 21131,
       "adjustments": {
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": -355,
-      "dealPct": -0.0168,
+      "dealDelta": -344,
+      "dealPct": -0.0163,
       "rating": "fair",
-      "dealScore": 0.818,
+      "dealScore": 0.583,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 12,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 124,
-        "cohortMedianDaysListed": 53,
+        "cohortMedianDaysListed": 46,
         "priceDrop": {
           "total": 700,
           "pct": -0.0326,
@@ -1141,7 +1169,13 @@
       }
     ],
     "urlOrigin": "search",
-    "trimSearch": "S"
+    "trimSearch": "S",
+    "exitReason": "unseen",
+    "cpoSite": "dealer",
+    "options": [
+      "Adaptive Cruise",
+      "Panoramic Roof"
+    ]
   },
   {
     "id": "api-1v25mpe85pc016297",
@@ -1184,7 +1218,7 @@
     "oneOwner": true,
     "usageType": "Corporate Fleet",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-11-30",
     "listedDays": 117,
@@ -1215,7 +1249,8 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-01"
+    "searchedAt": "2026-12-01",
+    "exitReason": "unseen"
   },
   {
     "id": "api-1v25mpe86pc016339",
@@ -1241,7 +1276,7 @@
     "distanceMi": 20,
     "state": "GA",
     "city": "Alpharetta",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Red",
     "interiorColor": "Black",
@@ -1258,7 +1293,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-12-01",
     "listedDays": 110,
@@ -1287,22 +1322,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20611,
-      "expected": 20817,
+      "marketValue": 20342,
+      "expected": 20749,
       "adjustments": {
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": -30,
-      "dealPct": -0.0014,
+      "dealDelta": 38,
+      "dealPct": 0.0019,
       "rating": "fair",
-      "dealScore": 0.273,
+      "dealScore": 0.333,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 12,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 110,
-        "cohortMedianDaysListed": 53,
+        "cohortMedianDaysListed": 46,
         "priceDrop": {
           "total": 800,
           "pct": -0.0371,
@@ -1362,7 +1398,13 @@
       }
     ],
     "urlOrigin": "search",
-    "trimSearch": "S"
+    "trimSearch": "S",
+    "exitReason": "unseen",
+    "cpoSite": "dealer",
+    "options": [
+      "Adaptive Cruise",
+      "Panoramic Roof"
+    ]
   },
   {
     "id": "api-1v25mpe86pc018351",
@@ -1431,20 +1473,20 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20514,
-      "expected": 20514,
+      "marketValue": 20230,
+      "expected": 20230,
       "adjustments": {},
-      "dealDelta": 1484,
-      "dealPct": 0.0723,
+      "dealDelta": 1768,
+      "dealPct": 0.0874,
       "rating": "high",
       "dealScore": 0.0,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 12,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 0,
-        "cohortMedianDaysListed": 53,
+        "cohortMedianDaysListed": 46,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -1518,7 +1560,7 @@
     "oneOwner": true,
     "usageType": "Corporate Fleet",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-11-30",
     "listedDays": 240,
@@ -1574,7 +1616,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-1v25mpe89pc027495",
@@ -1651,22 +1694,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20274,
-      "expected": 20476,
+      "marketValue": 19950,
+      "expected": 20149,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1682,
-      "dealPct": -0.0822,
+      "dealDelta": -1355,
+      "dealPct": -0.0673,
       "rating": "good",
-      "dealScore": 1.0,
+      "dealScore": 0.833,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 12,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 66,
-        "cohortMedianDaysListed": 53,
+        "cohortMedianDaysListed": 46,
         "priceDrop": {
           "total": 3699,
           "pct": -0.1645,
@@ -1782,22 +1825,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20708,
-      "expected": 20915,
+      "marketValue": 20455,
+      "expected": 20659,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -15,
-      "dealPct": -0.0007,
+      "dealDelta": 241,
+      "dealPct": 0.0117,
       "rating": "fair",
-      "dealScore": 0.273,
+      "dealScore": 0.167,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 12,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 28,
-        "cohortMedianDaysListed": 53,
+        "cohortMedianDaysListed": 46,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -1908,15 +1951,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 18607,
-      "expected": 18793,
+      "marketValue": 18304,
+      "expected": 18487,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 1205,
-      "dealPct": 0.0641,
+      "dealDelta": 1511,
+      "dealPct": 0.0817,
       "rating": "high",
-      "dealScore": 0.5,
+      "dealScore": 0.0,
       "basis": "pooled",
       "cohortN": 2,
       "confidence": 0.35,
@@ -2040,16 +2083,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 18382,
-      "expected": 17279,
+      "marketValue": 18256,
+      "expected": 17161,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": -288,
-      "dealPct": -0.0167,
+      "dealDelta": -170,
+      "dealPct": -0.0099,
       "rating": "fair",
-      "dealScore": 1.0,
+      "dealScore": 0.5,
       "basis": "pooled",
       "cohortN": 2,
       "confidence": 0.35,
@@ -2343,22 +2386,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20414,
-      "expected": 20618,
+      "marketValue": 19996,
+      "expected": 20196,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 380,
-      "dealPct": 0.0184,
+      "dealDelta": 802,
+      "dealPct": 0.0397,
       "rating": "fair",
-      "dealScore": 0.25,
+      "dealScore": 0.143,
       "basis": "cohort",
-      "cohortN": 12,
+      "cohortN": 14,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 4,
-        "cohortMedianDaysListed": 25,
+        "cohortMedianDaysListed": 31,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -2472,23 +2515,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21031,
-      "expected": 19769,
+      "marketValue": 20856,
+      "expected": 19605,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 2749,
-      "dealPct": 0.1391,
+      "dealDelta": 2913,
+      "dealPct": 0.1486,
       "rating": "overpriced",
-      "dealScore": 0.083,
+      "dealScore": 0.0,
       "basis": "cohort",
-      "cohortN": 12,
+      "cohortN": 14,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 15,
-        "cohortMedianDaysListed": 25,
+        "cohortMedianDaysListed": 31,
         "priceDrop": {
           "total": 1256,
           "pct": -0.0528,
@@ -2617,7 +2660,7 @@
     "seenBy": [
       "auto.dev"
     ],
-    "trim": "Pro",
+    "trim": "S",
     "trimFeed": "Pro",
     "powertrain": "electric",
     "powertrainFeed": "electric",
@@ -2625,23 +2668,23 @@
     "series": "Pro 4dr SUV w/LG Energy Solution Battery, 135kW DC Fast Charging Capability (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "electric",
+    "engine": "Electric Motor",
     "year": 2023,
     "mileage": 41899,
-    "price": 18890,
+    "price": 17095,
     "priceBasis": "listing",
     "dealer": "Volkswagen of Marietta",
     "dealerId": "d_7598e74d64540c1f",
     "distanceMi": 12,
     "state": "GA",
     "city": "Marietta",
-    "cpo": "none",
-    "cpoFeed": false,
+    "cpo": "unknown",
+    "cpoFeed": true,
     "exteriorColor": "White",
     "interiorColor": "Unspecified",
     "vin": "1V2CMPE84PC055972",
     "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. CPO per source.",
-    "url": "https://www.volkswagenofmarietta.com/inventory/certified-used-2023-volkswagen-id-4-pro-rwd-4d-sport-utility-1v2cmpe84pc055972/",
+    "url": "https://www.volkswagenofmarietta.com/used-vehicles/certified-pre-owned-vehicles/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2CMPE84PC055972&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V2CMPE84PC055972-1.jpg",
     "photoCount": 34,
@@ -2651,11 +2694,11 @@
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Personal Use",
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-01",
-    "listedDays": 12,
+    "lastSeen": "2026-12-08",
+    "listedDays": 19,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -2664,6 +2707,10 @@
       {
         "date": "2026-11-30",
         "price": 18890
+      },
+      {
+        "date": "2026-12-07",
+        "price": 17095
       }
     ],
     "sellerType": "franchise",
@@ -2674,16 +2721,40 @@
     "powertrainConflict": false,
     "plantCountry": "United States",
     "plantSource": "vin1",
-    "trimConfidence": 0.772,
-    "trimVerifiedBy": "search",
-    "trimFlagged": true,
-    "trimConflict": false,
+    "trimConfidence": 0.9,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": true,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 18468,
+      "expected": 18838,
+      "adjustments": {
+        "oneOwner": 0.01,
+        "cpo": 0.01
+      },
+      "dealDelta": -1743,
+      "dealPct": -0.0925,
+      "rating": "good",
+      "dealScore": 1.0,
+      "basis": "cohort",
+      "cohortN": 12,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 19,
+        "cohortMedianDaysListed": 46,
+        "priceDrop": {
+          "total": 896,
+          "pct": -0.0498,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-12-01",
+    "searchedAt": "2026-12-08",
     "trimSearch": "Pro",
     "verifyLog": [
       {
@@ -2696,8 +2767,22 @@
         "strength": "snippet",
         "mileage": null,
         "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "site",
+        "host": "volkswagenofmarietta.com",
+        "trim": "S",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 45593,
+        "price": null
       }
-    ]
+    ],
+    "trimSite": "S",
+    "urlOrigin": "search",
+    "stock": "1V2CMPE84PC055972"
   },
   {
     "id": "api-1v2cmpe85pc027078",
@@ -2778,22 +2863,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20796,
-      "expected": 21004,
+      "marketValue": 20529,
+      "expected": 20734,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1449,
-      "dealPct": -0.069,
+      "dealDelta": -1179,
+      "dealPct": -0.0569,
       "rating": "good",
-      "dealScore": 1.0,
+      "dealScore": 0.929,
       "basis": "cohort",
-      "cohortN": 12,
+      "cohortN": 14,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 60,
-        "cohortMedianDaysListed": 25,
+        "cohortMedianDaysListed": 31,
         "priceDrop": {
           "total": 784,
           "pct": -0.0385,
@@ -2920,22 +3005,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20695,
-      "expected": 20902,
+      "marketValue": 20388,
+      "expected": 20592,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1012,
-      "dealPct": -0.0484,
+      "dealDelta": -702,
+      "dealPct": -0.0341,
       "rating": "fair",
-      "dealScore": 0.917,
+      "dealScore": 0.786,
       "basis": "cohort",
-      "cohortN": 12,
+      "cohortN": 14,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 60,
-        "cohortMedianDaysListed": 25,
+        "cohortMedianDaysListed": 31,
         "priceDrop": {
           "total": 1002,
           "pct": -0.048,
@@ -2961,6 +3046,132 @@
       }
     ],
     "exitReason": "unseen"
+  },
+  {
+    "id": "api-1v2cmpe86pc027297",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Pro",
+    "trimFeed": "Pro",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Pro 4dr SUV w/LG Energy Solution Battery, 135kW DC Fast Charging Capability (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "Electric",
+    "year": 2023,
+    "mileage": 16971,
+    "price": 21192,
+    "priceBasis": "listing",
+    "dealer": "Nalley Volkswagen",
+    "dealerId": "d_1f16ed20138a9923",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Alpharetta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Blue Metallic",
+    "interiorColor": "Gray",
+    "vin": "1V2CMPE86PC027297",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.nalleyinfinitiatlanta.com/viewdetails/used/1v2cmpe86pc027297/2023-volkswagen-id-4-sport-utility",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2CMPE86PC027297&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/1V2CMPE86PC027297-1.jpg",
+    "photoCount": 4,
+    "baseMsrp": 43995,
+    "squishVin": "1V2CMPE8PC",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-08",
+    "listedDays": 6,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 21192
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "United States",
+    "plantSource": "vin1",
+    "trimConfidence": 0.992,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 21016,
+      "expected": 21226,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -34,
+      "dealPct": -0.0016,
+      "rating": "fair",
+      "dealScore": 0.5,
+      "basis": "cohort",
+      "cohortN": 14,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 6,
+        "cohortMedianDaysListed": 31,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-08",
+    "trimSite": "Pro",
+    "verifyLog": [
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "site",
+        "host": "nalleyinfinitiatlanta.com",
+        "trim": "Pro",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 16971,
+        "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "myev.com",
+        "trim": "Pro",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": 275
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "Pro",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "trimSearch": "Pro"
   },
   {
     "id": "api-1v2cmpe86pc045413",
@@ -3033,22 +3244,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21011,
-      "expected": 21221,
+      "marketValue": 20829,
+      "expected": 21038,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -326,
-      "dealPct": -0.0154,
+      "dealDelta": -143,
+      "dealPct": -0.0068,
       "rating": "fair",
-      "dealScore": 0.667,
+      "dealScore": 0.5,
       "basis": "cohort",
-      "cohortN": 12,
+      "cohortN": 14,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 7,
-        "cohortMedianDaysListed": 25,
+        "cohortMedianDaysListed": 31,
         "priceDrop": {
           "total": 1002,
           "pct": -0.0458,
@@ -3213,7 +3424,7 @@
     "mileage": 39223,
     "price": 19199,
     "priceBasis": "listing",
-    "dealer": "Jim Ellis Volkswagen of Chamblee",
+    "dealer": "Jim Ellis Volkswagen Chamblee",
     "dealerId": "d_a69b1a85b004d494",
     "distanceMi": 12,
     "state": "GA",
@@ -3227,18 +3438,18 @@
     "url": "https://www.jimellisvwatlanta.com/inventory/certified-used-2023-volkswagen-id-4-pro-rear-wheel-drive-sport-utility-1v2cmpe87pc038289/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2CMPE87PC038289&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V2CMPE87PC038289-1.jpg",
-    "photoCount": 75,
+    "photoCount": 39,
     "baseMsrp": 43995,
     "squishVin": "1V2CMPE8PC",
     "accidentCount": 1,
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Personal Use",
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-30",
-    "listedDays": 25,
+    "lastSeen": "2026-12-08",
+    "listedDays": 32,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -3261,16 +3472,91 @@
     "powertrainConflict": false,
     "plantCountry": "United States",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
-    "trimFlagged": true,
+    "trimConfidence": 0.992,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 19615,
+      "expected": 18635,
+      "adjustments": {
+        "accidents": -0.07,
+        "oneOwner": 0.01,
+        "cpo": 0.01
+      },
+      "dealDelta": 564,
+      "dealPct": 0.0303,
+      "rating": "fair",
+      "dealScore": 0.214,
+      "basis": "cohort",
+      "cohortN": 14,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 32,
+        "cohortMedianDaysListed": 31,
+        "priceDrop": {
+          "total": 1000,
+          "pct": -0.0495,
+          "drops": 2
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-11-24"
+    "searchedAt": "2026-12-08",
+    "trimSite": "Pro",
+    "verifyLog": [
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "site",
+        "host": "jimellisvwatlanta.com",
+        "trim": "Pro",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "usedelectricvehicles.com",
+        "trim": "Pro",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 39223,
+        "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "vinassessment.com",
+        "trim": "Pro",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "S",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 39223,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "trimSearch": "S",
+    "powertrainSearch": "electric"
   },
   {
     "id": "api-1v2cmpe87pc057201",
@@ -3286,10 +3572,10 @@
     "series": "Pro 4dr SUV w/LG Energy Solution Battery, 135kW DC Fast Charging Capability (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "0.0L 0Cyl electric",
+    "engine": "Electric Motor",
     "year": 2023,
     "mileage": 59521,
-    "price": 17897,
+    "price": 16991,
     "priceBasis": "listing",
     "dealer": "Volkswagen of Marietta",
     "dealerId": "d_7598e74d64540c1f",
@@ -3315,8 +3601,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-11-30",
-    "listedDays": 22,
+    "lastSeen": "2026-12-07",
+    "listedDays": 29,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -3329,6 +3615,10 @@
       {
         "date": "2026-11-30",
         "price": 17897
+      },
+      {
+        "date": "2026-12-07",
+        "price": 16991
       }
     ],
     "sellerType": "franchise",
@@ -3346,27 +3636,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 19225,
-      "expected": 18071,
+      "marketValue": 18338,
+      "expected": 17238,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": -174,
-      "dealPct": -0.0097,
+      "dealDelta": -247,
+      "dealPct": -0.0143,
       "rating": "fair",
-      "dealScore": 0.5,
+      "dealScore": 0.643,
       "basis": "cohort",
-      "cohortN": 12,
+      "cohortN": 14,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 22,
-        "cohortMedianDaysListed": 25,
+        "listedDays": 29,
+        "cohortMedianDaysListed": 31,
         "priceDrop": {
-          "total": 80,
-          "pct": -0.0045,
-          "drops": 1
+          "total": 986,
+          "pct": -0.0548,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -3524,7 +3814,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-11-30",
     "listedDays": 30,
@@ -3557,22 +3847,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21293,
-      "expected": 21506,
+      "marketValue": 21222,
+      "expected": 21435,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -806,
-      "dealPct": -0.0375,
+      "dealDelta": -735,
+      "dealPct": -0.0343,
       "rating": "fair",
-      "dealScore": 0.833,
+      "dealScore": 0.786,
       "basis": "cohort",
-      "cohortN": 12,
+      "cohortN": 14,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 30,
-        "cohortMedianDaysListed": 25,
+        "cohortMedianDaysListed": 31,
         "priceDrop": {
           "total": 1200,
           "pct": -0.0548,
@@ -3598,7 +3888,8 @@
       }
     ],
     "urlOrigin": "search",
-    "stock": "P6410"
+    "stock": "P6410",
+    "exitReason": "unseen"
   },
   {
     "id": "api-1v2cmpe89pc012082",
@@ -3679,22 +3970,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20615,
-      "expected": 20821,
+      "marketValue": 20277,
+      "expected": 20480,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -728,
-      "dealPct": -0.035,
+      "dealDelta": -387,
+      "dealPct": -0.0189,
       "rating": "fair",
-      "dealScore": 0.75,
+      "dealScore": 0.714,
       "basis": "cohort",
-      "cohortN": 12,
+      "cohortN": 14,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 33,
-        "cohortMedianDaysListed": 25,
+        "cohortMedianDaysListed": 31,
         "priceDrop": {
           "total": 1407,
           "pct": -0.0654,
@@ -3751,9 +4042,9 @@
     "engine": "Electric Motor",
     "year": 2023,
     "mileage": 41459,
-    "price": 20189,
+    "price": 19699,
     "priceBasis": "listing",
-    "dealer": "Jim Ellis Volkswagen of Chamblee",
+    "dealer": "Jim Ellis Volkswagen Chamblee",
     "dealerId": "d_a69b1a85b004d494",
     "distanceMi": 12,
     "state": "GA",
@@ -3767,7 +4058,7 @@
     "url": "https://www.jimellisvwatlanta.com/used-vehicles/featured-certified-pre-owned-specials/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2CMPE8XPC021051&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V2CMPE8XPC021051-1.jpg",
-    "photoCount": 73,
+    "photoCount": 37,
     "baseMsrp": 43995,
     "squishVin": "1V2CMPE8PC",
     "accidentCount": 0,
@@ -3777,8 +4068,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-30",
-    "listedDays": 25,
+    "lastSeen": "2026-12-07",
+    "listedDays": 32,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -3787,6 +4078,10 @@
       {
         "date": "2026-11-23",
         "price": 20189
+      },
+      {
+        "date": "2026-12-07",
+        "price": 19699
       }
     ],
     "sellerType": "franchise",
@@ -3804,27 +4099,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20040,
-      "expected": 20441,
+      "marketValue": 19475,
+      "expected": 19864,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -252,
-      "dealPct": -0.0123,
+      "dealDelta": -165,
+      "dealPct": -0.0083,
       "rating": "fair",
-      "dealScore": 0.583,
+      "dealScore": 0.571,
       "basis": "cohort",
-      "cohortN": 12,
+      "cohortN": 14,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 25,
-        "cohortMedianDaysListed": 25,
+        "listedDays": 32,
+        "cohortMedianDaysListed": 31,
         "priceDrop": {
-          "total": 500,
-          "pct": -0.0242,
-          "drops": 1
+          "total": 990,
+          "pct": -0.0479,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -3933,6 +4228,90 @@
       }
     ],
     "exitReason": "unseen"
+  },
+  {
+    "id": "api-1v2dnpe81pc007718",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Pro",
+    "trimFeed": "Pro",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "AWD Pro 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "Dual Electric Motors",
+    "year": 2023,
+    "mileage": 50198,
+    "price": 18500,
+    "priceBasis": "listing",
+    "dealer": "BMVW Auto Sales",
+    "dealerId": "d_9a1299f922cbf553",
+    "distanceMi": 15,
+    "state": "GA",
+    "city": "Union City",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Black",
+    "interiorColor": "Leather",
+    "vin": "1V2DNPE81PC007718",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://bmvw.com/vdp/24547936/Used-2023-Volkswagen-ID4-Pro-AWD-wSK-On-Battery-for-sale-in-Union-City-GA-30291",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2DNPE81PC007718&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/1V2DNPE81PC007718-1.jpg",
+    "photoCount": 26,
+    "baseMsrp": 47795,
+    "squishVin": "1V2DNPE8PC",
+    "accidentCount": 1,
+    "ownerCount": 2,
+    "oneOwner": false,
+    "usageType": "Multiple Use",
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-08",
+    "listedDays": 1,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 18500
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "United States",
+    "plantSource": "vin1",
+    "trimConfidence": 0.772,
+    "trimVerifiedBy": "search",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-08",
+    "trimSearch": "Pro",
+    "verifyLog": [
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "mynextride.com",
+        "trim": "Pro",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 50198,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-1v2dnpe84pc043287",
@@ -4164,14 +4543,14 @@
     "series": "Pro S Plus 4dr SUV w/VW Sound, SK On Battery, 170kW DC Fast Charging Capability (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2023,
     "mileage": 36147,
-    "price": 21183,
+    "price": 19188,
     "priceBasis": "listing",
     "dealer": "Nalley Volkswagen",
     "dealerId": "d_1f16ed20138a9923",
-    "distanceMi": 20,
+    "distanceMi": 21,
     "state": "GA",
     "city": "Alpharetta",
     "cpo": "none",
@@ -4183,7 +4562,7 @@
     "url": "https://www.nalleyinfinitiatlanta.com/viewdetails/used/1v2fmpe81pc011022/2023-volkswagen-id-4-sport-utility",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2FMPE81PC011022&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V2FMPE81PC011022-1.jpg",
-    "photoCount": 91,
+    "photoCount": 46,
     "baseMsrp": 51695,
     "squishVin": "1V2FMPE8PC",
     "accidentCount": 0,
@@ -4193,8 +4572,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-30",
-    "listedDays": 46,
+    "lastSeen": "2026-12-07",
+    "listedDays": 53,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -4207,6 +4586,10 @@
       {
         "date": "2026-11-30",
         "price": 21183
+      },
+      {
+        "date": "2026-12-07",
+        "price": 19188
       }
     ],
     "sellerType": "franchise",
@@ -4225,26 +4608,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21768,
-      "expected": 21986,
+      "marketValue": 21944,
+      "expected": 22163,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -803,
-      "dealPct": -0.0365,
-      "rating": "fair",
-      "dealScore": 0.69,
+      "dealDelta": -2975,
+      "dealPct": -0.1342,
+      "rating": "great",
+      "dealScore": 1.0,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 31,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 46,
-        "cohortMedianDaysListed": 25,
+        "listedDays": 53,
+        "cohortMedianDaysListed": 29,
         "priceDrop": {
-          "total": 1235,
-          "pct": -0.0551,
-          "drops": 1
+          "total": 3230,
+          "pct": -0.1441,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -4412,10 +4795,10 @@
     "series": "Pro S Plus 4dr SUV w/VW Sound, SK On Battery, 170kW DC Fast Charging Capability (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2023,
     "mileage": 33456,
-    "price": 21198,
+    "price": 23098,
     "priceBasis": "listing",
     "dealer": "Platinum Cars Marietta",
     "dealerId": "d_357a45061ffa3b8b",
@@ -4431,7 +4814,7 @@
     "url": "https://www.platinumcarsmarietta.com/vehicles-under-30k/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2FMPE83PC012222&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V2FMPE83PC012222-1.jpg",
-    "photoCount": 35,
+    "photoCount": 33,
     "baseMsrp": 51695,
     "squishVin": "1V2FMPE8PC",
     "accidentCount": 0,
@@ -4441,8 +4824,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-30",
-    "listedDays": 178,
+    "lastSeen": "2026-12-07",
+    "listedDays": 185,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -4467,6 +4850,10 @@
       {
         "date": "2026-11-30",
         "price": 21198
+      },
+      {
+        "date": "2026-12-07",
+        "price": 23098
       }
     ],
     "sellerType": "independent",
@@ -4485,27 +4872,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 22015,
-      "expected": 22235,
+      "marketValue": 22135,
+      "expected": 22356,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1037,
-      "dealPct": -0.0467,
+      "dealDelta": 742,
+      "dealPct": 0.0332,
       "rating": "fair",
-      "dealScore": 0.793,
+      "dealScore": 0.258,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 31,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 178,
-        "cohortMedianDaysListed": 25,
-        "priceDrop": {
-          "total": 1599,
-          "pct": -0.0701,
-          "drops": 4
-        },
+        "listedDays": 185,
+        "cohortMedianDaysListed": 29,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -4579,7 +4961,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-01",
     "listedDays": 18,
@@ -4604,23 +4986,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 22403,
-      "expected": 21059,
+      "marketValue": 22435,
+      "expected": 21089,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 1939,
-      "dealPct": 0.0921,
+      "dealDelta": 1909,
+      "dealPct": 0.0905,
       "rating": "high",
-      "dealScore": 0.069,
+      "dealScore": 0.032,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 31,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 18,
-        "cohortMedianDaysListed": 25,
+        "cohortMedianDaysListed": 29,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -4661,7 +5043,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-1v2fmpe86pc010240",
@@ -4677,10 +5060,10 @@
     "series": "Pro S Plus 4dr SUV w/VW Sound, SK On Battery, 170kW DC Fast Charging Capability (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2023,
     "mileage": 35910,
-    "price": 20698,
+    "price": 22603,
     "priceBasis": "listing",
     "dealer": "Platinum Cars Marietta",
     "dealerId": "d_357a45061ffa3b8b",
@@ -4696,7 +5079,7 @@
     "url": "https://www.platinumcarsmarietta.com/used-vehicle-2023-volkswagen-id.4-pro-s-c-2744/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2FMPE86PC010240&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V2FMPE86PC010240-1.jpg",
-    "photoCount": 36,
+    "photoCount": 34,
     "baseMsrp": 51695,
     "squishVin": "1V2FMPE8PC",
     "accidentCount": 0,
@@ -4706,8 +5089,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-12-01",
-    "listedDays": 166,
+    "lastSeen": "2026-12-07",
+    "listedDays": 173,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -4732,6 +5115,10 @@
       {
         "date": "2026-11-30",
         "price": 20698
+      },
+      {
+        "date": "2026-12-07",
+        "price": 22603
       }
     ],
     "sellerType": "independent",
@@ -4750,25 +5137,25 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21790,
-      "expected": 22008,
+      "marketValue": 21961,
+      "expected": 22180,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1310,
-      "dealPct": -0.0595,
-      "rating": "good",
-      "dealScore": 0.931,
+      "dealDelta": 423,
+      "dealPct": 0.0191,
+      "rating": "fair",
+      "dealScore": 0.355,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 31,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 166,
-        "cohortMedianDaysListed": 25,
+        "listedDays": 173,
+        "cohortMedianDaysListed": 29,
         "priceDrop": {
-          "total": 2099,
-          "pct": -0.0921,
+          "total": 194,
+          "pct": -0.0085,
           "drops": 4
         },
         "negotiability": "high"
@@ -4955,7 +5342,7 @@
     "distanceMi": 20,
     "state": "GA",
     "city": "Alpharetta",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Red",
     "interiorColor": "Black",
@@ -4972,7 +5359,7 @@
     "oneOwner": true,
     "usageType": "Corporate Fleet",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-12-01",
     "listedDays": 101,
@@ -5001,22 +5388,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23806,
-      "expected": 24044,
+      "marketValue": 23521,
+      "expected": 23992,
       "adjustments": {
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": -1057,
-      "dealPct": -0.044,
+      "dealDelta": -1005,
+      "dealPct": -0.0419,
       "rating": "fair",
-      "dealScore": 0.793,
+      "dealScore": 0.839,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 31,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 101,
-        "cohortMedianDaysListed": 25,
+        "cohortMedianDaysListed": 29,
         "priceDrop": {
           "total": 1000,
           "pct": -0.0417,
@@ -5099,7 +5487,13 @@
     "trimSite": "Pro S",
     "powertrainSite": "electric",
     "urlOrigin": "search",
-    "powertrainSearch": "electric"
+    "powertrainSearch": "electric",
+    "exitReason": "unseen",
+    "cpoSite": "dealer",
+    "options": [
+      "Adaptive Cruise",
+      "Panoramic Roof"
+    ]
   },
   {
     "id": "api-1v2hmpe89pc056640",
@@ -5115,18 +5509,18 @@
     "series": "Pro S Plus 4dr SUV w/VW Sound, SK On Battery, 170kW DC Fast Charging Capability (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "0.0L 0Cyl electric",
+    "engine": "Electric Motor",
     "year": 2023,
     "mileage": 32529,
-    "price": 24900,
+    "price": 25100,
     "priceBasis": "listing",
     "dealer": "Stone Mountain Volkswagen",
     "dealerId": "d_b6808c61f14482d4",
-    "distanceMi": 21,
+    "distanceMi": 20,
     "state": "GA",
     "city": "Snellville",
-    "cpo": "none",
-    "cpoFeed": false,
+    "cpo": "unknown",
+    "cpoFeed": true,
     "exteriorColor": "White",
     "interiorColor": "Cosmic",
     "vin": "1V2HMPE89PC056640",
@@ -5134,7 +5528,7 @@
     "url": "https://www.stonemountainvw.com/inventory/1V2HMPE89PC056640?stocknum=P6483&atc_ownerid=67457615&utm_source=autotrader.com&utm_medium=referral&utm_campaign=autotrader_listings",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2HMPE89PC056640&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V2HMPE89PC056640-1.jpg",
-    "photoCount": 73,
+    "photoCount": 37,
     "baseMsrp": 51695,
     "squishVin": "1V2HMPE8PC",
     "accidentCount": 0,
@@ -5144,12 +5538,16 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-11-30",
-    "listedDays": 23,
+    "lastSeen": "2026-12-07",
+    "listedDays": 30,
     "priceHistory": [
       {
         "date": "2026-11-16",
         "price": 24900
+      },
+      {
+        "date": "2026-12-07",
+        "price": 25100
       }
     ],
     "sellerType": "franchise",
@@ -5167,13 +5565,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24975,
-      "expected": 25225,
+      "marketValue": 24646,
+      "expected": 25138,
       "adjustments": {
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": -325,
-      "dealPct": -0.0129,
+      "dealDelta": -38,
+      "dealPct": -0.0015,
       "rating": "fair",
       "dealScore": 1.0,
       "basis": "msrp_curve",
@@ -5181,9 +5580,9 @@
       "confidence": 0.204,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 23,
-        "cohortMedianDaysListed": 12,
-        "negotiability": "high"
+        "listedDays": 30,
+        "cohortMedianDaysListed": 20,
+        "negotiability": "medium"
       },
       "trust": "verified"
     },
@@ -5215,17 +5614,17 @@
     "powertrain": "electric",
     "powertrainFeed": "electric",
     "fuel": "Electric",
-    "series": "AWD Pro S Plus 4dr SUV AWD w/VW Sound (electric DD)",
+    "series": "AWD Pro S Plus 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2023,
     "mileage": 19200,
-    "price": 27093,
+    "price": 27096,
     "priceBasis": "listing",
-    "dealer": "Nalley Volkswagen",
+    "dealer": "Nalley Volkswagen of Alpharetta",
     "dealerId": "d_1f16ed20138a9923",
-    "distanceMi": 20,
+    "distanceMi": 21,
     "state": "GA",
     "city": "Alpharetta",
     "cpo": "none",
@@ -5237,22 +5636,26 @@
     "url": "https://www.nalleyinfinitiatlanta.com/viewdetails/used/1v2jnpe87pc055906/2023-volkswagen-id-4-sport-utility",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2JNPE87PC055906&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V2JNPE87PC055906-1.jpg",
-    "photoCount": 4,
-    "baseMsrp": 55495,
+    "photoCount": 21,
+    "baseMsrp": 55245,
     "squishVin": "1V2JNPE8PC",
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Personal Use",
+    "usageType": "Lease",
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-01",
-    "listedDays": 2,
+    "lastSeen": "2026-12-07",
+    "listedDays": 10,
     "priceHistory": [
       {
         "date": "2026-11-30",
         "price": 27093
+      },
+      {
+        "date": "2026-12-07",
+        "price": 27096
       }
     ],
     "sellerType": "franchise",
@@ -5270,13 +5673,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26186,
-      "expected": 26448,
+      "marketValue": 26117,
+      "expected": 26378,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 645,
-      "dealPct": 0.0244,
+      "dealDelta": 718,
+      "dealPct": 0.0272,
       "rating": "fair",
       "dealScore": 0.5,
       "basis": "msrp_curve",
@@ -5284,8 +5687,8 @@
       "confidence": 0.204,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 2,
-        "cohortMedianDaysListed": 12,
+        "listedDays": 10,
+        "cohortMedianDaysListed": 20,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -5349,7 +5752,7 @@
     "oneOwner": true,
     "usageType": "Corporate Fleet",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-11-30",
     "listedDays": 101,
@@ -5380,7 +5783,8 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-01"
+    "searchedAt": "2026-12-01",
+    "exitReason": "unseen"
   },
   {
     "id": "api-1v2vmpe80pc028745",
@@ -5396,18 +5800,18 @@
     "series": "Pro S 4dr SUV w/LG Energy Solution Battery, 135kW DC Fast Charging Capability (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "0.0L 0Cyl electric",
+    "engine": "Electric Motor",
     "year": 2023,
     "mileage": 25284,
     "price": 23900,
     "priceBasis": "listing",
     "dealer": "Stone Mountain Volkswagen",
     "dealerId": "d_b6808c61f14482d4",
-    "distanceMi": 21,
+    "distanceMi": 20,
     "state": "GA",
     "city": "Snellville",
-    "cpo": "none",
-    "cpoFeed": false,
+    "cpo": "unknown",
+    "cpoFeed": true,
     "exteriorColor": "Gray",
     "interiorColor": "Black",
     "vin": "1V2VMPE80PC028745",
@@ -5415,7 +5819,7 @@
     "url": "https://www.stonemountainvw.com/inventory/certified-used-2023-volkswagen-id-4-pro-s-rwd-4d-sport-utility-1v2vmpe80pc028745/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2VMPE80PC028745&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V2VMPE80PC028745-1.jpg",
-    "photoCount": 71,
+    "photoCount": 36,
     "baseMsrp": 48995,
     "squishVin": "1V2VMPE8PC",
     "accidentCount": 0,
@@ -5425,8 +5829,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-11-30",
-    "listedDays": 19,
+    "lastSeen": "2026-12-08",
+    "listedDays": 26,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -5441,8 +5845,8 @@
     "powertrainConflict": false,
     "plantCountry": "United States",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
+    "trimConfidence": 0.772,
+    "trimVerifiedBy": "search",
     "trimFlagged": true,
     "trimConflict": false,
     "comboConflict": false,
@@ -5450,7 +5854,32 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-11-24"
+    "searchedAt": "2026-12-08",
+    "trimSearch": "Pro S",
+    "verifyLog": [
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "Pro",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 25284,
+        "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "cars.com",
+        "trim": "Pro S",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-1v2vmpe80pc040670",
@@ -5468,10 +5897,10 @@
     "drivetrain": "RWD",
     "engine": "Electric Motor",
     "year": 2023,
-    "mileage": 36274,
+    "mileage": 36273,
     "price": 22449,
     "priceBasis": "listing",
-    "dealer": "Jim Ellis Volkswagen of Chamblee",
+    "dealer": "Jim Ellis Volkswagen Chamblee",
     "dealerId": "d_a69b1a85b004d494",
     "distanceMi": 11,
     "state": "GA",
@@ -5485,7 +5914,7 @@
     "url": "https://www.jimellisvwatlanta.com/inventory/certified-used-2023-volkswagen-id-4-pro-s-rear-wheel-drive-sport-utility-1v2vmpe80pc040670/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2VMPE80PC040670&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V2VMPE80PC040670-1.jpg",
-    "photoCount": 46,
+    "photoCount": 40,
     "baseMsrp": 48995,
     "squishVin": "1V2VMPE8PC",
     "accidentCount": null,
@@ -5495,8 +5924,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-11-30",
-    "listedDays": 9,
+    "lastSeen": "2026-12-07",
+    "listedDays": 16,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -5518,23 +5947,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21757,
-      "expected": 21974,
+      "marketValue": 21935,
+      "expected": 22154,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": 475,
-      "dealPct": 0.0216,
+      "dealDelta": 295,
+      "dealPct": 0.0133,
       "rating": "fair",
-      "dealScore": 0.345,
+      "dealScore": 0.419,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 31,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 9,
-        "cohortMedianDaysListed": 25,
-        "negotiability": "low"
+        "listedDays": 16,
+        "cohortMedianDaysListed": 29,
+        "negotiability": "medium"
       },
       "trust": "verified"
     },
@@ -5580,7 +6009,7 @@
     "distanceMi": 20,
     "state": "GA",
     "city": "Alpharetta",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Black",
     "interiorColor": "Black",
@@ -5597,7 +6026,7 @@
     "oneOwner": true,
     "usageType": "Corporate Fleet",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-11-30",
     "listedDays": 48,
@@ -5626,22 +6055,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20071,
-      "expected": 20271,
+      "marketValue": 19517,
+      "expected": 19908,
       "adjustments": {
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": -84,
-      "dealPct": -0.0042,
+      "dealDelta": 279,
+      "dealPct": 0.014,
       "rating": "fair",
-      "dealScore": 0.417,
+      "dealScore": 0.357,
       "basis": "cohort",
-      "cohortN": 12,
+      "cohortN": 14,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 48,
-        "cohortMedianDaysListed": 25,
+        "cohortMedianDaysListed": 31,
         "priceDrop": {
           "total": 800,
           "pct": -0.0381,
@@ -5666,7 +6096,13 @@
         "price": null
       }
     ],
-    "urlOrigin": "search"
+    "urlOrigin": "search",
+    "exitReason": "unseen",
+    "cpoSite": "dealer",
+    "options": [
+      "Adaptive Cruise",
+      "Panoramic Roof"
+    ]
   },
   {
     "id": "api-1v2vmpe81pc020993",
@@ -5687,7 +6123,7 @@
     "mileage": 31408,
     "price": 23059,
     "priceBasis": "listing",
-    "dealer": "Jim Ellis Volkswagen of Chamblee",
+    "dealer": "Jim Ellis Volkswagen Chamblee",
     "dealerId": "d_a69b1a85b004d494",
     "distanceMi": 12,
     "state": "GA",
@@ -5701,7 +6137,7 @@
     "url": "https://www.jimellisvwatlanta.com/inventory/1V2VMPE81PC020993?stocknum=V7680&atc_ownerid=43952292&utm_source=kbb.com&utm_medium=referral&utm_campaign=kbb_listings",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2VMPE81PC020993&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V2VMPE81PC020993-1.jpg",
-    "photoCount": 72,
+    "photoCount": 37,
     "baseMsrp": 48995,
     "squishVin": "1V2VMPE8PC",
     "accidentCount": null,
@@ -5711,8 +6147,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-11-30",
-    "listedDays": 18,
+    "lastSeen": "2026-12-07",
+    "listedDays": 25,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -5738,22 +6174,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 22203,
-      "expected": 22425,
+      "marketValue": 22280,
+      "expected": 22503,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": 634,
-      "dealPct": 0.0283,
+      "dealDelta": 556,
+      "dealPct": 0.0247,
       "rating": "fair",
-      "dealScore": 0.276,
+      "dealScore": 0.323,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 31,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 18,
-        "cohortMedianDaysListed": 25,
+        "listedDays": 25,
+        "cohortMedianDaysListed": 29,
         "priceDrop": {
           "total": 590,
           "pct": -0.0249,
@@ -5872,23 +6308,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23443,
-      "expected": 23912,
+      "marketValue": 23240,
+      "expected": 23705,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 388,
-      "dealPct": 0.0162,
+      "dealDelta": 595,
+      "dealPct": 0.0251,
       "rating": "fair",
-      "dealScore": 0.414,
+      "dealScore": 0.29,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 31,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 9,
-        "cohortMedianDaysListed": 25,
+        "cohortMedianDaysListed": 29,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -5912,6 +6348,76 @@
     "urlOrigin": "search",
     "stock": "Automatic",
     "exitReason": "unseen"
+  },
+  {
+    "id": "api-1v2vmpe81pc041200",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Pro S",
+    "trimFeed": "Pro S",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Pro S 4dr SUV w/LG Energy Solution Battery, 135kW DC Fast Charging Capability (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "Electric Motor",
+    "year": 2023,
+    "mileage": 35534,
+    "price": 22900,
+    "priceBasis": "listing",
+    "dealer": "Stone Mountain Volkswagen",
+    "dealerId": "d_b6808c61f14482d4",
+    "distanceMi": 20,
+    "state": "GA",
+    "city": "Snellville",
+    "cpo": "unknown",
+    "cpoFeed": true,
+    "exteriorColor": "White",
+    "interiorColor": "Black",
+    "vin": "1V2VMPE81PC041200",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. CPO per source.",
+    "url": "https://www.stonemountainvw.com/inventory/certified-used-2023-volkswagen-id-4-pro-s-rwd-4d-sport-utility-1v2vmpe81pc041200/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2VMPE81PC041200&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/1V2VMPE81PC041200-1.jpg",
+    "photoCount": 33,
+    "baseMsrp": 48995,
+    "squishVin": "1V2VMPE8PC",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07",
+    "listedDays": 19,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 22900
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "United States",
+    "plantSource": "vin1",
+    "trimConfidence": 0.35,
+    "trimVerifiedBy": "feed",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-08"
   },
   {
     "id": "api-1v2vmpe81pc047823",
@@ -5979,22 +6485,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 22638,
-      "expected": 22865,
+      "marketValue": 22617,
+      "expected": 22844,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1352,
-      "dealPct": -0.0591,
+      "dealDelta": -1331,
+      "dealPct": -0.0582,
       "rating": "good",
-      "dealScore": 0.966,
+      "dealScore": 0.839,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 31,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 9,
-        "cohortMedianDaysListed": 25,
+        "cohortMedianDaysListed": 29,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -6227,18 +6733,18 @@
     "series": "Pro S 4dr SUV w/LG Energy Solution Battery, 135kW DC Fast Charging Capability (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "0.0L 0Cyl electric",
+    "engine": "Electric Motor",
     "year": 2023,
     "mileage": 6963,
     "price": 25600,
     "priceBasis": "listing",
     "dealer": "Stone Mountain Volkswagen",
     "dealerId": "d_b6808c61f14482d4",
-    "distanceMi": 21,
+    "distanceMi": 20,
     "state": "GA",
     "city": "Snellville",
-    "cpo": "none",
-    "cpoFeed": false,
+    "cpo": "unknown",
+    "cpoFeed": true,
     "exteriorColor": "Black",
     "interiorColor": "Black",
     "vin": "1V2VMPE83PC023636",
@@ -6246,7 +6752,7 @@
     "url": "https://www.stonemountainvw.com/inventory/certified-used-2023-volkswagen-id-4-pro-s-rwd-4d-sport-utility-1v2vmpe83pc023636/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2VMPE83PC023636&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V2VMPE83PC023636-1.jpg",
-    "photoCount": 63,
+    "photoCount": 32,
     "baseMsrp": 48995,
     "squishVin": "1V2VMPE8PC",
     "accidentCount": 0,
@@ -6256,8 +6762,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-11-30",
-    "listedDays": 20,
+    "lastSeen": "2026-12-07",
+    "listedDays": 27,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -6281,7 +6787,7 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-11-24"
+    "searchedAt": "2026-12-08"
   },
   {
     "id": "api-1v2vmpe83pc036838",
@@ -6388,18 +6894,18 @@
     "series": "Pro S 4dr SUV w/LG Energy Solution Battery, 135kW DC Fast Charging Capability (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "electric",
+    "engine": "Electric Motor",
     "year": 2023,
     "mileage": 30394,
-    "price": 21500,
+    "price": 22299,
     "priceBasis": "listing",
-    "dealer": "Jim Ellis Volkswagen of Kennesaw",
-    "dealerId": "d_16ea90711e9e2b44",
+    "dealer": "Jim Ellis Volkswagen Kennesaw",
+    "dealerId": "d_5b5e85b9d35c98d0",
     "distanceMi": 21,
     "state": "GA",
     "city": "Kennesaw",
-    "cpo": "none",
-    "cpoFeed": false,
+    "cpo": "unknown",
+    "cpoFeed": true,
     "exteriorColor": "Pure Gray",
     "interiorColor": "Black w/Gray Bolsters",
     "vin": "1V2VMPE84PC014119",
@@ -6407,7 +6913,7 @@
     "url": "https://www.jimellisvolkswagenkennesaw.com/inventory/certified-used-2023-volkswagen-id-4-pro-s-rear-wheel-drive-sport-utility-1v2vmpe84pc014119/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2VMPE84PC014119&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V2VMPE84PC014119-1.jpg",
-    "photoCount": 103,
+    "photoCount": 53,
     "baseMsrp": 48995,
     "squishVin": "1V2VMPE8PC",
     "accidentCount": 0,
@@ -6417,8 +6923,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-11-30",
-    "listedDays": 19,
+    "lastSeen": "2026-12-07",
+    "listedDays": 26,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -6431,6 +6937,10 @@
       {
         "date": "2026-11-30",
         "price": 21500
+      },
+      {
+        "date": "2026-12-07",
+        "price": 22299
       }
     ],
     "sellerType": "franchise",
@@ -6448,25 +6958,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 22296,
-      "expected": 22519,
+      "marketValue": 22352,
+      "expected": 22800,
       "adjustments": {
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": -1019,
-      "dealPct": -0.0453,
+      "dealDelta": -501,
+      "dealPct": -0.022,
       "rating": "fair",
-      "dealScore": 0.759,
+      "dealScore": 0.645,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 31,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 19,
-        "cohortMedianDaysListed": 25,
+        "listedDays": 26,
+        "cohortMedianDaysListed": 29,
         "priceDrop": {
-          "total": 2199,
-          "pct": -0.0928,
+          "total": 1400,
+          "pct": -0.0591,
           "drops": 2
         },
         "negotiability": "high"
@@ -6541,7 +7052,7 @@
     "oneOwner": true,
     "usageType": "Corporate Fleet",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-12-01",
     "listedDays": 66,
@@ -6570,22 +7081,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21276,
-      "expected": 21489,
+      "marketValue": 21563,
+      "expected": 21779,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1302,
-      "dealPct": -0.0606,
+      "dealDelta": -1592,
+      "dealPct": -0.0731,
       "rating": "good",
-      "dealScore": 0.931,
+      "dealScore": 0.935,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 31,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 66,
-        "cohortMedianDaysListed": 25,
+        "cohortMedianDaysListed": 29,
         "priceDrop": {
           "total": 800,
           "pct": -0.0381,
@@ -6645,7 +7156,12 @@
     ],
     "urlOrigin": "search",
     "trimSearch": "Pro S",
-    "powertrainSearch": "electric"
+    "powertrainSearch": "electric",
+    "exitReason": "unseen",
+    "options": [
+      "Heated Seats",
+      "Panoramic Roof"
+    ]
   },
   {
     "id": "api-1v2vmpe84pc025282",
@@ -6671,7 +7187,7 @@
     "distanceMi": 20,
     "state": "GA",
     "city": "Alpharetta",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Black",
     "interiorColor": "Black",
@@ -6688,7 +7204,7 @@
     "oneOwner": true,
     "usageType": "Corporate Fleet",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-11-30",
     "listedDays": 128,
@@ -6717,22 +7233,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 22363,
-      "expected": 22587,
+      "marketValue": 22404,
+      "expected": 22852,
       "adjustments": {
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": -1200,
-      "dealPct": -0.0531,
+      "dealDelta": -1465,
+      "dealPct": -0.0641,
       "rating": "good",
-      "dealScore": 0.897,
+      "dealScore": 0.871,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 31,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 128,
-        "cohortMedianDaysListed": 25,
+        "cohortMedianDaysListed": 29,
         "priceDrop": {
           "total": 1600,
           "pct": -0.0696,
@@ -6791,7 +7308,13 @@
       }
     ],
     "urlOrigin": "search",
-    "trimSearch": "Pro S"
+    "trimSearch": "Pro S",
+    "exitReason": "unseen",
+    "cpoSite": "dealer",
+    "options": [
+      "Adaptive Cruise",
+      "Panoramic Roof"
+    ]
   },
   {
     "id": "api-1v2vmpe84pc028716",
@@ -6864,23 +7387,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 22932,
-      "expected": 21556,
+      "marketValue": 22845,
+      "expected": 21474,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 442,
-      "dealPct": 0.0205,
+      "dealDelta": 524,
+      "dealPct": 0.0244,
       "rating": "fair",
-      "dealScore": 0.379,
+      "dealScore": 0.323,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 31,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 52,
-        "cohortMedianDaysListed": 25,
+        "cohortMedianDaysListed": 29,
         "priceDrop": {
           "total": 1000,
           "pct": -0.0435,
@@ -7014,22 +7537,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21626,
-      "expected": 21842,
+      "marketValue": 21834,
+      "expected": 22052,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -216,
-      "dealPct": -0.0099,
+      "dealDelta": -426,
+      "dealPct": -0.0193,
       "rating": "fair",
-      "dealScore": 0.552,
+      "dealScore": 0.613,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 31,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 21,
-        "cohortMedianDaysListed": 25,
+        "cohortMedianDaysListed": 29,
         "priceDrop": {
           "total": 128,
           "pct": -0.0059,
@@ -7087,9 +7610,9 @@
     "engine": "Electric Motor",
     "year": 2023,
     "mileage": 34390,
-    "price": 22734,
+    "price": 22179,
     "priceBasis": "listing",
-    "dealer": "Jim Ellis Volkswagen of Chamblee",
+    "dealer": "Jim Ellis Volkswagen Chamblee",
     "dealerId": "d_a69b1a85b004d494",
     "distanceMi": 11,
     "state": "GA",
@@ -7103,7 +7626,7 @@
     "url": "https://www.jimellisvwatlanta.com/inventory/certified-used-2023-volkswagen-id-4-pro-s-rear-wheel-drive-sport-utility-1v2vmpe84pc036282/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2VMPE84PC036282&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V2VMPE84PC036282-1.jpg",
-    "photoCount": 78,
+    "photoCount": 39,
     "baseMsrp": 48995,
     "squishVin": "1V2VMPE8PC",
     "accidentCount": null,
@@ -7113,8 +7636,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-11-30",
-    "listedDays": 25,
+    "lastSeen": "2026-12-07",
+    "listedDays": 32,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -7123,6 +7646,10 @@
       {
         "date": "2026-11-23",
         "price": 22734
+      },
+      {
+        "date": "2026-12-07",
+        "price": 22179
       }
     ],
     "sellerType": "franchise",
@@ -7140,26 +7667,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21930,
-      "expected": 22149,
+      "marketValue": 22069,
+      "expected": 22289,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": 585,
-      "dealPct": 0.0264,
+      "dealDelta": -110,
+      "dealPct": -0.005,
       "rating": "fair",
-      "dealScore": 0.31,
+      "dealScore": 0.484,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 31,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 25,
-        "cohortMedianDaysListed": 25,
+        "listedDays": 32,
+        "cohortMedianDaysListed": 29,
         "priceDrop": {
-          "total": 565,
-          "pct": -0.0242,
-          "drops": 1
+          "total": 1120,
+          "pct": -0.0481,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -7237,7 +7764,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-11-30",
     "listedDays": 83,
@@ -7268,7 +7795,8 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-01"
+    "searchedAt": "2026-12-01",
+    "exitReason": "unseen"
   },
   {
     "id": "api-1v2vmpe85pc039613",
@@ -7311,7 +7839,7 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-16",
     "lastSeen": "2026-11-30",
     "listedDays": 18,
@@ -7340,22 +7868,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23050,
-      "expected": 23281,
+      "marketValue": 22936,
+      "expected": 23165,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": -102,
-      "dealPct": -0.0044,
+      "dealDelta": 14,
+      "dealPct": 0.0006,
       "rating": "fair",
-      "dealScore": 0.517,
+      "dealScore": 0.452,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 31,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 18,
-        "cohortMedianDaysListed": 25,
+        "cohortMedianDaysListed": 29,
         "priceDrop": {
           "total": 605,
           "pct": -0.0254,
@@ -7405,7 +7933,113 @@
     ],
     "urlOrigin": "search",
     "stock": "Single",
-    "trimSearch": "Pro S"
+    "trimSearch": "Pro S",
+    "exitReason": "unseen"
+  },
+  {
+    "id": "api-1v2vmpe85pc044391",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Pro S",
+    "trimFeed": "Pro S",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Pro S 4dr SUV w/LG Energy Solution Battery, 135kW DC Fast Charging Capability (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "Electric Motor",
+    "year": 2023,
+    "mileage": 38381,
+    "price": 22900,
+    "priceBasis": "listing",
+    "dealer": "Stone Mountain Volkswagen",
+    "dealerId": "d_b6808c61f14482d4",
+    "distanceMi": 20,
+    "state": "GA",
+    "city": "Snellville",
+    "cpo": "unknown",
+    "cpoFeed": true,
+    "exteriorColor": "Gray",
+    "interiorColor": "Black",
+    "vin": "1V2VMPE85PC044391",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. CPO per source.",
+    "url": "https://www.stonemountainvw.com/inventory/certified-used-2023-volkswagen-id-4-pro-s-rwd-4d-sport-utility-1v2vmpe85pc044391/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2VMPE85PC044391&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/1V2VMPE85PC044391-1.jpg",
+    "photoCount": 39,
+    "baseMsrp": 48995,
+    "squishVin": "1V2VMPE8PC",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-08",
+    "listedDays": 12,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 22900
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "United States",
+    "plantSource": "vin1",
+    "trimConfidence": 0.935,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 21785,
+      "expected": 22221,
+      "adjustments": {
+        "oneOwner": 0.01,
+        "cpo": 0.01
+      },
+      "dealDelta": 679,
+      "dealPct": 0.0306,
+      "rating": "fair",
+      "dealScore": 0.29,
+      "basis": "cohort",
+      "cohortN": 31,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 12,
+        "cohortMedianDaysListed": 29,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-08",
+    "trimSite": "Pro S",
+    "verifyLog": [
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "site",
+        "host": "stonemountainvw.com",
+        "trim": "Pro S",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 38,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "P6631"
   },
   {
     "id": "api-1v2vmpe86pc034579",
@@ -7473,22 +8107,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24318,
-      "expected": 24562,
+      "marketValue": 23918,
+      "expected": 24157,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 1338,
-      "dealPct": 0.0545,
+      "dealDelta": 1743,
+      "dealPct": 0.0722,
       "rating": "high",
-      "dealScore": 0.241,
+      "dealScore": 0.032,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 31,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 6,
-        "cohortMedianDaysListed": 25,
+        "cohortMedianDaysListed": 29,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -7602,22 +8236,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 22412,
-      "expected": 22636,
+      "marketValue": 22442,
+      "expected": 22666,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -36,
-      "dealPct": -0.0016,
+      "dealDelta": -66,
+      "dealPct": -0.0029,
       "rating": "fair",
-      "dealScore": 0.448,
+      "dealScore": 0.452,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 31,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 28,
-        "cohortMedianDaysListed": 25,
+        "cohortMedianDaysListed": 29,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -7677,18 +8311,18 @@
     "series": "Pro S 4dr SUV w/LG Energy Solution Battery, 135kW DC Fast Charging Capability (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "electric",
+    "engine": "Electric Motor",
     "year": 2023,
     "mileage": 22349,
-    "price": 21900,
+    "price": 22699,
     "priceBasis": "listing",
-    "dealer": "Jim Ellis Volkswagen of Kennesaw",
-    "dealerId": "d_16ea90711e9e2b44",
+    "dealer": "Jim Ellis Volkswagen Kennesaw",
+    "dealerId": "d_5b5e85b9d35c98d0",
     "distanceMi": 21,
     "state": "GA",
     "city": "Kennesaw",
-    "cpo": "none",
-    "cpoFeed": false,
+    "cpo": "unknown",
+    "cpoFeed": true,
     "exteriorColor": "Black",
     "interiorColor": "Black",
     "vin": "1V2VMPE86PC048109",
@@ -7696,7 +8330,7 @@
     "url": "https://www.jimellisvolkswagenkennesaw.com/inventory/used-2023-volkswagen-id-4-pro-s-rear-wheel-drive-sport-utility-1v2vmpe86pc048109/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2VMPE86PC048109&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V2VMPE86PC048109-1.jpg",
-    "photoCount": 97,
+    "photoCount": 51,
     "baseMsrp": 48995,
     "squishVin": "1V2VMPE8PC",
     "accidentCount": 0,
@@ -7706,8 +8340,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-30",
-    "listedDays": 29,
+    "lastSeen": "2026-12-07",
+    "listedDays": 36,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -7724,6 +8358,10 @@
       {
         "date": "2026-11-30",
         "price": 21900
+      },
+      {
+        "date": "2026-12-07",
+        "price": 22699
       }
     ],
     "sellerType": "franchise",
@@ -7741,25 +8379,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23034,
-      "expected": 23265,
+      "marketValue": 22924,
+      "expected": 23382,
       "adjustments": {
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": -1365,
-      "dealPct": -0.0587,
-      "rating": "good",
-      "dealScore": 1.0,
+      "dealDelta": -683,
+      "dealPct": -0.0292,
+      "rating": "fair",
+      "dealScore": 0.774,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 31,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 29,
-        "cohortMedianDaysListed": 25,
+        "listedDays": 36,
+        "cohortMedianDaysListed": 29,
         "priceDrop": {
-          "total": 2000,
-          "pct": -0.0837,
+          "total": 1201,
+          "pct": -0.0503,
           "drops": 3
         },
         "negotiability": "high"
@@ -7825,7 +8464,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-11-30",
     "listedDays": 128,
@@ -7870,7 +8509,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-1v2vmpe87pc026524",
@@ -7913,7 +8553,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-11-30",
     "listedDays": 112,
@@ -7958,7 +8598,8 @@
         "mileage": 107,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-1v2vmpe87pc037927",
@@ -8027,23 +8668,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20147,
-      "expected": 20550,
+      "marketValue": 19623,
+      "expected": 20016,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 388,
-      "dealPct": 0.0189,
+      "dealDelta": 922,
+      "dealPct": 0.0461,
       "rating": "fair",
-      "dealScore": 0.167,
+      "dealScore": 0.071,
       "basis": "cohort",
-      "cohortN": 12,
+      "cohortN": 14,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 8,
-        "cohortMedianDaysListed": 25,
+        "cohortMedianDaysListed": 31,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -8145,22 +8786,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23825,
-      "expected": 24063,
+      "marketValue": 23536,
+      "expected": 23771,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -163,
-      "dealPct": -0.0068,
+      "dealDelta": 129,
+      "dealPct": 0.0054,
       "rating": "fair",
-      "dealScore": 0.517,
+      "dealScore": 0.452,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 31,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 29,
-        "cohortMedianDaysListed": 25,
+        "cohortMedianDaysListed": 29,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -8215,7 +8856,7 @@
     "mileage": 41755,
     "price": 21829,
     "priceBasis": "listing",
-    "dealer": "Jim Ellis Volkswagen of Chamblee",
+    "dealer": "Jim Ellis Volkswagen Chamblee",
     "dealerId": "d_a69b1a85b004d494",
     "distanceMi": 12,
     "state": "GA",
@@ -8229,7 +8870,7 @@
     "url": "https://www.jimellisvwatlanta.com/inventory/certified-used-2023-volkswagen-id-4-pro-s-rear-wheel-drive-sport-utility-1v2vmpe88pc033711/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2VMPE88PC033711&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V2VMPE88PC033711-1.jpg",
-    "photoCount": 71,
+    "photoCount": 37,
     "baseMsrp": 48995,
     "squishVin": "1V2VMPE8PC",
     "accidentCount": 0,
@@ -8239,8 +8880,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-11-30",
-    "listedDays": 25,
+    "lastSeen": "2026-12-07",
+    "listedDays": 32,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -8266,23 +8907,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21254,
-      "expected": 21679,
+      "marketValue": 21546,
+      "expected": 21977,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 150,
-      "dealPct": 0.0069,
+      "dealDelta": -148,
+      "dealPct": -0.0067,
       "rating": "fair",
-      "dealScore": 0.448,
+      "dealScore": 0.516,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 31,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 25,
-        "cohortMedianDaysListed": 25,
+        "listedDays": 32,
+        "cohortMedianDaysListed": 29,
         "priceDrop": {
           "total": 220,
           "pct": -0.01,
@@ -8352,7 +8993,7 @@
     "mileage": 32995,
     "price": 21259,
     "priceBasis": "listing",
-    "dealer": "Jim Ellis Volkswagen of Chamblee",
+    "dealer": "Jim Ellis Volkswagen Chamblee",
     "dealerId": "d_a69b1a85b004d494",
     "distanceMi": 12,
     "state": "GA",
@@ -8366,7 +9007,7 @@
     "url": "https://www.jimellisvwatlanta.com/inventory/1V2VMPE89PC035662?stocknum=V7621&atc_ownerid=43952292&utm_source=kbb.com&utm_medium=referral&utm_campaign=kbb_listings",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2VMPE89PC035662&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V2VMPE89PC035662-1.jpg",
-    "photoCount": 73,
+    "photoCount": 37,
     "baseMsrp": 48995,
     "squishVin": "1V2VMPE8PC",
     "accidentCount": 0,
@@ -8376,8 +9017,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-30",
-    "listedDays": 25,
+    "lastSeen": "2026-12-07",
+    "listedDays": 32,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -8407,23 +9048,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20422,
-      "expected": 20830,
+      "marketValue": 20007,
+      "expected": 20407,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 429,
-      "dealPct": 0.0206,
+      "dealDelta": 852,
+      "dealPct": 0.0417,
       "rating": "fair",
-      "dealScore": 0.167,
+      "dealScore": 0.143,
       "basis": "cohort",
-      "cohortN": 12,
+      "cohortN": 14,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 25,
-        "cohortMedianDaysListed": 25,
+        "listedDays": 32,
+        "cohortMedianDaysListed": 31,
         "priceDrop": {
           "total": 1140,
           "pct": -0.0509,
@@ -8546,23 +9187,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23281,
-      "expected": 23747,
+      "marketValue": 23115,
+      "expected": 23577,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -1298,
-      "dealPct": -0.0546,
-      "rating": "good",
-      "dealScore": 0.931,
+      "dealDelta": -1128,
+      "dealPct": -0.0478,
+      "rating": "fair",
+      "dealScore": 0.839,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 31,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 18,
-        "cohortMedianDaysListed": 25,
+        "cohortMedianDaysListed": 29,
         "priceDrop": {
           "total": 225,
           "pct": -0.0099,
@@ -8730,22 +9371,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23377,
-      "expected": 23610,
+      "marketValue": 23189,
+      "expected": 23421,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -227,
-      "dealPct": -0.0096,
+      "dealDelta": -38,
+      "dealPct": -0.0016,
       "rating": "fair",
-      "dealScore": 0.552,
+      "dealScore": 0.452,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 31,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 5,
-        "cohortMedianDaysListed": 25,
+        "cohortMedianDaysListed": 29,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -8807,9 +9448,9 @@
     "engine": "Electric Motor",
     "year": 2023,
     "mileage": 43019,
-    "price": 23210,
+    "price": 22639,
     "priceBasis": "listing",
-    "dealer": "Jim Ellis Volkswagen of Chamblee",
+    "dealer": "Jim Ellis Volkswagen Chamblee",
     "dealerId": "d_a69b1a85b004d494",
     "distanceMi": 12,
     "state": "GA",
@@ -8823,7 +9464,7 @@
     "url": "https://www.jimellisvwatlanta.com/inventory/certified-used-2023-volkswagen-id-4-pro-s-awd-all-wheel-drive-sport-utility-1v2wnpe80pc030853/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2WNPE80PC030853&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V2WNPE80PC030853-1.jpg",
-    "photoCount": 79,
+    "photoCount": 40,
     "baseMsrp": 52795,
     "squishVin": "1V2WNPE8PC",
     "accidentCount": 0,
@@ -8833,8 +9474,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-11-30",
-    "listedDays": 25,
+    "lastSeen": "2026-12-07",
+    "listedDays": 32,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -8843,6 +9484,10 @@
       {
         "date": "2026-11-23",
         "price": 23210
+      },
+      {
+        "date": "2026-12-07",
+        "price": 22639
       }
     ],
     "sellerType": "franchise",
@@ -8860,27 +9505,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21138,
-      "expected": 21561,
+      "marketValue": 21456,
+      "expected": 21885,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 1649,
-      "dealPct": 0.0765,
-      "rating": "high",
-      "dealScore": 0.138,
+      "dealDelta": 754,
+      "dealPct": 0.0345,
+      "rating": "fair",
+      "dealScore": 0.226,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 31,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 25,
-        "cohortMedianDaysListed": 25,
+        "listedDays": 32,
+        "cohortMedianDaysListed": 29,
         "priceDrop": {
-          "total": 576,
-          "pct": -0.0242,
-          "drops": 1
+          "total": 1147,
+          "pct": -0.0482,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -8919,18 +9564,18 @@
     "series": "AWD Pro S 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric Motor",
     "year": 2023,
     "mileage": 27800,
-    "price": 24890,
+    "price": 21996,
     "priceBasis": "listing",
     "dealer": "Volkswagen of Marietta",
     "dealerId": "d_7598e74d64540c1f",
     "distanceMi": 12,
     "state": "GA",
     "city": "Marietta",
-    "cpo": "none",
-    "cpoFeed": false,
+    "cpo": "unknown",
+    "cpoFeed": true,
     "exteriorColor": "Gray",
     "interiorColor": "Gray",
     "vin": "1V2WNPE85PC052234",
@@ -8938,7 +9583,7 @@
     "url": "https://www.volkswagenofmarietta.com/inventory/certified-used-2023-volkswagen-id-4-pro-s-awd-4d-sport-utility-1v2wnpe85pc052234/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2WNPE85PC052234&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V2WNPE85PC052234-1.jpg",
-    "photoCount": 36,
+    "photoCount": 35,
     "baseMsrp": 52795,
     "squishVin": "1V2WNPE8PC",
     "accidentCount": 0,
@@ -8948,8 +9593,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-11-30",
-    "listedDays": 20,
+    "lastSeen": "2026-12-07",
+    "listedDays": 27,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -8962,6 +9607,10 @@
       {
         "date": "2026-11-30",
         "price": 24890
+      },
+      {
+        "date": "2026-12-07",
+        "price": 21996
       }
     ],
     "sellerType": "franchise",
@@ -8979,23 +9628,29 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 22534,
-      "expected": 22760,
+      "marketValue": 22537,
+      "expected": 22987,
       "adjustments": {
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": 2130,
-      "dealPct": 0.0936,
-      "rating": "high",
-      "dealScore": 0.069,
+      "dealDelta": -991,
+      "dealPct": -0.0431,
+      "rating": "fair",
+      "dealScore": 0.806,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 31,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 20,
-        "cohortMedianDaysListed": 25,
-        "negotiability": "medium"
+        "listedDays": 27,
+        "cohortMedianDaysListed": 29,
+        "priceDrop": {
+          "total": 1975,
+          "pct": -0.0824,
+          "drops": 2
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -9043,18 +9698,18 @@
     "series": "AWD Pro S 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric Motor",
     "year": 2023,
     "mileage": 16691,
     "price": 24900,
     "priceBasis": "listing",
     "dealer": "Stone Mountain Volkswagen",
     "dealerId": "d_b6808c61f14482d4",
-    "distanceMi": 21,
+    "distanceMi": 20,
     "state": "GA",
     "city": "Snellville",
-    "cpo": "none",
-    "cpoFeed": false,
+    "cpo": "unknown",
+    "cpoFeed": true,
     "exteriorColor": "Gray",
     "interiorColor": "Black",
     "vin": "1V2WNPE86PC033286",
@@ -9062,7 +9717,7 @@
     "url": "https://www.stonemountainvw.com/inventory/certified-used-2023-volkswagen-id-4-pro-s-awd-4d-sport-utility-1v2wnpe86pc033286/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2WNPE86PC033286&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V2WNPE86PC033286-1.jpg",
-    "photoCount": 70,
+    "photoCount": 35,
     "baseMsrp": 52795,
     "squishVin": "1V2WNPE8PC",
     "accidentCount": 0,
@@ -9072,8 +9727,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-12-01",
-    "listedDays": 44,
+    "lastSeen": "2026-12-07",
+    "listedDays": 51,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -9103,22 +9758,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23554,
-      "expected": 23789,
+      "marketValue": 23326,
+      "expected": 23792,
       "adjustments": {
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": 1111,
-      "dealPct": 0.0467,
+      "dealDelta": 1108,
+      "dealPct": 0.0466,
       "rating": "fair",
-      "dealScore": 0.241,
+      "dealScore": 0.194,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 31,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 44,
-        "cohortMedianDaysListed": 25,
+        "listedDays": 51,
+        "cohortMedianDaysListed": 29,
         "priceDrop": {
           "total": 1000,
           "pct": -0.0386,
@@ -9205,14 +9861,14 @@
     "series": "AWD Pro S 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2023,
     "mileage": 33949,
     "price": 22100,
     "priceBasis": "listing",
     "dealer": "Stone Mountain Volkswagen",
     "dealerId": "d_b6808c61f14482d4",
-    "distanceMi": 21,
+    "distanceMi": 20,
     "state": "GA",
     "city": "Snellville",
     "cpo": "none",
@@ -9224,7 +9880,7 @@
     "url": "https://www.stonemountainvw.com/inventory/certified-used-2023-volkswagen-id-4-pro-s-awd-4d-sport-utility-1v2wnpe86pc050413/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2WNPE86PC050413&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V2WNPE86PC050413-1.jpg",
-    "photoCount": 72,
+    "photoCount": 36,
     "baseMsrp": 52795,
     "squishVin": "1V2WNPE8PC",
     "accidentCount": 0,
@@ -9234,8 +9890,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-30",
-    "listedDays": 31,
+    "lastSeen": "2026-12-07",
+    "listedDays": 38,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -9265,22 +9921,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21970,
-      "expected": 22190,
+      "marketValue": 22100,
+      "expected": 22321,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -90,
-      "dealPct": -0.004,
+      "dealDelta": -221,
+      "dealPct": -0.0099,
       "rating": "fair",
-      "dealScore": 0.483,
+      "dealScore": 0.548,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 31,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 31,
-        "cohortMedianDaysListed": 25,
+        "listedDays": 38,
+        "cohortMedianDaysListed": 29,
         "priceDrop": {
           "total": 1100,
           "pct": -0.0474,
@@ -9322,37 +9978,37 @@
     "series": "AWD Pro S 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric Motor",
     "year": 2023,
     "mileage": 27205,
-    "price": 22900,
+    "price": 23699,
     "priceBasis": "listing",
-    "dealer": "Jim Ellis Volkswagen of Kennesaw",
-    "dealerId": "d_16ea90711e9e2b44",
+    "dealer": "Jim Ellis Volkswagen Kennesaw",
+    "dealerId": "d_5b5e85b9d35c98d0",
     "distanceMi": 21,
     "state": "GA",
     "city": "Kennesaw",
-    "cpo": "none",
-    "cpoFeed": false,
+    "cpo": "unknown",
+    "cpoFeed": true,
     "exteriorColor": "Silver Mist Metallic",
     "interiorColor": "Black w/Gray Bolsters",
     "vin": "1V2WNPE87PC043437",
     "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. CPO per source.",
-    "url": "https://www.jimellisvolkswagenkennesaw.com/inventory/certified-used-2023-volkswagen-id-4-pro-s-all-wheel-drive-sport-utility-1v2wnpe87pc043437/",
+    "url": "https://www.jimellisvolkswagenkennesaw.com/used-vehicles/id-4/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2WNPE87PC043437&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V2WNPE87PC043437-1.jpg",
-    "photoCount": 100,
+    "photoCount": 53,
     "baseMsrp": 52795,
     "squishVin": "1V2WNPE8PC",
     "accidentCount": 0,
     "ownerCount": 2,
     "oneOwner": false,
     "usageType": "Multiple Use",
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-11-30",
-    "listedDays": 18,
+    "lastSeen": "2026-12-08",
+    "listedDays": 25,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -9365,6 +10021,10 @@
       {
         "date": "2026-11-30",
         "price": 22900
+      },
+      {
+        "date": "2026-12-07",
+        "price": 23699
       }
     ],
     "sellerType": "franchise",
@@ -9375,16 +10035,40 @@
     "powertrainConflict": false,
     "plantCountry": "United States",
     "plantSource": "vin1",
-    "trimConfidence": 0.772,
-    "trimVerifiedBy": "search",
-    "trimFlagged": true,
+    "trimConfidence": 0.992,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 22579,
+      "expected": 22466,
+      "adjustments": {
+        "owners": -0.015,
+        "cpo": 0.01
+      },
+      "dealDelta": 1233,
+      "dealPct": 0.0549,
+      "rating": "high",
+      "dealScore": 0.097,
+      "basis": "cohort",
+      "cohortN": 31,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 25,
+        "cohortMedianDaysListed": 29,
+        "priceDrop": {
+          "total": 1000,
+          "pct": -0.0405,
+          "drops": 2
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-12-01",
+    "searchedAt": "2026-12-08",
     "trimSearch": "Pro S",
     "verifyLog": [
       {
@@ -9397,8 +10081,45 @@
         "strength": "snippet",
         "mileage": null,
         "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "site",
+        "host": "jimellisvolkswagenkennesaw.com",
+        "trim": "Pro S",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 27205,
+        "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "Pro S",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 27205,
+        "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "cars.com",
+        "trim": "Pro S",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
       }
-    ]
+    ],
+    "trimSite": "Pro S",
+    "urlOrigin": "search",
+    "stock": "KP8022",
+    "powertrainSearch": "electric"
   },
   {
     "id": "api-1v2wnpe89pc040426",
@@ -9441,7 +10162,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-01",
     "listedDays": 7,
@@ -9493,7 +10214,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-1v2wnpe89pc047666",
@@ -9519,7 +10241,7 @@
     "distanceMi": 20,
     "state": "GA",
     "city": "Alpharetta",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Red",
     "interiorColor": "Black",
@@ -9536,7 +10258,7 @@
     "oneOwner": true,
     "usageType": "Corporate Fleet",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-12-01",
     "listedDays": 96,
@@ -9565,23 +10287,24 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21645,
-      "expected": 20346,
+      "marketValue": 21848,
+      "expected": 20756,
       "adjustments": {
         "accidents": -0.07,
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": 1641,
-      "dealPct": 0.0807,
+      "dealDelta": 1231,
+      "dealPct": 0.0593,
       "rating": "high",
-      "dealScore": 0.138,
+      "dealScore": 0.129,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 31,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 96,
-        "cohortMedianDaysListed": 25,
+        "cohortMedianDaysListed": 29,
         "priceDrop": {
           "total": 1000,
           "pct": -0.0435,
@@ -9640,7 +10363,13 @@
       }
     ],
     "trimSite": "Pro S",
-    "urlOrigin": "search"
+    "urlOrigin": "search",
+    "exitReason": "unseen",
+    "cpoSite": "dealer",
+    "options": [
+      "Adaptive Cruise",
+      "Panoramic Roof"
+    ]
   },
   {
     "id": "api-1v2wnpe8xpc023845",
@@ -9721,22 +10450,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 22644,
-      "expected": 22870,
+      "marketValue": 22622,
+      "expected": 22848,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 1384,
-      "dealPct": 0.0605,
+      "dealDelta": 1406,
+      "dealPct": 0.0615,
       "rating": "high",
-      "dealScore": 0.172,
+      "dealScore": 0.065,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 31,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 54,
-        "cohortMedianDaysListed": 25,
+        "cohortMedianDaysListed": 29,
         "priceDrop": {
           "total": 905,
           "pct": -0.036,

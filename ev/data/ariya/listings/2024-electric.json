@@ -40,7 +40,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-12-01",
     "listedDays": 35,
@@ -73,13 +73,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21729,
-      "expected": 21947,
+      "marketValue": 21478,
+      "expected": 21693,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -2551,
-      "dealPct": -0.1162,
+      "dealDelta": -2297,
+      "dealPct": -0.1059,
       "rating": "great",
       "dealScore": 1.0,
       "basis": "cohort",
@@ -88,7 +88,7 @@
       "ratingConfident": true,
       "signals": {
         "listedDays": 35,
-        "cohortMedianDaysListed": 27,
+        "cohortMedianDaysListed": 32,
         "priceDrop": {
           "total": 600,
           "pct": -0.03,
@@ -157,7 +157,8 @@
         "price": null
       }
     ],
-    "powertrainSearch": "electric"
+    "powertrainSearch": "electric",
+    "exitReason": "unseen"
   },
   {
     "id": "api-jn1af0ba6rm435767",
@@ -183,7 +184,7 @@
     "distanceMi": 14,
     "state": "GA",
     "city": "Marietta",
-    "cpo": "unknown",
+    "cpo": "dealer",
     "cpoFeed": true,
     "exteriorColor": "Gray",
     "interiorColor": "Black",
@@ -225,23 +226,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20921,
-      "expected": 21339,
+      "marketValue": 20679,
+      "expected": 21093,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -418,
-      "dealPct": -0.0196,
+      "dealDelta": -172,
+      "dealPct": -0.0081,
       "rating": "fair",
-      "dealScore": 0.571,
+      "dealScore": 0.429,
       "basis": "cohort",
       "cohortN": 7,
       "confidence": 0.792,
       "ratingConfident": true,
       "signals": {
         "listedDays": 10,
-        "cohortMedianDaysListed": 27,
+        "cohortMedianDaysListed": 32,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -299,7 +300,8 @@
     "stock": "RM435767VIN",
     "trimSearch": "Engage",
     "powertrainSearch": "electric",
-    "exitReason": "unseen"
+    "exitReason": "unseen",
+    "cpoSite": "dealer"
   },
   {
     "id": "api-jn1af0ba8rm434345",
@@ -334,7 +336,7 @@
     "url": "https://gaschargedmotors.com/inventory/used-2024-nissan-ariya-engage-jn1af0ba8rm434345-in-marietta-ga",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1AF0BA8RM434345&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1AF0BA8RM434345-1.jpg",
-    "photoCount": 53,
+    "photoCount": 52,
     "baseMsrp": 39590,
     "squishVin": "JN1AF0BARM",
     "accidentCount": 0,
@@ -344,8 +346,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-11-30",
-    "listedDays": 12,
+    "lastSeen": "2026-12-07",
+    "listedDays": 19,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -371,13 +373,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 8042,
-      "expected": 8122,
+      "marketValue": 7949,
+      "expected": 8028,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 5378,
-      "dealPct": 0.6621,
+      "dealDelta": 5472,
+      "dealPct": 0.6816,
       "rating": "overpriced",
       "dealScore": 0.143,
       "basis": "cohort",
@@ -385,8 +387,8 @@
       "confidence": 0.792,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 12,
-        "cohortMedianDaysListed": 27,
+        "listedDays": 19,
+        "cohortMedianDaysListed": 32,
         "priceDrop": {
           "total": 1000,
           "pct": -0.069,
@@ -423,7 +425,16 @@
       }
     ],
     "urlOrigin": "search",
-    "trimSearch": "Engage"
+    "trimSearch": "Engage",
+    "options": [
+      "Adaptive Cruise",
+      "Blind Spot Monitor",
+      "Head-Up Display",
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "Power Liftgate",
+      "Wireless Charging"
+    ]
   },
   {
     "id": "api-jn1bf0ba1rm432019",
@@ -449,7 +460,7 @@
     "distanceMi": 13,
     "state": "GA",
     "city": "ATLANTA",
-    "cpo": "unknown",
+    "cpo": "dealer",
     "cpoFeed": true,
     "exteriorColor": "Black",
     "interiorColor": "Gray",
@@ -499,23 +510,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25929,
-      "expected": 26448,
+      "marketValue": 25626,
+      "expected": 26139,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -1975,
-      "dealPct": -0.0747,
+      "dealDelta": -1666,
+      "dealPct": -0.0637,
       "rating": "good",
-      "dealScore": 1.0,
+      "dealScore": 0.833,
       "basis": "cohort",
       "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 17,
-        "cohortMedianDaysListed": 31,
+        "cohortMedianDaysListed": 34,
         "priceDrop": {
           "total": 15,
           "pct": -0.0006,
@@ -577,7 +588,8 @@
     "trimSite": "Evolve+",
     "urlOrigin": "search",
     "stock": "P432019M",
-    "exitReason": "unseen"
+    "exitReason": "unseen",
+    "cpoSite": "dealer"
   },
   {
     "id": "api-jn1bf0ba1rm434594",
@@ -650,23 +662,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26300,
-      "expected": 27352,
+      "marketValue": 25987,
+      "expected": 27027,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.03
       },
-      "dealDelta": -1937,
-      "dealPct": -0.0708,
+      "dealDelta": -1612,
+      "dealPct": -0.0596,
       "rating": "good",
-      "dealScore": 0.944,
+      "dealScore": 0.833,
       "basis": "cohort",
       "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 39,
-        "cohortMedianDaysListed": 31,
+        "cohortMedianDaysListed": 34,
         "priceDrop": {
           "total": 923,
           "pct": -0.035,
@@ -700,7 +712,6 @@
       "Heated Steering Wheel",
       "Power Liftgate",
       "Surround View",
-      "Ventilated Seats",
       "Wireless Charging"
     ],
     "exitReason": "unseen"
@@ -722,7 +733,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2024,
     "mileage": 28626,
-    "price": 25207,
+    "price": 24963,
     "priceBasis": "listing",
     "dealer": "Mike Rezi Nissan Atlanta",
     "dealerId": "d_7ace36a98b8b7702",
@@ -738,7 +749,7 @@
     "url": "https://www.nissanusa.com/shopping-tools/search-inventory/certified-pre-owned/vehicle-details/JN1BF0BA1RM434675",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1BF0BA1RM434675&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1BF0BA1RM434675-1.jpg",
-    "photoCount": 15,
+    "photoCount": 13,
     "baseMsrp": 47690,
     "squishVin": "JN1BF0BARM",
     "accidentCount": 0,
@@ -748,8 +759,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-11-30",
-    "listedDays": 17,
+    "lastSeen": "2026-12-07",
+    "listedDays": 24,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -762,6 +773,10 @@
       {
         "date": "2026-11-30",
         "price": 25207
+      },
+      {
+        "date": "2026-12-07",
+        "price": 24963
       }
     ],
     "sellerType": "franchise",
@@ -779,14 +794,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25210,
-      "expected": 25714,
+      "marketValue": 24925,
+      "expected": 25424,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -507,
-      "dealPct": -0.0197,
+      "dealDelta": -461,
+      "dealPct": -0.0181,
       "rating": "fair",
       "dealScore": 0.5,
       "basis": "cohort",
@@ -794,8 +809,8 @@
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 17,
-        "cohortMedianDaysListed": 31,
+        "listedDays": 24,
+        "cohortMedianDaysListed": 34,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -872,7 +887,7 @@
     "url": "https://www.carmax.com/car/29314521",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1BF0BA1RM435812&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1BF0BA1RM435812-1.jpg",
-    "photoCount": 33,
+    "photoCount": 32,
     "baseMsrp": 44190,
     "squishVin": "JN1BF0BARM",
     "accidentCount": 0,
@@ -882,8 +897,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-01",
-    "listedDays": 6,
+    "lastSeen": "2026-12-07",
+    "listedDays": 13,
     "priceHistory": [
       {
         "date": "2026-11-30",
@@ -905,22 +920,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26771,
-      "expected": 27039,
+      "marketValue": 26446,
+      "expected": 26710,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -41,
-      "dealPct": -0.0015,
+      "dealDelta": 288,
+      "dealPct": 0.0108,
       "rating": "fair",
-      "dealScore": 0.278,
+      "dealScore": 0.111,
       "basis": "cohort",
       "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 6,
-        "cohortMedianDaysListed": 31,
+        "listedDays": 13,
+        "cohortMedianDaysListed": 34,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -979,7 +994,7 @@
     "drivetrain": "FWD",
     "engine": "electric",
     "year": 2024,
-    "mileage": 15481,
+    "mileage": 15483,
     "price": 26539,
     "priceBasis": "listing",
     "dealer": "Nissan of Lithia Springs",
@@ -996,7 +1011,7 @@
     "url": "https://www.nissanoflithiasprings.com/inventory/used-2024-nissan-ariya-evolve-jn1bf0ba2rm432160-in-lithia-springs-ga",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1BF0BA2RM432160&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1BF0BA2RM432160-1.jpg",
-    "photoCount": 17,
+    "photoCount": 50,
     "baseMsrp": 47690,
     "squishVin": "JN1BF0BARM",
     "accidentCount": 0,
@@ -1006,8 +1021,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-01",
-    "listedDays": 4,
+    "lastSeen": "2026-12-07",
+    "listedDays": 11,
     "priceHistory": [
       {
         "date": "2026-11-30",
@@ -1029,23 +1044,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26737,
-      "expected": 27806,
+      "marketValue": 26412,
+      "expected": 27469,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.03
       },
-      "dealDelta": -1267,
-      "dealPct": -0.0456,
+      "dealDelta": -930,
+      "dealPct": -0.0338,
       "rating": "fair",
-      "dealScore": 0.833,
+      "dealScore": 0.778,
       "basis": "cohort",
       "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 4,
-        "cohortMedianDaysListed": 31,
+        "listedDays": 11,
+        "cohortMedianDaysListed": 34,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -1094,7 +1109,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2024,
     "mileage": 19812,
-    "price": 26066,
+    "price": 25899,
     "priceBasis": "listing",
     "dealer": "Mike Rezi Nissan Atlanta",
     "dealerId": "d_7ace36a98b8b7702",
@@ -1110,7 +1125,7 @@
     "url": "https://www.mikerezinissan.com/vehicle/Used/2024/Nissan/Ariya/JN1BF0BA3RM435777/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1BF0BA3RM435777&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1BF0BA3RM435777-1.jpg",
-    "photoCount": 4,
+    "photoCount": 7,
     "baseMsrp": 47690,
     "squishVin": "JN1BF0BARM",
     "accidentCount": 1,
@@ -1120,12 +1135,16 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-01",
-    "listedDays": 5,
+    "lastSeen": "2026-12-07",
+    "listedDays": 12,
     "priceHistory": [
       {
         "date": "2026-11-30",
         "price": 26066
+      },
+      {
+        "date": "2026-12-07",
+        "price": 25899
       }
     ],
     "sellerType": "franchise",
@@ -1143,15 +1162,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26234,
-      "expected": 25447,
+      "marketValue": 25922,
+      "expected": 25145,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "cpo": 0.03
       },
-      "dealDelta": 619,
-      "dealPct": 0.0243,
+      "dealDelta": 754,
+      "dealPct": 0.03,
       "rating": "fair",
       "dealScore": 0.056,
       "basis": "cohort",
@@ -1159,9 +1178,14 @@
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 5,
-        "cohortMedianDaysListed": 31,
-        "negotiability": "low"
+        "listedDays": 12,
+        "cohortMedianDaysListed": 34,
+        "priceDrop": {
+          "total": 167,
+          "pct": -0.0064,
+          "drops": 1
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -1190,6 +1214,76 @@
     ]
   },
   {
+    "id": "api-jn1bf0ba5rm430175",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Empower+",
+    "trimFeed": "Empower+",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Empower+ 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "FWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 21627,
+    "price": 24955,
+    "priceBasis": "listing",
+    "dealer": "Nissan South Morrow",
+    "dealerId": "d_547f042e51002c85",
+    "distanceMi": 13,
+    "state": "GA",
+    "city": "Morrow",
+    "cpo": "unknown",
+    "cpoFeed": true,
+    "exteriorColor": "Black",
+    "interiorColor": "Gray",
+    "vin": "JN1BF0BA5RM430175",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. CPO per source.",
+    "url": "https://www.nissanusa.com/shopping-tools/search-inventory/certified-pre-owned/vehicle-details/JN1BF0BA5RM430175",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1BF0BA5RM430175&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/JN1BF0BA5RM430175-1.jpg",
+    "photoCount": 17,
+    "baseMsrp": 47690,
+    "squishVin": "JN1BF0BARM",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07",
+    "listedDays": 2,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 24955
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Japan",
+    "plantSource": "vin1",
+    "trimConfidence": 0.35,
+    "trimVerifiedBy": "feed",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-08"
+  },
+  {
     "id": "api-jn1bf0ba7rm431702",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -1206,14 +1300,14 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 24666,
-    "price": 24847,
+    "price": 24841,
     "priceBasis": "listing",
     "dealer": "Mike Rezi Nissan Atlanta",
     "dealerId": "d_7ace36a98b8b7702",
     "distanceMi": 14,
     "state": "GA",
     "city": "ATLANTA",
-    "cpo": "unknown",
+    "cpo": "manufacturer",
     "cpoFeed": true,
     "exteriorColor": "White",
     "interiorColor": "Gray",
@@ -1222,7 +1316,7 @@
     "url": "https://www.mikerezinissan.com/vehicle/JN1BF0BA7RM431702/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1BF0BA7RM431702&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1BF0BA7RM431702-1.jpg",
-    "photoCount": 9,
+    "photoCount": 7,
     "baseMsrp": 47690,
     "squishVin": "JN1BF0BARM",
     "accidentCount": 1,
@@ -1232,8 +1326,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-30",
-    "listedDays": 38,
+    "lastSeen": "2026-12-07",
+    "listedDays": 45,
     "priceHistory": [
       {
         "date": "2026-11-02",
@@ -1254,6 +1348,10 @@
       {
         "date": "2026-11-30",
         "price": 24847
+      },
+      {
+        "date": "2026-12-07",
+        "price": 24841
       }
     ],
     "sellerType": "franchise",
@@ -1271,28 +1369,28 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25670,
-      "expected": 24386,
+      "marketValue": 25373,
+      "expected": 24612,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
-        "cpo": 0.01
+        "cpo": 0.03
       },
-      "dealDelta": 461,
-      "dealPct": 0.0189,
+      "dealDelta": 229,
+      "dealPct": 0.0093,
       "rating": "fair",
-      "dealScore": 0.111,
+      "dealScore": 0.167,
       "basis": "cohort",
       "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 38,
-        "cohortMedianDaysListed": 31,
+        "listedDays": 45,
+        "cohortMedianDaysListed": 34,
         "priceDrop": {
-          "total": 90,
-          "pct": -0.0036,
-          "drops": 2
+          "total": 96,
+          "pct": -0.0038,
+          "drops": 3
         },
         "negotiability": "high"
       },
@@ -1326,7 +1424,16 @@
       }
     ],
     "urlOrigin": "search",
-    "trimSearch": "Engage+"
+    "trimSearch": "Engage+",
+    "cpoSite": "manufacturer",
+    "options": [
+      "Head-Up Display",
+      "Heat Pump",
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "Panoramic Roof",
+      "Power Liftgate"
+    ]
   },
   {
     "id": "api-jn1bf0ba7rm432882",
@@ -1395,23 +1502,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25537,
-      "expected": 26047,
+      "marketValue": 25244,
+      "expected": 25749,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -638,
-      "dealPct": -0.0245,
+      "dealDelta": -340,
+      "dealPct": -0.0132,
       "rating": "fair",
-      "dealScore": 0.667,
+      "dealScore": 0.444,
       "basis": "cohort",
       "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 82,
-        "cohortMedianDaysListed": 31,
+        "cohortMedianDaysListed": 34,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -1440,7 +1547,6 @@
       "Heated Steering Wheel",
       "Power Liftgate",
       "Surround View",
-      "Ventilated Seats",
       "Wireless Charging"
     ],
     "exitReason": "unseen"
@@ -1488,8 +1594,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-12-01",
-    "listedDays": 24,
+    "lastSeen": "2026-12-07",
+    "listedDays": 31,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -1515,22 +1621,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25937,
-      "expected": 26197,
+      "marketValue": 25634,
+      "expected": 25890,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -199,
-      "dealPct": -0.0076,
+      "dealDelta": 108,
+      "dealPct": 0.0042,
       "rating": "fair",
-      "dealScore": 0.389,
+      "dealScore": 0.222,
       "basis": "cohort",
       "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 24,
-        "cohortMedianDaysListed": 31,
+        "listedDays": 31,
+        "cohortMedianDaysListed": 34,
         "priceDrop": {
           "total": 1000,
           "pct": -0.037,
@@ -1592,12 +1698,12 @@
     "series": "Empower+ 4dr SUV (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "FWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2024,
-    "mileage": 33794,
+    "mileage": 33798,
     "price": 24385,
     "priceBasis": "listing",
-    "dealer": "Nissan of Lithia Springs",
+    "dealer": "NISSAN OF LITHIA SPRINGS",
     "dealerId": "d_94da6c6e4c469e2e",
     "distanceMi": 13,
     "state": "GA",
@@ -1611,7 +1717,7 @@
     "url": "https://www.nissanoflithiasprings.com/inventory/used-2024-nissan-ariya-evolve-jn1bf0baxrm432973-in-lithia-springs-ga",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1BF0BAXRM432973&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1BF0BAXRM432973-1.jpg",
-    "photoCount": 17,
+    "photoCount": 46,
     "baseMsrp": 47690,
     "squishVin": "JN1BF0BARM",
     "accidentCount": 0,
@@ -1621,8 +1727,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-01",
-    "listedDays": 2,
+    "lastSeen": "2026-12-07",
+    "listedDays": 9,
     "priceHistory": [
       {
         "date": "2026-11-30",
@@ -1644,23 +1750,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24609,
-      "expected": 25593,
+      "marketValue": 24340,
+      "expected": 25314,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.03
       },
-      "dealDelta": -1208,
-      "dealPct": -0.0472,
+      "dealDelta": -929,
+      "dealPct": -0.0367,
       "rating": "fair",
-      "dealScore": 0.778,
+      "dealScore": 0.722,
       "basis": "cohort",
       "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 2,
-        "cohortMedianDaysListed": 31,
+        "listedDays": 9,
+        "cohortMedianDaysListed": 34,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -1710,14 +1816,14 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2024,
     "mileage": 10334,
-    "price": 23769,
+    "price": 23704,
     "priceBasis": "listing",
     "dealer": "Mike Rezi Nissan Atlanta",
     "dealerId": "d_7ace36a98b8b7702",
     "distanceMi": 14,
     "state": "GA",
     "city": "Atlanta",
-    "cpo": "unknown",
+    "cpo": "dealer",
     "cpoFeed": true,
     "exteriorColor": "White",
     "interiorColor": "Black",
@@ -1726,7 +1832,7 @@
     "url": "https://www.mikerezinissan.com/vehicle/Used/2024/Nissan/Ariya/JN1CF0BB0RM741266/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1CF0BB0RM741266&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1CF0BB0RM741266-1.jpg",
-    "photoCount": 9,
+    "photoCount": 7,
     "baseMsrp": 43590,
     "squishVin": "JN1CF0BBRM",
     "accidentCount": 0,
@@ -1736,8 +1842,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-11-30",
-    "listedDays": 19,
+    "lastSeen": "2026-12-07",
+    "listedDays": 26,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -1750,6 +1856,10 @@
       {
         "date": "2026-11-30",
         "price": 23769
+      },
+      {
+        "date": "2026-12-07",
+        "price": 23704
       }
     ],
     "sellerType": "franchise",
@@ -1767,14 +1877,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23211,
-      "expected": 23675,
+      "marketValue": 22943,
+      "expected": 23401,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 94,
-      "dealPct": 0.004,
+      "dealDelta": 303,
+      "dealPct": 0.0129,
       "rating": "fair",
       "dealScore": 0.286,
       "basis": "cohort",
@@ -1782,8 +1892,8 @@
       "confidence": 0.792,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 19,
-        "cohortMedianDaysListed": 27,
+        "listedDays": 26,
+        "cohortMedianDaysListed": 32,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -1804,7 +1914,14 @@
       }
     ],
     "urlOrigin": "search",
-    "stock": "P741266M"
+    "stock": "P741266M",
+    "cpoSite": "dealer",
+    "options": [
+      "Head-Up Display",
+      "Heat Pump",
+      "Heated Seats",
+      "Heated Steering Wheel"
+    ]
   },
   {
     "id": "api-jn1cf0bb2rm734495",
@@ -1823,7 +1940,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2024,
     "mileage": 10503,
-    "price": 22954,
+    "price": 22860,
     "priceBasis": "listing",
     "dealer": "Mike Rezi Nissan Atlanta",
     "dealerId": "d_7ace36a98b8b7702",
@@ -1839,7 +1956,7 @@
     "url": "https://www.nissanusa.com/shopping-tools/search-inventory/certified-pre-owned/vehicle-details/JN1CF0BB2RM734495",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1CF0BB2RM734495&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1CF0BB2RM734495-1.jpg",
-    "photoCount": 9,
+    "photoCount": 7,
     "baseMsrp": 43590,
     "squishVin": "JN1CF0BBRM",
     "accidentCount": 0,
@@ -1849,8 +1966,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-30",
-    "listedDays": 27,
+    "lastSeen": "2026-12-07",
+    "listedDays": 34,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -1863,6 +1980,10 @@
       {
         "date": "2026-11-30",
         "price": 22954
+      },
+      {
+        "date": "2026-12-07",
+        "price": 22860
       }
     ],
     "sellerType": "franchise",
@@ -1880,14 +2001,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23185,
-      "expected": 23649,
+      "marketValue": 22917,
+      "expected": 23375,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -695,
-      "dealPct": -0.0294,
+      "dealDelta": -515,
+      "dealPct": -0.022,
       "rating": "fair",
       "dealScore": 0.714,
       "basis": "cohort",
@@ -1895,12 +2016,12 @@
       "confidence": 0.792,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 27,
-        "cohortMedianDaysListed": 27,
+        "listedDays": 34,
+        "cohortMedianDaysListed": 32,
         "priceDrop": {
-          "total": 719,
-          "pct": -0.0304,
-          "drops": 1
+          "total": 813,
+          "pct": -0.0343,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -2024,23 +2145,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 22714,
-      "expected": 23623,
+      "marketValue": 22452,
+      "expected": 23350,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.03
       },
-      "dealDelta": -2215,
-      "dealPct": -0.0938,
+      "dealDelta": -1942,
+      "dealPct": -0.0832,
       "rating": "good",
-      "dealScore": 0.857,
+      "dealScore": 0.714,
       "basis": "cohort",
       "cohortN": 7,
       "confidence": 0.792,
       "ratingConfident": true,
       "signals": {
         "listedDays": 45,
-        "cohortMedianDaysListed": 27,
+        "cohortMedianDaysListed": 32,
         "priceDrop": {
           "total": 1546,
           "pct": -0.0674,
@@ -2071,8 +2192,7 @@
       "Blind Spot Monitor",
       "Head-Up Display",
       "Heated Seats",
-      "Heated Steering Wheel",
-      "Ventilated Seats"
+      "Heated Steering Wheel"
     ],
     "exitReason": "unseen"
   },
@@ -2154,20 +2274,20 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24160,
-      "expected": 24160,
+      "marketValue": 23881,
+      "expected": 23881,
       "adjustments": {},
-      "dealDelta": 0,
-      "dealPct": 0.0,
+      "dealDelta": 279,
+      "dealPct": 0.0117,
       "rating": "fair",
-      "dealScore": 0.429,
+      "dealScore": 0.286,
       "basis": "cohort",
       "cohortN": 7,
       "confidence": 0.792,
       "ratingConfident": true,
       "signals": {
         "listedDays": 32,
-        "cohortMedianDaysListed": 27,
+        "cohortMedianDaysListed": 32,
         "priceDrop": {
           "total": 593,
           "pct": -0.024,
@@ -2214,7 +2334,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2024,
     "mileage": 35506,
-    "price": 25113,
+    "price": 24695,
     "priceBasis": "listing",
     "dealer": "Mike Rezi Nissan Atlanta",
     "dealerId": "d_7ace36a98b8b7702",
@@ -2230,7 +2350,7 @@
     "url": "https://www.nissanusa.com/shopping-tools/search-inventory/certified-pre-owned/vehicle-details/JN1DF0BB0RM735598",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1DF0BB0RM735598&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1DF0BB0RM735598-1.jpg",
-    "photoCount": 41,
+    "photoCount": 33,
     "baseMsrp": 48190,
     "squishVin": "JN1DF0BBRM",
     "accidentCount": 0,
@@ -2240,8 +2360,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-30",
-    "listedDays": 39,
+    "lastSeen": "2026-12-07",
+    "listedDays": 46,
     "priceHistory": [
       {
         "date": "2026-11-02",
@@ -2258,6 +2378,10 @@
       {
         "date": "2026-11-30",
         "price": 25113
+      },
+      {
+        "date": "2026-12-07",
+        "price": 24695
       }
     ],
     "sellerType": "franchise",
@@ -2275,24 +2399,29 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24410,
-      "expected": 24898,
+      "marketValue": 24147,
+      "expected": 24630,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 215,
-      "dealPct": 0.0086,
+      "dealDelta": 65,
+      "dealPct": 0.0026,
       "rating": "fair",
-      "dealScore": 0.167,
+      "dealScore": 0.278,
       "basis": "cohort",
       "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 39,
-        "cohortMedianDaysListed": 31,
-        "negotiability": "medium"
+        "listedDays": 46,
+        "cohortMedianDaysListed": 34,
+        "priceDrop": {
+          "total": 181,
+          "pct": -0.0073,
+          "drops": 2
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -2338,12 +2467,12 @@
     "series": "Evolve+ e-4ORCE 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 49485,
-    "price": 21999,
+    "price": 21705,
     "priceBasis": "listing",
-    "dealer": "Nissan of Marietta",
+    "dealer": "NISSAN OF MARIETTA",
     "dealerId": "d_e49515de8347c042",
     "distanceMi": 14,
     "state": "GA",
@@ -2357,7 +2486,7 @@
     "url": "https://www.mynissanmarietta.com/inventory/used-2024-nissan-ariya-evolve-e-4orce-jn1df0bb2rm731763-in-marietta-ga",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1DF0BB2RM731763&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1DF0BB2RM731763-1.jpg",
-    "photoCount": 70,
+    "photoCount": 45,
     "baseMsrp": 48190,
     "squishVin": "JN1DF0BBRM",
     "accidentCount": 0,
@@ -2367,8 +2496,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-30",
-    "listedDays": 58,
+    "lastSeen": "2026-12-07",
+    "listedDays": 65,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -2389,6 +2518,10 @@
       {
         "date": "2026-11-30",
         "price": 21999
+      },
+      {
+        "date": "2026-12-07",
+        "price": 21705
       }
     ],
     "sellerType": "franchise",
@@ -2407,14 +2540,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 22786,
-      "expected": 23697,
+      "marketValue": 22565,
+      "expected": 23468,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.03
       },
-      "dealDelta": -1698,
-      "dealPct": -0.0717,
+      "dealDelta": -1763,
+      "dealPct": -0.0751,
       "rating": "good",
       "dealScore": 0.889,
       "basis": "cohort",
@@ -2422,12 +2555,12 @@
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 58,
-        "cohortMedianDaysListed": 31,
+        "listedDays": 65,
+        "cohortMedianDaysListed": 34,
         "priceDrop": {
-          "total": 2769,
-          "pct": -0.1118,
-          "drops": 4
+          "total": 3063,
+          "pct": -0.1237,
+          "drops": 5
         },
         "negotiability": "high"
       },
@@ -2457,7 +2590,6 @@
       "Heated Steering Wheel",
       "Power Liftgate",
       "Surround View",
-      "Ventilated Seats",
       "Wireless Charging"
     ]
   },
@@ -2528,23 +2660,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27486,
-      "expected": 28036,
+      "marketValue": 27142,
+      "expected": 27685,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -361,
-      "dealPct": -0.0129,
+      "dealDelta": -10,
+      "dealPct": -0.0004,
       "rating": "fair",
-      "dealScore": 0.444,
+      "dealScore": 0.278,
       "basis": "cohort",
       "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 74,
-        "cohortMedianDaysListed": 31,
+        "cohortMedianDaysListed": 34,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -2573,7 +2705,6 @@
       "Heated Steering Wheel",
       "Power Liftgate",
       "Surround View",
-      "Ventilated Seats",
       "Wireless Charging"
     ],
     "exitReason": "unseen"
@@ -2645,23 +2776,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24484,
-      "expected": 25463,
+      "marketValue": 24218,
+      "expected": 25187,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.03
       },
-      "dealDelta": 123,
-      "dealPct": 0.0048,
+      "dealDelta": 399,
+      "dealPct": 0.0158,
       "rating": "fair",
-      "dealScore": 0.222,
+      "dealScore": 0.056,
       "basis": "cohort",
       "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 74,
-        "cohortMedianDaysListed": 31,
+        "cohortMedianDaysListed": 34,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -2689,8 +2820,7 @@
       "Heated Seats",
       "Heated Steering Wheel",
       "Power Liftgate",
-      "Surround View",
-      "Ventilated Seats"
+      "Surround View"
     ],
     "exitReason": "unseen"
   },
@@ -2837,22 +2967,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 22439,
-      "expected": 22102,
+      "marketValue": 22227,
+      "expected": 21894,
       "adjustments": {
         "owners": -0.015
       },
-      "dealDelta": -244,
-      "dealPct": -0.011,
+      "dealDelta": -36,
+      "dealPct": -0.0016,
       "rating": "fair",
-      "dealScore": 0.444,
+      "dealScore": 0.278,
       "basis": "cohort",
       "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 12,
-        "cohortMedianDaysListed": 31,
+        "cohortMedianDaysListed": 34,
         "priceDrop": {
           "total": 2639,
           "pct": -0.1077,
@@ -2950,23 +3080,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25576,
-      "expected": 24042,
+      "marketValue": 25282,
+      "expected": 23765,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": -1242,
-      "dealPct": -0.0516,
-      "rating": "good",
-      "dealScore": 0.833,
+      "dealDelta": -965,
+      "dealPct": -0.0406,
+      "rating": "fair",
+      "dealScore": 0.778,
       "basis": "cohort",
       "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 38,
-        "cohortMedianDaysListed": 31,
+        "cohortMedianDaysListed": 34,
         "priceDrop": {
           "total": 700,
           "pct": -0.0298,
@@ -3064,16 +3194,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24226,
-      "expected": 24711,
+      "marketValue": 23920,
+      "expected": 24398,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -993,
-      "dealPct": -0.0402,
+      "dealDelta": -680,
+      "dealPct": -0.0279,
       "rating": "fair",
-      "dealScore": 1.0,
+      "dealScore": 0.0,
       "basis": "msrp_curve",
       "cohortN": 1,
       "confidence": 0.19,
@@ -3167,7 +3297,7 @@
     "distanceMi": 13,
     "state": "GA",
     "city": "ATLANTA",
-    "cpo": "unknown",
+    "cpo": "dealer",
     "cpoFeed": true,
     "exteriorColor": "Blue",
     "interiorColor": "Gray",
@@ -3209,23 +3339,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26210,
-      "expected": 26734,
+      "marketValue": 25900,
+      "expected": 26418,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -508,
-      "dealPct": -0.019,
+      "dealDelta": -192,
+      "dealPct": -0.0073,
       "rating": "fair",
-      "dealScore": 0.556,
+      "dealScore": 0.333,
       "basis": "cohort",
       "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 4,
-        "cohortMedianDaysListed": 31,
+        "cohortMedianDaysListed": 34,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -3247,7 +3377,8 @@
     ],
     "urlOrigin": "search",
     "stock": "P733373L",
-    "exitReason": "unseen"
+    "exitReason": "unseen",
+    "cpoSite": "dealer"
   },
   {
     "id": "api-jn1df0bbxrm741327",
@@ -3320,23 +3451,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25655,
-      "expected": 26681,
+      "marketValue": 25359,
+      "expected": 26374,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.03
       },
-      "dealDelta": -193,
-      "dealPct": -0.0072,
+      "dealDelta": 114,
+      "dealPct": 0.0043,
       "rating": "fair",
-      "dealScore": 0.389,
+      "dealScore": 0.167,
       "basis": "cohort",
       "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 85,
-        "cohortMedianDaysListed": 31,
+        "cohortMedianDaysListed": 34,
         "priceDrop": {
           "total": 467,
           "pct": -0.0173,
@@ -3370,7 +3501,6 @@
       "Heated Steering Wheel",
       "Power Liftgate",
       "Surround View",
-      "Ventilated Seats",
       "Wireless Charging"
     ],
     "exitReason": "unseen"
@@ -3540,16 +3670,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29288,
-      "expected": 29874,
+      "marketValue": 28950,
+      "expected": 29529,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -586,
-      "dealPct": -0.0196,
+      "dealDelta": -241,
+      "dealPct": -0.0081,
       "rating": "fair",
-      "dealScore": 0.545,
+      "dealScore": 0.273,
       "basis": "cohort",
       "cohortN": 11,
       "confidence": 0.958,
@@ -3590,7 +3720,8 @@
       "Heated Steering Wheel",
       "Power Liftgate",
       "Surround View",
-      "Ventilated Seats"
+      "Ventilated Seats",
+      "Wireless Charging"
     ],
     "exitReason": "unseen"
   },
@@ -3611,14 +3742,14 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 26056,
-    "price": 33990,
+    "price": 34889,
     "priceBasis": "listing",
     "dealer": "Town Center Nissan",
     "dealerId": "d_b2031324d870d50c",
     "distanceMi": 21,
     "state": "GA",
     "city": "Kennesaw",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Black",
     "interiorColor": "Blue",
@@ -3637,8 +3768,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-30",
-    "listedDays": 66,
+    "lastSeen": "2026-12-07",
+    "listedDays": 73,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -3651,6 +3782,10 @@
       {
         "date": "2026-11-30",
         "price": 33990
+      },
+      {
+        "date": "2026-12-07",
+        "price": 34889
       }
     ],
     "sellerType": "franchise",
@@ -3669,13 +3804,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29119,
-      "expected": 29410,
+      "marketValue": 28776,
+      "expected": 29352,
       "adjustments": {
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": 4580,
-      "dealPct": 0.1557,
+      "dealDelta": 5537,
+      "dealPct": 0.1887,
       "rating": "overpriced",
       "dealScore": 0.091,
       "basis": "cohort",
@@ -3683,7 +3819,7 @@
       "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 66,
+        "listedDays": 73,
         "cohortMedianDaysListed": 52,
         "negotiability": "high"
       },
@@ -3705,7 +3841,8 @@
         "price": null
       }
     ],
-    "stock": "P8437VIN"
+    "stock": "P8437VIN",
+    "cpoSite": "dealer"
   },
   {
     "id": "api-jn1df0cd4rm743056",
@@ -3724,7 +3861,7 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 28726,
-    "price": 29414,
+    "price": 28731,
     "priceBasis": "listing",
     "dealer": "Mike Rezi Nissan Atlanta",
     "dealerId": "d_7ace36a98b8b7702",
@@ -3740,7 +3877,7 @@
     "url": "https://www.mikerezinissan.com/vehicle/jn1df0cd4rm743056/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1DF0CD4RM743056&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1DF0CD4RM743056-1.jpg",
-    "photoCount": 39,
+    "photoCount": 31,
     "baseMsrp": 54190,
     "squishVin": "JN1DF0CDRM",
     "accidentCount": 1,
@@ -3750,8 +3887,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-30",
-    "listedDays": 32,
+    "lastSeen": "2026-12-07",
+    "listedDays": 39,
     "priceHistory": [
       {
         "date": "2026-11-02",
@@ -3768,6 +3905,10 @@
       {
         "date": "2026-11-30",
         "price": 29414
+      },
+      {
+        "date": "2026-12-07",
+        "price": 28731
       }
     ],
     "sellerType": "franchise",
@@ -3785,15 +3926,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28826,
-      "expected": 27384,
+      "marketValue": 28475,
+      "expected": 27051,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 2030,
-      "dealPct": 0.0741,
+      "dealDelta": 1680,
+      "dealPct": 0.0621,
       "rating": "high",
       "dealScore": 0.182,
       "basis": "cohort",
@@ -3801,7 +3942,7 @@
       "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 32,
+        "listedDays": 39,
         "cohortMedianDaysListed": 52,
         "negotiability": "medium"
       },
@@ -3939,16 +4080,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28724,
-      "expected": 29873,
+      "marketValue": 28370,
+      "expected": 29505,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.03
       },
-      "dealDelta": -2385,
-      "dealPct": -0.0798,
+      "dealDelta": -2017,
+      "dealPct": -0.0684,
       "rating": "good",
-      "dealScore": 1.0,
+      "dealScore": 0.818,
       "basis": "cohort",
       "cohortN": 11,
       "confidence": 0.958,
@@ -4065,16 +4206,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29970,
-      "expected": 30569,
+      "marketValue": 29650,
+      "expected": 30243,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -572,
-      "dealPct": -0.0187,
+      "dealDelta": -246,
+      "dealPct": -0.0081,
       "rating": "fair",
-      "dealScore": 0.455,
+      "dealScore": 0.273,
       "basis": "cohort",
       "cohortN": 11,
       "confidence": 0.958,
@@ -4131,7 +4272,7 @@
     "drivetrain": "AWD",
     "engine": "electric",
     "year": 2024,
-    "mileage": 26441,
+    "mileage": 26443,
     "price": 29436,
     "priceBasis": "listing",
     "dealer": "Nissan of Lithia Springs",
@@ -4148,7 +4289,7 @@
     "url": "https://www.nissanoflithiasprings.com/inventory/used-2024-nissan-ariya-platinum-e-4orce-jn1df0cd6rm742443-in-lithia-springs-ga",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1DF0CD6RM742443&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1DF0CD6RM742443-1.jpg",
-    "photoCount": 17,
+    "photoCount": 46,
     "baseMsrp": 54190,
     "squishVin": "JN1DF0CDRM",
     "accidentCount": 0,
@@ -4158,8 +4299,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-01",
-    "listedDays": 2,
+    "lastSeen": "2026-12-07",
+    "listedDays": 9,
     "priceHistory": [
       {
         "date": "2026-11-30",
@@ -4181,22 +4322,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29077,
-      "expected": 30240,
+      "marketValue": 28732,
+      "expected": 29882,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.03
       },
-      "dealDelta": -804,
-      "dealPct": -0.0266,
+      "dealDelta": -446,
+      "dealPct": -0.0149,
       "rating": "fair",
-      "dealScore": 0.545,
+      "dealScore": 0.364,
       "basis": "cohort",
       "cohortN": 11,
       "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 2,
+        "listedDays": 9,
         "cohortMedianDaysListed": 52,
         "negotiability": "low"
       },
@@ -4415,16 +4556,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30565,
-      "expected": 31788,
+      "marketValue": 30262,
+      "expected": 31473,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.03
       },
-      "dealDelta": -2339,
-      "dealPct": -0.0736,
+      "dealDelta": -2024,
+      "dealPct": -0.0643,
       "rating": "good",
-      "dealScore": 0.909,
+      "dealScore": 0.818,
       "basis": "cohort",
       "cohortN": 11,
       "confidence": 0.958,
@@ -4483,10 +4624,10 @@
     "series": "Platinum+ e-4ORCE 4dr SUV AWD w/19\" Wheels (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 42419,
-    "price": 26588,
+    "price": 26340,
     "priceBasis": "listing",
     "dealer": "Nissan of Marietta",
     "dealerId": "d_e49515de8347c042",
@@ -4502,7 +4643,7 @@
     "url": "https://www.mynissanmarietta.com/inventory/used-2024-nissan-ariya-platinum-e-4orce-jn1df0cd7rm743424-in-marietta-ga",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JN1DF0CD7RM743424&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JN1DF0CD7RM743424-1.jpg",
-    "photoCount": 69,
+    "photoCount": 66,
     "baseMsrp": 54190,
     "squishVin": "JN1DF0CDRM",
     "accidentCount": 0,
@@ -4512,8 +4653,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-11-30",
-    "listedDays": 52,
+    "lastSeen": "2026-12-07",
+    "listedDays": 59,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -4534,6 +4675,10 @@
       {
         "date": "2026-11-30",
         "price": 26588
+      },
+      {
+        "date": "2026-12-07",
+        "price": 26340
       }
     ],
     "sellerType": "franchise",
@@ -4552,14 +4697,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27321,
-      "expected": 27868,
+      "marketValue": 26928,
+      "expected": 27467,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -1280,
-      "dealPct": -0.0459,
+      "dealDelta": -1127,
+      "dealPct": -0.041,
       "rating": "fair",
       "dealScore": 0.636,
       "basis": "cohort",
@@ -4567,12 +4712,12 @@
       "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 52,
+        "listedDays": 59,
         "cohortMedianDaysListed": 52,
         "priceDrop": {
-          "total": 2008,
-          "pct": -0.0702,
-          "drops": 4
+          "total": 2256,
+          "pct": -0.0789,
+          "drops": 5
         },
         "negotiability": "high"
       },
@@ -4681,16 +4826,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27807,
-      "expected": 28224,
+      "marketValue": 27428,
+      "expected": 27839,
       "adjustments": {
         "owners": -0.015,
         "cpo": 0.03
       },
-      "dealDelta": -1475,
-      "dealPct": -0.0523,
-      "rating": "good",
-      "dealScore": 0.818,
+      "dealDelta": -1090,
+      "dealPct": -0.0392,
+      "rating": "fair",
+      "dealScore": 0.545,
       "basis": "cohort",
       "cohortN": 11,
       "confidence": 0.958,
@@ -4806,16 +4951,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30223,
-      "expected": 30828,
+      "marketValue": 29911,
+      "expected": 30509,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -1338,
-      "dealPct": -0.0434,
+      "dealDelta": -1019,
+      "dealPct": -0.0334,
       "rating": "fair",
-      "dealScore": 0.727,
+      "dealScore": 0.545,
       "basis": "cohort",
       "cohortN": 11,
       "confidence": 0.958,
@@ -4927,15 +5072,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30172,
-      "expected": 30473,
+      "marketValue": 29858,
+      "expected": 30156,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 27,
-      "dealPct": 0.0009,
+      "dealDelta": 344,
+      "dealPct": 0.0114,
       "rating": "fair",
-      "dealScore": 0.273,
+      "dealScore": 0.182,
       "basis": "cohort",
       "cohortN": 11,
       "confidence": 0.958,

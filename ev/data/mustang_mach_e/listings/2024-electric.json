@@ -16,14 +16,14 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2024,
     "mileage": 60629,
-    "price": 24491,
+    "price": 23991,
     "priceBasis": "listing",
     "dealer": "Calavan Kia West",
     "dealerId": "d_272d7497fd7a5047",
     "distanceMi": 12,
     "state": "GA",
     "city": "Lithia Springs",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Shadow Black",
     "interiorColor": "Black Onyx",
@@ -32,7 +32,7 @@
     "url": "https://www.calavankiawest.com/electric-used/Ford/2024-Ford-Mustang-Mach-E-5bd33e99ac184375b2795445f13bc543.htm",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3FMTK1R48RMA14351&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3FMTK1R48RMA14351-1.jpg",
-    "photoCount": 130,
+    "photoCount": 59,
     "baseMsrp": 39995,
     "squishVin": "3FMTK1R4RM",
     "accidentCount": 0,
@@ -42,8 +42,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-30",
-    "listedDays": 41,
+    "lastSeen": "2026-12-07",
+    "listedDays": 48,
     "priceHistory": [
       {
         "date": "2026-11-02",
@@ -52,6 +52,10 @@
       {
         "date": "2026-11-16",
         "price": 24491
+      },
+      {
+        "date": "2026-12-07",
+        "price": 23991
       }
     ],
     "sellerType": "independent",
@@ -69,13 +73,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25695,
-      "expected": 25952,
+      "marketValue": 24808,
+      "expected": 25304,
       "adjustments": {
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": -1461,
-      "dealPct": -0.0563,
+      "dealDelta": -1313,
+      "dealPct": -0.0519,
       "rating": "good",
       "dealScore": 1.0,
       "basis": "pooled",
@@ -83,12 +88,12 @@
       "confidence": 0.375,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 41,
-        "cohortMedianDaysListed": 41,
+        "listedDays": 48,
+        "cohortMedianDaysListed": 48,
         "priceDrop": {
-          "total": 2500,
-          "pct": -0.0926,
-          "drops": 1
+          "total": 3000,
+          "pct": -0.1111,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -144,7 +149,13 @@
     ],
     "trimSite": "Select",
     "powertrainSite": "electric",
-    "urlOrigin": "search"
+    "urlOrigin": "search",
+    "cpoSite": "dealer",
+    "options": [
+      "Adaptive Cruise",
+      "Heated Steering Wheel",
+      "Surround View"
+    ]
   },
   {
     "id": "api-3fmtk1su1rma07106",
@@ -187,7 +198,7 @@
     "oneOwner": true,
     "usageType": "Lease",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-01",
     "listedDays": 96,
@@ -212,13 +223,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 31286,
-      "expected": 31599,
+      "marketValue": 30998,
+      "expected": 31308,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -601,
-      "dealPct": -0.019,
+      "dealDelta": -310,
+      "dealPct": -0.0099,
       "rating": "fair",
       "dealScore": 0.667,
       "basis": "pooled",
@@ -227,7 +238,7 @@
       "ratingConfident": false,
       "signals": {
         "listedDays": 96,
-        "cohortMedianDaysListed": 41,
+        "cohortMedianDaysListed": 48,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -269,7 +280,8 @@
         "price": null
       }
     ],
-    "powertrainSearch": "electric"
+    "powertrainSearch": "electric",
+    "exitReason": "unseen"
   },
   {
     "id": "api-3fmtk1su7rma09748",
@@ -285,10 +297,10 @@
     "series": "Select 4dr Hatchback AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Electric Motor",
+    "engine": "electric",
     "year": 2024,
     "mileage": 44956,
-    "price": 30164,
+    "price": 29364,
     "priceBasis": "listing",
     "dealer": "ALM Ford Marietta",
     "dealerId": "d_1bd625e0ea7fbcf7",
@@ -310,16 +322,20 @@
     "accidentCount": 0,
     "ownerCount": 2,
     "oneOwner": false,
-    "usageType": "Lease",
+    "usageType": "Personal Use",
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-01",
-    "listedDays": 7,
+    "lastSeen": "2026-12-07",
+    "listedDays": 14,
     "priceHistory": [
       {
         "date": "2026-11-30",
         "price": 30164
+      },
+      {
+        "date": "2026-12-07",
+        "price": 29364
       }
     ],
     "sellerType": "franchise",
@@ -337,13 +353,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27764,
-      "expected": 27348,
+      "marketValue": 27099,
+      "expected": 26692,
       "adjustments": {
         "owners": -0.015
       },
-      "dealDelta": 2816,
-      "dealPct": 0.103,
+      "dealDelta": 2672,
+      "dealPct": 0.1001,
       "rating": "overpriced",
       "dealScore": 0.333,
       "basis": "pooled",
@@ -351,9 +367,14 @@
       "confidence": 0.375,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 7,
-        "cohortMedianDaysListed": 41,
-        "negotiability": "low"
+        "listedDays": 14,
+        "cohortMedianDaysListed": 48,
+        "priceDrop": {
+          "total": 800,
+          "pct": -0.0265,
+          "drops": 1
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -413,7 +434,7 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 20339,
-    "price": 32047,
+    "price": 31797,
     "priceBasis": "listing",
     "dealer": "Gwinnett Place Ford",
     "dealerId": "d_7def7625dc21fc03",
@@ -429,7 +450,7 @@
     "url": "https://gwinnettplaceford.com/certified/Ford/2024-Ford-Mustang-Mach-E-ef294b3eac184780ab17c50b6278c519.htm",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3FMTK1SU9RMA48776&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3FMTK1SU9RMA48776-1.jpg",
-    "photoCount": 37,
+    "photoCount": 36,
     "baseMsrp": 43495,
     "squishVin": "3FMTK1SURM",
     "accidentCount": 0,
@@ -439,12 +460,16 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-01",
-    "listedDays": 12,
+    "lastSeen": "2026-12-07",
+    "listedDays": 19,
     "priceHistory": [
       {
         "date": "2026-11-23",
         "price": 32047
+      },
+      {
+        "date": "2026-12-07",
+        "price": 31797
       }
     ],
     "sellerType": "franchise",
@@ -464,7 +489,7 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-01",
+    "searchedAt": "2026-12-08",
     "trimSearch": "Select",
     "verifyLog": [
       {
@@ -547,19 +572,19 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29795,
-      "expected": 28007,
+      "marketValue": 30425,
+      "expected": 28600,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 989,
-      "dealPct": 0.0353,
+      "dealDelta": 396,
+      "dealPct": 0.0139,
       "rating": "fair",
-      "dealScore": 0.333,
+      "dealScore": 0.273,
       "basis": "cohort",
-      "cohortN": 9,
-      "confidence": 0.875,
+      "cohortN": 11,
+      "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
         "listedDays": 49,
@@ -599,6 +624,122 @@
     "exitReason": "unseen"
   },
   {
+    "id": "api-3fmtk3r42rma43145",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Premium",
+    "trimFeed": "Premium",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Premium 4dr Hatchback (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 23164,
+    "price": 32097,
+    "priceBasis": "listing",
+    "dealer": "Gwinnett Place Nissan",
+    "dealerId": "d_d29bfbe6ee7cbcff",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Duluth",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Blue",
+    "interiorColor": "Black",
+    "vin": "3FMTK3R42RMA43145",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.gwinnettplacenissan.com/used-inventory/index.htm?stocknum=PRMA43145&atc_ownerid=588298&stocknum=PRMA43145&atc_ownerid=588298&utm_source=autotrader.com&utm_medium=referral&utm_campaign=autotrader_listings&srsltid=AY6E960FbZWd8HZViiFs8hcV7AARxozFWpNutQ8aV3b67SQAlDNFrSln",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3FMTK3R42RMA43145&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3FMTK3R42RMA43145-1.jpg",
+    "photoCount": 1,
+    "baseMsrp": 43995,
+    "squishVin": "3FMTK3R4RM",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-08",
+    "listedDays": 5,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 32097
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.977,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 32097,
+      "expected": 32418,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -321,
+      "dealPct": -0.0099,
+      "rating": "fair",
+      "dealScore": 0.636,
+      "basis": "cohort",
+      "cohortN": 11,
+      "confidence": 0.958,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 5,
+        "cohortMedianDaysListed": 17,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-08",
+    "trimSite": "Premium",
+    "powertrainSite": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "site",
+        "host": "gwinnettplacenissan.com",
+        "trim": "Premium",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "Premium",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "trimSearch": "Premium"
+  },
+  {
     "id": "api-3fmtk3r43rma01633",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -631,7 +772,7 @@
     "url": "https://www.amazingluxurycars.com/used-ford/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3FMTK3R43RMA01633&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3FMTK3R43RMA01633-1.jpg",
-    "photoCount": 53,
+    "photoCount": 29,
     "baseMsrp": 43995,
     "squishVin": "3FMTK3R4RM",
     "accidentCount": null,
@@ -641,8 +782,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-11-30",
-    "listedDays": 129,
+    "lastSeen": "2026-12-07",
+    "listedDays": 136,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -669,19 +810,19 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30728,
-      "expected": 30728,
+      "marketValue": 32529,
+      "expected": 32529,
       "adjustments": {},
-      "dealDelta": -779,
-      "dealPct": -0.0253,
-      "rating": "fair",
-      "dealScore": 0.889,
+      "dealDelta": -2580,
+      "dealPct": -0.0793,
+      "rating": "good",
+      "dealScore": 0.909,
       "basis": "cohort",
-      "cohortN": 9,
-      "confidence": 0.875,
+      "cohortN": 11,
+      "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 129,
+        "listedDays": 136,
         "cohortMedianDaysListed": 17,
         "priceDrop": {
           "total": 1620,
@@ -722,7 +863,7 @@
     "series": "Premium 4dr Hatchback (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "Electric Motor",
+    "engine": "0.0L 0Cyl electric",
     "year": 2024,
     "mileage": 21776,
     "price": 30364,
@@ -741,7 +882,7 @@
     "url": "https://www.autolist.com/ford-mustang+mach+e#vin=3FMTK3R43RMA02233",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3FMTK3R43RMA02233&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3FMTK3R43RMA02233-1.jpg",
-    "photoCount": 83,
+    "photoCount": 30,
     "baseMsrp": 43995,
     "squishVin": "3FMTK3R4RM",
     "accidentCount": 0,
@@ -751,8 +892,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-12-01",
-    "listedDays": 91,
+    "lastSeen": "2026-12-07",
+    "listedDays": 98,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -787,21 +928,21 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30646,
-      "expected": 30186,
+      "marketValue": 32345,
+      "expected": 31860,
       "adjustments": {
         "owners": -0.015
       },
-      "dealDelta": 178,
-      "dealPct": 0.0059,
+      "dealDelta": -1496,
+      "dealPct": -0.047,
       "rating": "fair",
-      "dealScore": 0.556,
+      "dealScore": 0.727,
       "basis": "cohort",
-      "cohortN": 9,
-      "confidence": 0.875,
+      "cohortN": 11,
+      "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 91,
+        "listedDays": 98,
         "cohortMedianDaysListed": 17,
         "priceDrop": {
           "total": 840,
@@ -943,18 +1084,18 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30667,
-      "expected": 30974,
+      "marketValue": 32392,
+      "expected": 32716,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1078,
-      "dealPct": -0.0348,
-      "rating": "fair",
-      "dealScore": 1.0,
+      "dealDelta": -2820,
+      "dealPct": -0.0862,
+      "rating": "good",
+      "dealScore": 0.909,
       "basis": "cohort",
-      "cohortN": 9,
-      "confidence": 0.875,
+      "cohortN": 11,
+      "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
         "listedDays": 17,
@@ -1276,19 +1417,19 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30110,
-      "expected": 30712,
+      "marketValue": 31135,
+      "expected": 31758,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -392,
-      "dealPct": -0.0128,
+      "dealDelta": -1438,
+      "dealPct": -0.0453,
       "rating": "fair",
-      "dealScore": 0.667,
+      "dealScore": 0.636,
       "basis": "cohort",
-      "cohortN": 9,
-      "confidence": 0.875,
+      "cohortN": 11,
+      "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
         "listedDays": 6,
@@ -1349,6 +1490,76 @@
     "exitReason": "unseen"
   },
   {
+    "id": "api-3fmtk3r75rma36183",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Premium",
+    "trimFeed": "Premium",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Premium 4dr Hatchback (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "Electric",
+    "year": 2024,
+    "mileage": 10579,
+    "price": 32777,
+    "priceBasis": "listing",
+    "dealer": "Angela Krause Ford Lincoln",
+    "dealerId": "d_6cb382e0201ff7f8",
+    "distanceMi": 20,
+    "state": "GA",
+    "city": "Alpharetta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "White Metallic",
+    "interiorColor": "Black Onyx",
+    "vin": "3FMTK3R75RMA36183",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.krauseautogroup.com/used-Alpharetta-2024-Ford-Mustang+Mach+E-Premium-3FMTK3R75RMA36183",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3FMTK3R75RMA36183&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3FMTK3R75RMA36183-1.jpg",
+    "photoCount": 6,
+    "baseMsrp": 43995,
+    "squishVin": "3FMTK3R7RM",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07",
+    "listedDays": 4,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 32777
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.35,
+    "trimVerifiedBy": "feed",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-08"
+  },
+  {
     "id": "api-3fmtk3r75rma40329",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -1365,14 +1576,14 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2024,
     "mileage": 24654,
-    "price": 33047,
+    "price": 32797,
     "priceBasis": "listing",
     "dealer": "Gwinnett Place Ford",
     "dealerId": "d_7def7625dc21fc03",
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "none",
+    "cpo": "manufacturer",
     "cpoFeed": false,
     "exteriorColor": "White",
     "interiorColor": "Gray",
@@ -1381,7 +1592,7 @@
     "url": "https://gwinnettplaceford.com/used/Ford/2024-Ford-Mustang-Mach-E-17d8f18fac185301376147f0b0b71499.htm",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3FMTK3R75RMA40329&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3FMTK3R75RMA40329-1.jpg",
-    "photoCount": 4,
+    "photoCount": 3,
     "baseMsrp": 43995,
     "squishVin": "3FMTK3R7RM",
     "accidentCount": 0,
@@ -1391,12 +1602,16 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-01",
-    "listedDays": 5,
+    "lastSeen": "2026-12-07",
+    "listedDays": 12,
     "priceHistory": [
       {
         "date": "2026-11-30",
         "price": 33047
+      },
+      {
+        "date": "2026-12-07",
+        "price": 32797
       }
     ],
     "sellerType": "franchise",
@@ -1414,23 +1629,29 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30418,
-      "expected": 30722,
+      "marketValue": 31830,
+      "expected": 33104,
       "adjustments": {
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.03
       },
-      "dealDelta": 2325,
-      "dealPct": 0.0757,
-      "rating": "high",
-      "dealScore": 0.222,
+      "dealDelta": -307,
+      "dealPct": -0.0093,
+      "rating": "fair",
+      "dealScore": 0.545,
       "basis": "cohort",
-      "cohortN": 9,
-      "confidence": 0.875,
+      "cohortN": 11,
+      "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 5,
+        "listedDays": 12,
         "cohortMedianDaysListed": 17,
-        "negotiability": "low"
+        "priceDrop": {
+          "total": 250,
+          "pct": -0.0076,
+          "drops": 1
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -1471,6 +1692,16 @@
         "mileage": null,
         "price": null
       }
+    ],
+    "cpoSite": "manufacturer",
+    "options": [
+      "Adaptive Cruise",
+      "Blind Spot Monitor",
+      "Extended Range Battery",
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "Power Liftgate",
+      "Wireless Charging"
     ]
   },
   {
@@ -1540,18 +1771,18 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29282,
-      "expected": 29575,
+      "marketValue": 29268,
+      "expected": 29560,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 2001,
-      "dealPct": 0.0677,
+      "dealDelta": 2016,
+      "dealPct": 0.0682,
       "rating": "high",
-      "dealScore": 0.222,
+      "dealScore": 0.182,
       "basis": "cohort",
-      "cohortN": 9,
-      "confidence": 0.875,
+      "cohortN": 11,
+      "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
         "listedDays": 5,
@@ -1660,18 +1891,18 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29164,
-      "expected": 29455,
+      "marketValue": 29000,
+      "expected": 29290,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -47,
-      "dealPct": -0.0016,
+      "dealDelta": 118,
+      "dealPct": 0.004,
       "rating": "fair",
-      "dealScore": 0.667,
+      "dealScore": 0.273,
       "basis": "cohort",
-      "cohortN": 9,
-      "confidence": 0.875,
+      "cohortN": 11,
+      "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
         "listedDays": 17,
@@ -1714,6 +1945,133 @@
     "exitReason": "unseen"
   },
   {
+    "id": "api-3fmtk3su8rma47968",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Premium",
+    "trimFeed": "Premium",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Premium 4dr Hatchback AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 14501,
+    "price": 36733,
+    "priceBasis": "listing",
+    "dealer": "Angela Krause Ford Lincoln",
+    "dealerId": "d_6cb382e0201ff7f8",
+    "distanceMi": 20,
+    "state": "GA",
+    "city": "Alpharetta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Shadow Black",
+    "interiorColor": "Black",
+    "vin": "3FMTK3SU8RMA47968",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.krauseautogroup.com/used-Charlotte-2024-Ford-Mustang+Mach+E-Premium-3FMTK3SU8RMA47968",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3FMTK3SU8RMA47968&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3FMTK3SU8RMA47968-1.jpg",
+    "photoCount": 6,
+    "baseMsrp": 46995,
+    "squishVin": "3FMTK3SURM",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-08",
+    "listedDays": 8,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 36733
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.977,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 33647,
+      "expected": 33984,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": 2749,
+      "dealPct": 0.0809,
+      "rating": "high",
+      "dealScore": 0.091,
+      "basis": "cohort",
+      "cohortN": 11,
+      "confidence": 0.958,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 8,
+        "cohortMedianDaysListed": 17,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-08",
+    "trimSite": "Premium",
+    "verifyLog": [
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "site",
+        "host": "krauseautogroup.com",
+        "trim": "Premium",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 14501,
+        "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "Premium",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "cuautosearch.com",
+        "trim": "Select",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": 35635
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "AFA47968A",
+    "trimSearch": "Select"
+  },
+  {
     "id": "api-3fmtk3su9rma41547",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -1754,7 +2112,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-11-30",
     "listedDays": 47,
@@ -1783,18 +2141,18 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 31534,
-      "expected": 31849,
+      "marketValue": 34349,
+      "expected": 34693,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 6025,
-      "dealPct": 0.1892,
-      "rating": "overpriced",
-      "dealScore": 0.111,
+      "dealDelta": 3181,
+      "dealPct": 0.0917,
+      "rating": "high",
+      "dealScore": 0.0,
       "basis": "cohort",
-      "cohortN": 9,
-      "confidence": 0.875,
+      "cohortN": 11,
+      "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
         "listedDays": 47,
@@ -1830,7 +2188,8 @@
       }
     ],
     "urlOrigin": "search",
-    "trimSearch": "Premium"
+    "trimSearch": "Premium",
+    "exitReason": "unseen"
   },
   {
     "id": "api-3fmtk4sx9rma19144",

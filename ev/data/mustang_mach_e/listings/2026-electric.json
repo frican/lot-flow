@@ -40,7 +40,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-16",
     "lastSeen": "2026-12-01",
     "listedDays": 178,
@@ -73,15 +73,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32947,
-      "expected": 33276,
+      "marketValue": 32600,
+      "expected": 32926,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -593,
-      "dealPct": -0.0178,
+      "dealDelta": -243,
+      "dealPct": -0.0074,
       "rating": "fair",
-      "dealScore": 1.0,
+      "dealScore": 0.5,
       "basis": "pooled",
       "cohortN": 2,
       "confidence": 0.35,
@@ -127,7 +127,8 @@
     ],
     "urlOrigin": "search",
     "stock": "TMA16945",
-    "trimSearch": "Premium"
+    "trimSearch": "Premium",
+    "exitReason": "unseen"
   },
   {
     "id": "api-3fmtk1r45tma12371",
@@ -199,15 +200,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33013,
-      "expected": 33343,
+      "marketValue": 32673,
+      "expected": 33000,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -370,
-      "dealPct": -0.0111,
+      "dealDelta": -27,
+      "dealPct": -0.0008,
       "rating": "fair",
-      "dealScore": 1.0,
+      "dealScore": 0.0,
       "basis": "pooled",
       "cohortN": 2,
       "confidence": 0.35,
@@ -271,18 +272,18 @@
     "series": "Premium 4dr Hatchback (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "Electric Motor",
+    "engine": "electric",
     "year": 2026,
     "mileage": 5557,
-    "price": 44999,
+    "price": 42999,
     "priceBasis": "listing",
     "dealer": "Five Star Ford Stone Mountain",
     "dealerId": "d_54c42e6c0971ca74",
     "distanceMi": 20,
     "state": "GA",
     "city": "Snellville",
-    "cpo": "none",
-    "cpoFeed": false,
+    "cpo": "unknown",
+    "cpoFeed": true,
     "exteriorColor": "Blue",
     "interiorColor": "Black",
     "vin": "3FMTK3R71TMA16830",
@@ -290,7 +291,7 @@
     "url": "https://www.drivefivestar.com/used-vehicles/used-suvs-for-sale/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3FMTK3R71TMA16830&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3FMTK3R71TMA16830-1.jpg",
-    "photoCount": 66,
+    "photoCount": 47,
     "baseMsrp": 40595,
     "squishVin": "3FMTK3R7TM",
     "accidentCount": 0,
@@ -300,8 +301,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-11-30",
-    "listedDays": 15,
+    "lastSeen": "2026-12-07",
+    "listedDays": 23,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -314,6 +315,10 @@
       {
         "date": "2026-11-30",
         "price": 44999
+      },
+      {
+        "date": "2026-12-07",
+        "price": 42999
       }
     ],
     "sellerType": "franchise",
@@ -331,13 +336,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 37060,
-      "expected": 37431,
+      "marketValue": 36286,
+      "expected": 37011,
       "adjustments": {
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": 7568,
-      "dealPct": 0.2022,
+      "dealDelta": 5988,
+      "dealPct": 0.1618,
       "rating": "overpriced",
       "dealScore": 1.0,
       "basis": "msrp_curve",
@@ -345,8 +351,8 @@
       "confidence": 0.19,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 15,
-        "cohortMedianDaysListed": 15,
+        "listedDays": 23,
+        "cohortMedianDaysListed": 23,
         "negotiability": "medium"
       },
       "trust": "verified"

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01",
+  "generatedAt": "2026-12-08",
   "bands": {
     "great": -0.1,
     "good": -0.05,
@@ -25,21 +25,35 @@
       "year": 2022,
       "trim": "Long Range Dual Motor",
       "powertrain": "electric",
-      "n": 7,
+      "n": 8,
       "mileageRange": [
         5119,
         116480
       ],
       "theilSen": {
-        "slope": -0.0421,
-        "intercept": 20503.59
+        "slope": -0.0411,
+        "intercept": 20401.24
       },
       "ols": {
-        "slope": -0.0516,
-        "intercept": 21684.52
+        "slope": -0.0492,
+        "intercept": 21273.41
       },
       "parentKey": "Long Range Dual Motor|electric",
       "msrp": 49900
+    },
+    "2022|Long Range Single Motor|electric": {
+      "year": 2022,
+      "trim": "Long Range Single Motor",
+      "powertrain": "electric",
+      "n": 1,
+      "mileageRange": [
+        35568,
+        35568
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Long Range Single Motor|electric",
+      "msrp": 45900
     },
     "2023|Long Range Dual Motor|electric": {
       "year": 2023,
@@ -65,12 +79,12 @@
         21405
       ],
       "theilSen": {
-        "slope": -0.1702,
-        "intercept": 28635.13
+        "slope": -0.2002,
+        "intercept": 28177.86
       },
       "ols": {
-        "slope": -0.2764,
-        "intercept": 29192.26
+        "slope": -0.285,
+        "intercept": 28622.37
       },
       "parentKey": "Long Range Single Motor|electric",
       "msrp": 48400
@@ -85,12 +99,12 @@
         38524
       ],
       "theilSen": {
-        "slope": -0.1252,
-        "intercept": 28142.28
+        "slope": -0.1701,
+        "intercept": 28944.6
       },
       "ols": {
-        "slope": -0.1549,
-        "intercept": 28790.99
+        "slope": -0.1588,
+        "intercept": 28595.64
       },
       "parentKey": "Long Range Dual Motor Performance|electric",
       "msrp": null
@@ -99,18 +113,18 @@
       "year": 2024,
       "trim": "Long Range Dual Motor",
       "powertrain": "electric",
-      "n": 25,
+      "n": 27,
       "mileageRange": [
         6708,
         33314
       ],
       "theilSen": {
-        "slope": -0.1077,
-        "intercept": 28485.58
+        "slope": -0.0991,
+        "intercept": 27567.91
       },
       "ols": {
-        "slope": -0.1111,
-        "intercept": 27850.34
+        "slope": -0.1056,
+        "intercept": 27209.9
       },
       "parentKey": "Long Range Dual Motor|electric",
       "msrp": 57500
@@ -125,12 +139,12 @@
         34107
       ],
       "theilSen": {
-        "slope": -0.091,
-        "intercept": 25289.93
+        "slope": -0.1073,
+        "intercept": 25539.0
       },
       "ols": {
-        "slope": -0.1732,
-        "intercept": 26463.44
+        "slope": -0.1877,
+        "intercept": 26686.68
       },
       "parentKey": "Long Range Single Motor|electric",
       "msrp": 52100
@@ -145,12 +159,12 @@
         37027
       ],
       "theilSen": {
-        "slope": 0.0252,
-        "intercept": 27264.37
+        "slope": -0.0659,
+        "intercept": 26799.75
       },
       "ols": {
-        "slope": 0.0561,
-        "intercept": 26835.55
+        "slope": -0.1023,
+        "intercept": 28336.45
       },
       "parentKey": "Long Range Dual Motor Performance|electric",
       "msrp": 63000
@@ -158,16 +172,16 @@
   },
   "parents": {
     "Long Range Dual Motor|electric": {
-      "slope": -0.112,
-      "intercept": 27849.97
+      "slope": -0.0963,
+      "intercept": 26635.56
     },
     "Long Range Single Motor|electric": {
-      "slope": -0.1986,
-      "intercept": 27948.33
+      "slope": -0.2002,
+      "intercept": 26961.56
     },
     "Long Range Dual Motor Performance|electric": {
-      "slope": -0.086,
-      "intercept": 27187.98
+      "slope": -0.1212,
+      "intercept": 27756.32
     }
   },
   "depreciation": {
@@ -176,53 +190,61 @@
         "year": 2021,
         "age": 5,
         "medianMileage": 26844,
-        "marketValue": 23581,
+        "marketValue": 23380,
         "msrp": 59900,
-        "retained": 0.394
+        "retained": 0.39
       }
     ],
     "Long Range Dual Motor|electric": [
       {
         "year": 2022,
         "age": 4,
-        "medianMileage": 28815,
-        "marketValue": 19290,
+        "medianMileage": 25173,
+        "marketValue": 19366,
         "msrp": 49900,
-        "retained": 0.387
+        "retained": 0.388
       },
       {
         "year": 2023,
         "age": 3,
         "medianMileage": 16765,
-        "marketValue": 25296,
+        "marketValue": 24656,
         "msrp": 51900,
-        "retained": 0.487
+        "retained": 0.475
       },
       {
         "year": 2024,
         "age": 2,
-        "medianMileage": 18004,
-        "marketValue": 26547,
+        "medianMileage": 20027,
+        "marketValue": 25584,
         "msrp": 57500,
-        "retained": 0.462
+        "retained": 0.445
       }
     ],
     "Long Range Single Motor|electric": [
       {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 35568,
+        "marketValue": 18018,
+        "msrp": 45900,
+        "retained": 0.393
+      },
+      {
         "year": 2023,
         "age": 3,
         "medianMileage": 18644,
-        "marketValue": 25257,
+        "marketValue": 24446,
         "msrp": 48400,
-        "retained": 0.522
+        "retained": 0.505
       },
       {
         "year": 2024,
         "age": 2,
         "medianMileage": 33170,
-        "marketValue": 20350,
+        "marketValue": 20322,
         "msrp": 52100,
-        "retained": 0.391
+        "retained": 0.39
       }
     ],
     "Long Range Dual Motor Performance|electric": [
@@ -230,7 +252,7 @@
         "year": 2023,
         "age": 3,
         "medianMileage": 23406,
-        "marketValue": 25211,
+        "marketValue": 24964,
         "msrp": null,
         "retained": null
       },
@@ -238,9 +260,9 @@
         "year": 2024,
         "age": 2,
         "medianMileage": 13920,
-        "marketValue": 27842,
+        "marketValue": 26582,
         "msrp": 63000,
-        "retained": 0.442
+        "retained": 0.422
       }
     ]
   }

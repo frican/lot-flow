@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01",
+  "generatedAt": "2026-12-08",
   "bands": {
     "great": -0.1,
     "good": -0.05,
@@ -11,18 +11,18 @@
       "year": 2022,
       "trim": "SE",
       "powertrain": "electric",
-      "n": 7,
+      "n": 8,
       "mileageRange": [
         28775,
         68307
       ],
       "theilSen": {
-        "slope": -0.15,
-        "intercept": 26747.18
+        "slope": -0.1149,
+        "intercept": 24372.45
       },
       "ols": {
-        "slope": -0.143,
-        "intercept": 26348.4
+        "slope": -0.1274,
+        "intercept": 25478.9
       },
       "parentKey": "SE|electric",
       "msrp": 44000
@@ -51,12 +51,12 @@
         50072
       ],
       "theilSen": {
-        "slope": -0.3275,
-        "intercept": 34391.71
+        "slope": -0.323,
+        "intercept": 34012.26
       },
       "ols": {
-        "slope": -0.3045,
-        "intercept": 33153.66
+        "slope": -0.2982,
+        "intercept": 32678.98
       },
       "parentKey": "SE|electric",
       "msrp": 45500
@@ -65,18 +65,18 @@
       "year": 2023,
       "trim": "SEL",
       "powertrain": "electric",
-      "n": 8,
+      "n": 9,
       "mileageRange": [
         9031,
         69755
       ],
       "theilSen": {
-        "slope": -0.1709,
-        "intercept": 30632.97
+        "slope": -0.1708,
+        "intercept": 30183.46
       },
       "ols": {
-        "slope": -0.185,
-        "intercept": 30863.65
+        "slope": -0.174,
+        "intercept": 29834.54
       },
       "parentKey": "SEL|electric",
       "msrp": 50950
@@ -91,15 +91,35 @@
         49257
       ],
       "theilSen": {
-        "slope": -0.3291,
-        "intercept": 38077.59
+        "slope": -0.2768,
+        "intercept": 36866.15
       },
       "ols": {
-        "slope": -0.3234,
-        "intercept": 38272.37
+        "slope": -0.319,
+        "intercept": 37922.3
       },
       "parentKey": "Limited|electric",
       "msrp": 56500
+    },
+    "2024|SE|electric": {
+      "year": 2024,
+      "trim": "SE",
+      "powertrain": "electric",
+      "n": 4,
+      "mileageRange": [
+        11172,
+        29144
+      ],
+      "theilSen": {
+        "slope": -0.949,
+        "intercept": 39361.43
+      },
+      "ols": {
+        "slope": -1.5196,
+        "intercept": 48327.23
+      },
+      "parentKey": "SE|electric",
+      "msrp": 45850
     },
     "2024|SE Standard Range|electric": {
       "year": 2024,
@@ -111,46 +131,32 @@
         44655
       ],
       "theilSen": {
-        "slope": -0.0423,
-        "intercept": 23383.02
+        "slope": -0.0418,
+        "intercept": 23112.46
       },
       "ols": {
-        "slope": -0.049,
-        "intercept": 23833.79
+        "slope": -0.0484,
+        "intercept": 23558.02
       },
       "parentKey": "SE Standard Range|electric",
       "msrp": 41800
-    },
-    "2024|SE|electric": {
-      "year": 2024,
-      "trim": "SE",
-      "powertrain": "electric",
-      "n": 2,
-      "mileageRange": [
-        16984,
-        18380
-      ],
-      "theilSen": null,
-      "ols": null,
-      "parentKey": "SE|electric",
-      "msrp": 45850
     },
     "2024|SEL|electric": {
       "year": 2024,
       "trim": "SEL",
       "powertrain": "electric",
-      "n": 34,
+      "n": 38,
       "mileageRange": [
         604,
         51316
       ],
       "theilSen": {
-        "slope": -0.1074,
-        "intercept": 26656.62
+        "slope": -0.1035,
+        "intercept": 26566.53
       },
       "ols": {
-        "slope": -0.1284,
-        "intercept": 27036.22
+        "slope": -0.1217,
+        "intercept": 26901.44
       },
       "parentKey": "SEL|electric",
       "msrp": 47400
@@ -159,18 +165,18 @@
       "year": 2024,
       "trim": "Limited",
       "powertrain": "electric",
-      "n": 9,
+      "n": 11,
       "mileageRange": [
         12016,
         38044
       ],
       "theilSen": {
-        "slope": -0.3291,
-        "intercept": 38915.69
+        "slope": -0.1756,
+        "intercept": 35620.26
       },
       "ols": {
-        "slope": -0.2791,
-        "intercept": 38189.27
+        "slope": -0.2335,
+        "intercept": 36838.65
       },
       "parentKey": "Limited|electric",
       "msrp": 53500
@@ -202,24 +208,38 @@
       "ols": null,
       "parentKey": "SE Standard Range|electric",
       "msrp": 42600
+    },
+    "2025|Limited|electric": {
+      "year": 2025,
+      "trim": "Limited",
+      "powertrain": "electric",
+      "n": 1,
+      "mileageRange": [
+        4898,
+        4898
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Limited|electric",
+      "msrp": 58200
     }
   },
   "parents": {
     "SE|electric": {
-      "slope": -0.1839,
-      "intercept": 28924.36
+      "slope": -0.1607,
+      "intercept": 27479.15
     },
     "Limited|electric": {
-      "slope": -0.3412,
-      "intercept": 38540.01
+      "slope": -0.3301,
+      "intercept": 38270.54
     },
     "SEL|electric": {
-      "slope": -0.12,
-      "intercept": 27050.31
+      "slope": -0.1231,
+      "intercept": 27184.34
     },
     "SE Standard Range|electric": {
-      "slope": -0.0291,
-      "intercept": 23852.04
+      "slope": -0.0287,
+      "intercept": 23576.06
     }
   },
   "depreciation": {
@@ -227,34 +247,34 @@
       {
         "year": 2022,
         "age": 4,
-        "medianMileage": 56666,
-        "marketValue": 18246,
+        "medianMileage": 58423,
+        "marketValue": 17662,
         "msrp": 44000,
-        "retained": 0.415
+        "retained": 0.401
       },
       {
         "year": 2023,
         "age": 3,
         "medianMileage": 34653,
-        "marketValue": 21864,
+        "marketValue": 21612,
         "msrp": 45500,
-        "retained": 0.481
+        "retained": 0.475
       },
       {
         "year": 2024,
         "age": 2,
         "medianMileage": 17682,
-        "marketValue": 26156,
+        "marketValue": 25181,
         "msrp": 45850,
-        "retained": 0.57
+        "retained": 0.549
       },
       {
         "year": 2025,
         "age": 1,
         "medianMileage": 9256,
-        "marketValue": 27131,
+        "marketValue": 26894,
         "msrp": 46650,
-        "retained": 0.582
+        "retained": 0.577
       }
     ],
     "Limited|electric": [
@@ -262,41 +282,49 @@
         "year": 2022,
         "age": 4,
         "medianMileage": 50747,
-        "marketValue": 21250,
+        "marketValue": 21004,
         "msrp": 55000,
-        "retained": 0.386
+        "retained": 0.382
       },
       {
         "year": 2023,
         "age": 3,
         "medianMileage": 18937,
-        "marketValue": 31845,
+        "marketValue": 31624,
         "msrp": 56500,
-        "retained": 0.564
+        "retained": 0.56
       },
       {
         "year": 2024,
         "age": 2,
         "medianMileage": 18172,
-        "marketValue": 32935,
+        "marketValue": 32429,
         "msrp": 53500,
-        "retained": 0.616
+        "retained": 0.606
+      },
+      {
+        "year": 2025,
+        "age": 1,
+        "medianMileage": 4898,
+        "marketValue": 34467,
+        "msrp": 58200,
+        "retained": 0.592
       }
     ],
     "SEL|electric": [
       {
         "year": 2023,
         "age": 3,
-        "medianMileage": 38038,
-        "marketValue": 24134,
+        "medianMileage": 33375,
+        "marketValue": 24484,
         "msrp": 50950,
-        "retained": 0.474
+        "retained": 0.481
       },
       {
         "year": 2024,
         "age": 2,
-        "medianMileage": 20001,
-        "marketValue": 24509,
+        "medianMileage": 19831,
+        "marketValue": 24513,
         "msrp": 47400,
         "retained": 0.517
       }
@@ -306,17 +334,17 @@
         "year": 2024,
         "age": 2,
         "medianMileage": 20249,
-        "marketValue": 22655,
+        "marketValue": 22393,
         "msrp": 41800,
-        "retained": 0.542
+        "retained": 0.536
       },
       {
         "year": 2025,
         "age": 1,
         "medianMileage": 13778,
-        "marketValue": 25776,
+        "marketValue": 25511,
         "msrp": 42600,
-        "retained": 0.605
+        "retained": 0.599
       }
     ]
   }

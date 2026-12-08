@@ -16,7 +16,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2024,
     "mileage": 18597,
-    "price": 23968,
+    "price": 24589,
     "priceBasis": "listing",
     "dealer": "Honda of Conyers",
     "dealerId": "d_73a38da4df1d6dbb",
@@ -32,7 +32,7 @@
     "url": "https://www.stonecresthonda.com/used-Conyers-2024-Honda-Prologue-EX-3GPKHURM3RS529199",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHURM3RS529199&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GPKHURM3RS529199-1.jpg",
-    "photoCount": 32,
+    "photoCount": 11,
     "baseMsrp": 47400,
     "squishVin": "3GPKHURMRS",
     "accidentCount": 1,
@@ -42,12 +42,16 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-01",
-    "listedDays": 6,
+    "lastSeen": "2026-12-07",
+    "listedDays": 13,
     "priceHistory": [
       {
         "date": "2026-11-30",
         "price": 23968
+      },
+      {
+        "date": "2026-12-07",
+        "price": 24589
       }
     ],
     "sellerType": "franchise",
@@ -65,23 +69,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25253,
-      "expected": 23738,
+      "marketValue": 25207,
+      "expected": 23694,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 230,
-      "dealPct": 0.0097,
+      "dealDelta": 895,
+      "dealPct": 0.0378,
       "rating": "fair",
-      "dealScore": 0.5,
-      "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
-      "ratingConfident": false,
+      "dealScore": 0.167,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
       "signals": {
-        "listedDays": 6,
-        "cohortMedianDaysListed": 12,
+        "listedDays": 13,
+        "cohortMedianDaysListed": 17,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -115,6 +119,131 @@
     "powertrainSearch": "electric"
   },
   {
+    "id": "api-3gpkhvrj0rs505079",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "EX",
+    "trimFeed": "EX",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "EX 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "0.0L",
+    "year": 2024,
+    "mileage": 27921,
+    "price": 24998,
+    "priceBasis": "listing",
+    "dealer": "CarMax Norcross",
+    "dealerId": "d_66a6210ef180e399",
+    "distanceMi": 18,
+    "state": "GA",
+    "city": "Norcross",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "White",
+    "interiorColor": "Black",
+    "vin": "3GPKHVRJ0RS505079",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.carmax.com/car/29317395",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHVRJ0RS505079&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GPKHVRJ0RS505079-1.jpg",
+    "photoCount": 30,
+    "baseMsrp": 50400,
+    "squishVin": "3GPKHVRJRS",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-08",
+    "listedDays": 7,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 24998
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 24998,
+      "expected": 25248,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -250,
+      "dealPct": -0.0099,
+      "rating": "fair",
+      "dealScore": 0.667,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 7,
+        "cohortMedianDaysListed": 17,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-08",
+    "trimSearch": "EX",
+    "verifyLog": [
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "carmax.com",
+        "trim": "EX",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 27921,
+        "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "EX",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 27921,
+        "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "EX",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "powertrainSearch": "electric"
+  },
+  {
     "id": "api-3gpkhvrj0rs534145",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -130,8 +259,8 @@
     "drivetrain": "AWD",
     "engine": "electric",
     "year": 2024,
-    "mileage": 15510,
-    "price": 25794,
+    "mileage": 15515,
+    "price": 25789,
     "priceBasis": "listing",
     "dealer": "Jim Ellis Cadillac",
     "dealerId": "d_6734a27a9bb8ace2",
@@ -147,7 +276,7 @@
     "url": "https://www.jimelliscadillac.com/inventory/used-2024-honda-prologue-1sa-na-uv-3gpkhvrj0rs534145/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHVRJ0RS534145&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GPKHVRJ0RS534145-1.jpg",
-    "photoCount": 2,
+    "photoCount": 1,
     "baseMsrp": 50400,
     "squishVin": "3GPKHVRJRS",
     "accidentCount": 0,
@@ -157,12 +286,16 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-11-30",
-    "listedDays": 6,
+    "lastSeen": "2026-12-07",
+    "listedDays": 13,
     "priceHistory": [
       {
         "date": "2026-11-30",
         "price": 25794
+      },
+      {
+        "date": "2026-12-07",
+        "price": 25789
       }
     ],
     "sellerType": "independent",
@@ -182,7 +315,7 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-01"
+    "searchedAt": "2026-12-08"
   },
   {
     "id": "api-3gpkhvrj2rs508758",
@@ -198,7 +331,7 @@
     "series": "EX 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Electric",
+    "engine": "electric",
     "year": 2024,
     "mileage": 9840,
     "price": 25403,
@@ -217,7 +350,7 @@
     "url": "https://www.rickhendrickbuickgmcatlanta.com/inventory/used-2024-honda-prologue-ex-all-wheel-drive-sport-utility-3gpkhvrj2rs508758/?srsltid=AYCX9vL2z_9tYs8fXT7gWVNXrQ7ydplOH08eSRi1H3FqzHhYqcP2r-4B",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHVRJ2RS508758&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GPKHVRJ2RS508758-1.jpg",
-    "photoCount": 72,
+    "photoCount": 36,
     "baseMsrp": 50400,
     "squishVin": "3GPKHVRJRS",
     "accidentCount": 0,
@@ -227,8 +360,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-11-30",
-    "listedDays": 79,
+    "lastSeen": "2026-12-07",
+    "listedDays": 86,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -266,22 +399,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25820,
-      "expected": 26078,
+      "marketValue": 25403,
+      "expected": 25657,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -675,
-      "dealPct": -0.0259,
+      "dealDelta": -254,
+      "dealPct": -0.0099,
       "rating": "fair",
-      "dealScore": 1.0,
-      "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
-      "ratingConfident": false,
+      "dealScore": 0.833,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
       "signals": {
-        "listedDays": 79,
-        "cohortMedianDaysListed": 12,
+        "listedDays": 86,
+        "cohortMedianDaysListed": 17,
         "priceDrop": {
           "total": 392,
           "pct": -0.0152,
@@ -337,11 +470,11 @@
     "drivetrain": "AWD",
     "engine": "0.0L",
     "year": 2024,
-    "mileage": 28973,
+    "mileage": 28995,
     "price": 24998,
     "priceBasis": "listing",
     "dealer": "CarMax Norcross",
-    "dealerId": "d_fc7bf8fa1d8a7dd5",
+    "dealerId": "d_66a6210ef180e399",
     "distanceMi": 18,
     "state": "GA",
     "city": "Norcross",
@@ -364,8 +497,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-11-30",
-    "listedDays": 11,
+    "lastSeen": "2026-12-07",
+    "listedDays": 18,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -387,23 +520,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24581,
-      "expected": 24827,
+      "marketValue": 24974,
+      "expected": 25224,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 171,
-      "dealPct": 0.0069,
+      "dealDelta": -226,
+      "dealPct": -0.0089,
       "rating": "fair",
-      "dealScore": 0.75,
-      "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
-      "ratingConfident": false,
+      "dealScore": 0.5,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
       "signals": {
-        "listedDays": 11,
-        "cohortMedianDaysListed": 12,
-        "negotiability": "low"
+        "listedDays": 18,
+        "cohortMedianDaysListed": 17,
+        "negotiability": "medium"
       },
       "trust": "verified"
     },
@@ -451,7 +584,7 @@
     "engine": "Electric",
     "year": 2024,
     "mileage": 15656,
-    "price": 25958,
+    "price": 25908,
     "priceBasis": "listing",
     "dealer": "Gwinnett Place Honda",
     "dealerId": "d_67dd54f93f030d18",
@@ -467,7 +600,7 @@
     "url": "https://www.mallofgamini.com/inventory/used-2024-honda-prologue-ex-awd-awd-suv-3gpkhvrj5rs523240/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHVRJ5RS523240&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GPKHVRJ5RS523240-1.jpg",
-    "photoCount": 71,
+    "photoCount": 39,
     "baseMsrp": 50400,
     "squishVin": "3GPKHVRJRS",
     "accidentCount": 0,
@@ -477,8 +610,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-01",
-    "listedDays": 13,
+    "lastSeen": "2026-12-07",
+    "listedDays": 20,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -487,6 +620,10 @@
       {
         "date": "2026-11-30",
         "price": 25958
+      },
+      {
+        "date": "2026-12-07",
+        "price": 25908
       }
     ],
     "sellerType": "franchise",
@@ -504,26 +641,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25443,
-      "expected": 25698,
+      "marketValue": 25273,
+      "expected": 25525,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 260,
-      "dealPct": 0.0101,
+      "dealDelta": 383,
+      "dealPct": 0.015,
       "rating": "fair",
-      "dealScore": 0.5,
-      "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
-      "ratingConfident": false,
+      "dealScore": 0.333,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
       "signals": {
-        "listedDays": 13,
-        "cohortMedianDaysListed": 12,
+        "listedDays": 20,
+        "cohortMedianDaysListed": 17,
         "priceDrop": {
-          "total": 1036,
-          "pct": -0.0384,
-          "drops": 1
+          "total": 1086,
+          "pct": -0.0402,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -640,6 +777,119 @@
     "exitReason": "unseen"
   },
   {
+    "id": "api-3gpkhvrjxrs515831",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "EX",
+    "trimFeed": "EX",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "EX 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 23968,
+    "price": 22496,
+    "priceBasis": "listing",
+    "dealer": "EchoPark Automotive Atlanta Duluth",
+    "dealerId": "d_bb9c5094e1906d91",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Duluth",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "White",
+    "interiorColor": "Black",
+    "vin": "3GPKHVRJXRS515831",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://sonicvipservices.com/used/Honda/2024-Honda-Prologue-3ddedd29ac1808fcfd0c708f626b1048.htm",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHVRJXRS515831&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GPKHVRJXRS515831-1.jpg",
+    "photoCount": 27,
+    "baseMsrp": 50400,
+    "squishVin": "3GPKHVRJRS",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-08",
+    "listedDays": 16,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 22496
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 25087,
+      "expected": 25337,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -2841,
+      "dealPct": -0.1121,
+      "rating": "great",
+      "dealScore": 1.0,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 16,
+        "cohortMedianDaysListed": 17,
+        "negotiability": "medium"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-08",
+    "trimSearch": "EX",
+    "verifyLog": [
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "EX",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "EX",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
+  },
+  {
     "id": "api-3gpkhwrm1rs502997",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -680,7 +930,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-01",
     "lastSeen": "2026-11-30",
     "listedDays": 44,
@@ -721,23 +971,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27325,
-      "expected": 27872,
+      "marketValue": 27198,
+      "expected": 27742,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -1759,
-      "dealPct": -0.0631,
+      "dealDelta": -1629,
+      "dealPct": -0.0587,
       "rating": "good",
-      "dealScore": 1.0,
+      "dealScore": 0.833,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 12,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 44,
-        "cohortMedianDaysListed": 44,
+        "cohortMedianDaysListed": 50,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -794,7 +1044,8 @@
     "urlOrigin": "search",
     "stock": "Mileage",
     "trimSearch": "Touring",
-    "powertrainSearch": "electric"
+    "powertrainSearch": "electric",
+    "exitReason": "unseen"
   },
   {
     "id": "api-3gpkhwrm1rs537345",
@@ -820,7 +1071,7 @@
     "distanceMi": 15,
     "state": "GA",
     "city": "Union City",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Gray",
     "interiorColor": "Gray",
@@ -837,7 +1088,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-01",
     "listedDays": 12,
@@ -866,22 +1117,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25472,
-      "expected": 25727,
+      "marketValue": 25535,
+      "expected": 26046,
       "adjustments": {
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": 347,
-      "dealPct": 0.0135,
+      "dealDelta": 28,
+      "dealPct": 0.0011,
       "rating": "fair",
-      "dealScore": 0.455,
+      "dealScore": 0.417,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 12,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 12,
-        "cohortMedianDaysListed": 44,
+        "cohortMedianDaysListed": 50,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -915,7 +1167,9 @@
     "urlOrigin": "search",
     "stock": "TB012318T",
     "trimSearch": "Touring",
-    "powertrainSearch": "electric"
+    "powertrainSearch": "electric",
+    "exitReason": "unseen",
+    "cpoSite": "dealer"
   },
   {
     "id": "api-3gpkhwrm2rs503947",
@@ -960,8 +1214,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-11-30",
-    "listedDays": 89,
+    "lastSeen": "2026-12-07",
+    "listedDays": 96,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -993,7 +1247,7 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-01",
+    "searchedAt": "2026-12-08",
     "trimSearch": "Touring",
     "verifyLog": [
       {
@@ -1045,18 +1299,18 @@
     "series": "Touring 4dr SUV (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "FWD",
-    "engine": "Other",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 19666,
-    "price": 26975,
+    "price": 26798,
     "priceBasis": "listing",
     "dealer": "Curry Honda",
     "dealerId": "d_c39e2b82ac07cf86",
     "distanceMi": 11,
     "state": "GA",
     "city": "Atlanta",
-    "cpo": "unknown",
-    "cpoFeed": true,
+    "cpo": "none",
+    "cpoFeed": false,
     "exteriorColor": "Blue",
     "interiorColor": "Gray",
     "vin": "3GPKHWRM8RS538511",
@@ -1074,8 +1328,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-12-01",
-    "listedDays": 36,
+    "lastSeen": "2026-12-07",
+    "listedDays": 43,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -1096,6 +1350,10 @@
       {
         "date": "2026-11-30",
         "price": 26975
+      },
+      {
+        "date": "2026-12-07",
+        "price": 26798
       }
     ],
     "sellerType": "franchise",
@@ -1113,27 +1371,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27839,
-      "expected": 28396,
+      "marketValue": 27659,
+      "expected": 27936,
       "adjustments": {
-        "oneOwner": 0.01,
-        "cpo": 0.01
+        "oneOwner": 0.01
       },
-      "dealDelta": -1421,
-      "dealPct": -0.05,
-      "rating": "good",
-      "dealScore": 0.818,
+      "dealDelta": -1138,
+      "dealPct": -0.0407,
+      "rating": "fair",
+      "dealScore": 0.833,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 12,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 36,
-        "cohortMedianDaysListed": 44,
+        "listedDays": 43,
+        "cohortMedianDaysListed": 50,
         "priceDrop": {
-          "total": 210,
-          "pct": -0.0077,
-          "drops": 2
+          "total": 387,
+          "pct": -0.0142,
+          "drops": 3
         },
         "negotiability": "high"
       },
@@ -1247,22 +1504,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27555,
-      "expected": 27831,
+      "marketValue": 27405,
+      "expected": 27679,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -360,
-      "dealPct": -0.0129,
+      "dealDelta": -208,
+      "dealPct": -0.0075,
       "rating": "fair",
-      "dealScore": 0.636,
+      "dealScore": 0.5,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 12,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 15,
-        "cohortMedianDaysListed": 44,
+        "cohortMedianDaysListed": 50,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -1315,7 +1572,7 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 20089,
-    "price": 26936,
+    "price": 26490,
     "priceBasis": "listing",
     "dealer": "Nalley Honda",
     "dealerId": "d_653d519837f52532",
@@ -1341,8 +1598,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-11-30",
-    "listedDays": 47,
+    "lastSeen": "2026-12-07",
+    "listedDays": 54,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -1363,6 +1620,10 @@
       {
         "date": "2026-11-30",
         "price": 26936
+      },
+      {
+        "date": "2026-12-07",
+        "price": 26490
       }
     ],
     "sellerType": "franchise",
@@ -1380,27 +1641,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27810,
-      "expected": 28366,
+      "marketValue": 27632,
+      "expected": 28185,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -1430,
-      "dealPct": -0.0504,
+      "dealDelta": -1695,
+      "dealPct": -0.0601,
       "rating": "good",
-      "dealScore": 0.909,
+      "dealScore": 0.917,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 12,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 47,
-        "cohortMedianDaysListed": 44,
+        "listedDays": 54,
+        "cohortMedianDaysListed": 50,
         "priceDrop": {
-          "total": 362,
-          "pct": -0.0133,
-          "drops": 2
+          "total": 808,
+          "pct": -0.0296,
+          "drops": 3
         },
         "negotiability": "high"
       },
@@ -1437,6 +1698,90 @@
     "trimSearch": "Touring"
   },
   {
+    "id": "api-3gpkhxrj0rs510729",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "EX",
+    "trimFeed": "Touring",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Touring 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 14035,
+    "price": 25996,
+    "priceBasis": "listing",
+    "dealer": "EchoPark Automotive Atlanta Duluth",
+    "dealerId": "d_bb9c5094e1906d91",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Duluth",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "White",
+    "interiorColor": "Black",
+    "vin": "3GPKHXRJ0RS510729",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://sonicvipservices.com/used/Honda/2024-Honda-Prologue-38ee63f8ac1808fcfd0c708fde33f6b1.htm",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHXRJ0RS510729&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GPKHXRJ0RS510729-1.jpg",
+    "photoCount": 30,
+    "baseMsrp": 54700,
+    "squishVin": "3GPKHXRJRS",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-08",
+    "listedDays": 19,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 25996
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.65,
+    "trimVerifiedBy": "search",
+    "trimFlagged": true,
+    "trimConflict": true,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-08",
+    "trimSearch": "EX",
+    "verifyLog": [
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "EX",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
+  },
+  {
     "id": "api-3gpkhxrj0rs524274",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -1469,7 +1814,7 @@
     "url": "https://www.driveway.com/shop/vehicle/87359983",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHXRJ0RS524274&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GPKHXRJ0RS524274-1.jpg",
-    "photoCount": 72,
+    "photoCount": 41,
     "baseMsrp": 54700,
     "squishVin": "3GPKHXRJRS",
     "accidentCount": 0,
@@ -1479,8 +1824,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-11-30",
-    "listedDays": 90,
+    "lastSeen": "2026-12-07",
+    "listedDays": 97,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -1518,23 +1863,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27715,
-      "expected": 28269,
+      "marketValue": 27548,
+      "expected": 28099,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -571,
-      "dealPct": -0.0202,
+      "dealDelta": -401,
+      "dealPct": -0.0143,
       "rating": "fair",
-      "dealScore": 0.727,
+      "dealScore": 0.667,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 12,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 90,
-        "cohortMedianDaysListed": 44,
+        "listedDays": 97,
+        "cohortMedianDaysListed": 50,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -1605,10 +1950,10 @@
     "series": "Touring 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Electric",
+    "engine": "electric",
     "year": 2024,
     "mileage": 10053,
-    "price": 29358,
+    "price": 28359,
     "priceBasis": "listing",
     "dealer": "Gwinnett Place Honda",
     "dealerId": "d_67dd54f93f030d18",
@@ -1624,7 +1969,7 @@
     "url": "https://www.hendrickdodge.com/inventory/used-2024-honda-prologue-touring-awd-awd-suv-3gpkhxrj1rs511999/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHXRJ1RS511999&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GPKHXRJ1RS511999-1.jpg",
-    "photoCount": 80,
+    "photoCount": 41,
     "baseMsrp": 54700,
     "squishVin": "3GPKHXRJRS",
     "accidentCount": 0,
@@ -1634,8 +1979,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-30",
-    "listedDays": 27,
+    "lastSeen": "2026-12-07",
+    "listedDays": 34,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -1652,6 +1997,10 @@
       {
         "date": "2026-11-30",
         "price": 29358
+      },
+      {
+        "date": "2026-12-07",
+        "price": 28359
       }
     ],
     "sellerType": "franchise",
@@ -1669,26 +2018,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28515,
-      "expected": 28800,
+      "marketValue": 28266,
+      "expected": 28548,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 558,
-      "dealPct": 0.0194,
+      "dealDelta": -189,
+      "dealPct": -0.0066,
       "rating": "fair",
-      "dealScore": 0.455,
+      "dealScore": 0.5,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 12,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 27,
-        "cohortMedianDaysListed": 44,
+        "listedDays": 34,
+        "cohortMedianDaysListed": 50,
         "priceDrop": {
-          "total": 1950,
-          "pct": -0.0623,
-          "drops": 3
+          "total": 2949,
+          "pct": -0.0942,
+          "drops": 4
         },
         "negotiability": "high"
       },
@@ -1749,7 +2098,7 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 39935,
-    "price": 27017,
+    "price": 26796,
     "priceBasis": "listing",
     "dealer": "Nalley Honda",
     "dealerId": "d_653d519837f52532",
@@ -1765,7 +2114,7 @@
     "url": "https://www.nalleyinfinitiatlanta.com/viewdetails/used/3gpkhxrj1rs514109/2024-honda-prologue-sport-utility",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHXRJ1RS514109&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GPKHXRJ1RS514109-1.jpg",
-    "photoCount": 36,
+    "photoCount": 35,
     "baseMsrp": 54700,
     "squishVin": "3GPKHXRJRS",
     "accidentCount": 0,
@@ -1775,8 +2124,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-11-30",
-    "listedDays": 44,
+    "lastSeen": "2026-12-07",
+    "listedDays": 51,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -1793,6 +2142,10 @@
       {
         "date": "2026-11-23",
         "price": 27017
+      },
+      {
+        "date": "2026-12-07",
+        "price": 26796
       }
     ],
     "sellerType": "franchise",
@@ -1810,22 +2163,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26414,
-      "expected": 26678,
+      "marketValue": 26381,
+      "expected": 26644,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 339,
-      "dealPct": 0.0127,
+      "dealDelta": 152,
+      "dealPct": 0.0057,
       "rating": "fair",
-      "dealScore": 0.545,
+      "dealScore": 0.333,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 12,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 44,
-        "cohortMedianDaysListed": 44,
+        "listedDays": 51,
+        "cohortMedianDaysListed": 50,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -1879,7 +2232,7 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 10911,
-    "price": 30875,
+    "price": 30375,
     "priceBasis": "listing",
     "dealer": "Carvilla",
     "dealerId": "d_d1b1a05ac2cd3504",
@@ -1895,7 +2248,7 @@
     "url": "https://www.carvilla.com/used-honda-prologue/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHXRJ4RS506408&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GPKHXRJ4RS506408-1.jpg",
-    "photoCount": 125,
+    "photoCount": 45,
     "baseMsrp": 54700,
     "squishVin": "3GPKHXRJRS",
     "accidentCount": 1,
@@ -1905,8 +2258,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-11-30",
-    "listedDays": 93,
+    "lastSeen": "2026-12-07",
+    "listedDays": 100,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -1927,6 +2280,10 @@
       {
         "date": "2026-11-30",
         "price": 30875
+      },
+      {
+        "date": "2026-12-07",
+        "price": 30375
       }
     ],
     "sellerType": "independent",
@@ -1944,23 +2301,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28455,
-      "expected": 26748,
+      "marketValue": 28211,
+      "expected": 26519,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 4127,
-      "dealPct": 0.1543,
+      "dealDelta": 3856,
+      "dealPct": 0.1454,
       "rating": "overpriced",
-      "dealScore": 0.091,
+      "dealScore": 0.083,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 12,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 93,
-        "cohortMedianDaysListed": 44,
+        "listedDays": 100,
+        "cohortMedianDaysListed": 50,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -2012,7 +2369,7 @@
     "seenBy": [
       "auto.dev"
     ],
-    "trim": "EX",
+    "trim": "Touring",
     "trimFeed": "Touring",
     "powertrain": "electric",
     "powertrainFeed": "electric",
@@ -2049,8 +2406,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-11-30",
-    "listedDays": 88,
+    "lastSeen": "2026-12-08",
+    "listedDays": 95,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -2069,17 +2426,17 @@
     "powertrainConflict": false,
     "plantCountry": "Mexico",
     "plantSource": "vin1",
-    "trimConfidence": 0.65,
+    "trimConfidence": 0.772,
     "trimVerifiedBy": "search",
     "trimFlagged": true,
-    "trimConflict": true,
+    "trimConflict": false,
     "comboConflict": false,
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-01",
-    "trimSearch": "EX",
+    "searchedAt": "2026-12-08",
+    "trimSearch": "Touring",
     "verifyLog": [
       {
         "date": "2026-11-16",
@@ -2087,6 +2444,28 @@
         "tier": "search",
         "host": "edmunds.com",
         "trim": "EX",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "Elite",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "truecar.com",
+        "trim": "Touring",
         "powertrain": null,
         "strength": "snippet",
         "mileage": null,
@@ -2127,18 +2506,18 @@
     "url": "https://curryhondaga.com/certified/Honda/2024-Honda-Prologue--bda8056eac1824f8dd7643ee0e18e6d2.htm",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHXRJ7RS527172&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GPKHXRJ7RS527172-1.jpg",
-    "photoCount": 74,
+    "photoCount": 40,
     "baseMsrp": 54700,
     "squishVin": "3GPKHXRJRS",
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Personal Use",
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-12-01",
-    "listedDays": 105,
+    "lastSeen": "2026-12-08",
+    "listedDays": 112,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -2165,16 +2544,39 @@
     "powertrainConflict": false,
     "plantCountry": "Mexico",
     "plantSource": "vin1",
-    "trimConfidence": 0.772,
+    "trimConfidence": 0.92,
     "trimVerifiedBy": "search",
-    "trimFlagged": true,
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 27791,
+      "expected": 28069,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -371,
+      "dealPct": -0.0132,
+      "rating": "fair",
+      "dealScore": 0.583,
+      "basis": "cohort",
+      "cohortN": 12,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 112,
+        "cohortMedianDaysListed": 50,
+        "priceDrop": {
+          "total": 400,
+          "pct": -0.0142,
+          "drops": 2
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-12-01",
+    "searchedAt": "2026-12-08",
     "trimSearch": "Touring",
     "verifyLog": [
       {
@@ -2209,6 +2611,39 @@
         "strength": "snippet",
         "mileage": null,
         "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "driveway.com",
+        "trim": "Touring",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "pointev.com",
+        "trim": "Touring",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "Touring",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
       }
     ],
     "powertrainSearch": "electric"
@@ -2227,18 +2662,18 @@
     "series": "Touring 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Other",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 32256,
-    "price": 26954,
+    "price": 26698,
     "priceBasis": "listing",
     "dealer": "Curry Honda",
     "dealerId": "d_c39e2b82ac07cf86",
     "distanceMi": 11,
     "state": "GA",
     "city": "Atlanta",
-    "cpo": "unknown",
-    "cpoFeed": true,
+    "cpo": "none",
+    "cpoFeed": false,
     "exteriorColor": "Gray",
     "interiorColor": "Gray",
     "vin": "3GPKHXRJ8RS518481",
@@ -2256,8 +2691,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-11-30",
-    "listedDays": 41,
+    "lastSeen": "2026-12-07",
+    "listedDays": 48,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -2278,6 +2713,10 @@
       {
         "date": "2026-11-30",
         "price": 26954
+      },
+      {
+        "date": "2026-12-07",
+        "price": 26698
       }
     ],
     "sellerType": "franchise",
@@ -2295,24 +2734,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26954,
-      "expected": 25606,
+      "marketValue": 26865,
+      "expected": 25253,
       "adjustments": {
         "accidents": -0.07,
-        "oneOwner": 0.01,
-        "cpo": 0.01
+        "oneOwner": 0.01
       },
-      "dealDelta": 1348,
-      "dealPct": 0.0526,
+      "dealDelta": 1445,
+      "dealPct": 0.0572,
       "rating": "high",
-      "dealScore": 0.182,
+      "dealScore": 0.167,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 12,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 41,
-        "cohortMedianDaysListed": 44,
+        "listedDays": 48,
+        "cohortMedianDaysListed": 50,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -2389,7 +2827,7 @@
     "url": "https://curryhondaga.com/certified/Honda/2024-Honda-Prologue--5f472e9dac183155ec8122526a8b9a28.htm",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHXRJ9RS521079&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GPKHXRJ9RS521079-1.jpg",
-    "photoCount": 74,
+    "photoCount": 42,
     "baseMsrp": 54700,
     "squishVin": "3GPKHXRJRS",
     "accidentCount": 0,
@@ -2399,8 +2837,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-12-01",
-    "listedDays": 90,
+    "lastSeen": "2026-12-07",
+    "listedDays": 97,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -2438,22 +2876,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27660,
-      "expected": 27937,
+      "marketValue": 27498,
+      "expected": 27773,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 761,
-      "dealPct": 0.0273,
+      "dealDelta": 925,
+      "dealPct": 0.0333,
       "rating": "fair",
-      "dealScore": 0.273,
+      "dealScore": 0.25,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 12,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 90,
-        "cohortMedianDaysListed": 44,
+        "listedDays": 97,
+        "cohortMedianDaysListed": 50,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -2511,10 +2949,10 @@
     "series": "Elite 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Electric",
+    "engine": "electric",
     "year": 2024,
     "mileage": 4203,
-    "price": 33887,
+    "price": 32888,
     "priceBasis": "listing",
     "dealer": "Gwinnett Place Honda",
     "dealerId": "d_67dd54f93f030d18",
@@ -2530,7 +2968,7 @@
     "url": "https://www.gphonda.com/inventory/used-2024-honda-prologue-elite-awd-awd-suv-3gpkhzrj1rs500027/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHZRJ1RS500027&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GPKHZRJ1RS500027-1.jpg",
-    "photoCount": 80,
+    "photoCount": 42,
     "baseMsrp": 57900,
     "squishVin": "3GPKHZRJRS",
     "accidentCount": 0,
@@ -2540,8 +2978,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-11-30",
-    "listedDays": 16,
+    "lastSeen": "2026-12-07",
+    "listedDays": 23,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -2550,6 +2988,10 @@
       {
         "date": "2026-11-30",
         "price": 33887
+      },
+      {
+        "date": "2026-12-07",
+        "price": 32888
       }
     ],
     "sellerType": "franchise",
@@ -2567,24 +3009,24 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33787,
-      "expected": 33787,
+      "marketValue": 32736,
+      "expected": 32736,
       "adjustments": {},
-      "dealDelta": 100,
-      "dealPct": 0.003,
+      "dealDelta": 152,
+      "dealPct": 0.0046,
       "rating": "fair",
-      "dealScore": 0.5,
+      "dealScore": 0.25,
       "basis": "cohort",
       "cohortN": 8,
       "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 16,
-        "cohortMedianDaysListed": 19,
+        "listedDays": 23,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
-          "total": 471,
-          "pct": -0.0137,
-          "drops": 1
+          "total": 1470,
+          "pct": -0.0428,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -2643,10 +3085,10 @@
     "series": "Elite 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Electric",
+    "engine": "electric",
     "year": 2024,
     "mileage": 4725,
-    "price": 33587,
+    "price": 32588,
     "priceBasis": "listing",
     "dealer": "Gwinnett Place Honda",
     "dealerId": "d_67dd54f93f030d18",
@@ -2662,7 +3104,7 @@
     "url": "https://www.rickhendrickchevy.com/inventory/used-2024-honda-prologue-elite-awd-awd-suv-3gpkhzrj3rs500093/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHZRJ3RS500093&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GPKHZRJ3RS500093-1.jpg",
-    "photoCount": 81,
+    "photoCount": 42,
     "baseMsrp": 57900,
     "squishVin": "3GPKHZRJRS",
     "accidentCount": 0,
@@ -2672,8 +3114,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-30",
-    "listedDays": 25,
+    "lastSeen": "2026-12-07",
+    "listedDays": 32,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -2690,6 +3132,10 @@
       {
         "date": "2026-11-30",
         "price": 33587
+      },
+      {
+        "date": "2026-12-07",
+        "price": 32588
       }
     ],
     "sellerType": "franchise",
@@ -2707,24 +3153,24 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33653,
-      "expected": 33653,
+      "marketValue": 32684,
+      "expected": 32684,
       "adjustments": {},
-      "dealDelta": -66,
-      "dealPct": -0.002,
+      "dealDelta": -96,
+      "dealPct": -0.0029,
       "rating": "fair",
-      "dealScore": 0.75,
+      "dealScore": 0.5,
       "basis": "cohort",
       "cohortN": 8,
       "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 25,
-        "cohortMedianDaysListed": 19,
+        "listedDays": 32,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
-          "total": 1357,
-          "pct": -0.0388,
-          "drops": 3
+          "total": 2356,
+          "pct": -0.0674,
+          "drops": 4
         },
         "negotiability": "high"
       },
@@ -2784,7 +3230,7 @@
     "drivetrain": "AWD",
     "engine": "electric",
     "year": 2024,
-    "mileage": 7210,
+    "mileage": 7213,
     "price": 32481,
     "priceBasis": "listing",
     "dealer": "Mercedes-Benz of Atlanta Northeast",
@@ -2792,7 +3238,7 @@
     "distanceMi": 23,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Raven Black",
     "interiorColor": "Black",
@@ -2801,7 +3247,7 @@
     "url": "https://mercedesbenzofatlantane.com/for-sale/used-honda-prologue-elite-atlanta-ga/2024-honda-prologue-elite-3gpkhzrj4rs504234",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHZRJ4RS504234&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GPKHZRJ4RS504234-1.jpg",
-    "photoCount": 6,
+    "photoCount": 5,
     "baseMsrp": 57900,
     "squishVin": "3GPKHZRJRS",
     "accidentCount": null,
@@ -2811,8 +3257,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-01",
-    "listedDays": 9,
+    "lastSeen": "2026-12-07",
+    "listedDays": 16,
     "priceHistory": [
       {
         "date": "2026-11-30",
@@ -2834,21 +3280,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33013,
-      "expected": 33013,
-      "adjustments": {},
-      "dealDelta": -532,
-      "dealPct": -0.0161,
+      "marketValue": 32436,
+      "expected": 32760,
+      "adjustments": {
+        "cpo": 0.01
+      },
+      "dealDelta": -279,
+      "dealPct": -0.0085,
       "rating": "fair",
-      "dealScore": 0.875,
+      "dealScore": 0.75,
       "basis": "cohort",
       "cohortN": 8,
       "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 9,
-        "cohortMedianDaysListed": 19,
-        "negotiability": "low"
+        "listedDays": 16,
+        "cohortMedianDaysListed": 26,
+        "negotiability": "medium"
       },
       "trust": "verified"
     },
@@ -2903,7 +3351,17 @@
     ],
     "urlOrigin": "search",
     "trimSearch": "Elite",
-    "powertrainSearch": "electric"
+    "powertrainSearch": "electric",
+    "cpoSite": "dealer",
+    "options": [
+      "Adaptive Cruise",
+      "Blind Spot Monitor",
+      "Head-Up Display",
+      "Heated Seats",
+      "Power Liftgate",
+      "Surround View",
+      "Ventilated Seats"
+    ]
   },
   {
     "id": "api-3gpkhzrj4rs510485",
@@ -2971,24 +3429,24 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25426,
-      "expected": 24154,
+      "marketValue": 29500,
+      "expected": 28025,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 843,
-      "dealPct": 0.0349,
-      "rating": "fair",
-      "dealScore": 0.375,
+      "dealDelta": -3028,
+      "dealPct": -0.108,
+      "rating": "great",
+      "dealScore": 0.75,
       "basis": "cohort",
       "cohortN": 8,
       "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
         "listedDays": 7,
-        "cohortMedianDaysListed": 19,
+        "cohortMedianDaysListed": 26,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -3062,8 +3520,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-01",
-    "listedDays": 22,
+    "lastSeen": "2026-12-07",
+    "listedDays": 29,
     "priceHistory": [
       {
         "date": "2026-11-30",
@@ -3085,22 +3543,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26465,
-      "expected": 26730,
+      "marketValue": 29902,
+      "expected": 30201,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 3268,
-      "dealPct": 0.1223,
-      "rating": "overpriced",
-      "dealScore": 0.25,
+      "dealDelta": -203,
+      "dealPct": -0.0067,
+      "rating": "fair",
+      "dealScore": 0.625,
       "basis": "cohort",
       "cohortN": 8,
       "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 22,
-        "cohortMedianDaysListed": 19,
+        "listedDays": 29,
+        "cohortMedianDaysListed": 26,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -3159,7 +3617,7 @@
     "drivetrain": "AWD",
     "engine": "electric",
     "year": 2024,
-    "mileage": 60305,
+    "mileage": 60313,
     "price": 29293,
     "priceBasis": "listing",
     "dealer": "Autoplex Atlanta",
@@ -3176,7 +3634,7 @@
     "url": "https://www.autoplexatl.com/details-2024-honda-prologue-elite_awd-used-3gpkhzrj8rs505810.html",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHZRJ8RS505810&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GPKHZRJ8RS505810-1.jpg",
-    "photoCount": 126,
+    "photoCount": 41,
     "baseMsrp": 57900,
     "squishVin": "3GPKHZRJRS",
     "accidentCount": 0,
@@ -3186,8 +3644,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-01",
-    "listedDays": 5,
+    "lastSeen": "2026-12-07",
+    "listedDays": 12,
     "priceHistory": [
       {
         "date": "2026-11-30",
@@ -3209,22 +3667,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 19347,
-      "expected": 19541,
+      "marketValue": 27147,
+      "expected": 27418,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 9752,
-      "dealPct": 0.4991,
-      "rating": "overpriced",
+      "dealDelta": 1875,
+      "dealPct": 0.0684,
+      "rating": "high",
       "dealScore": 0.125,
       "basis": "cohort",
       "cohortN": 8,
       "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 5,
-        "cohortMedianDaysListed": 19,
+        "listedDays": 12,
+        "cohortMedianDaysListed": 26,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -3322,7 +3780,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-01",
     "lastSeen": "2026-11-30",
     "listedDays": 49,
@@ -3363,22 +3821,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27169,
-      "expected": 27440,
+      "marketValue": 30175,
+      "expected": 30476,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -745,
-      "dealPct": -0.0272,
-      "rating": "fair",
-      "dealScore": 1.0,
+      "dealDelta": -3781,
+      "dealPct": -0.1241,
+      "rating": "great",
+      "dealScore": 0.875,
       "basis": "cohort",
       "cohortN": 8,
       "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
         "listedDays": 49,
-        "cohortMedianDaysListed": 19,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
           "total": 303,
           "pct": -0.0112,
@@ -3414,7 +3872,8 @@
         "mileage": 29917,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-3gpkhzrjxrs500009",
@@ -3430,10 +3889,10 @@
     "series": "Elite 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Electric",
+    "engine": "electric",
     "year": 2024,
     "mileage": 5236,
-    "price": 33587,
+    "price": 32588,
     "priceBasis": "listing",
     "dealer": "Gwinnett Place Honda",
     "dealerId": "d_67dd54f93f030d18",
@@ -3449,7 +3908,7 @@
     "url": "https://www.hendrickdodge.com/inventory/used-2024-honda-prologue-elite-awd-awd-suv-3gpkhzrjxrs500009/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHZRJXRS500009&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GPKHZRJXRS500009-1.jpg",
-    "photoCount": 82,
+    "photoCount": 42,
     "baseMsrp": 57900,
     "squishVin": "3GPKHZRJRS",
     "accidentCount": 0,
@@ -3459,8 +3918,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-30",
-    "listedDays": 25,
+    "lastSeen": "2026-12-07",
+    "listedDays": 32,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -3477,6 +3936,10 @@
       {
         "date": "2026-11-30",
         "price": 33587
+      },
+      {
+        "date": "2026-12-07",
+        "price": 32588
       }
     ],
     "sellerType": "franchise",
@@ -3494,24 +3957,24 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33521,
-      "expected": 33521,
+      "marketValue": 32633,
+      "expected": 32633,
       "adjustments": {},
-      "dealDelta": 66,
-      "dealPct": 0.002,
+      "dealDelta": -45,
+      "dealPct": -0.0014,
       "rating": "fair",
-      "dealScore": 0.625,
+      "dealScore": 0.375,
       "basis": "cohort",
       "cohortN": 8,
       "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 25,
-        "cohortMedianDaysListed": 19,
+        "listedDays": 32,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
-          "total": 1357,
-          "pct": -0.0388,
-          "drops": 2
+          "total": 2356,
+          "pct": -0.0674,
+          "drops": 3
         },
         "negotiability": "high"
       },

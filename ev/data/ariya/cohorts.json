@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01",
+  "generatedAt": "2026-12-08",
   "bands": {
     "great": -0.1,
     "good": -0.05,
@@ -11,18 +11,18 @@
       "year": 2023,
       "trim": "Engage",
       "powertrain": "electric",
-      "n": 14,
+      "n": 19,
       "mileageRange": [
         10739,
         68484
       ],
       "theilSen": {
-        "slope": -0.0378,
-        "intercept": 20083.99
+        "slope": -0.0306,
+        "intercept": 19944.81
       },
       "ols": {
-        "slope": -0.0672,
-        "intercept": 21356.56
+        "slope": -0.0537,
+        "intercept": 20670.34
       },
       "parentKey": "Engage|electric",
       "msrp": 43190
@@ -31,9 +31,9 @@
       "year": 2023,
       "trim": "Venture+",
       "powertrain": "electric",
-      "n": 1,
+      "n": 2,
       "mileageRange": [
-        29696,
+        13920,
         29696
       ],
       "theilSen": null,
@@ -45,18 +45,18 @@
       "year": 2023,
       "trim": "Evolve+",
       "powertrain": "electric",
-      "n": 9,
+      "n": 11,
       "mileageRange": [
         11203,
         45801
       ],
       "theilSen": {
-        "slope": -0.0904,
-        "intercept": 26299.37
+        "slope": -0.0754,
+        "intercept": 26292.05
       },
       "ols": {
-        "slope": -0.0687,
-        "intercept": 25602.85
+        "slope": -0.0697,
+        "intercept": 25674.77
       },
       "parentKey": "Evolve+|electric",
       "msrp": 54190
@@ -93,18 +93,18 @@
       "year": 2023,
       "trim": "Engage+",
       "powertrain": "electric",
-      "n": 3,
+      "n": 4,
       "mileageRange": [
-        24535,
+        8204,
         65922
       ],
       "theilSen": {
-        "slope": -0.049,
-        "intercept": 21905.37
+        "slope": -0.0935,
+        "intercept": 23841.08
       },
       "ols": {
-        "slope": -0.0523,
-        "intercept": 22136.18
+        "slope": -0.112,
+        "intercept": 24943.67
       },
       "parentKey": "Engage+|electric",
       "msrp": null
@@ -113,18 +113,18 @@
       "year": 2023,
       "trim": "Platinum+",
       "powertrain": "electric",
-      "n": 11,
+      "n": 12,
       "mileageRange": [
         19480,
         46740
       ],
       "theilSen": {
-        "slope": -0.1229,
-        "intercept": 30300.66
+        "slope": -0.162,
+        "intercept": 31323.57
       },
       "ols": {
-        "slope": -0.1341,
-        "intercept": 30332.0
+        "slope": -0.1677,
+        "intercept": 31323.98
       },
       "parentKey": "Platinum+|electric",
       "msrp": 60190
@@ -139,12 +139,12 @@
         109310
       ],
       "theilSen": {
-        "slope": -0.1533,
-        "intercept": 24794.5
+        "slope": -0.1515,
+        "intercept": 24508.03
       },
       "ols": {
-        "slope": -0.0945,
-        "intercept": 23504.22
+        "slope": -0.0926,
+        "intercept": 23295.91
       },
       "parentKey": "Engage|electric",
       "msrp": 43590
@@ -159,12 +159,12 @@
         52473
       ],
       "theilSen": {
-        "slope": -0.1162,
-        "intercept": 28535.5
+        "slope": -0.1131,
+        "intercept": 28163.93
       },
       "ols": {
-        "slope": -0.121,
-        "intercept": 28431.59
+        "slope": -0.1207,
+        "intercept": 28143.04
       },
       "parentKey": "Evolve+|electric",
       "msrp": 48190
@@ -193,12 +193,12 @@
         42419
       ],
       "theilSen": {
-        "slope": -0.1099,
-        "intercept": 31982.01
+        "slope": -0.1129,
+        "intercept": 31718.41
       },
       "ols": {
-        "slope": -0.1187,
-        "intercept": 32349.21
+        "slope": -0.1164,
+        "intercept": 32050.3
       },
       "parentKey": "Platinum+|electric",
       "msrp": 54190
@@ -230,24 +230,38 @@
       "ols": null,
       "parentKey": "Engage|electric",
       "msrp": 43770
+    },
+    "2025|Platinum+|electric": {
+      "year": 2025,
+      "trim": "Platinum+",
+      "powertrain": "electric",
+      "n": 1,
+      "mileageRange": [
+        46256,
+        46256
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Platinum+|electric",
+      "msrp": 54370
     }
   },
   "parents": {
     "Engage|electric": {
-      "slope": -0.1055,
-      "intercept": 22990.36
+      "slope": -0.0922,
+      "intercept": 22411.51
     },
     "Evolve+|electric": {
-      "slope": -0.1174,
-      "intercept": 28439.21
+      "slope": -0.1083,
+      "intercept": 27996.74
     },
     "Engage+|electric": {
-      "slope": -0.0816,
-      "intercept": 23568.75
+      "slope": -0.1885,
+      "intercept": 26950.04
     },
     "Platinum+|electric": {
-      "slope": -0.1739,
-      "intercept": 32499.23
+      "slope": -0.1641,
+      "intercept": 31908.24
     }
   },
   "depreciation": {
@@ -255,36 +269,36 @@
       {
         "year": 2023,
         "age": 3,
-        "medianMileage": 34178,
-        "marketValue": 18792,
+        "medianMileage": 36294,
+        "marketValue": 18835,
         "msrp": 43190,
-        "retained": 0.435
+        "retained": 0.436
       },
       {
         "year": 2024,
         "age": 2,
         "medianMileage": 13572,
-        "marketValue": 22714,
+        "marketValue": 22452,
         "msrp": 43590,
-        "retained": 0.521
+        "retained": 0.515
       },
       {
         "year": 2025,
         "age": 1,
         "medianMileage": 24357,
-        "marketValue": 26070,
+        "marketValue": 25616,
         "msrp": 43770,
-        "retained": 0.596
+        "retained": 0.585
       }
     ],
     "Venture+|electric": [
       {
         "year": 2023,
         "age": 3,
-        "medianMileage": 29696,
-        "marketValue": 20864,
+        "medianMileage": 21808,
+        "marketValue": 21503,
         "msrp": 47190,
-        "retained": 0.442
+        "retained": 0.456
       }
     ],
     "Evolve+|electric": [
@@ -292,33 +306,33 @@
         "year": 2023,
         "age": 3,
         "medianMileage": 30239,
-        "marketValue": 23566,
+        "marketValue": 24011,
         "msrp": 54190,
-        "retained": 0.435
+        "retained": 0.443
       },
       {
         "year": 2024,
         "age": 2,
         "medianMileage": 24728,
-        "marketValue": 25662,
+        "marketValue": 25366,
         "msrp": 48190,
-        "retained": 0.533
+        "retained": 0.526
       },
       {
         "year": 2025,
         "age": 1,
         "medianMileage": 37616,
-        "marketValue": 25558,
+        "marketValue": 25312,
         "msrp": 44370,
-        "retained": 0.576
+        "retained": 0.57
       }
     ],
     "Engage+|electric": [
       {
         "year": 2023,
         "age": 3,
-        "medianMileage": 26983,
-        "marketValue": 20882,
+        "medianMileage": 25759,
+        "marketValue": 21751,
         "msrp": null,
         "retained": null
       },
@@ -326,27 +340,35 @@
         "year": 2024,
         "age": 2,
         "medianMileage": 18602,
-        "marketValue": 24226,
+        "marketValue": 23920,
         "msrp": 45190,
-        "retained": 0.536
+        "retained": 0.529
       }
     ],
     "Platinum+|electric": [
       {
         "year": 2023,
         "age": 3,
-        "medianMileage": 35832,
-        "marketValue": 25898,
+        "medianMileage": 35690,
+        "marketValue": 25542,
         "msrp": 60190,
-        "retained": 0.43
+        "retained": 0.424
       },
       {
         "year": 2024,
         "age": 2,
         "medianMileage": 26056,
-        "marketValue": 29119,
+        "marketValue": 28776,
         "msrp": 54190,
-        "retained": 0.537
+        "retained": 0.531
+      },
+      {
+        "year": 2025,
+        "age": 1,
+        "medianMileage": 46256,
+        "marketValue": 29469,
+        "msrp": 54370,
+        "retained": 0.542
       }
     ]
   }

@@ -18,9 +18,9 @@
     "mileage": 29425,
     "price": 31998,
     "priceBasis": "listing",
-    "dealer": "CarMax - Lithia Springs",
-    "dealerId": "d_3b08986731308aca",
-    "distanceMi": 13,
+    "dealer": "CarMax Southlake",
+    "dealerId": "d_bb55ff73c2c16ac8",
+    "distanceMi": 15,
     "state": "GA",
     "city": "Lithia Springs",
     "cpo": "none",
@@ -28,7 +28,7 @@
     "exteriorColor": "Black",
     "interiorColor": "Black leatherette/sueded microfiber",
     "vin": "3GNKDCRM8SS186006",
-    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. Relisted; back in feed.",
     "url": "https://www.carmax.com/car/29142903",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDCRM8SS186006&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GNKDCRM8SS186006-1.jpg",
@@ -38,12 +38,12 @@
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Personal Use",
-    "flagged": true,
-    "gone": true,
+    "usageType": "Corporate Fleet",
+    "flagged": false,
+    "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-11-23",
-    "listedDays": 32,
+    "lastSeen": "2026-12-08",
+    "listedDays": 47,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -58,16 +58,34 @@
     "powertrainConflict": false,
     "plantCountry": "Mexico",
     "plantSource": "vin1",
-    "trimConfidence": 0.772,
+    "trimConfidence": 0.92,
     "trimVerifiedBy": "search",
-    "trimFlagged": true,
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 29793,
+      "expected": 30091,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": 1907,
+      "dealPct": 0.0634,
+      "rating": "high",
+      "dealScore": 1.0,
+      "basis": "msrp_curve",
+      "cohortN": 1,
+      "confidence": 0.19,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 47,
+        "cohortMedianDaysListed": 47,
+        "negotiability": "medium"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-11-24",
+    "searchedAt": "2026-12-08",
     "trimSearch": "RS",
     "powertrainSearch": "electric",
     "verifyLog": [
@@ -92,9 +110,19 @@
         "strength": "snippet",
         "mileage": null,
         "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "RS",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
       }
-    ],
-    "exitReason": "unseen"
+    ]
   },
   {
     "id": "api-3gnkdgrj4ss139293",
@@ -112,8 +140,8 @@
     "drivetrain": "AWD",
     "engine": "0.0L 0Cyl electric",
     "year": 2025,
-    "mileage": 23958,
-    "price": 26199,
+    "mileage": 23964,
+    "price": 25874,
     "priceBasis": "listing",
     "dealer": "John Thornton Chevrolet",
     "dealerId": "d_4715720e13782309",
@@ -129,22 +157,26 @@
     "url": "https://www.johnthornton.com/used-Lithia+Springs-2025-Chevrolet-Blazer+EV-LT-3GNKDGRJ4SS139293",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDGRJ4SS139293&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GNKDGRJ4SS139293-1.jpg",
-    "photoCount": 5,
+    "photoCount": 38,
     "baseMsrp": 47600,
     "squishVin": "3GNKDGRJSS",
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Personal Use",
+    "usageType": "Lease",
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-11-30",
-    "listedDays": 4,
+    "lastSeen": "2026-12-07",
+    "listedDays": 12,
     "priceHistory": [
       {
         "date": "2026-11-30",
         "price": 26199
+      },
+      {
+        "date": "2026-12-07",
+        "price": 25874
       }
     ],
     "sellerType": "franchise",
@@ -165,6 +197,124 @@
       "basis": "not-ready"
     },
     "searchedAt": "2026-12-01"
+  },
+  {
+    "id": "api-3gnkdgrj9ss134445",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "LT",
+    "trimFeed": "LT",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "LT 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "Integral drive unit with electric motor",
+    "year": 2025,
+    "mileage": 19864,
+    "price": 29186,
+    "priceBasis": "listing",
+    "dealer": "Malcolm Cunningham Chevrolet North Point",
+    "dealerId": "d_987480c7e77c1948",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Alpharetta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Radiant Red Tintcoat",
+    "interiorColor": "Black, Evotex Seat Trim",
+    "vin": "3GNKDGRJ9SS134445",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.malcolmcunninghamchevroletaugusta.com/used-AUGUSTA-2025-Chevrolet-Blazer+EV-LT-3GNKDGRJ9SS134445?srsltid=AY6E960ZaaJTa1Sr9NdrIrn8k0A5oe4GZwwNYsOpyhJtrpc3MibiAX5j",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDGRJ9SS134445&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GNKDGRJ9SS134445-1.jpg",
+    "photoCount": 3,
+    "baseMsrp": 47600,
+    "squishVin": "3GNKDGRJSS",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-08",
+    "listedDays": 3,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 29186
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.977,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 28944,
+      "expected": 29233,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -47,
+      "dealPct": -0.0016,
+      "rating": "fair",
+      "dealScore": 1.0,
+      "basis": "msrp_curve",
+      "cohortN": 1,
+      "confidence": 0.19,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 3,
+        "cohortMedianDaysListed": 3,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-08",
+    "trimSite": "LT",
+    "powertrainSite": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "site",
+        "host": "malcolmcunninghamchevroletaugusta.com",
+        "trim": "LT",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 19864,
+        "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "LT",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "P6788",
+    "trimSearch": "LT",
+    "powertrainSearch": "electric"
   },
   {
     "id": "api-3gnkdjrj7ss131105",

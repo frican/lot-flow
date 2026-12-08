@@ -85,12 +85,12 @@
     "series": "Select 4dr Hatchback (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "Electric Motor",
+    "engine": "electric",
     "year": 2022,
     "mileage": 60960,
-    "price": 21993,
+    "price": 21493,
     "priceBasis": "listing",
-    "dealer": "United BMW CPO Sales & Service",
+    "dealer": "United BMW",
     "dealerId": "d_90454c323969af53",
     "distanceMi": 22,
     "state": "GA",
@@ -104,7 +104,7 @@
     "url": "https://www.unitedbmw.com/inventory/used-2022-ford-mustang-mach-e-select-rwd-4d-sport-utility-3fmtk1rm5nma38746/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3FMTK1RM5NMA38746&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3FMTK1RM5NMA38746-1.jpg",
-    "photoCount": 41,
+    "photoCount": 21,
     "baseMsrp": 43895,
     "squishVin": "3FMTK1RMNM",
     "accidentCount": null,
@@ -114,12 +114,16 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-12-01",
-    "listedDays": 18,
+    "lastSeen": "2026-12-07",
+    "listedDays": 25,
     "priceHistory": [
       {
         "date": "2026-11-16",
         "price": 21993
+      },
+      {
+        "date": "2026-12-07",
+        "price": 21493
       }
     ],
     "sellerType": "independent",
@@ -137,21 +141,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20514,
-      "expected": 20514,
+      "marketValue": 20622,
+      "expected": 20622,
       "adjustments": {},
-      "dealDelta": 1479,
-      "dealPct": 0.0721,
-      "rating": "high",
+      "dealDelta": 871,
+      "dealPct": 0.0423,
+      "rating": "fair",
       "dealScore": 1.0,
       "basis": "msrp_curve",
       "cohortN": 1,
       "confidence": 0.19,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 18,
-        "cohortMedianDaysListed": 18,
-        "negotiability": "medium"
+        "listedDays": 25,
+        "cohortMedianDaysListed": 25,
+        "priceDrop": {
+          "total": 500,
+          "pct": -0.0227,
+          "drops": 1
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -336,23 +345,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 17182,
-      "expected": 16151,
+      "marketValue": 19194,
+      "expected": 18042,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 5646,
-      "dealPct": 0.3496,
+      "dealDelta": 3755,
+      "dealPct": 0.2081,
       "rating": "overpriced",
-      "dealScore": 0.25,
+      "dealScore": 0.0,
       "basis": "pooled",
       "cohortN": 4,
       "confidence": 0.4,
       "ratingConfident": false,
       "signals": {
         "listedDays": 25,
-        "cohortMedianDaysListed": 40,
+        "cohortMedianDaysListed": 47,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -552,22 +561,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 22686,
-      "expected": 22005,
+      "marketValue": 24153,
+      "expected": 23428,
       "adjustments": {
         "owners": -0.03
       },
-      "dealDelta": -15,
-      "dealPct": -0.0007,
-      "rating": "fair",
-      "dealScore": 1.0,
+      "dealDelta": -1438,
+      "dealPct": -0.0614,
+      "rating": "good",
+      "dealScore": 0.75,
       "basis": "pooled",
       "cohortN": 4,
       "confidence": 0.4,
       "ratingConfident": false,
       "signals": {
         "listedDays": 116,
-        "cohortMedianDaysListed": 40,
+        "cohortMedianDaysListed": 47,
         "priceDrop": {
           "total": 867,
           "pct": -0.0379,
@@ -619,6 +628,76 @@
     "exitReason": "unseen"
   },
   {
+    "id": "api-3fmtk3su2nma41464",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Premium",
+    "trimFeed": "Premium",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Premium 4dr Hatchback AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "0.0L 0Cyl electric",
+    "year": 2022,
+    "mileage": 56805,
+    "price": 23421,
+    "priceBasis": "listing",
+    "dealer": "Audi Marietta",
+    "dealerId": "d_4d33905c07c63675",
+    "distanceMi": 12,
+    "state": "GA",
+    "city": "Marietta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "White",
+    "interiorColor": "Gray",
+    "vin": "3FMTK3SU2NMA41464",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://jimellisaudi.com/used/Ford/2022-Ford-Mustang-Mach-E-3b4d0151ac183410e003442a9a99f00a.htm",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3FMTK3SU2NMA41464&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3FMTK3SU2NMA41464-1.jpg",
+    "photoCount": 2,
+    "baseMsrp": 51800,
+    "squishVin": "3FMTK3SUNM",
+    "accidentCount": 1,
+    "ownerCount": 2,
+    "oneOwner": false,
+    "usageType": "Personal Use",
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07",
+    "listedDays": 4,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 23421
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.35,
+    "trimVerifiedBy": "feed",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-08"
+  },
+  {
     "id": "api-3fmtk3su4nma56581",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -651,7 +730,7 @@
     "url": "https://www.autolist.com/ford-mustang+mach+e#vin=3FMTK3SU4NMA56581",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3FMTK3SU4NMA56581&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3FMTK3SU4NMA56581-1.jpg",
-    "photoCount": 45,
+    "photoCount": 22,
     "baseMsrp": 51800,
     "squishVin": "3FMTK3SUNM",
     "accidentCount": null,
@@ -661,8 +740,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-11-30",
-    "listedDays": 55,
+    "lastSeen": "2026-12-07",
+    "listedDays": 62,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -689,11 +768,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24104,
-      "expected": 24104,
+      "marketValue": 25431,
+      "expected": 25431,
       "adjustments": {},
-      "dealDelta": 696,
-      "dealPct": 0.0289,
+      "dealDelta": -631,
+      "dealPct": -0.0248,
       "rating": "fair",
       "dealScore": 0.75,
       "basis": "pooled",
@@ -701,9 +780,9 @@
       "confidence": 0.4,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 55,
-        "cohortMedianDaysListed": 40,
-        "negotiability": "medium"
+        "listedDays": 62,
+        "cohortMedianDaysListed": 47,
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -762,12 +841,12 @@
     "drivetrain": "AWD",
     "engine": "0.0L 0Cyl electric",
     "year": 2022,
-    "mileage": 66228,
-    "price": 22990,
+    "mileage": 66234,
+    "price": 26047,
     "priceBasis": "listing",
-    "dealer": "Potamkin Hyundai",
-    "dealerId": "d_a231e6b45e6ae710",
-    "distanceMi": 18,
+    "dealer": "Gwinnett Place Ford",
+    "dealerId": "d_7def7625dc21fc03",
+    "distanceMi": 21,
     "state": "GA",
     "city": "Lilburn",
     "cpo": "none",
@@ -775,11 +854,11 @@
     "exteriorColor": "Orange",
     "interiorColor": "Black",
     "vin": "3FMTK3SU9NMA23625",
-    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. Relisted; back in feed.",
     "url": "https://www.potamkinatlanta.com/inventory/used-2022-ford-mustang-mach-e-premium-awd-sport-utility-3fmtk3su9nma23625/?srsltid=AYCX9vJcdb9bypnxjv3Eyxn_u6YlczOgCkFOCr9HoSjsZtVoXJWx4Im9",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3FMTK3SU9NMA23625&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3FMTK3SU9NMA23625-1.jpg",
-    "photoCount": 1,
+    "photoCount": 2,
     "baseMsrp": 51800,
     "squishVin": "3FMTK3SUNM",
     "accidentCount": 1,
@@ -787,17 +866,21 @@
     "oneOwner": false,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": true,
+    "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09",
-    "listedDays": 4,
+    "lastSeen": "2026-12-07",
+    "listedDays": 32,
     "priceHistory": [
       {
         "date": "2026-11-09",
         "price": 22990
+      },
+      {
+        "date": "2026-12-07",
+        "price": 26047
       }
     ],
-    "sellerType": "independent",
+    "sellerType": "franchise",
     "powertrainVin": "electric",
     "powertrainConfidence": 1.0,
     "powertrainVerifiedBy": "single",
@@ -812,24 +895,24 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24089,
-      "expected": 22041,
+      "marketValue": 25416,
+      "expected": 23256,
       "adjustments": {
         "accidents": -0.07,
         "owners": -0.015
       },
-      "dealDelta": 949,
-      "dealPct": 0.043,
-      "rating": "fair",
+      "dealDelta": 2791,
+      "dealPct": 0.12,
+      "rating": "overpriced",
       "dealScore": 0.5,
       "basis": "pooled",
       "cohortN": 4,
       "confidence": 0.4,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 4,
-        "cohortMedianDaysListed": 40,
-        "negotiability": "low"
+        "listedDays": 32,
+        "cohortMedianDaysListed": 47,
+        "negotiability": "medium"
       },
       "trust": "verified"
     },
@@ -848,8 +931,7 @@
         "price": null
       }
     ],
-    "urlOrigin": "search",
-    "exitReason": "unseen"
+    "urlOrigin": "search"
   },
   {
     "id": "api-3fmtk4se2nma45917",
@@ -917,22 +999,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33211,
-      "expected": 32712,
+      "marketValue": 32618,
+      "expected": 32129,
       "adjustments": {
         "owners": -0.015
       },
-      "dealDelta": -1721,
-      "dealPct": -0.0526,
-      "rating": "good",
-      "dealScore": 1.0,
+      "dealDelta": -1138,
+      "dealPct": -0.0354,
+      "rating": "fair",
+      "dealScore": 0.5,
       "basis": "pooled",
       "cohortN": 2,
       "confidence": 0.35,
       "ratingConfident": false,
       "signals": {
         "listedDays": 9,
-        "cohortMedianDaysListed": 80,
+        "cohortMedianDaysListed": 83,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -1008,8 +1090,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-11-30",
-    "listedDays": 150,
+    "lastSeen": "2026-12-07",
+    "listedDays": 157,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -1036,14 +1118,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26737,
-      "expected": 24465,
+      "marketValue": 26970,
+      "expected": 24678,
       "adjustments": {
         "accidents": -0.07,
         "owners": -0.015
       },
-      "dealDelta": 4492,
-      "dealPct": 0.1836,
+      "dealDelta": 4279,
+      "dealPct": 0.1734,
       "rating": "overpriced",
       "dealScore": 0.5,
       "basis": "pooled",
@@ -1051,8 +1133,8 @@
       "confidence": 0.35,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 150,
-        "cohortMedianDaysListed": 80,
+        "listedDays": 157,
+        "cohortMedianDaysListed": 83,
         "negotiability": "high"
       },
       "trust": "verified"

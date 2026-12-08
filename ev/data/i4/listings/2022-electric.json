@@ -141,22 +141,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26670,
-      "expected": 26936,
+      "marketValue": 25785,
+      "expected": 26042,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 2362,
-      "dealPct": 0.0877,
-      "rating": "high",
-      "dealScore": 0.5,
+      "dealDelta": 3256,
+      "dealPct": 0.125,
+      "rating": "overpriced",
+      "dealScore": 0.0,
       "basis": "pooled",
       "cohortN": 2,
       "confidence": 0.35,
       "ratingConfident": false,
       "signals": {
         "listedDays": 4,
-        "cohortMedianDaysListed": 10,
+        "cohortMedianDaysListed": 13,
         "priceDrop": {
           "total": 450,
           "pct": -0.0151,
@@ -213,14 +213,14 @@
     "engine": "electric",
     "year": 2022,
     "mileage": 15806,
-    "price": 35098,
+    "price": 33997,
     "priceBasis": "listing",
     "dealer": "Global Imports BMW",
     "dealerId": "d_da2c46d7beb1242f",
     "distanceMi": 11,
     "state": "GA",
     "city": "Atlanta",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "White",
     "interiorColor": "Red",
@@ -239,12 +239,16 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-12-01",
-    "listedDays": 15,
+    "lastSeen": "2026-12-07",
+    "listedDays": 22,
     "priceHistory": [
       {
         "date": "2026-11-16",
         "price": 35098
+      },
+      {
+        "date": "2026-12-07",
+        "price": 33997
       }
     ],
     "sellerType": "franchise",
@@ -262,14 +266,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 38050,
-      "expected": 35767,
+      "marketValue": 37175,
+      "expected": 35316,
       "adjustments": {
         "accidents": -0.07,
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": -669,
-      "dealPct": -0.0187,
+      "dealDelta": -1319,
+      "dealPct": -0.0373,
       "rating": "fair",
       "dealScore": 1.0,
       "basis": "pooled",
@@ -277,8 +282,13 @@
       "confidence": 0.35,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 15,
-        "cohortMedianDaysListed": 10,
+        "listedDays": 22,
+        "cohortMedianDaysListed": 13,
+        "priceDrop": {
+          "total": 1101,
+          "pct": -0.0314,
+          "drops": 1
+        },
         "negotiability": "high"
       },
       "trust": "verified"
@@ -320,6 +330,13 @@
         "mileage": null,
         "price": null
       }
+    ],
+    "cpoSite": "dealer",
+    "options": [
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "Power Liftgate",
+      "Surround View"
     ]
   }
 ]

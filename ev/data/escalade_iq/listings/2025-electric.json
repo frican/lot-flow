@@ -40,7 +40,7 @@
     "oneOwner": false,
     "usageType": "Vehicle Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-11-30",
     "listedDays": 25,
@@ -73,15 +73,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 116381,
-      "expected": 117544,
+      "marketValue": 115224,
+      "expected": 116376,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": -4745,
-      "dealPct": -0.0404,
+      "dealDelta": -3577,
+      "dealPct": -0.0307,
       "rating": "fair",
-      "dealScore": 1.0,
+      "dealScore": 0.0,
       "basis": "msrp_curve",
       "cohortN": 1,
       "confidence": 0.19,
@@ -109,7 +109,8 @@
       }
     ],
     "urlOrigin": "search",
-    "stock": "ECC2457"
+    "stock": "ECC2457",
+    "exitReason": "unseen"
   },
   {
     "id": "api-1gytedkl6su104480",
@@ -402,10 +403,10 @@
     "series": "Sport 1 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Other",
     "year": 2025,
     "mileage": 17440,
-    "price": 91870,
+    "price": 94861,
     "priceBasis": "listing",
     "dealer": "Buddy Chevrolet",
     "dealerId": "d_7b6d7d976effa9bc",
@@ -421,7 +422,7 @@
     "url": "https://buddychevy.com/used/CADILLAC/2025-CADILLAC-Escalade-IQ-17e57467ac1836d23d9c392f4862907c.htm",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1GYTEEKL3SU104071&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1GYTEEKL3SU104071-1.jpg",
-    "photoCount": 8,
+    "photoCount": 6,
     "baseMsrp": 128200,
     "squishVin": "1GYTEEKLSU",
     "accidentCount": 1,
@@ -431,12 +432,16 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-01",
-    "listedDays": 5,
+    "lastSeen": "2026-12-07",
+    "listedDays": 12,
     "priceHistory": [
       {
         "date": "2026-11-30",
         "price": 91870
+      },
+      {
+        "date": "2026-12-07",
+        "price": 94861
       }
     ],
     "sellerType": "independent",
@@ -454,23 +459,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 98715,
-      "expected": 92792,
+      "marketValue": 99157,
+      "expected": 93207,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": -922,
-      "dealPct": -0.0099,
+      "dealDelta": 1654,
+      "dealPct": 0.0177,
       "rating": "fair",
-      "dealScore": 0.667,
+      "dealScore": 0.167,
       "basis": "cohort",
       "cohortN": 6,
       "confidence": 0.75,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 5,
-        "cohortMedianDaysListed": 21,
+        "listedDays": 12,
+        "cohortMedianDaysListed": 28,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -528,12 +533,12 @@
     "series": "Sport 1 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Electric drive unit",
+    "engine": "0.0L 0Cyl electric",
     "year": 2025,
     "mileage": 19816,
-    "price": 98780,
+    "price": 99299,
     "priceBasis": "listing",
-    "dealer": "Jim Ellis Cadillac of Atlanta",
+    "dealer": "Jim Ellis Cadillac",
     "dealerId": "d_6734a27a9bb8ace2",
     "distanceMi": 12,
     "state": "GA",
@@ -547,7 +552,7 @@
     "url": "https://www.jimelliscadillac.com/inventory/used-2025-cadillac-escalade-iq-sport-1-all-wheel-drive-suv-1gyteekl5su000133/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1GYTEEKL5SU000133&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1GYTEEKL5SU000133-1.jpg",
-    "photoCount": 78,
+    "photoCount": 42,
     "baseMsrp": 128200,
     "squishVin": "1GYTEEKLSU",
     "accidentCount": 0,
@@ -557,8 +562,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-30",
-    "listedDays": 25,
+    "lastSeen": "2026-12-07",
+    "listedDays": 32,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -571,6 +576,10 @@
       {
         "date": "2026-11-30",
         "price": 98780
+      },
+      {
+        "date": "2026-12-07",
+        "price": 99299
       }
     ],
     "sellerType": "franchise",
@@ -588,13 +597,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 98780,
-      "expected": 99768,
+      "marketValue": 99314,
+      "expected": 100307,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": -988,
-      "dealPct": -0.0099,
+      "dealDelta": -1008,
+      "dealPct": -0.0101,
       "rating": "fair",
       "dealScore": 1.0,
       "basis": "cohort",
@@ -602,11 +611,11 @@
       "confidence": 0.75,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 25,
-        "cohortMedianDaysListed": 21,
+        "listedDays": 32,
+        "cohortMedianDaysListed": 28,
         "priceDrop": {
-          "total": 2014,
-          "pct": -0.02,
+          "total": 1495,
+          "pct": -0.0148,
           "drops": 2
         },
         "negotiability": "high"
@@ -645,10 +654,10 @@
     "series": "Sport 1 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "0.0L 0Cyl electric",
+    "engine": "Electric Motor",
     "year": 2025,
     "mileage": 14009,
-    "price": 101857,
+    "price": 99999,
     "priceBasis": "listing",
     "dealer": "Motorpoint Roswell",
     "dealerId": "d_8ffa51eb19b48557",
@@ -664,7 +673,7 @@
     "url": "https://www.motorpointroswell.com/used-cadillac-escalade_iq/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1GYTEEKL5SU107814&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1GYTEEKL5SU107814-1.jpg",
-    "photoCount": 62,
+    "photoCount": 30,
     "baseMsrp": 128200,
     "squishVin": "1GYTEEKLSU",
     "accidentCount": 0,
@@ -674,8 +683,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-30",
-    "listedDays": 96,
+    "lastSeen": "2026-12-07",
+    "listedDays": 103,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -688,6 +697,10 @@
       {
         "date": "2026-11-23",
         "price": 101857
+      },
+      {
+        "date": "2026-12-07",
+        "price": 99999
       }
     ],
     "sellerType": "independent",
@@ -705,26 +718,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 98621,
-      "expected": 99607,
+      "marketValue": 98930,
+      "expected": 99919,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 2250,
-      "dealPct": 0.0226,
+      "dealDelta": 80,
+      "dealPct": 0.0008,
       "rating": "fair",
-      "dealScore": 0.167,
+      "dealScore": 0.333,
       "basis": "cohort",
       "cohortN": 6,
       "confidence": 0.75,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 96,
-        "cohortMedianDaysListed": 21,
+        "listedDays": 103,
+        "cohortMedianDaysListed": 28,
         "priceDrop": {
-          "total": 1242,
-          "pct": -0.012,
-          "drops": 2
+          "total": 3100,
+          "pct": -0.0301,
+          "drops": 3
         },
         "negotiability": "high"
       },
@@ -900,8 +913,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-30",
-    "listedDays": 179,
+    "lastSeen": "2026-12-07",
+    "listedDays": 186,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -923,22 +936,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 98393,
-      "expected": 99377,
+      "marketValue": 98378,
+      "expected": 99362,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -984,
-      "dealPct": -0.0099,
+      "dealDelta": -969,
+      "dealPct": -0.0097,
       "rating": "fair",
-      "dealScore": 0.833,
+      "dealScore": 0.667,
       "basis": "cohort",
       "cohortN": 6,
       "confidence": 0.75,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 179,
-        "cohortMedianDaysListed": 21,
+        "listedDays": 186,
+        "cohortMedianDaysListed": 28,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -971,7 +984,17 @@
       }
     ],
     "urlOrigin": "search",
-    "trimSearch": "Sport 1"
+    "trimSearch": "Sport 1",
+    "options": [
+      "Adaptive Cruise",
+      "Blind Spot Monitor",
+      "Head-Up Display",
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "Power Liftgate",
+      "Surround View",
+      "Ventilated Seats"
+    ]
   },
   {
     "id": "api-1gyteekl9su102826",
@@ -1014,7 +1037,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-16",
     "lastSeen": "2026-11-30",
     "listedDays": 16,
@@ -1039,22 +1062,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 98948,
-      "expected": 99938,
+      "marketValue": 99721,
+      "expected": 100718,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 949,
-      "dealPct": 0.0095,
+      "dealDelta": 169,
+      "dealPct": 0.0017,
       "rating": "fair",
-      "dealScore": 0.333,
+      "dealScore": 0.167,
       "basis": "cohort",
       "cohortN": 6,
       "confidence": 0.75,
       "ratingConfident": true,
       "signals": {
         "listedDays": 16,
-        "cohortMedianDaysListed": 21,
+        "cohortMedianDaysListed": 28,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -1075,7 +1098,8 @@
       }
     ],
     "urlOrigin": "search",
-    "stock": "P7102"
+    "stock": "P7102",
+    "exitReason": "unseen"
   },
   {
     "id": "api-1gyteeklxsu107131",
@@ -1094,7 +1118,7 @@
     "engine": "electric",
     "year": 2025,
     "mileage": 14860,
-    "price": 92981,
+    "price": 92972,
     "priceBasis": "listing",
     "dealer": "Buddy Chevrolet",
     "dealerId": "d_7b6d7d976effa9bc",
@@ -1120,8 +1144,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-11-30",
-    "listedDays": 17,
+    "lastSeen": "2026-12-07",
+    "listedDays": 24,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -1130,6 +1154,10 @@
       {
         "date": "2026-11-30",
         "price": 92981
+      },
+      {
+        "date": "2026-12-07",
+        "price": 92972
       }
     ],
     "sellerType": "independent",
@@ -1147,14 +1175,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 98644,
-      "expected": 92726,
+      "marketValue": 98986,
+      "expected": 93047,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 255,
-      "dealPct": 0.0028,
+      "dealDelta": -75,
+      "dealPct": -0.0008,
       "rating": "fair",
       "dealScore": 0.5,
       "basis": "cohort",
@@ -1162,12 +1190,12 @@
       "confidence": 0.75,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 17,
-        "cohortMedianDaysListed": 21,
+        "listedDays": 24,
+        "cohortMedianDaysListed": 28,
         "priceDrop": {
-          "total": 9,
-          "pct": -0.0001,
-          "drops": 1
+          "total": 18,
+          "pct": -0.0002,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -1229,7 +1257,7 @@
     "engine": "electric",
     "year": 2025,
     "mileage": 34498,
-    "price": 95351,
+    "price": 95342,
     "priceBasis": "listing",
     "dealer": "Buddy Chevrolet",
     "dealerId": "d_7b6d7d976effa9bc",
@@ -1245,7 +1273,7 @@
     "url": "http://details.vast.com/details/cars/ob-48ae10cec45c5264c0c05239af7ac2c3eda678223f9171ac63be6a3107cd3db63b027b96ef83ac88fd6ccb42933d4f3c6bf26f82a637df6dbf6160746a741de224b0c87d1190d543ac8f0f431d1ffbec94d233fefab32c5ec3db0076a76d6fa25d4940bd527e495d136ae9725069ac97f0479217fd69911c0b61f33c1c407428de5f4389b1cc2c773ae6b28b499c8f0c7b6ad524e9eb26f1797633f545ec82dae17dfe46c2bf13d50b6d06975724cf63/?pl=31&context=1e0d811633d20dd94c351375e543927eda3d8b1a",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1GYTEFKL0SU101635&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1GYTEFKL0SU101635-1.jpg",
-    "photoCount": 8,
+    "photoCount": 37,
     "baseMsrp": 148200,
     "squishVin": "1GYTEFKLSU",
     "accidentCount": 0,
@@ -1255,8 +1283,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-11-30",
-    "listedDays": 16,
+    "lastSeen": "2026-12-07",
+    "listedDays": 23,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -1269,6 +1297,10 @@
       {
         "date": "2026-11-30",
         "price": 95351
+      },
+      {
+        "date": "2026-12-07",
+        "price": 95342
       }
     ],
     "sellerType": "independent",
@@ -1286,26 +1318,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 97318,
-      "expected": 98291,
+      "marketValue": 96560,
+      "expected": 97525,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -2940,
-      "dealPct": -0.0299,
+      "dealDelta": -2183,
+      "dealPct": -0.0224,
       "rating": "fair",
-      "dealScore": 0.75,
+      "dealScore": 0.8,
       "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
+      "cohortN": 5,
+      "confidence": 0.425,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 16,
-        "cohortMedianDaysListed": 14,
+        "listedDays": 23,
+        "cohortMedianDaysListed": 20,
         "priceDrop": {
-          "total": 1639,
-          "pct": -0.0169,
-          "drops": 2
+          "total": 1648,
+          "pct": -0.017,
+          "drops": 3
         },
         "negotiability": "high"
       },
@@ -1364,10 +1396,10 @@
     "series": "Sport 2 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Other",
     "year": 2025,
     "mileage": 13552,
-    "price": 102990,
+    "price": 105981,
     "priceBasis": "listing",
     "dealer": "Buddy Chevrolet",
     "dealerId": "d_7b6d7d976effa9bc",
@@ -1380,25 +1412,29 @@
     "interiorColor": "Black",
     "vin": "1GYTEFKL1SU100574",
     "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
-    "url": "https://buddychevy.com/used/CADILLAC/2025-CADILLAC-Escalade-IQ-f9019a0dac18071edf5d7e9bb41a376e.htm",
+    "url": "https://www.buddychevy.com/used/CADILLAC/2025-CADILLAC-Escalade-IQ-f9019a0dac18071edf5d7e9bb41a376e.htm",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1GYTEFKL1SU100574&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1GYTEFKL1SU100574-1.jpg",
-    "photoCount": 8,
+    "photoCount": 38,
     "baseMsrp": 148200,
     "squishVin": "1GYTEFKLSU",
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Personal Use",
-    "flagged": true,
+    "usageType": "Corporate Use",
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-01",
-    "listedDays": 11,
+    "lastSeen": "2026-12-08",
+    "listedDays": 18,
     "priceHistory": [
       {
         "date": "2026-11-23",
         "price": 102990
+      },
+      {
+        "date": "2026-12-07",
+        "price": 105981
       }
     ],
     "sellerType": "independent",
@@ -1409,16 +1445,34 @@
     "powertrainConflict": false,
     "plantCountry": "United States",
     "plantSource": "vin1",
-    "trimConfidence": 0.772,
-    "trimVerifiedBy": "search",
-    "trimFlagged": true,
+    "trimConfidence": 0.992,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 105981,
+      "expected": 107041,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -1060,
+      "dealPct": -0.0099,
+      "rating": "fair",
+      "dealScore": 0.6,
+      "basis": "pooled",
+      "cohortN": 5,
+      "confidence": 0.425,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 18,
+        "cohortMedianDaysListed": 20,
+        "negotiability": "medium"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-12-01",
+    "searchedAt": "2026-12-08",
     "trimSearch": "Sport 2",
     "verifyLog": [
       {
@@ -1431,8 +1485,56 @@
         "strength": "snippet",
         "mileage": 13552,
         "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "site",
+        "host": "buddychevy.com",
+        "trim": "Sport 2",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "vehisales.com",
+        "trim": "Sport 2",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "Premium Sport",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 13552,
+        "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "Sport 2",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
       }
-    ]
+    ],
+    "trimSite": "Sport 2",
+    "urlOrigin": "search",
+    "stock": "Number",
+    "powertrainSearch": "electric"
   },
   {
     "id": "api-1gytefkl2su107162",
@@ -1720,7 +1822,7 @@
     "engine": "electric",
     "year": 2025,
     "mileage": 34399,
-    "price": 98420,
+    "price": 98741,
     "priceBasis": "listing",
     "dealer": "Buddy Chevrolet",
     "dealerId": "d_7b6d7d976effa9bc",
@@ -1736,7 +1838,7 @@
     "url": "https://www.buddychevy.com/used/CADILLAC/2025-CADILLAC-Escalade-IQ-12f993e5ac18103ccf0cb5426aabb580.htm",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1GYTEFKL8SU101348&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1GYTEFKL8SU101348-1.jpg",
-    "photoCount": 8,
+    "photoCount": 6,
     "baseMsrp": 148200,
     "squishVin": "1GYTEFKLSU",
     "accidentCount": 0,
@@ -1746,12 +1848,16 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-01",
-    "listedDays": 6,
+    "lastSeen": "2026-12-07",
+    "listedDays": 13,
     "priceHistory": [
       {
         "date": "2026-11-30",
         "price": 98420
+      },
+      {
+        "date": "2026-12-07",
+        "price": 98741
       }
     ],
     "sellerType": "independent",
@@ -1769,22 +1875,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 97361,
-      "expected": 98334,
+      "marketValue": 96604,
+      "expected": 97570,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 86,
-      "dealPct": 0.0009,
+      "dealDelta": 1171,
+      "dealPct": 0.012,
       "rating": "fair",
-      "dealScore": 0.5,
+      "dealScore": 0.2,
       "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
+      "cohortN": 5,
+      "confidence": 0.425,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 6,
-        "cohortMedianDaysListed": 14,
+        "listedDays": 13,
+        "cohortMedianDaysListed": 20,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -1840,7 +1946,17 @@
     ],
     "urlOrigin": "search",
     "trimSearch": "Sport 2",
-    "powertrainSearch": "electric"
+    "powertrainSearch": "electric",
+    "options": [
+      "Adaptive Cruise",
+      "Head-Up Display",
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "Panoramic Roof",
+      "Power Liftgate",
+      "Ventilated Seats",
+      "Wireless Charging"
+    ]
   },
   {
     "id": "api-1gytefkl8su103262",
@@ -1856,12 +1972,12 @@
     "series": "Sport 2 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Electric drive unit",
+    "engine": "electric",
     "year": 2025,
-    "mileage": 14235,
-    "price": 107000,
+    "mileage": 14261,
+    "price": 107799,
     "priceBasis": "listing",
-    "dealer": "Jim Ellis Cadillac of Atlanta",
+    "dealer": "Jim Ellis Cadillac",
     "dealerId": "d_6734a27a9bb8ace2",
     "distanceMi": 12,
     "state": "GA",
@@ -1875,7 +1991,7 @@
     "url": "https://www.jimelliscadillac.com/inventory/used-2025-cadillac-escalade-iq-sport-2-all-wheel-drive-suv-1gytefkl8su103262/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1GYTEFKL8SU103262&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1GYTEFKL8SU103262-1.jpg",
-    "photoCount": 3,
+    "photoCount": 44,
     "baseMsrp": 148200,
     "squishVin": "1GYTEFKLSU",
     "accidentCount": 0,
@@ -1885,8 +2001,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-01",
-    "listedDays": 13,
+    "lastSeen": "2026-12-07",
+    "listedDays": 20,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -1895,6 +2011,10 @@
       {
         "date": "2026-11-30",
         "price": 107000
+      },
+      {
+        "date": "2026-12-07",
+        "price": 107799
       }
     ],
     "sellerType": "franchise",
@@ -1912,25 +2032,25 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 106020,
-      "expected": 107080,
+      "marketValue": 105662,
+      "expected": 106719,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -80,
-      "dealPct": -0.0007,
+      "dealDelta": 1080,
+      "dealPct": 0.0101,
       "rating": "fair",
-      "dealScore": 0.5,
+      "dealScore": 0.4,
       "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
+      "cohortN": 5,
+      "confidence": 0.425,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 13,
-        "cohortMedianDaysListed": 14,
+        "listedDays": 20,
+        "cohortMedianDaysListed": 20,
         "priceDrop": {
-          "total": 1794,
-          "pct": -0.0165,
+          "total": 995,
+          "pct": -0.0091,
           "drops": 1
         },
         "negotiability": "high"
@@ -1993,7 +2113,7 @@
     "engine": "electric",
     "year": 2025,
     "mileage": 30390,
-    "price": 95361,
+    "price": 95352,
     "priceBasis": "listing",
     "dealer": "Buddy Chevrolet",
     "dealerId": "d_7b6d7d976effa9bc",
@@ -2009,7 +2129,7 @@
     "url": "https://buddychevy.com/used/CADILLAC/2025-CADILLAC-Escalade-IQ-d006bcf5ac1815e9b63cb1e93ee69eff.htm",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1GYTEFKLXSU100380&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1GYTEFKLXSU100380-1.jpg",
-    "photoCount": 24,
+    "photoCount": 37,
     "baseMsrp": 148200,
     "squishVin": "1GYTEFKLSU",
     "accidentCount": 0,
@@ -2019,8 +2139,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-11-30",
-    "listedDays": 19,
+    "lastSeen": "2026-12-07",
+    "listedDays": 26,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -2029,6 +2149,10 @@
       {
         "date": "2026-11-23",
         "price": 95361
+      },
+      {
+        "date": "2026-12-07",
+        "price": 95352
       }
     ],
     "sellerType": "independent",
@@ -2046,26 +2170,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 99082,
-      "expected": 100073,
+      "marketValue": 98407,
+      "expected": 99391,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -4712,
-      "dealPct": -0.0471,
+      "dealDelta": -4039,
+      "dealPct": -0.0406,
       "rating": "fair",
       "dealScore": 1.0,
       "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
+      "cohortN": 5,
+      "confidence": 0.425,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 19,
-        "cohortMedianDaysListed": 14,
+        "listedDays": 26,
+        "cohortMedianDaysListed": 20,
         "priceDrop": {
-          "total": 9,
-          "pct": -0.0001,
-          "drops": 1
+          "total": 18,
+          "pct": -0.0002,
+          "drops": 2
         },
         "negotiability": "high"
       },

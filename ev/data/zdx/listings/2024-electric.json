@@ -13,10 +13,10 @@
     "series": "4dr SUV w/A-Spec Package (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "Electric",
+    "engine": "electric",
     "year": 2024,
     "mileage": 23117,
-    "price": 35383,
+    "price": 35184,
     "priceBasis": "listing",
     "dealer": "Ed Voyles Acura",
     "dealerId": "d_b737b4dad49c4cc7",
@@ -42,8 +42,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-10",
-    "lastSeen": "2026-11-30",
-    "listedDays": 52,
+    "lastSeen": "2026-12-07",
+    "listedDays": 59,
     "priceHistory": [
       {
         "date": "2026-11-10",
@@ -56,6 +56,10 @@
       {
         "date": "2026-11-30",
         "price": 35383
+      },
+      {
+        "date": "2026-12-07",
+        "price": 35184
       }
     ],
     "sellerType": "franchise",
@@ -73,24 +77,29 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 34685,
-      "expected": 35378,
+      "marketValue": 35184,
+      "expected": 35888,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 5,
-      "dealPct": 0.0001,
+      "dealDelta": -704,
+      "dealPct": -0.0196,
       "rating": "fair",
-      "dealScore": 0.5,
+      "dealScore": 0.6,
       "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
+      "cohortN": 5,
+      "confidence": 0.425,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 52,
-        "cohortMedianDaysListed": 52,
-        "negotiability": "medium"
+        "listedDays": 59,
+        "cohortMedianDaysListed": 59,
+        "priceDrop": {
+          "total": 198,
+          "pct": -0.0056,
+          "drops": 2
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -126,10 +135,10 @@
     "series": "4dr SUV w/A-Spec Package (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "Electric 358hp 324ft. lbs.",
+    "engine": "0.0L 0Cyl electric",
     "year": 2024,
     "mileage": 7225,
-    "price": 33500,
+    "price": 33897,
     "priceBasis": "listing",
     "dealer": "Gravity Autos Atlanta",
     "dealerId": "d_8dc219c4f7055cf9",
@@ -145,18 +154,18 @@
     "url": "https://www.autolist.com/acura-zdx#vin=4W5KHMRK0RZ506257",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=4W5KHMRK0RZ506257&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/4W5KHMRK0RZ506257-1.jpg",
-    "photoCount": 95,
+    "photoCount": 33,
     "baseMsrp": 64500,
     "squishVin": "4W5KHMRKRZ",
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Personal Use",
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-10",
-    "lastSeen": "2026-11-30",
-    "listedDays": 96,
+    "lastSeen": "2026-12-08",
+    "listedDays": 103,
     "priceHistory": [
       {
         "date": "2026-11-10",
@@ -165,6 +174,10 @@
       {
         "date": "2026-11-23",
         "price": 33500
+      },
+      {
+        "date": "2026-12-07",
+        "price": 33897
       }
     ],
     "sellerType": "independent",
@@ -175,16 +188,64 @@
     "powertrainConflict": false,
     "plantCountry": "United States",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
-    "trimFlagged": true,
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 36297,
+      "expected": 36660,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -2763,
+      "dealPct": -0.0754,
+      "rating": "good",
+      "dealScore": 0.8,
+      "basis": "pooled",
+      "cohortN": 5,
+      "confidence": 0.425,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 103,
+        "cohortMedianDaysListed": 59,
+        "priceDrop": {
+          "total": 701,
+          "pct": -0.0203,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-12-01"
+    "searchedAt": "2026-12-08",
+    "trimSearch": "A-Spec",
+    "verifyLog": [
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "autostoday.com",
+        "trim": "A-Spec",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 7225,
+        "price": 37095
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "A-Spec",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-4w5khmrk0rz515783",
@@ -200,10 +261,10 @@
     "series": "4dr SUV w/A-Spec Package (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "Electric",
+    "engine": "electric",
     "year": 2024,
     "mileage": 29584,
-    "price": 35009,
+    "price": 34810,
     "priceBasis": "listing",
     "dealer": "Ed Voyles Acura",
     "dealerId": "d_b737b4dad49c4cc7",
@@ -229,8 +290,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-10",
-    "lastSeen": "2026-11-30",
-    "listedDays": 47,
+    "lastSeen": "2026-12-07",
+    "listedDays": 54,
     "priceHistory": [
       {
         "date": "2026-11-10",
@@ -243,6 +304,10 @@
       {
         "date": "2026-11-30",
         "price": 35009
+      },
+      {
+        "date": "2026-12-07",
+        "price": 34810
       }
     ],
     "sellerType": "franchise",
@@ -260,24 +325,29 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33586,
-      "expected": 34258,
+      "marketValue": 34731,
+      "expected": 35426,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 751,
-      "dealPct": 0.0219,
+      "dealDelta": -616,
+      "dealPct": -0.0174,
       "rating": "fair",
-      "dealScore": 0.25,
+      "dealScore": 0.4,
       "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
+      "cohortN": 5,
+      "confidence": 0.425,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 47,
-        "cohortMedianDaysListed": 52,
-        "negotiability": "medium"
+        "listedDays": 54,
+        "cohortMedianDaysListed": 59,
+        "priceDrop": {
+          "total": 198,
+          "pct": -0.0057,
+          "drops": 2
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -347,18 +417,18 @@
     "series": "4dr SUV w/A-Spec Package (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "Electric",
+    "engine": "electric",
     "year": 2024,
-    "mileage": 8797,
-    "price": 36418,
+    "mileage": 8798,
+    "price": 36219,
     "priceBasis": "listing",
     "dealer": "Ed Voyles Acura",
     "dealerId": "d_b737b4dad49c4cc7",
     "distanceMi": 12,
     "state": "GA",
     "city": "Atlanta",
-    "cpo": "unknown",
-    "cpoFeed": true,
+    "cpo": "none",
+    "cpoFeed": false,
     "exteriorColor": "Blue",
     "interiorColor": "Black",
     "vin": "4W5KHMRK2RZ511640",
@@ -366,7 +436,7 @@
     "url": "https://www.edvoyleskiachamblee.com/inventory/used-2024-acura-zdx-wa-spec-package-rwd-sport-utility-4w5khmrk2rz511640/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=4W5KHMRK2RZ511640&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/4W5KHMRK2RZ511640-1.jpg",
-    "photoCount": 12,
+    "photoCount": 40,
     "baseMsrp": 64500,
     "squishVin": "4W5KHMRKRZ",
     "accidentCount": 0,
@@ -376,8 +446,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-10",
-    "lastSeen": "2026-11-30",
-    "listedDays": 52,
+    "lastSeen": "2026-12-07",
+    "listedDays": 59,
     "priceHistory": [
       {
         "date": "2026-11-10",
@@ -390,6 +460,10 @@
       {
         "date": "2026-11-30",
         "price": 36418
+      },
+      {
+        "date": "2026-12-07",
+        "price": 36219
       }
     ],
     "sellerType": "franchise",
@@ -407,24 +481,28 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 37116,
-      "expected": 37859,
+      "marketValue": 36187,
+      "expected": 36549,
       "adjustments": {
-        "oneOwner": 0.01,
-        "cpo": 0.01
+        "oneOwner": 0.01
       },
-      "dealDelta": -1441,
-      "dealPct": -0.0381,
+      "dealDelta": -330,
+      "dealPct": -0.009,
       "rating": "fair",
-      "dealScore": 0.75,
+      "dealScore": 0.2,
       "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
+      "cohortN": 5,
+      "confidence": 0.425,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 52,
-        "cohortMedianDaysListed": 52,
-        "negotiability": "medium"
+        "listedDays": 59,
+        "cohortMedianDaysListed": 59,
+        "priceDrop": {
+          "total": 198,
+          "pct": -0.0054,
+          "drops": 2
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -459,18 +537,18 @@
     "series": "4dr SUV w/A-Spec Package (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "Electric Motor",
+    "engine": "0.0L 0Cyl electric",
     "year": 2024,
     "mileage": 37885,
-    "price": 28641,
+    "price": 27818,
     "priceBasis": "listing",
     "dealer": "Group 1 Ford of Kennesaw",
     "dealerId": "d_eb2c3359e369c6fe",
     "distanceMi": 21,
     "state": "GA",
     "city": "Kennesaw",
-    "cpo": "none",
-    "cpoFeed": false,
+    "cpo": "unknown",
+    "cpoFeed": true,
     "exteriorColor": "Black",
     "interiorColor": "Red",
     "vin": "4W5KHMRK7RZ503839",
@@ -488,8 +566,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-10",
-    "lastSeen": "2026-11-30",
-    "listedDays": 58,
+    "lastSeen": "2026-12-07",
+    "listedDays": 65,
     "priceHistory": [
       {
         "date": "2026-11-10",
@@ -502,6 +580,10 @@
       {
         "date": "2026-11-30",
         "price": 28641
+      },
+      {
+        "date": "2026-12-07",
+        "price": 27818
       }
     ],
     "sellerType": "independent",
@@ -519,26 +601,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32177,
-      "expected": 31694,
+      "marketValue": 34150,
+      "expected": 33979,
       "adjustments": {
-        "owners": -0.015
+        "owners": -0.015,
+        "cpo": 0.01
       },
-      "dealDelta": -3053,
-      "dealPct": -0.0963,
-      "rating": "good",
+      "dealDelta": -6161,
+      "dealPct": -0.1813,
+      "rating": "great",
       "dealScore": 1.0,
       "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
+      "cohortN": 5,
+      "confidence": 0.425,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 58,
-        "cohortMedianDaysListed": 52,
+        "listedDays": 65,
+        "cohortMedianDaysListed": 59,
         "priceDrop": {
-          "total": 583,
-          "pct": -0.0199,
-          "drops": 2
+          "total": 1406,
+          "pct": -0.0481,
+          "drops": 3
         },
         "negotiability": "high"
       },
@@ -623,7 +706,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-11-30",
     "listedDays": 20,
@@ -650,7 +733,92 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-01"
+    "searchedAt": "2026-12-01",
+    "exitReason": "unseen"
+  },
+  {
+    "id": "api-4w5khmrkxrz511157",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "A-Spec",
+    "trimFeed": "A-Spec",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "4dr SUV w/A-Spec Package (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 27550,
+    "price": 27486,
+    "priceBasis": "listing",
+    "dealer": "EchoPark Automotive Atlanta Duluth",
+    "dealerId": "d_bb9c5094e1906d91",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Duluth",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Gray",
+    "interiorColor": "Black",
+    "vin": "4W5KHMRKXRZ511157",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://sonicvipservices.com/used/Acura/2024-Acura-ZDX-2dacd03eac18583511ff7a6661c8b5b4.htm",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=4W5KHMRKXRZ511157&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/4W5KHMRKXRZ511157-1.jpg",
+    "photoCount": 30,
+    "baseMsrp": 64500,
+    "squishVin": "4W5KHMRKRZ",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Lease",
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-08",
+    "listedDays": 14,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 27486
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "United States",
+    "plantSource": "vin1",
+    "trimConfidence": 0.772,
+    "trimVerifiedBy": "search",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-08",
+    "trimSearch": "A-Spec",
+    "verifyLog": [
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "A-Spec",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-4w5khnrl2rz512141",
