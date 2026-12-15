@@ -40,7 +40,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-12-07",
     "lastSeen": "2026-12-08",
     "listedDays": 15,
@@ -65,14 +65,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 16329,
-      "expected": 15350,
+      "marketValue": 16542,
+      "expected": 15550,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 5102,
-      "dealPct": 0.3324,
+      "dealDelta": 4902,
+      "dealPct": 0.3153,
       "rating": "overpriced",
       "dealScore": 1.0,
       "basis": "msrp_curve",
@@ -115,7 +115,8 @@
     "urlOrigin": "search",
     "stock": "TMA15067A",
     "trimSearch": "Select",
-    "powertrainSearch": "electric"
+    "powertrainSearch": "electric",
+    "exitReason": "unseen"
   },
   {
     "id": "api-3fmtk3rm4mma09782",
@@ -196,22 +197,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20925,
-      "expected": 21134,
+      "marketValue": 27760,
+      "expected": 28038,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 2437,
-      "dealPct": 0.1153,
-      "rating": "overpriced",
-      "dealScore": 0.0,
-      "basis": "msrp_curve",
-      "cohortN": 1,
-      "confidence": 0.19,
+      "dealDelta": -4467,
+      "dealPct": -0.1593,
+      "rating": "great",
+      "dealScore": 0.5,
+      "basis": "pooled",
+      "cohortN": 2,
+      "confidence": 0.35,
       "ratingConfident": false,
       "signals": {
         "listedDays": 89,
-        "cohortMedianDaysListed": 89,
+        "cohortMedianDaysListed": 52,
         "priceDrop": {
           "total": 1326,
           "pct": -0.0533,
@@ -254,10 +255,10 @@
     "series": "Premium 4dr Hatchback AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "0.0L 0Cyl electric",
+    "engine": "0.0L 0Cyl Electric",
     "year": 2021,
     "mileage": 45731,
-    "price": 24463,
+    "price": 24563,
     "priceBasis": "listing",
     "dealer": "Platinum Cars Marietta",
     "dealerId": "d_357a45061ffa3b8b",
@@ -273,7 +274,7 @@
     "url": "https://www.platinumcarsmarietta.com/vehicles-under-30k/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3FMTK3SS7MMA62095&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3FMTK3SS7MMA62095-1.jpg",
-    "photoCount": 36,
+    "photoCount": 58,
     "baseMsrp": 50300,
     "squishVin": "3FMTK3SSMM",
     "accidentCount": 0,
@@ -283,8 +284,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-12-07",
-    "listedDays": 101,
+    "lastSeen": "2026-12-15",
+    "listedDays": 109,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -309,6 +310,10 @@
       {
         "date": "2026-12-07",
         "price": 24463
+      },
+      {
+        "date": "2026-12-15",
+        "price": 24563
       }
     ],
     "sellerType": "independent",
@@ -327,13 +332,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25859,
-      "expected": 25083,
+      "marketValue": 25967,
+      "expected": 25188,
       "adjustments": {
         "owners": -0.03
       },
-      "dealDelta": -620,
-      "dealPct": -0.0247,
+      "dealDelta": -625,
+      "dealPct": -0.0248,
       "rating": "fair",
       "dealScore": 1.0,
       "basis": "pooled",
@@ -341,11 +346,11 @@
       "confidence": 0.35,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 101,
-        "cohortMedianDaysListed": 51,
+        "listedDays": 109,
+        "cohortMedianDaysListed": 55,
         "priceDrop": {
-          "total": 1415,
-          "pct": -0.0547,
+          "total": 1315,
+          "pct": -0.0508,
           "drops": 4
         },
         "negotiability": "high"
@@ -367,6 +372,108 @@
         "price": 25999
       }
     ]
+  },
+  {
+    "id": "api-3fmtk3su6mma58136",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Premium",
+    "trimFeed": "Premium",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Premium 4dr Hatchback AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "electric",
+    "year": 2021,
+    "mileage": 78122,
+    "price": 26789,
+    "priceBasis": "listing",
+    "dealer": "Carl Black Hiram",
+    "dealerId": "d_67dbc2560a491104",
+    "distanceMi": 24,
+    "state": "GA",
+    "city": "Hiram",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "White",
+    "interiorColor": "Black",
+    "vin": "3FMTK3SU6MMA58136",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.carlblackhiram.com/inventory/used-2021-ford-mustang-mach-e-premium-awd-sport-utility-3fmtk3su6mma58136/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3FMTK3SU6MMA58136&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3FMTK3SU6MMA58136-1.jpg",
+    "photoCount": 31,
+    "baseMsrp": 50300,
+    "squishVin": "3FMTK3SUMM",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15",
+    "listedDays": 15,
+    "priceHistory": [
+      {
+        "date": "2026-12-15",
+        "price": 26789
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.935,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 22303,
+      "expected": 22303,
+      "adjustments": {},
+      "dealDelta": 4486,
+      "dealPct": 0.2012,
+      "rating": "overpriced",
+      "dealScore": 0.5,
+      "basis": "pooled",
+      "cohortN": 2,
+      "confidence": 0.35,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 15,
+        "cohortMedianDaysListed": 52,
+        "negotiability": "medium"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-15",
+    "trimSite": "Premium",
+    "verifyLog": [
+      {
+        "date": "2026-12-15",
+        "how": "search",
+        "tier": "site",
+        "host": "carlblackhiram.com",
+        "trim": "Premium",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "P507184"
   },
   {
     "id": "api-3fmtk4se3mme00172",
@@ -409,7 +516,7 @@
     "oneOwner": false,
     "usageType": "Personal Use",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-12-07",
     "lastSeen": "2026-12-07",
     "listedDays": 5,
@@ -436,7 +543,8 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-08"
+    "searchedAt": "2026-12-08",
+    "exitReason": "unseen"
   },
   {
     "id": "api-3fmtk4sx2mme04764",
@@ -504,11 +612,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27345,
-      "expected": 27345,
+      "marketValue": 27308,
+      "expected": 27308,
       "adjustments": {},
-      "dealDelta": 1733,
-      "dealPct": 0.0634,
+      "dealDelta": 1770,
+      "dealPct": 0.0648,
       "rating": "high",
       "dealScore": 0.0,
       "basis": "pooled",
@@ -517,7 +625,7 @@
       "ratingConfident": false,
       "signals": {
         "listedDays": 1,
-        "cohortMedianDaysListed": 51,
+        "cohortMedianDaysListed": 55,
         "negotiability": "low"
       },
       "trust": "verified"

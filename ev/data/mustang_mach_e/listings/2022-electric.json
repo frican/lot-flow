@@ -88,7 +88,7 @@
     "engine": "electric",
     "year": 2022,
     "mileage": 60960,
-    "price": 21493,
+    "price": 20993,
     "priceBasis": "listing",
     "dealer": "United BMW",
     "dealerId": "d_90454c323969af53",
@@ -114,8 +114,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-12-07",
-    "listedDays": 25,
+    "lastSeen": "2026-12-15",
+    "listedDays": 33,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -124,6 +124,10 @@
       {
         "date": "2026-12-07",
         "price": 21493
+      },
+      {
+        "date": "2026-12-15",
+        "price": 20993
       }
     ],
     "sellerType": "independent",
@@ -141,11 +145,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20622,
-      "expected": 20622,
+      "marketValue": 20791,
+      "expected": 20791,
       "adjustments": {},
-      "dealDelta": 871,
-      "dealPct": 0.0423,
+      "dealDelta": 202,
+      "dealPct": 0.0097,
       "rating": "fair",
       "dealScore": 1.0,
       "basis": "msrp_curve",
@@ -153,12 +157,12 @@
       "confidence": 0.19,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 25,
-        "cohortMedianDaysListed": 25,
+        "listedDays": 33,
+        "cohortMedianDaysListed": 33,
         "priceDrop": {
-          "total": 500,
-          "pct": -0.0227,
-          "drops": 1
+          "total": 1000,
+          "pct": -0.0455,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -345,14 +349,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 19194,
-      "expected": 18042,
+      "marketValue": 18943,
+      "expected": 17806,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 3755,
-      "dealPct": 0.2081,
+      "dealDelta": 3991,
+      "dealPct": 0.2241,
       "rating": "overpriced",
       "dealScore": 0.0,
       "basis": "pooled",
@@ -361,7 +365,7 @@
       "ratingConfident": false,
       "signals": {
         "listedDays": 25,
-        "cohortMedianDaysListed": 47,
+        "cohortMedianDaysListed": 55,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -561,13 +565,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24153,
-      "expected": 23428,
+      "marketValue": 24042,
+      "expected": 23320,
       "adjustments": {
         "owners": -0.03
       },
-      "dealDelta": -1438,
-      "dealPct": -0.0614,
+      "dealDelta": -1330,
+      "dealPct": -0.057,
       "rating": "good",
       "dealScore": 0.75,
       "basis": "pooled",
@@ -576,7 +580,7 @@
       "ratingConfident": false,
       "signals": {
         "listedDays": 116,
-        "cohortMedianDaysListed": 47,
+        "cohortMedianDaysListed": 55,
         "priceDrop": {
           "total": 867,
           "pct": -0.0379,
@@ -633,7 +637,7 @@
     "seenBy": [
       "auto.dev"
     ],
-    "trim": "Premium",
+    "trim": "Select",
     "trimFeed": "Premium",
     "powertrain": "electric",
     "powertrainFeed": "electric",
@@ -641,14 +645,14 @@
     "series": "Premium 4dr Hatchback AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "0.0L 0Cyl electric",
+    "engine": "Electric Motor",
     "year": 2022,
-    "mileage": 56805,
-    "price": 23421,
+    "mileage": 56808,
+    "price": 23652,
     "priceBasis": "listing",
     "dealer": "Audi Marietta",
     "dealerId": "d_4d33905c07c63675",
-    "distanceMi": 12,
+    "distanceMi": 14,
     "state": "GA",
     "city": "Marietta",
     "cpo": "none",
@@ -660,7 +664,7 @@
     "url": "https://jimellisaudi.com/used/Ford/2022-Ford-Mustang-Mach-E-3b4d0151ac183410e003442a9a99f00a.htm",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3FMTK3SU2NMA41464&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3FMTK3SU2NMA41464-1.jpg",
-    "photoCount": 2,
+    "photoCount": 35,
     "baseMsrp": 51800,
     "squishVin": "3FMTK3SUNM",
     "accidentCount": 1,
@@ -670,12 +674,16 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-07",
-    "listedDays": 4,
+    "lastSeen": "2026-12-15",
+    "listedDays": 12,
     "priceHistory": [
       {
         "date": "2026-12-07",
         "price": 23421
+      },
+      {
+        "date": "2026-12-15",
+        "price": 23652
       }
     ],
     "sellerType": "independent",
@@ -686,16 +694,30 @@
     "powertrainConflict": false,
     "plantCountry": "Mexico",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
+    "trimConfidence": 0.65,
+    "trimVerifiedBy": "search",
     "trimFlagged": true,
-    "trimConflict": false,
+    "trimConflict": true,
     "comboConflict": false,
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-08"
+    "searchedAt": "2026-12-15",
+    "trimSearch": "Select",
+    "verifyLog": [
+      {
+        "date": "2026-12-15",
+        "how": "search",
+        "tier": "search",
+        "host": "cuautosearch.com",
+        "trim": "Select",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": 22622
+      }
+    ]
   },
   {
     "id": "api-3fmtk3su4nma56581",
@@ -740,8 +762,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-12-07",
-    "listedDays": 62,
+    "lastSeen": "2026-12-15",
+    "listedDays": 70,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -768,11 +790,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25431,
-      "expected": 25431,
+      "marketValue": 25356,
+      "expected": 25356,
       "adjustments": {},
-      "dealDelta": -631,
-      "dealPct": -0.0248,
+      "dealDelta": -556,
+      "dealPct": -0.0219,
       "rating": "fair",
       "dealScore": 0.75,
       "basis": "pooled",
@@ -780,8 +802,8 @@
       "confidence": 0.4,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 62,
-        "cohortMedianDaysListed": 47,
+        "listedDays": 70,
+        "cohortMedianDaysListed": 55,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -839,10 +861,10 @@
     "series": "Premium 4dr Hatchback AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "0.0L 0Cyl electric",
+    "engine": "0.0L 0Cyl Electric",
     "year": 2022,
     "mileage": 66234,
-    "price": 26047,
+    "price": 25897,
     "priceBasis": "listing",
     "dealer": "Gwinnett Place Ford",
     "dealerId": "d_7def7625dc21fc03",
@@ -868,8 +890,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-12-07",
-    "listedDays": 32,
+    "lastSeen": "2026-12-15",
+    "listedDays": 40,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -878,6 +900,10 @@
       {
         "date": "2026-12-07",
         "price": 26047
+      },
+      {
+        "date": "2026-12-15",
+        "price": 25897
       }
     ],
     "sellerType": "franchise",
@@ -895,14 +921,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25416,
-      "expected": 23256,
+      "marketValue": 25341,
+      "expected": 23187,
       "adjustments": {
         "accidents": -0.07,
         "owners": -0.015
       },
-      "dealDelta": 2791,
-      "dealPct": 0.12,
+      "dealDelta": 2710,
+      "dealPct": 0.1169,
       "rating": "overpriced",
       "dealScore": 0.5,
       "basis": "pooled",
@@ -910,8 +936,8 @@
       "confidence": 0.4,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 32,
-        "cohortMedianDaysListed": 47,
+        "listedDays": 40,
+        "cohortMedianDaysListed": 55,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -999,13 +1025,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32618,
-      "expected": 32129,
+      "marketValue": 31401,
+      "expected": 30930,
       "adjustments": {
         "owners": -0.015
       },
-      "dealDelta": -1138,
-      "dealPct": -0.0354,
+      "dealDelta": 61,
+      "dealPct": 0.002,
       "rating": "fair",
       "dealScore": 0.5,
       "basis": "pooled",
@@ -1014,7 +1040,7 @@
       "ratingConfident": false,
       "signals": {
         "listedDays": 9,
-        "cohortMedianDaysListed": 83,
+        "cohortMedianDaysListed": 87,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -1061,12 +1087,12 @@
     "series": "GT 4dr Hatchback AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2022,
     "mileage": 53014,
-    "price": 28957,
+    "price": 27108,
     "priceBasis": "listing",
-    "dealer": "Magnetism Motors",
+    "dealer": "Magnetism Motors LLC",
     "dealerId": "d_417190c5d06cba6a",
     "distanceMi": 23,
     "state": "GA",
@@ -1090,8 +1116,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-12-07",
-    "listedDays": 157,
+    "lastSeen": "2026-12-15",
+    "listedDays": 165,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -1100,6 +1126,10 @@
       {
         "date": "2026-11-09",
         "price": 28957
+      },
+      {
+        "date": "2026-12-15",
+        "price": 27108
       }
     ],
     "sellerType": "independent",
@@ -1118,14 +1148,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26970,
-      "expected": 24678,
+      "marketValue": 26307,
+      "expected": 24071,
       "adjustments": {
         "accidents": -0.07,
         "owners": -0.015
       },
-      "dealDelta": 4279,
-      "dealPct": 0.1734,
+      "dealDelta": 3037,
+      "dealPct": 0.1262,
       "rating": "overpriced",
       "dealScore": 0.5,
       "basis": "pooled",
@@ -1133,8 +1163,13 @@
       "confidence": 0.35,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 157,
-        "cohortMedianDaysListed": 83,
+        "listedDays": 165,
+        "cohortMedianDaysListed": 87,
+        "priceDrop": {
+          "total": 1688,
+          "pct": -0.0586,
+          "drops": 1
+        },
         "negotiability": "high"
       },
       "trust": "verified"

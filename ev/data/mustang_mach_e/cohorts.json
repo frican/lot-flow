@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08",
+  "generatedAt": "2026-12-15",
   "bands": {
     "great": -0.1,
     "good": -0.05,
@@ -25,15 +25,15 @@
       "year": 2021,
       "trim": "Premium",
       "powertrain": "electric",
-      "n": 1,
+      "n": 2,
       "mileageRange": [
         37305,
-        37305
+        78122
       ],
       "theilSen": null,
       "ols": null,
       "parentKey": "Premium|electric",
-      "msrp": 47600
+      "msrp": 48950
     },
     "2021|GT|electric": {
       "year": 2021,
@@ -73,12 +73,12 @@
         114084
       ],
       "theilSen": {
-        "slope": -0.081,
-        "intercept": 30469.48
+        "slope": -0.0799,
+        "intercept": 30358.49
       },
       "ols": {
-        "slope": -0.0723,
-        "intercept": 29358.1
+        "slope": -0.0713,
+        "intercept": 29230.82
       },
       "parentKey": "Premium|electric",
       "msrp": 51800
@@ -107,12 +107,12 @@
         90304
       ],
       "theilSen": {
-        "slope": -0.0989,
-        "intercept": 28429.89
+        "slope": -0.0973,
+        "intercept": 28395.74
       },
       "ols": {
-        "slope": -0.0798,
-        "intercept": 28332.94
+        "slope": -0.0804,
+        "intercept": 28328.35
       },
       "parentKey": "Select|electric",
       "msrp": 42995
@@ -127,12 +127,12 @@
         90494
       ],
       "theilSen": {
-        "slope": -0.1207,
-        "intercept": 35637.19
+        "slope": -0.1153,
+        "intercept": 34983.54
       },
       "ols": {
-        "slope": -0.1075,
-        "intercept": 34556.94
+        "slope": -0.1044,
+        "intercept": 34229.31
       },
       "parentKey": "California Route 1|electric",
       "msrp": 56995
@@ -141,18 +141,18 @@
       "year": 2023,
       "trim": "Premium",
       "powertrain": "electric",
-      "n": 23,
+      "n": 25,
       "mileageRange": [
         13917,
         65047
       ],
       "theilSen": {
-        "slope": -0.072,
-        "intercept": 31249.27
+        "slope": -0.0744,
+        "intercept": 31054.05
       },
       "ols": {
-        "slope": -0.0817,
-        "intercept": 31460.39
+        "slope": -0.069,
+        "intercept": 30802.61
       },
       "parentKey": "Premium|electric",
       "msrp": 46995
@@ -167,12 +167,12 @@
         49293
       ],
       "theilSen": {
-        "slope": -0.2301,
-        "intercept": 39481.75
+        "slope": -0.2284,
+        "intercept": 39423.8
       },
       "ols": {
-        "slope": -0.1563,
-        "intercept": 37948.22
+        "slope": -0.1542,
+        "intercept": 37989.79
       },
       "parentKey": "GT|electric",
       "msrp": 59995
@@ -181,18 +181,18 @@
       "year": 2024,
       "trim": "Select",
       "powertrain": "electric",
-      "n": 3,
+      "n": 4,
       "mileageRange": [
         18282,
         60629
       ],
       "theilSen": {
-        "slope": -0.1655,
-        "intercept": 34023.05
+        "slope": -0.1311,
+        "intercept": 33854.74
       },
       "ols": {
-        "slope": -0.1543,
-        "intercept": 34490.56
+        "slope": -0.1588,
+        "intercept": 34699.65
       },
       "parentKey": "Select|electric",
       "msrp": 43495
@@ -201,21 +201,35 @@
       "year": 2024,
       "trim": "Premium",
       "powertrain": "electric",
-      "n": 11,
+      "n": 12,
       "mileageRange": [
         10580,
         40468
       ],
       "theilSen": {
-        "slope": -0.179,
-        "intercept": 36242.59
+        "slope": -0.2329,
+        "intercept": 36256.85
       },
       "ols": {
-        "slope": -0.2338,
-        "intercept": 37423.08
+        "slope": -0.2156,
+        "intercept": 36403.42
       },
       "parentKey": "Premium|electric",
       "msrp": 43995
+    },
+    "2024|GT|electric": {
+      "year": 2024,
+      "trim": "GT",
+      "powertrain": "electric",
+      "n": 1,
+      "mileageRange": [
+        15044,
+        15044
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "GT|electric",
+      "msrp": 54995
     },
     "2025|Select|electric": {
       "year": 2025,
@@ -277,9 +291,9 @@
       "year": 2026,
       "trim": "Premium",
       "powertrain": "electric",
-      "n": 1,
+      "n": 2,
       "mileageRange": [
-        5557,
+        3245,
         5557
       ],
       "theilSen": null,
@@ -290,20 +304,20 @@
   },
   "parents": {
     "Select|electric": {
-      "slope": -0.1462,
-      "intercept": 32083.13
+      "slope": -0.15,
+      "intercept": 32478.03
     },
     "Premium|electric": {
-      "slope": -0.13,
-      "intercept": 33479.07
+      "slope": -0.1337,
+      "intercept": 33640.99
     },
     "GT|electric": {
-      "slope": -0.2603,
-      "intercept": 40306.98
+      "slope": -0.2348,
+      "intercept": 39504.05
     },
     "California Route 1|electric": {
-      "slope": -0.1207,
-      "intercept": 35637.19
+      "slope": -0.1153,
+      "intercept": 34983.54
     }
   },
   "depreciation": {
@@ -312,99 +326,99 @@
         "year": 2021,
         "age": 5,
         "medianMileage": 66450,
-        "marketValue": 16329,
+        "marketValue": 16542,
         "msrp": 42895,
-        "retained": 0.381
+        "retained": 0.386
       },
       {
         "year": 2022,
         "age": 4,
         "medianMileage": 60960,
-        "marketValue": 20622,
+        "marketValue": 20791,
         "msrp": 43895,
-        "retained": 0.47
+        "retained": 0.474
       },
       {
         "year": 2023,
         "age": 3,
         "medianMileage": 27469,
-        "marketValue": 25714,
+        "marketValue": 25723,
         "msrp": 42995,
         "retained": 0.598
       },
       {
         "year": 2024,
         "age": 2,
-        "medianMileage": 44956,
-        "marketValue": 27099,
+        "medianMileage": 32648,
+        "marketValue": 29322,
         "msrp": 43495,
-        "retained": 0.623
+        "retained": 0.674
       },
       {
         "year": 2025,
         "age": 1,
         "medianMileage": 15721,
-        "marketValue": 30217,
+        "marketValue": 29691,
         "msrp": 37995,
-        "retained": 0.795
+        "retained": 0.781
       },
       {
         "year": 2026,
         "age": 0,
         "medianMileage": 1481,
-        "marketValue": 32636,
+        "marketValue": 32620,
         "msrp": 37795,
-        "retained": 0.864
+        "retained": 0.863
       }
     ],
     "Premium|electric": [
       {
         "year": 2021,
         "age": 5,
-        "medianMileage": 37305,
-        "marketValue": 20925,
-        "msrp": 47600,
-        "retained": 0.44
+        "medianMileage": 57713,
+        "marketValue": 25032,
+        "msrp": 48950,
+        "retained": 0.511
       },
       {
         "year": 2022,
         "age": 4,
         "medianMileage": 71092,
-        "marketValue": 24784,
+        "marketValue": 24692,
         "msrp": 51800,
-        "retained": 0.478
+        "retained": 0.477
       },
       {
         "year": 2023,
         "age": 3,
-        "medianMileage": 35139,
-        "marketValue": 28718,
+        "medianMileage": 35087,
+        "marketValue": 28444,
         "msrp": 46995,
-        "retained": 0.611
+        "retained": 0.605
       },
       {
         "year": 2024,
         "age": 2,
-        "medianMileage": 23164,
-        "marketValue": 32097,
+        "medianMileage": 22470,
+        "marketValue": 31024,
         "msrp": 43995,
-        "retained": 0.73
+        "retained": 0.705
       },
       {
         "year": 2025,
         "age": 1,
         "medianMileage": 14741,
-        "marketValue": 36954,
+        "marketValue": 36917,
         "msrp": 44995,
-        "retained": 0.821
+        "retained": 0.82
       },
       {
         "year": 2026,
         "age": 0,
-        "medianMileage": 5557,
-        "marketValue": 36286,
+        "medianMileage": 4401,
+        "marketValue": 43476,
         "msrp": 40595,
-        "retained": 0.894
+        "retained": 1.071
       }
     ],
     "GT|electric": [
@@ -412,33 +426,41 @@
         "year": 2021,
         "age": 5,
         "medianMileage": 42876,
-        "marketValue": 26602,
+        "marketValue": 26638,
         "msrp": 59900,
-        "retained": 0.444
+        "retained": 0.445
       },
       {
         "year": 2022,
         "age": 4,
         "medianMileage": 42166,
-        "marketValue": 29794,
+        "marketValue": 28854,
         "msrp": 61995,
-        "retained": 0.481
+        "retained": 0.465
       },
       {
         "year": 2023,
         "age": 3,
         "medianMileage": 27446,
-        "marketValue": 33167,
+        "marketValue": 33154,
         "msrp": 59995,
         "retained": 0.553
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 15044,
+        "marketValue": 38653,
+        "msrp": 54995,
+        "retained": 0.703
       },
       {
         "year": 2025,
         "age": 1,
         "medianMileage": 16100,
-        "marketValue": 43297,
+        "marketValue": 42553,
         "msrp": 54495,
-        "retained": 0.795
+        "retained": 0.781
       }
     ],
     "California Route 1|electric": [
@@ -446,9 +468,9 @@
         "year": 2023,
         "age": 3,
         "medianMileage": 35670,
-        "marketValue": 31331,
+        "marketValue": 30869,
         "msrp": 56995,
-        "retained": 0.55
+        "retained": 0.542
       }
     ]
   }

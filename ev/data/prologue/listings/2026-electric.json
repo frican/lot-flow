@@ -42,8 +42,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-12-07",
-    "listedDays": 97,
+    "lastSeen": "2026-12-15",
+    "listedDays": 105,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -73,13 +73,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32686,
-      "expected": 33013,
+      "marketValue": 32598,
+      "expected": 32924,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1115,
-      "dealPct": -0.0338,
+      "dealDelta": -1026,
+      "dealPct": -0.0312,
       "rating": "fair",
       "dealScore": 1.0,
       "basis": "pooled",
@@ -87,8 +87,8 @@
       "confidence": 0.35,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 97,
-        "cohortMedianDaysListed": 57,
+        "listedDays": 105,
+        "cohortMedianDaysListed": 65,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -137,7 +137,7 @@
     "engine": "electric",
     "year": 2026,
     "mileage": 5209,
-    "price": 34359,
+    "price": 33959,
     "priceBasis": "listing",
     "dealer": "Gwinnett Place Honda",
     "dealerId": "d_67dd54f93f030d18",
@@ -163,8 +163,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-07",
-    "listedDays": 17,
+    "lastSeen": "2026-12-15",
+    "listedDays": 25,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -177,6 +177,10 @@
       {
         "date": "2026-12-07",
         "price": 34359
+      },
+      {
+        "date": "2026-12-15",
+        "price": 33959
       }
     ],
     "sellerType": "franchise",
@@ -194,13 +198,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33571,
-      "expected": 33907,
+      "marketValue": 33259,
+      "expected": 33591,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 452,
-      "dealPct": 0.0133,
+      "dealDelta": 368,
+      "dealPct": 0.011,
       "rating": "fair",
       "dealScore": 0.5,
       "basis": "pooled",
@@ -208,12 +212,12 @@
       "confidence": 0.35,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 17,
-        "cohortMedianDaysListed": 57,
+        "listedDays": 25,
+        "cohortMedianDaysListed": 65,
         "priceDrop": {
-          "total": 2635,
-          "pct": -0.0712,
-          "drops": 2
+          "total": 3035,
+          "pct": -0.082,
+          "drops": 3
         },
         "negotiability": "high"
       },
@@ -439,6 +443,76 @@
     "exitReason": "new-inventory"
   },
   {
+    "id": "api-3gpkhxrj7ts508290",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Touring",
+    "trimFeed": "Touring",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Touring 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "0.0L 0Cyl electric",
+    "year": 2026,
+    "mileage": 3200,
+    "price": 46980,
+    "priceBasis": "listing",
+    "dealer": "Honda of Conyers",
+    "dealerId": "d_73a38da4df1d6dbb",
+    "distanceMi": 24,
+    "state": "GA",
+    "city": "Conyers",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "139P/North Shore",
+    "interiorColor": "Unspecified",
+    "vin": "3GPKHXRJ7TS508290",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.stonecresthonda.com/used-Conyers-2026-Honda-Prologue-Touring-3GPKHXRJ7TS508290",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHXRJ7TS508290&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GPKHXRJ7TS508290-1.jpg",
+    "photoCount": 20,
+    "baseMsrp": 47000,
+    "squishVin": "3GPKHXRJTS",
+    "accidentCount": 0,
+    "ownerCount": 0,
+    "oneOwner": false,
+    "usageType": "Vehicle Use",
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15",
+    "listedDays": 250,
+    "priceHistory": [
+      {
+        "date": "2026-12-15",
+        "price": 46980
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.35,
+    "trimVerifiedBy": "feed",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-15"
+  },
+  {
     "id": "api-3gpkhzrj2ts506104",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -479,7 +553,7 @@
     "oneOwner": true,
     "usageType": "Corporate Use",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-08",
     "listedDays": 13,
@@ -531,7 +605,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "new-inventory"
   },
   {
     "id": "api-3gpkhzrj9ts501188",
@@ -576,8 +651,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-12-08",
-    "listedDays": 82,
+    "lastSeen": "2026-12-15",
+    "listedDays": 90,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -599,14 +674,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 34800,
-      "expected": 32712,
+      "marketValue": 34309,
+      "expected": 32250,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 4033,
-      "dealPct": 0.1233,
+      "dealDelta": 4495,
+      "dealPct": 0.1394,
       "rating": "overpriced",
       "dealScore": 1.0,
       "basis": "msrp_curve",
@@ -614,8 +689,8 @@
       "confidence": 0.19,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 82,
-        "cohortMedianDaysListed": 82,
+        "listedDays": 90,
+        "cohortMedianDaysListed": 90,
         "negotiability": "high"
       },
       "trust": "verified"

@@ -13,12 +13,12 @@
     "series": "RS 4dr SUV w/FWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "FWD",
-    "engine": "Electric",
+    "engine": "0.0L 0Cyl Electric",
     "year": 2025,
     "mileage": 29425,
     "price": 31998,
     "priceBasis": "listing",
-    "dealer": "CarMax Southlake",
+    "dealer": "CarMax - Southlake",
     "dealerId": "d_bb55ff73c2c16ac8",
     "distanceMi": 15,
     "state": "GA",
@@ -32,18 +32,18 @@
     "url": "https://www.carmax.com/car/29142903",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDCRM8SS186006&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GNKDCRM8SS186006-1.jpg",
-    "photoCount": 32,
+    "photoCount": 31,
     "baseMsrp": 49900,
     "squishVin": "3GNKDCRMSS",
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Corporate Fleet",
+    "usageType": "Personal Use",
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-12-08",
-    "listedDays": 47,
+    "lastSeen": "2026-12-15",
+    "listedDays": 56,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -65,23 +65,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29793,
-      "expected": 30091,
+      "marketValue": 31564,
+      "expected": 31879,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 1907,
-      "dealPct": 0.0634,
-      "rating": "high",
-      "dealScore": 1.0,
-      "basis": "msrp_curve",
-      "cohortN": 1,
-      "confidence": 0.19,
+      "dealDelta": 119,
+      "dealPct": 0.0037,
+      "rating": "fair",
+      "dealScore": 0.5,
+      "basis": "pooled",
+      "cohortN": 2,
+      "confidence": 0.35,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 47,
-        "cohortMedianDaysListed": 47,
-        "negotiability": "medium"
+        "listedDays": 56,
+        "cohortMedianDaysListed": 30,
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -165,7 +165,7 @@
     "oneOwner": true,
     "usageType": "Lease",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-07",
     "listedDays": 12,
@@ -196,7 +196,8 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-01"
+    "searchedAt": "2026-12-01",
+    "exitReason": "unseen"
   },
   {
     "id": "api-3gnkdgrj9ss134445",
@@ -212,14 +213,14 @@
     "series": "LT 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Integral drive unit with electric motor",
+    "engine": "Electric",
     "year": 2025,
     "mileage": 19864,
-    "price": 29186,
+    "price": 25998,
     "priceBasis": "listing",
     "dealer": "Malcolm Cunningham Chevrolet North Point",
     "dealerId": "d_987480c7e77c1948",
-    "distanceMi": 21,
+    "distanceMi": 20,
     "state": "GA",
     "city": "Alpharetta",
     "cpo": "none",
@@ -241,12 +242,16 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-08",
-    "listedDays": 3,
+    "lastSeen": "2026-12-15",
+    "listedDays": 11,
     "priceHistory": [
       {
         "date": "2026-12-07",
         "price": 29186
+      },
+      {
+        "date": "2026-12-15",
+        "price": 25998
       }
     ],
     "sellerType": "franchise",
@@ -264,23 +269,28 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28944,
-      "expected": 29233,
+      "marketValue": 28454,
+      "expected": 28738,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -47,
-      "dealPct": -0.0016,
-      "rating": "fair",
+      "dealDelta": -2740,
+      "dealPct": -0.0953,
+      "rating": "good",
       "dealScore": 1.0,
       "basis": "msrp_curve",
       "cohortN": 1,
       "confidence": 0.19,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 3,
-        "cohortMedianDaysListed": 3,
-        "negotiability": "low"
+        "listedDays": 11,
+        "cohortMedianDaysListed": 11,
+        "priceDrop": {
+          "total": 3188,
+          "pct": -0.1092,
+          "drops": 1
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -314,6 +324,134 @@
     "urlOrigin": "search",
     "stock": "P6788",
     "trimSearch": "LT",
+    "powertrainSearch": "electric"
+  },
+  {
+    "id": "api-3gnkdhrk1ss177014",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "RS",
+    "trimFeed": "RS",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "RS 4dr SUV w/RWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "Electric",
+    "year": 2025,
+    "mileage": 7642,
+    "price": 34095,
+    "priceBasis": "listing",
+    "dealer": "Steve Rayman Chevrolet",
+    "dealerId": "d_6424dbd76e63bef4",
+    "distanceMi": 12,
+    "state": "GA",
+    "city": "Smyrna",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Gray",
+    "interiorColor": "Black",
+    "vin": "3GNKDHRK1SS177014",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.steverayman.com/inventory/used-2025-chevrolet-blazer-ev-rs-rear-wheel-drive-suv-3gnkdhrk1ss177014/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDHRK1SS177014&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GNKDHRK1SS177014-1.jpg",
+    "photoCount": 2,
+    "baseMsrp": 54200,
+    "squishVin": "3GNKDHRKSS",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15",
+    "listedDays": 3,
+    "priceHistory": [
+      {
+        "date": "2026-12-15",
+        "price": 34095
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.992,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 34529,
+      "expected": 34875,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -780,
+      "dealPct": -0.0224,
+      "rating": "fair",
+      "dealScore": 1.0,
+      "basis": "pooled",
+      "cohortN": 2,
+      "confidence": 0.35,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 3,
+        "cohortMedianDaysListed": 30,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-15",
+    "trimSite": "RS",
+    "powertrainSite": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-15",
+        "how": "search",
+        "tier": "site",
+        "host": "steverayman.com",
+        "trim": "RS",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-15",
+        "how": "search",
+        "tier": "search",
+        "host": "ztautogroup.com",
+        "trim": "RS",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-15",
+        "how": "search",
+        "tier": "search",
+        "host": "singingrivertoyota.com",
+        "trim": "RS",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "trimSearch": "RS",
     "powertrainSearch": "electric"
   },
   {

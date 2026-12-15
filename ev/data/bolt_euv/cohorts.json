@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08",
+  "generatedAt": "2026-12-15",
   "bands": {
     "great": -0.1,
     "good": -0.05,
@@ -25,18 +25,18 @@
       "year": 2023,
       "trim": "LT",
       "powertrain": "electric",
-      "n": 4,
+      "n": 5,
       "mileageRange": [
-        27179,
-        59501
+        27185,
+        91530
       ],
       "theilSen": {
-        "slope": 0.0163,
-        "intercept": 17935.9
+        "slope": -0.0141,
+        "intercept": 18582.44
       },
       "ols": {
-        "slope": 0.0083,
-        "intercept": 17945.01
+        "slope": -0.0216,
+        "intercept": 19102.58
       },
       "parentKey": "LT|electric",
       "msrp": 27800
@@ -51,12 +51,12 @@
         69130
       ],
       "theilSen": {
-        "slope": -0.1086,
-        "intercept": 26982.69
+        "slope": -0.0893,
+        "intercept": 26451.9
       },
       "ols": {
-        "slope": -0.1087,
-        "intercept": 27019.09
+        "slope": -0.0889,
+        "intercept": 26343.19
       },
       "parentKey": "Premier|electric",
       "msrp": 32300
@@ -64,12 +64,12 @@
   },
   "parents": {
     "Premier|electric": {
-      "slope": -0.0532,
-      "intercept": 24973.94
+      "slope": -0.0399,
+      "intercept": 24478.68
     },
     "LT|electric": {
-      "slope": 0.0163,
-      "intercept": 17935.9
+      "slope": -0.0141,
+      "intercept": 18582.44
     }
   },
   "depreciation": {
@@ -78,9 +78,9 @@
         "year": 2022,
         "age": 4,
         "medianMileage": 128068,
-        "marketValue": 23726,
+        "marketValue": 23700,
         "msrp": 37500,
-        "retained": 0.633
+        "retained": 0.632
       },
       {
         "year": 2023,
@@ -95,10 +95,10 @@
       {
         "year": 2023,
         "age": 3,
-        "medianMileage": 46963,
-        "marketValue": 18700,
+        "medianMileage": 48086,
+        "marketValue": 17906,
         "msrp": 27800,
-        "retained": 0.673
+        "retained": 0.644
       }
     ]
   }

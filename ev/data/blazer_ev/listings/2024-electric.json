@@ -13,12 +13,12 @@
     "series": "2LT 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 17829,
-    "price": 23496,
+    "price": 22897,
     "priceBasis": "listing",
-    "dealer": "EchoPark Automotive Atlanta Duluth",
+    "dealer": "EchoPark Automotive Atlanta (Duluth)",
     "dealerId": "d_bb9c5094e1906d91",
     "distanceMi": 21,
     "state": "GA",
@@ -38,16 +38,20 @@
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Corporate Fleet",
-    "flagged": true,
+    "usageType": "Personal Use",
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-07",
-    "listedDays": 25,
+    "lastSeen": "2026-12-15",
+    "listedDays": 33,
     "priceHistory": [
       {
         "date": "2026-12-07",
         "price": 23496
+      },
+      {
+        "date": "2026-12-15",
+        "price": 22897
       }
     ],
     "sellerType": "independent",
@@ -58,16 +62,76 @@
     "powertrainConflict": false,
     "plantCountry": "Mexico",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
-    "trimFlagged": true,
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 22897,
+      "expected": 23126,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -229,
+      "dealPct": -0.0099,
+      "rating": "fair",
+      "dealScore": 1.0,
+      "basis": "pooled",
+      "cohortN": 3,
+      "confidence": 0.375,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 33,
+        "cohortMedianDaysListed": 38,
+        "priceDrop": {
+          "total": 599,
+          "pct": -0.0255,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-12-08"
+    "searchedAt": "2026-12-15",
+    "trimSearch": "2LT",
+    "powertrainSearch": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-15",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "2LT",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 17829,
+        "price": null
+      },
+      {
+        "date": "2026-12-15",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "LT",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-15",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "2LT",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-3gnkdbrj0rs243891",
@@ -83,12 +147,12 @@
     "series": "2LT 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "0.0L",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 24139,
     "price": 25998,
     "priceBasis": "listing",
-    "dealer": "CarMax Roswell",
+    "dealer": "CarMax - Roswell",
     "dealerId": "d_a56b21a46c6ecd18",
     "distanceMi": 22,
     "state": "GA",
@@ -112,8 +176,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-12-07",
-    "listedDays": 53,
+    "lastSeen": "2026-12-15",
+    "listedDays": 61,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -137,7 +201,7 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-08",
+    "searchedAt": "2026-12-15",
     "trimSearch": "2LT",
     "powertrainSearch": "electric",
     "verifyLog": [
@@ -269,10 +333,10 @@
     "series": "2LT 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 20627,
-    "price": 27675,
+    "price": 24675,
     "priceBasis": "listing",
     "dealer": "Carvilla",
     "dealerId": "d_d1b1a05ac2cd3504",
@@ -298,8 +362,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-12-07",
-    "listedDays": 117,
+    "lastSeen": "2026-12-15",
+    "listedDays": 125,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -320,6 +384,10 @@
       {
         "date": "2026-12-07",
         "price": 27675
+      },
+      {
+        "date": "2026-12-15",
+        "price": 24675
       }
     ],
     "sellerType": "independent",
@@ -337,22 +405,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24037,
-      "expected": 24278,
+      "marketValue": 23471,
+      "expected": 23706,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 3397,
-      "dealPct": 0.1399,
-      "rating": "overpriced",
-      "dealScore": 0.091,
+      "dealDelta": 969,
+      "dealPct": 0.0409,
+      "rating": "fair",
+      "dealScore": 0.273,
       "basis": "cohort",
       "cohortN": 11,
       "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 117,
-        "cohortMedianDaysListed": 60,
+        "listedDays": 125,
+        "cohortMedianDaysListed": 69,
+        "priceDrop": {
+          "total": 1000,
+          "pct": -0.0389,
+          "drops": 4
+        },
         "negotiability": "high"
       },
       "trust": "verified"
@@ -413,12 +486,12 @@
     "series": "2LT 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 19360,
     "price": 22900,
     "priceBasis": "listing",
-    "dealer": "Bmvw",
+    "dealer": "BMVW Auto Sales",
     "dealerId": "d_9a1299f922cbf553",
     "distanceMi": 15,
     "state": "GA",
@@ -442,8 +515,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-12-07",
-    "listedDays": 30,
+    "lastSeen": "2026-12-15",
+    "listedDays": 38,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -469,22 +542,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24269,
-      "expected": 24512,
+      "marketValue": 22428,
+      "expected": 22652,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1612,
-      "dealPct": -0.0658,
-      "rating": "good",
-      "dealScore": 1.0,
-      "basis": "msrp_curve",
-      "cohortN": 2,
-      "confidence": 0.204,
+      "dealDelta": 248,
+      "dealPct": 0.0109,
+      "rating": "fair",
+      "dealScore": 0.667,
+      "basis": "pooled",
+      "cohortN": 3,
+      "confidence": 0.375,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 30,
-        "cohortMedianDaysListed": 69,
+        "listedDays": 38,
+        "cohortMedianDaysListed": 38,
         "priceDrop": {
           "total": 900,
           "pct": -0.0378,
@@ -554,7 +627,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-07",
     "listedDays": 18,
@@ -579,22 +652,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23224,
-      "expected": 23457,
+      "marketValue": 22772,
+      "expected": 22999,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -957,
-      "dealPct": -0.0408,
+      "dealDelta": -499,
+      "dealPct": -0.0217,
       "rating": "fair",
-      "dealScore": 0.818,
+      "dealScore": 0.636,
       "basis": "cohort",
       "cohortN": 11,
       "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
         "listedDays": 18,
-        "cohortMedianDaysListed": 60,
+        "cohortMedianDaysListed": 69,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -640,7 +713,8 @@
     "urlOrigin": "search",
     "stock": "189851",
     "trimSearch": "LT",
-    "powertrainSearch": "electric"
+    "powertrainSearch": "electric",
+    "exitReason": "unseen"
   },
   {
     "id": "api-3gnkdbrj2rs228325",
@@ -656,12 +730,12 @@
     "series": "2LT 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 20140,
-    "price": 23500,
+    "price": 22500,
     "priceBasis": "listing",
-    "dealer": "Bmvw",
+    "dealer": "BMVW Auto Sales",
     "dealerId": "d_9a1299f922cbf553",
     "distanceMi": 15,
     "state": "GA",
@@ -685,8 +759,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-12-07",
-    "listedDays": 181,
+    "lastSeen": "2026-12-15",
+    "listedDays": 189,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -699,6 +773,10 @@
       {
         "date": "2026-11-23",
         "price": 23500
+      },
+      {
+        "date": "2026-12-15",
+        "price": 22500
       }
     ],
     "sellerType": "independent",
@@ -716,26 +794,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24129,
-      "expected": 24370,
+      "marketValue": 23550,
+      "expected": 23786,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -870,
-      "dealPct": -0.0357,
-      "rating": "fair",
-      "dealScore": 0.727,
+      "dealDelta": -1286,
+      "dealPct": -0.0541,
+      "rating": "good",
+      "dealScore": 0.818,
       "basis": "cohort",
       "cohortN": 11,
       "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 181,
-        "cohortMedianDaysListed": 60,
+        "listedDays": 189,
+        "cohortMedianDaysListed": 69,
         "priceDrop": {
-          "total": 2000,
-          "pct": -0.0784,
-          "drops": 2
+          "total": 3000,
+          "pct": -0.1176,
+          "drops": 3
         },
         "negotiability": "high"
       },
@@ -923,22 +1001,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23379,
-      "expected": 23612,
+      "marketValue": 22904,
+      "expected": 23133,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 188,
-      "dealPct": 0.0079,
+      "dealDelta": 667,
+      "dealPct": 0.0288,
       "rating": "fair",
-      "dealScore": 0.364,
+      "dealScore": 0.273,
       "basis": "cohort",
       "cohortN": 11,
       "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
         "listedDays": 5,
-        "cohortMedianDaysListed": 60,
+        "cohortMedianDaysListed": 69,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -1045,22 +1123,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24723,
-      "expected": 24970,
+      "marketValue": 24061,
+      "expected": 24302,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 1846,
-      "dealPct": 0.0739,
-      "rating": "high",
-      "dealScore": 0.182,
+      "dealDelta": 2514,
+      "dealPct": 0.1034,
+      "rating": "overpriced",
+      "dealScore": 0.0,
       "basis": "cohort",
       "cohortN": 11,
       "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
         "listedDays": 69,
-        "cohortMedianDaysListed": 60,
+        "cohortMedianDaysListed": 69,
         "priceDrop": {
           "total": 2108,
           "pct": -0.0729,
@@ -1128,14 +1206,14 @@
     "series": "2LT 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Integral drive unit with electric motor",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 19978,
-    "price": 24338,
+    "price": 24176,
     "priceBasis": "listing",
     "dealer": "Malcolm Cunningham Chevrolet North Point",
     "dealerId": "d_987480c7e77c1948",
-    "distanceMi": 21,
+    "distanceMi": 20,
     "state": "GA",
     "city": "Alpharetta",
     "cpo": "none",
@@ -1157,8 +1235,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-07",
-    "listedDays": 20,
+    "lastSeen": "2026-12-15",
+    "listedDays": 28,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -1171,6 +1249,10 @@
       {
         "date": "2026-12-07",
         "price": 24338
+      },
+      {
+        "date": "2026-12-15",
+        "price": 24176
       }
     ],
     "sellerType": "franchise",
@@ -1190,7 +1272,7 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-08"
+    "searchedAt": "2026-12-15"
   },
   {
     "id": "api-3gnkdbrj4rs246258",
@@ -1206,12 +1288,12 @@
     "series": "2LT 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 20450,
     "price": 23500,
     "priceBasis": "listing",
-    "dealer": "Bmvw",
+    "dealer": "BMVW Auto Sales",
     "dealerId": "d_9a1299f922cbf553",
     "distanceMi": 15,
     "state": "GA",
@@ -1235,8 +1317,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-12-08",
-    "listedDays": 32,
+    "lastSeen": "2026-12-15",
+    "listedDays": 40,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -1258,22 +1340,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24071,
-      "expected": 24311,
+      "marketValue": 23500,
+      "expected": 23735,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -811,
-      "dealPct": -0.0334,
+      "dealDelta": -235,
+      "dealPct": -0.0099,
       "rating": "fair",
-      "dealScore": 0.636,
+      "dealScore": 0.545,
       "basis": "cohort",
       "cohortN": 11,
       "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 32,
-        "cohortMedianDaysListed": 60,
+        "listedDays": 40,
+        "cohortMedianDaysListed": 69,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -1335,14 +1417,14 @@
     "series": "2LT 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Integral drive unit with electric motor",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 20519,
-    "price": 24192,
+    "price": 23576,
     "priceBasis": "listing",
     "dealer": "Malcolm Cunningham Chevrolet North Point",
     "dealerId": "d_987480c7e77c1948",
-    "distanceMi": 21,
+    "distanceMi": 20,
     "state": "GA",
     "city": "Alpharetta",
     "cpo": "none",
@@ -1364,8 +1446,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-07",
-    "listedDays": 19,
+    "lastSeen": "2026-12-15",
+    "listedDays": 27,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -1378,6 +1460,10 @@
       {
         "date": "2026-12-07",
         "price": 24192
+      },
+      {
+        "date": "2026-12-15",
+        "price": 23576
       }
     ],
     "sellerType": "franchise",
@@ -1397,7 +1483,7 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-08"
+    "searchedAt": "2026-12-15"
   },
   {
     "id": "api-3gnkdbrj5rs192369",
@@ -1413,14 +1499,14 @@
     "series": "2LT 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Integral drive unit with electric motor",
+    "engine": "0.0L 0Cyl Electric",
     "year": 2024,
     "mileage": 10711,
-    "price": 27186,
+    "price": 26352,
     "priceBasis": "listing",
     "dealer": "Malcolm Cunningham Chevrolet North Point",
     "dealerId": "d_987480c7e77c1948",
-    "distanceMi": 21,
+    "distanceMi": 20,
     "state": "GA",
     "city": "Alpharetta",
     "cpo": "none",
@@ -1438,12 +1524,12 @@
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Lease",
+    "usageType": "Personal Use",
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-12-07",
-    "listedDays": 97,
+    "lastSeen": "2026-12-15",
+    "listedDays": 105,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -1468,6 +1554,10 @@
       {
         "date": "2026-12-07",
         "price": 27186
+      },
+      {
+        "date": "2026-12-15",
+        "price": 26352
       }
     ],
     "sellerType": "franchise",
@@ -1485,22 +1575,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25908,
-      "expected": 26167,
+      "marketValue": 25081,
+      "expected": 25332,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 1019,
-      "dealPct": 0.039,
+      "dealDelta": 1020,
+      "dealPct": 0.0403,
       "rating": "fair",
-      "dealScore": 0.364,
+      "dealScore": 0.182,
       "basis": "cohort",
       "cohortN": 11,
       "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 97,
-        "cohortMedianDaysListed": 60,
+        "listedDays": 105,
+        "cohortMedianDaysListed": 69,
+        "priceDrop": {
+          "total": 301,
+          "pct": -0.0113,
+          "drops": 3
+        },
         "negotiability": "high"
       },
       "trust": "verified"
@@ -1646,14 +1741,14 @@
     "series": "2LT 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2024,
-    "mileage": 11697,
-    "price": 24149,
+    "mileage": 11759,
+    "price": 22799,
     "priceBasis": "listing",
-    "dealer": "Honda of Conyers",
-    "dealerId": "d_73a38da4df1d6dbb",
-    "distanceMi": 24,
+    "dealer": "StoneCrest Honda",
+    "dealerId": "d_04ab78ac034402d4",
+    "distanceMi": 17,
     "state": "GA",
     "city": "Lithonia",
     "cpo": "none",
@@ -1675,8 +1770,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-12-07",
-    "listedDays": 60,
+    "lastSeen": "2026-12-15",
+    "listedDays": 68,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -1701,6 +1796,10 @@
       {
         "date": "2026-12-07",
         "price": 24149
+      },
+      {
+        "date": "2026-12-15",
+        "price": 22799
       }
     ],
     "sellerType": "independent",
@@ -1718,13 +1817,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25722,
-      "expected": 25979,
+      "marketValue": 24911,
+      "expected": 25160,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1830,
-      "dealPct": -0.0704,
+      "dealDelta": -2361,
+      "dealPct": -0.0939,
       "rating": "good",
       "dealScore": 1.0,
       "basis": "cohort",
@@ -1732,12 +1831,12 @@
       "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 60,
-        "cohortMedianDaysListed": 60,
+        "listedDays": 68,
+        "cohortMedianDaysListed": 69,
         "priceDrop": {
-          "total": 1831,
-          "pct": -0.0705,
-          "drops": 3
+          "total": 3181,
+          "pct": -0.1224,
+          "drops": 4
         },
         "negotiability": "high"
       },
@@ -1788,7 +1887,7 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 20096,
-    "price": 24300,
+    "price": 23500,
     "priceBasis": "listing",
     "dealer": "Bmvw",
     "dealerId": "d_9a1299f922cbf553",
@@ -1814,12 +1913,16 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-07",
-    "listedDays": 13,
+    "lastSeen": "2026-12-15",
+    "listedDays": 21,
     "priceHistory": [
       {
         "date": "2026-11-30",
         "price": 24300
+      },
+      {
+        "date": "2026-12-15",
+        "price": 23500
       }
     ],
     "sellerType": "independent",
@@ -1839,7 +1942,7 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-08"
+    "searchedAt": "2026-12-15"
   },
   {
     "id": "api-3gnkdbrj6rs224469",
@@ -1855,12 +1958,12 @@
     "series": "2LT 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 19954,
     "price": 22800,
     "priceBasis": "listing",
-    "dealer": "Bmvw",
+    "dealer": "BMVW Auto Sales",
     "dealerId": "d_9a1299f922cbf553",
     "distanceMi": 15,
     "state": "GA",
@@ -1884,8 +1987,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-07",
-    "listedDays": 18,
+    "lastSeen": "2026-12-15",
+    "listedDays": 26,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -1909,7 +2012,7 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-01"
+    "searchedAt": "2026-12-15"
   },
   {
     "id": "api-3gnkdbrj7rs233844",
@@ -1998,6 +2101,91 @@
     "exitReason": "unseen"
   },
   {
+    "id": "api-3gnkdbrj7rs289248",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "LT",
+    "trimFeed": "2LT",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "2LT 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "Electric",
+    "year": 2024,
+    "mileage": 30187,
+    "price": 22653,
+    "priceBasis": "listing",
+    "dealer": "Malcolm Cunningham Chevrolet North Point",
+    "dealerId": "d_987480c7e77c1948",
+    "distanceMi": 20,
+    "state": "GA",
+    "city": "Alpharetta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Blue",
+    "interiorColor": "Black",
+    "vin": "3GNKDBRJ7RS289248",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.malcolmcunninghamchevroletatlanta.com/used-Alpharetta-2024-Chevrolet-Blazer+EV-LT-3GNKDBRJ7RS289248",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDBRJ7RS289248&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GNKDBRJ7RS289248-1.jpg",
+    "photoCount": 3,
+    "baseMsrp": 48800,
+    "squishVin": "3GNKDBRJRS",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15",
+    "listedDays": 69,
+    "priceHistory": [
+      {
+        "date": "2026-12-15",
+        "price": 22653
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.65,
+    "trimVerifiedBy": "search",
+    "trimFlagged": true,
+    "trimConflict": true,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-15",
+    "trimSearch": "LT",
+    "powertrainSearch": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-15",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "LT",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
+  },
+  {
     "id": "api-3gnkdbrj8rs199977",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -2071,23 +2259,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24189,
-      "expected": 22738,
+      "marketValue": 21990,
+      "expected": 20671,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": -469,
-      "dealPct": -0.0206,
-      "rating": "fair",
+      "dealDelta": 1598,
+      "dealPct": 0.0773,
+      "rating": "high",
       "dealScore": 0.0,
-      "basis": "msrp_curve",
-      "cohortN": 2,
-      "confidence": 0.204,
+      "basis": "pooled",
+      "cohortN": 3,
+      "confidence": 0.375,
       "ratingConfident": false,
       "signals": {
         "listedDays": 108,
-        "cohortMedianDaysListed": 69,
+        "cohortMedianDaysListed": 38,
         "priceDrop": {
           "total": 169,
           "pct": -0.0075,
@@ -2151,12 +2339,12 @@
     "series": "2LT 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 21036,
-    "price": 22896,
+    "price": 22297,
     "priceBasis": "listing",
-    "dealer": "EchoPark Automotive Atlanta Duluth",
+    "dealer": "EchoPark Automotive Atlanta (Duluth)",
     "dealerId": "d_bb9c5094e1906d91",
     "distanceMi": 21,
     "state": "GA",
@@ -2180,8 +2368,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-12-07",
-    "listedDays": 60,
+    "lastSeen": "2026-12-15",
+    "listedDays": 69,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -2202,6 +2390,10 @@
       {
         "date": "2026-12-07",
         "price": 22896
+      },
+      {
+        "date": "2026-12-15",
+        "price": 22297
       }
     ],
     "sellerType": "independent",
@@ -2219,13 +2411,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23960,
-      "expected": 24200,
+      "marketValue": 23405,
+      "expected": 23639,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1304,
-      "dealPct": -0.0539,
+      "dealDelta": -1342,
+      "dealPct": -0.0568,
       "rating": "good",
       "dealScore": 0.909,
       "basis": "cohort",
@@ -2233,12 +2425,12 @@
       "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 60,
-        "cohortMedianDaysListed": 60,
+        "listedDays": 69,
+        "cohortMedianDaysListed": 69,
         "priceDrop": {
-          "total": 590,
-          "pct": -0.0251,
-          "drops": 4
+          "total": 1189,
+          "pct": -0.0506,
+          "drops": 5
         },
         "negotiability": "high"
       },
@@ -2316,7 +2508,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-01",
     "lastSeen": "2026-12-07",
     "listedDays": 132,
@@ -2374,7 +2566,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-3gnkdbrj8rs255478",
@@ -2390,12 +2583,12 @@
     "series": "2LT 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 16583,
-    "price": 24800,
+    "price": 23800,
     "priceBasis": "listing",
-    "dealer": "Bmvw",
+    "dealer": "BMVW Auto Sales",
     "dealerId": "d_9a1299f922cbf553",
     "distanceMi": 15,
     "state": "GA",
@@ -2419,12 +2612,16 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-07",
-    "listedDays": 17,
+    "lastSeen": "2026-12-15",
+    "listedDays": 25,
     "priceHistory": [
       {
         "date": "2026-11-23",
         "price": 24800
+      },
+      {
+        "date": "2026-12-15",
+        "price": 23800
       }
     ],
     "sellerType": "independent",
@@ -2442,23 +2639,28 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24800,
-      "expected": 25048,
+      "marketValue": 24128,
+      "expected": 24369,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -248,
-      "dealPct": -0.0099,
+      "dealDelta": -569,
+      "dealPct": -0.0234,
       "rating": "fair",
-      "dealScore": 0.545,
+      "dealScore": 0.727,
       "basis": "cohort",
       "cohortN": 11,
       "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 17,
-        "cohortMedianDaysListed": 60,
-        "negotiability": "medium"
+        "listedDays": 25,
+        "cohortMedianDaysListed": 69,
+        "priceDrop": {
+          "total": 1000,
+          "pct": -0.0403,
+          "drops": 1
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -2750,10 +2952,10 @@
     "series": "2LT 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 20372,
-    "price": 26695,
+    "price": 23695,
     "priceBasis": "listing",
     "dealer": "Carvilla",
     "dealerId": "d_d1b1a05ac2cd3504",
@@ -2779,8 +2981,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-12-07",
-    "listedDays": 117,
+    "lastSeen": "2026-12-15",
+    "listedDays": 125,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -2801,6 +3003,10 @@
       {
         "date": "2026-12-07",
         "price": 26695
+      },
+      {
+        "date": "2026-12-15",
+        "price": 23695
       }
     ],
     "sellerType": "independent",
@@ -2818,22 +3024,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24085,
-      "expected": 24326,
+      "marketValue": 23513,
+      "expected": 23748,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 2369,
-      "dealPct": 0.0974,
-      "rating": "high",
-      "dealScore": 0.182,
+      "dealDelta": -53,
+      "dealPct": -0.0022,
+      "rating": "fair",
+      "dealScore": 0.455,
       "basis": "cohort",
       "cohortN": 11,
       "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 117,
-        "cohortMedianDaysListed": 60,
+        "listedDays": 125,
+        "cohortMedianDaysListed": 69,
+        "priceDrop": {
+          "total": 1100,
+          "pct": -0.0444,
+          "drops": 4
+        },
         "negotiability": "high"
       },
       "trust": "verified"
@@ -2883,12 +3094,12 @@
     "series": "RS 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 18445,
     "price": 26800,
     "priceBasis": "listing",
-    "dealer": "Bmvw",
+    "dealer": "BMVW Auto Sales",
     "dealerId": "d_9a1299f922cbf553",
     "distanceMi": 15,
     "state": "GA",
@@ -2912,8 +3123,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-12-07",
-    "listedDays": 23,
+    "lastSeen": "2026-12-15",
+    "listedDays": 31,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -2937,7 +3148,7 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-01"
+    "searchedAt": "2026-12-15"
   },
   {
     "id": "api-3gnkdcrj1rs166034",
@@ -2953,14 +3164,14 @@
     "series": "RS 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Integral drive unit with electric motor",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 28663,
-    "price": 26074,
+    "price": 25576,
     "priceBasis": "listing",
     "dealer": "Malcolm Cunningham Chevrolet North Point",
     "dealerId": "d_987480c7e77c1948",
-    "distanceMi": 21,
+    "distanceMi": 20,
     "state": "GA",
     "city": "Alpharetta",
     "cpo": "none",
@@ -2982,8 +3193,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-07",
-    "listedDays": 20,
+    "lastSeen": "2026-12-15",
+    "listedDays": 28,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -2996,6 +3207,10 @@
       {
         "date": "2026-12-07",
         "price": 26074
+      },
+      {
+        "date": "2026-12-15",
+        "price": 25576
       }
     ],
     "sellerType": "franchise",
@@ -3013,26 +3228,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25951,
-      "expected": 26210,
+      "marketValue": 26175,
+      "expected": 26436,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -136,
-      "dealPct": -0.0052,
+      "dealDelta": -860,
+      "dealPct": -0.0325,
       "rating": "fair",
-      "dealScore": 0.545,
+      "dealScore": 0.8,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 15,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 20,
-        "cohortMedianDaysListed": 20,
+        "listedDays": 28,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
-          "total": 451,
-          "pct": -0.017,
-          "drops": 1
+          "total": 949,
+          "pct": -0.0358,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -3122,22 +3337,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27260,
-      "expected": 27533,
+      "marketValue": 27698,
+      "expected": 27975,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 42,
-      "dealPct": 0.0015,
+      "dealDelta": -400,
+      "dealPct": -0.0143,
       "rating": "fair",
-      "dealScore": 0.455,
+      "dealScore": 0.6,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 15,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 81,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 26,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -3249,22 +3464,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26145,
-      "expected": 26406,
+      "marketValue": 26400,
+      "expected": 26664,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -2467,
-      "dealPct": -0.0934,
-      "rating": "good",
-      "dealScore": 0.909,
+      "dealDelta": -2725,
+      "dealPct": -0.1022,
+      "rating": "great",
+      "dealScore": 0.867,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 15,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 101,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
           "total": 18,
           "pct": -0.0008,
@@ -3328,12 +3543,12 @@
     "series": "RS 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 20283,
     "price": 25500,
     "priceBasis": "listing",
-    "dealer": "Bmvw",
+    "dealer": "BMVW Auto Sales",
     "dealerId": "d_9a1299f922cbf553",
     "distanceMi": 15,
     "state": "GA",
@@ -3357,8 +3572,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-12-07",
-    "listedDays": 29,
+    "lastSeen": "2026-12-15",
+    "listedDays": 37,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -3380,23 +3595,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26781,
-      "expected": 25175,
+      "marketValue": 27141,
+      "expected": 25512,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 325,
-      "dealPct": 0.0129,
+      "dealDelta": -12,
+      "dealPct": -0.0005,
       "rating": "fair",
-      "dealScore": 0.455,
+      "dealScore": 0.533,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 15,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 29,
-        "cohortMedianDaysListed": 20,
+        "listedDays": 37,
+        "cohortMedianDaysListed": 26,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -3438,12 +3653,12 @@
     "series": "RS 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 17935,
     "price": 26500,
     "priceBasis": "listing",
-    "dealer": "Bmvw",
+    "dealer": "BMVW Auto Sales",
     "dealerId": "d_9a1299f922cbf553",
     "distanceMi": 15,
     "state": "GA",
@@ -3467,8 +3682,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-07",
-    "listedDays": 11,
+    "lastSeen": "2026-12-15",
+    "listedDays": 19,
     "priceHistory": [
       {
         "date": "2026-11-30",
@@ -3493,6 +3708,124 @@
       "basis": "not-ready"
     },
     "searchedAt": "2026-12-01"
+  },
+  {
+    "id": "api-3gnkdcrj3rs213127",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "RS",
+    "trimFeed": "RS",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "RS 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "Electric",
+    "year": 2024,
+    "mileage": 19881,
+    "price": 24500,
+    "priceBasis": "listing",
+    "dealer": "BMVW Auto Sales",
+    "dealerId": "d_9a1299f922cbf553",
+    "distanceMi": 15,
+    "state": "GA",
+    "city": "Union City",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Gray",
+    "interiorColor": "Red",
+    "vin": "3GNKDCRJ3RS213127",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://bmvw.com/vdp/24427144/Used-2024-Chevrolet-Blazer-EV-for-sale-in-Union-City-GA",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDCRJ3RS213127&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GNKDCRJ3RS213127-1.jpg",
+    "photoCount": 2,
+    "baseMsrp": 53200,
+    "squishVin": "3GNKDCRJRS",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15",
+    "listedDays": 6,
+    "priceHistory": [
+      {
+        "date": "2026-12-15",
+        "price": 24500
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.977,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 27187,
+      "expected": 27459,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -2959,
+      "dealPct": -0.1078,
+      "rating": "great",
+      "dealScore": 0.933,
+      "basis": "cohort",
+      "cohortN": 15,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 6,
+        "cohortMedianDaysListed": 26,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-15",
+    "trimSite": "RS",
+    "powertrainSite": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-15",
+        "how": "search",
+        "tier": "site",
+        "host": "bmvw.com",
+        "trim": "RS",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 19881,
+        "price": null
+      },
+      {
+        "date": "2026-12-15",
+        "how": "search",
+        "tier": "search",
+        "host": "mynextride.com",
+        "trim": "RS",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 19881,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "770-969-9999",
+    "trimSearch": "RS",
+    "powertrainSearch": "electric"
   },
   {
     "id": "api-3gnkdcrj5rs186514",
@@ -3599,7 +3932,7 @@
     "mileage": 22784,
     "price": 27998,
     "priceBasis": "listing",
-    "dealer": "CarMax Southlake",
+    "dealer": "CarMax - Southlake",
     "dealerId": "d_bb55ff73c2c16ac8",
     "distanceMi": 15,
     "state": "GA",
@@ -3619,12 +3952,12 @@
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Lease",
+    "usageType": "Personal Use",
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-08",
-    "listedDays": 18,
+    "lastSeen": "2026-12-15",
+    "listedDays": 26,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -3646,22 +3979,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26533,
-      "expected": 26799,
+      "marketValue": 26852,
+      "expected": 27121,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 1199,
-      "dealPct": 0.0447,
+      "dealDelta": 877,
+      "dealPct": 0.0323,
       "rating": "fair",
-      "dealScore": 0.364,
+      "dealScore": 0.4,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 15,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 18,
-        "cohortMedianDaysListed": 20,
+        "listedDays": 26,
+        "cohortMedianDaysListed": 26,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -3719,10 +4052,10 @@
     "series": "RS 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 56448,
-    "price": 21972,
+    "price": 22971,
     "priceBasis": "listing",
     "dealer": "Buddy Chevrolet",
     "dealerId": "d_7b6d7d976effa9bc",
@@ -3748,8 +4081,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-12-08",
-    "listedDays": 24,
+    "lastSeen": "2026-12-15",
+    "listedDays": 32,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -3762,6 +4095,10 @@
       {
         "date": "2026-12-07",
         "price": 21972
+      },
+      {
+        "date": "2026-12-15",
+        "price": 22971
       }
     ],
     "sellerType": "franchise",
@@ -3779,28 +4116,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23196,
-      "expected": 23428,
+      "marketValue": 22971,
+      "expected": 23201,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1456,
-      "dealPct": -0.0622,
-      "rating": "good",
-      "dealScore": 0.818,
+      "dealDelta": -230,
+      "dealPct": -0.0099,
+      "rating": "fair",
+      "dealScore": 0.6,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 15,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 24,
-        "cohortMedianDaysListed": 20,
-        "priceDrop": {
-          "total": 18,
-          "pct": -0.0008,
-          "drops": 2
-        },
-        "negotiability": "high"
+        "listedDays": 32,
+        "cohortMedianDaysListed": 26,
+        "negotiability": "medium"
       },
       "trust": "verified"
     },
@@ -3857,12 +4189,12 @@
     "series": "RS 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 23192,
     "price": 24800,
     "priceBasis": "listing",
-    "dealer": "Bmvw",
+    "dealer": "BMVW Auto Sales",
     "dealerId": "d_9a1299f922cbf553",
     "distanceMi": 15,
     "state": "GA",
@@ -3886,8 +4218,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-07",
-    "listedDays": 18,
+    "lastSeen": "2026-12-15",
+    "listedDays": 26,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -3909,22 +4241,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26493,
-      "expected": 26758,
+      "marketValue": 26805,
+      "expected": 27073,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1958,
-      "dealPct": -0.0732,
+      "dealDelta": -2273,
+      "dealPct": -0.084,
       "rating": "good",
-      "dealScore": 0.909,
+      "dealScore": 0.867,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 15,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 18,
-        "cohortMedianDaysListed": 20,
+        "listedDays": 26,
+        "cohortMedianDaysListed": 26,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -3958,7 +4290,7 @@
     "seenBy": [
       "auto.dev"
     ],
-    "trim": "RS",
+    "trim": "2LT",
     "trimFeed": "RS",
     "powertrain": "electric",
     "powertrainFeed": "electric",
@@ -3966,14 +4298,14 @@
     "series": "RS 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Integral drive unit with electric motor",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 21445,
-    "price": 25974,
+    "price": 25676,
     "priceBasis": "listing",
     "dealer": "Malcolm Cunningham Chevrolet North Point",
     "dealerId": "d_987480c7e77c1948",
-    "distanceMi": 21,
+    "distanceMi": 20,
     "state": "GA",
     "city": "Alpharetta",
     "cpo": "none",
@@ -3991,12 +4323,12 @@
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Lease",
+    "usageType": "Personal Use",
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-07",
-    "listedDays": 20,
+    "lastSeen": "2026-12-15",
+    "listedDays": 28,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -4009,6 +4341,10 @@
       {
         "date": "2026-12-07",
         "price": 25974
+      },
+      {
+        "date": "2026-12-15",
+        "price": 25676
       }
     ],
     "sellerType": "franchise",
@@ -4019,16 +4355,31 @@
     "powertrainConflict": false,
     "plantCountry": "Mexico",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
+    "trimConfidence": 0.65,
+    "trimVerifiedBy": "search",
     "trimFlagged": true,
-    "trimConflict": false,
+    "trimConflict": true,
     "comboConflict": false,
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-11-24"
+    "searchedAt": "2026-12-15",
+    "trimSearch": "2LT",
+    "powertrainSearch": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-15",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "2LT",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-3gnkdcrj8rs145083",
@@ -4044,37 +4395,37 @@
     "series": "RS 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Integral drive unit with electric motor",
+    "engine": "Electric",
     "year": 2024,
-    "mileage": 19977,
-    "price": 27474,
+    "mileage": 19978,
+    "price": 27176,
     "priceBasis": "listing",
     "dealer": "Malcolm Cunningham Chevrolet North Point",
     "dealerId": "d_987480c7e77c1948",
-    "distanceMi": 21,
+    "distanceMi": 20,
     "state": "GA",
     "city": "Alpharetta",
     "cpo": "none",
     "cpoFeed": false,
-    "exteriorColor": "Gray",
+    "exteriorColor": "Sterling Gray Metallic",
     "interiorColor": "Black",
     "vin": "3GNKDCRJ8RS145083",
     "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
-    "url": "https://www.malcolmcunninghamchevroletatlanta.com/used-Alpharetta-2024-Chevrolet-Blazer+EV-RS-3GNKDCRJ8RS145083",
+    "url": "https://www.malcolmcunninghamchevroletatlanta.com/used-Alpharetta-2024-Chevrolet-Blazer+EV-RS-3GNKDCRJ8RS145083?srsltid=AY6E962qycbE3AMVA5v2lsHdpFwA2AnmD_3XXhaqdK5E7ZbgNUcD8g6W",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDCRJ8RS145083&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GNKDCRJ8RS145083-1.jpg",
     "photoCount": 32,
     "baseMsrp": 53200,
     "squishVin": "3GNKDCRJRS",
-    "accidentCount": 0,
+    "accidentCount": 1,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Lease",
-    "flagged": true,
+    "usageType": "Personal Use",
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-07",
-    "listedDays": 20,
+    "lastSeen": "2026-12-15",
+    "listedDays": 28,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -4087,6 +4438,10 @@
       {
         "date": "2026-12-07",
         "price": 27474
+      },
+      {
+        "date": "2026-12-15",
+        "price": 27176
       }
     ],
     "sellerType": "franchise",
@@ -4097,16 +4452,51 @@
     "powertrainConflict": false,
     "plantCountry": "Mexico",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
-    "trimFlagged": true,
+    "trimConfidence": 0.935,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 27176,
+      "expected": 25545,
+      "adjustments": {
+        "accidents": -0.07,
+        "oneOwner": 0.01
+      },
+      "dealDelta": 1631,
+      "dealPct": 0.0638,
+      "rating": "high",
+      "dealScore": 0.2,
+      "basis": "cohort",
+      "cohortN": 15,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 28,
+        "cohortMedianDaysListed": 26,
+        "negotiability": "medium"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-11-24"
+    "searchedAt": "2026-12-15",
+    "trimSite": "RS",
+    "powertrainSite": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-15",
+        "how": "search",
+        "tier": "site",
+        "host": "malcolmcunninghamchevroletatlanta.com",
+        "trim": "RS",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 19977,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search"
   },
   {
     "id": "api-3gnkdcrj8rs151806",
@@ -4122,13 +4512,13 @@
     "series": "RS 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Integral drive unit with electric motor",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 38017,
     "price": 26762,
     "priceBasis": "listing",
     "dealer": "Heritage Cadillac/Mitsubishi",
-    "dealerId": "d_3a9a68f198a5f420",
+    "dealerId": "d_25cdf7458a7919f4",
     "distanceMi": 13,
     "state": "GA",
     "city": "Morrow",
@@ -4141,7 +4531,7 @@
     "url": "https://www.heritagemitsubishi.net/used-Morrow-2024-Chevrolet-Blazer+EV-RS-3GNKDCRJ8RS151806",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDCRJ8RS151806&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GNKDCRJ8RS151806-1.jpg",
-    "photoCount": 12,
+    "photoCount": 49,
     "baseMsrp": 53200,
     "squishVin": "3GNKDCRJRS",
     "accidentCount": 0,
@@ -4151,8 +4541,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-08",
-    "listedDays": 6,
+    "lastSeen": "2026-12-15",
+    "listedDays": 14,
     "priceHistory": [
       {
         "date": "2026-12-07",
@@ -4174,22 +4564,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25023,
-      "expected": 25274,
+      "marketValue": 25096,
+      "expected": 25347,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 1488,
-      "dealPct": 0.0589,
+      "dealDelta": 1415,
+      "dealPct": 0.0558,
       "rating": "high",
-      "dealScore": 0.273,
+      "dealScore": 0.267,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 15,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 6,
-        "cohortMedianDaysListed": 20,
+        "listedDays": 14,
+        "cohortMedianDaysListed": 26,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -4251,12 +4641,12 @@
     "series": "RS 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 48806,
-    "price": 21620,
+    "price": 21490,
     "priceBasis": "listing",
-    "dealer": "Classic Cadillac",
+    "dealer": "Classic Cadillac and Subaru",
     "dealerId": "d_5f6fbb6d381a7a95",
     "distanceMi": 15,
     "state": "GA",
@@ -4280,8 +4670,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-07",
-    "listedDays": 15,
+    "lastSeen": "2026-12-15",
+    "listedDays": 23,
     "priceHistory": [
       {
         "date": "2026-11-30",
@@ -4290,6 +4680,10 @@
       {
         "date": "2026-12-07",
         "price": 21620
+      },
+      {
+        "date": "2026-12-15",
+        "price": 21490
       }
     ],
     "sellerType": "independent",
@@ -4309,7 +4703,7 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-08",
+    "searchedAt": "2026-12-15",
     "trimSearch": "RS",
     "powertrainSearch": "electric",
     "verifyLog": [
@@ -4340,12 +4734,12 @@
     "series": "RS 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 29951,
     "price": 25800,
     "priceBasis": "listing",
-    "dealer": "Bmvw",
+    "dealer": "BMVW Auto Sales",
     "dealerId": "d_9a1299f922cbf553",
     "distanceMi": 15,
     "state": "GA",
@@ -4369,8 +4763,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-07",
-    "listedDays": 13,
+    "lastSeen": "2026-12-15",
+    "listedDays": 21,
     "priceHistory": [
       {
         "date": "2026-11-30",
@@ -4392,23 +4786,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25823,
-      "expected": 26081,
+      "marketValue": 26026,
+      "expected": 26286,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -281,
-      "dealPct": -0.0108,
+      "dealDelta": -486,
+      "dealPct": -0.0185,
       "rating": "fair",
-      "dealScore": 0.727,
+      "dealScore": 0.667,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 15,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 13,
-        "cohortMedianDaysListed": 20,
-        "negotiability": "low"
+        "listedDays": 21,
+        "cohortMedianDaysListed": 26,
+        "negotiability": "medium"
       },
       "trust": "verified"
     },
@@ -4462,9 +4856,9 @@
     "series": "RS 4dr SUV (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "0.0L 0Cyl electric",
+    "engine": "0.0L 0Cyl Electric",
     "year": 2024,
-    "mileage": 14896,
+    "mileage": 14906,
     "price": 29056,
     "priceBasis": "listing",
     "dealer": "Group 1 Honda Stone Mountain",
@@ -4481,18 +4875,18 @@
     "url": "https://www.group1auto.com/inventory/used-2024-chevrolet-blazer-ev-rwd-rs-rwd-sport-utility-3gnkdhrk0rs257625/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDHRK0RS257625&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GNKDHRK0RS257625-1.jpg",
-    "photoCount": 2,
+    "photoCount": 35,
     "baseMsrp": 54200,
     "squishVin": "3GNKDHRKRS",
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Personal Use",
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-08",
-    "listedDays": 6,
+    "lastSeen": "2026-12-15",
+    "listedDays": 14,
     "priceHistory": [
       {
         "date": "2026-12-07",
@@ -4507,16 +4901,34 @@
     "powertrainConflict": false,
     "plantCountry": "Mexico",
     "plantSource": "vin1",
-    "trimConfidence": 0.772,
+    "trimConfidence": 0.92,
     "trimVerifiedBy": "search",
-    "trimFlagged": true,
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 27761,
+      "expected": 28038,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": 1018,
+      "dealPct": 0.0363,
+      "rating": "fair",
+      "dealScore": 0.333,
+      "basis": "cohort",
+      "cohortN": 15,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 14,
+        "cohortMedianDaysListed": 26,
+        "negotiability": "low"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-12-08",
+    "searchedAt": "2026-12-15",
     "trimSearch": "RS",
     "powertrainSearch": "electric",
     "verifyLog": [
@@ -4530,6 +4942,17 @@
         "strength": "snippet",
         "mileage": 14896,
         "price": null
+      },
+      {
+        "date": "2026-12-15",
+        "how": "search",
+        "tier": "search",
+        "host": "group1auto.com",
+        "trim": "RS",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": 27859
       }
     ]
   },
@@ -4547,14 +4970,14 @@
     "series": "RS 4dr SUV (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "Integral drive unit with electric motor",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 20485,
-    "price": 31662,
+    "price": 29890,
     "priceBasis": "listing",
     "dealer": "Capital Cadillac",
     "dealerId": "d_e482135bfe8b4f6d",
-    "distanceMi": 11,
+    "distanceMi": 12,
     "state": "GA",
     "city": "Smyrna",
     "cpo": "none",
@@ -4576,8 +4999,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-12-07",
-    "listedDays": 37,
+    "lastSeen": "2026-12-15",
+    "listedDays": 45,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -4586,6 +5009,10 @@
       {
         "date": "2026-11-30",
         "price": 31662
+      },
+      {
+        "date": "2026-12-15",
+        "price": 29890
       }
     ],
     "sellerType": "independent",
@@ -4608,6 +5035,123 @@
     "searchedAt": "2026-12-08"
   },
   {
+    "id": "api-3gnkdhrk4rs289932",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "RS",
+    "trimFeed": "RS",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "RS 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "Electric",
+    "year": 2024,
+    "mileage": 20095,
+    "price": 28005,
+    "priceBasis": "listing",
+    "dealer": "John Thornton Chevrolet",
+    "dealerId": "d_4715720e13782309",
+    "distanceMi": 13,
+    "state": "GA",
+    "city": "Lithia Springs",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Gray",
+    "interiorColor": "Black",
+    "vin": "3GNKDHRK4RS289932",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.johnthorntoncadillac.com/used-Carrollton-2024-Chevrolet-Blazer+EV-RS-3GNKDHRK4RS289932?srsltid=AY6E960Kku6rXZeqeGghDDsvEbnxETpXSYg_x2HKgPxFNkFsjSGvRNih",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDHRK4RS289932&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GNKDHRK4RS289932-1.jpg",
+    "photoCount": 38,
+    "baseMsrp": 54200,
+    "squishVin": "3GNKDHRKRS",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15",
+    "listedDays": 10,
+    "priceHistory": [
+      {
+        "date": "2026-12-15",
+        "price": 28005
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.977,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 27163,
+      "expected": 27434,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": 571,
+      "dealPct": 0.0208,
+      "rating": "fair",
+      "dealScore": 0.467,
+      "basis": "cohort",
+      "cohortN": 15,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 10,
+        "cohortMedianDaysListed": 26,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-15",
+    "trimSite": "RS",
+    "powertrainSite": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-15",
+        "how": "search",
+        "tier": "site",
+        "host": "johnthorntoncadillac.com",
+        "trim": "RS",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-15",
+        "how": "search",
+        "tier": "search",
+        "host": "usedelectricvehicles.com",
+        "trim": "RS",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "trimSearch": "RS",
+    "powertrainSearch": "electric"
+  },
+  {
     "id": "api-3gnkdhrk8rs288881",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -4621,12 +5165,12 @@
     "series": "RS 4dr SUV (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "0.0L 0Cyl electric",
+    "engine": "0.0L 0Cyl Electric",
     "year": 2024,
     "mileage": 40410,
-    "price": 27224,
+    "price": 26225,
     "priceBasis": "listing",
-    "dealer": "Rick Hendrick Chevrolet of Duluth",
+    "dealer": "Rick Hendrick Chevrolet Duluth",
     "dealerId": "d_913bdc049ad3b621",
     "distanceMi": 21,
     "state": "GA",
@@ -4650,12 +5194,16 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-07",
-    "listedDays": 47,
+    "lastSeen": "2026-12-15",
+    "listedDays": 55,
     "priceHistory": [
       {
         "date": "2026-11-23",
         "price": 27224
+      },
+      {
+        "date": "2026-12-15",
+        "price": 26225
       }
     ],
     "sellerType": "franchise",
@@ -4673,23 +5221,28 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24786,
-      "expected": 23299,
+      "marketValue": 24820,
+      "expected": 23331,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 3925,
-      "dealPct": 0.1685,
+      "dealDelta": 2894,
+      "dealPct": 0.124,
       "rating": "overpriced",
-      "dealScore": 0.091,
+      "dealScore": 0.067,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 15,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 47,
-        "cohortMedianDaysListed": 20,
+        "listedDays": 55,
+        "cohortMedianDaysListed": 26,
+        "priceDrop": {
+          "total": 999,
+          "pct": -0.0367,
+          "drops": 1
+        },
         "negotiability": "high"
       },
       "trust": "verified"
@@ -4818,22 +5371,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27256,
-      "expected": 27529,
+      "marketValue": 27693,
+      "expected": 27970,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 2945,
-      "dealPct": 0.107,
-      "rating": "overpriced",
-      "dealScore": 0.091,
+      "dealDelta": 2504,
+      "dealPct": 0.0895,
+      "rating": "high",
+      "dealScore": 0.067,
       "basis": "cohort",
-      "cohortN": 11,
-      "confidence": 0.958,
+      "cohortN": 15,
+      "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 11,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 26,
         "negotiability": "low"
       },
       "trust": "verified"

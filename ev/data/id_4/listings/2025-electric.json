@@ -16,15 +16,15 @@
     "engine": "0.0L 0Cyl Electric",
     "year": 2025,
     "mileage": 27966,
-    "price": 25695,
+    "price": 24696,
     "priceBasis": "listing",
     "dealer": "Heritage Volkswagen",
     "dealerId": "d_99d49283866589a7",
     "distanceMi": 15,
     "state": "GA",
     "city": "Union City",
-    "cpo": "unknown",
-    "cpoFeed": true,
+    "cpo": "none",
+    "cpoFeed": false,
     "exteriorColor": "Pure Gray",
     "interiorColor": "Gray/Black",
     "vin": "1V2CRPE8XSC012795",
@@ -38,16 +38,20 @@
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Lease",
+    "usageType": "Personal Use",
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-07",
-    "listedDays": 16,
+    "lastSeen": "2026-12-15",
+    "listedDays": 24,
     "priceHistory": [
       {
         "date": "2026-12-07",
         "price": 25695
+      },
+      {
+        "date": "2026-12-15",
+        "price": 24696
       }
     ],
     "sellerType": "franchise",
@@ -239,13 +243,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32727,
-      "expected": 33055,
+      "marketValue": 32620,
+      "expected": 32946,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1057,
-      "dealPct": -0.032,
+      "dealDelta": -948,
+      "dealPct": -0.0288,
       "rating": "fair",
       "dealScore": 0.6,
       "basis": "pooled",
@@ -344,7 +348,7 @@
     "oneOwner": false,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-12-07",
     "listedDays": 68,
@@ -373,11 +377,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32755,
-      "expected": 32755,
+      "marketValue": 32650,
+      "expected": 32650,
       "adjustments": {},
-      "dealDelta": 243,
-      "dealPct": 0.0074,
+      "dealDelta": 348,
+      "dealPct": 0.0107,
       "rating": "fair",
       "dealScore": 0.2,
       "basis": "pooled",
@@ -432,7 +436,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-1v2vrpe89sc016510",
@@ -448,18 +453,18 @@
     "series": "Pro S 4dr SUV (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "Electric Motor",
+    "engine": "0.0L 0Cyl Electric",
     "year": 2025,
     "mileage": 7224,
-    "price": 31200,
+    "price": 30500,
     "priceBasis": "listing",
     "dealer": "Stone Mountain Volkswagen",
     "dealerId": "d_b6808c61f14482d4",
     "distanceMi": 20,
     "state": "GA",
     "city": "Snellville",
-    "cpo": "unknown",
-    "cpoFeed": true,
+    "cpo": "none",
+    "cpoFeed": false,
     "exteriorColor": "White",
     "interiorColor": "Black",
     "vin": "1V2VRPE89SC016510",
@@ -477,8 +482,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-12-07",
-    "listedDays": 72,
+    "lastSeen": "2026-12-15",
+    "listedDays": 80,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -503,6 +508,10 @@
       {
         "date": "2026-12-07",
         "price": 31200
+      },
+      {
+        "date": "2026-12-15",
+        "price": 30500
       }
     ],
     "sellerType": "franchise",
@@ -521,14 +530,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33093,
-      "expected": 33755,
+      "marketValue": 33021,
+      "expected": 33351,
       "adjustments": {
-        "oneOwner": 0.01,
-        "cpo": 0.01
+        "oneOwner": 0.01
       },
-      "dealDelta": -2555,
-      "dealPct": -0.0757,
+      "dealDelta": -2851,
+      "dealPct": -0.0855,
       "rating": "good",
       "dealScore": 1.0,
       "basis": "pooled",
@@ -536,12 +544,12 @@
       "confidence": 0.425,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 72,
+        "listedDays": 80,
         "cohortMedianDaysListed": 68,
         "priceDrop": {
-          "total": 3700,
-          "pct": -0.106,
-          "drops": 4
+          "total": 4400,
+          "pct": -0.1261,
+          "drops": 5
         },
         "negotiability": "high"
       },
@@ -630,13 +638,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33120,
-      "expected": 33451,
+      "marketValue": 33050,
+      "expected": 33380,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 449,
-      "dealPct": 0.0134,
+      "dealDelta": 520,
+      "dealPct": 0.0156,
       "rating": "fair",
       "dealScore": 0.0,
       "basis": "pooled",
@@ -768,13 +776,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33335,
-      "expected": 33669,
+      "marketValue": 33286,
+      "expected": 33619,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": 231,
-      "dealPct": 0.0069,
+      "dealDelta": 281,
+      "dealPct": 0.0084,
       "rating": "fair",
       "dealScore": 0.2,
       "basis": "pooled",

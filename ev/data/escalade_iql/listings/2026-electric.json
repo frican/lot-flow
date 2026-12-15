@@ -81,7 +81,7 @@
       "dealDelta": -2215,
       "dealPct": -0.0193,
       "rating": "fair",
-      "dealScore": 0.333,
+      "dealScore": 0.667,
       "basis": "pooled",
       "cohortN": 3,
       "confidence": 0.375,
@@ -141,18 +141,18 @@
     "series": "Sport 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Electric drive unit",
+    "engine": "Electric",
     "year": 2026,
     "mileage": 2874,
     "price": 122887,
     "priceBasis": "listing",
     "dealer": "Heritage Cadillac/Mitsubishi",
-    "dealerId": "d_3a9a68f198a5f420",
+    "dealerId": "d_25cdf7458a7919f4",
     "distanceMi": 13,
     "state": "GA",
     "city": "Morrow",
-    "cpo": "unknown",
-    "cpoFeed": true,
+    "cpo": "none",
+    "cpoFeed": false,
     "exteriorColor": "White",
     "interiorColor": "Black",
     "vin": "1GYLELKL5TU104014",
@@ -166,12 +166,12 @@
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Lease",
+    "usageType": "Personal Use",
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-12-07",
-    "listedDays": 439,
+    "lastSeen": "2026-12-15",
+    "listedDays": 447,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -202,13 +202,12 @@
     "cohortReady": true,
     "valuation": {
       "marketValue": 122887,
-      "expected": 125345,
+      "expected": 124116,
       "adjustments": {
-        "oneOwner": 0.01,
-        "cpo": 0.01
+        "oneOwner": 0.01
       },
-      "dealDelta": -2458,
-      "dealPct": -0.0196,
+      "dealDelta": -1229,
+      "dealPct": -0.0099,
       "rating": "fair",
       "dealScore": 0.667,
       "basis": "pooled",
@@ -216,7 +215,7 @@
       "confidence": 0.375,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 439,
+        "listedDays": 447,
         "cohortMedianDaysListed": 90,
         "priceDrop": {
           "total": 2010,
@@ -429,10 +428,10 @@
     "series": "Premium Sport 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2026,
     "mileage": 13545,
-    "price": 129981,
+    "price": 122951,
     "priceBasis": "listing",
     "dealer": "Buddy Chevrolet",
     "dealerId": "d_7b6d7d976effa9bc",
@@ -458,8 +457,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-07",
-    "listedDays": 18,
+    "lastSeen": "2026-12-15",
+    "listedDays": 26,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -468,6 +467,10 @@
       {
         "date": "2026-12-07",
         "price": 129981
+      },
+      {
+        "date": "2026-12-15",
+        "price": 122951
       }
     ],
     "sellerType": "independent",
@@ -488,12 +491,12 @@
       "basis": "none",
       "cohortN": 1,
       "signals": {
-        "listedDays": 18,
-        "cohortMedianDaysListed": 18,
+        "listedDays": 26,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
-          "total": 9,
-          "pct": -0.0001,
-          "drops": 1
+          "total": 7039,
+          "pct": -0.0542,
+          "drops": 2
         },
         "negotiability": "high"
       },

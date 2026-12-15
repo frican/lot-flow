@@ -66,13 +66,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25714,
-      "expected": 25328,
+      "marketValue": 25723,
+      "expected": 25337,
       "adjustments": {
         "owners": -0.015
       },
-      "dealDelta": 665,
-      "dealPct": 0.0263,
+      "dealDelta": 656,
+      "dealPct": 0.0259,
       "rating": "fair",
       "dealScore": 0.444,
       "basis": "cohort",
@@ -156,7 +156,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-07",
     "listedDays": 12,
@@ -185,14 +185,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23004,
-      "expected": 23924,
+      "marketValue": 23056,
+      "expected": 23979,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.03
       },
-      "dealDelta": 1123,
-      "dealPct": 0.047,
+      "dealDelta": 1068,
+      "dealPct": 0.0446,
       "rating": "fair",
       "dealScore": 0.333,
       "basis": "cohort",
@@ -255,7 +255,8 @@
     "options": [
       "Adaptive Cruise",
       "Wireless Charging"
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-3fmtk1r42pma63249",
@@ -324,13 +325,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26201,
-      "expected": 25808,
+      "marketValue": 26203,
+      "expected": 25810,
       "adjustments": {
         "owners": -0.015
       },
-      "dealDelta": 3089,
-      "dealPct": 0.1197,
+      "dealDelta": 3087,
+      "dealPct": 0.1196,
       "rating": "overpriced",
       "dealScore": 0.0,
       "basis": "cohort",
@@ -376,14 +377,14 @@
     "series": "Select 4dr Hatchback (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "0.0L 0Cyl electric",
+    "engine": "0.0L 0Cyl Electric",
     "year": 2023,
     "mileage": 90304,
-    "price": 21364,
+    "price": 21264,
     "priceBasis": "listing",
     "dealer": "ALM Ford Marietta",
     "dealerId": "d_1bd625e0ea7fbcf7",
-    "distanceMi": 20,
+    "distanceMi": 14,
     "state": "GA",
     "city": "Marietta",
     "cpo": "none",
@@ -405,12 +406,16 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-07",
-    "listedDays": 16,
+    "lastSeen": "2026-12-15",
+    "listedDays": 25,
     "priceHistory": [
       {
         "date": "2026-11-30",
         "price": 21364
+      },
+      {
+        "date": "2026-12-15",
+        "price": 21264
       }
     ],
     "sellerType": "franchise",
@@ -428,13 +433,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 19500,
-      "expected": 19208,
+      "marketValue": 19609,
+      "expected": 19315,
       "adjustments": {
         "owners": -0.015
       },
-      "dealDelta": 2156,
-      "dealPct": 0.1123,
+      "dealDelta": 1949,
+      "dealPct": 0.1009,
       "rating": "overpriced",
       "dealScore": 0.222,
       "basis": "cohort",
@@ -442,9 +447,14 @@
       "confidence": 0.875,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 16,
+        "listedDays": 25,
         "cohortMedianDaysListed": 40,
-        "negotiability": "medium"
+        "priceDrop": {
+          "total": 100,
+          "pct": -0.0047,
+          "drops": 1
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -540,7 +550,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-12-07",
     "listedDays": 40,
@@ -581,14 +591,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25023,
-      "expected": 26024,
+      "marketValue": 25043,
+      "expected": 26045,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.03
       },
-      "dealDelta": 1023,
-      "dealPct": 0.0393,
+      "dealDelta": 1002,
+      "dealPct": 0.0385,
       "rating": "fair",
       "dealScore": 0.444,
       "basis": "cohort",
@@ -635,7 +645,8 @@
       "Adaptive Cruise",
       "Blind Spot Monitor",
       "Heated Seats"
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-3fmtk1r45pma63004",
@@ -678,7 +689,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-21",
     "lastSeen": "2026-12-07",
     "listedDays": 59,
@@ -766,7 +777,8 @@
     "options": [
       "Adaptive Cruise",
       "Wireless Charging"
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-3fmtk1r46pmb04269",
@@ -811,8 +823,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-12-07",
-    "listedDays": 27,
+    "lastSeen": "2026-12-15",
+    "listedDays": 35,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -842,11 +854,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 22876,
-      "expected": 22876,
+      "marketValue": 22931,
+      "expected": 22931,
       "adjustments": {},
-      "dealDelta": -881,
-      "dealPct": -0.0385,
+      "dealDelta": -936,
+      "dealPct": -0.0408,
       "rating": "fair",
       "dealScore": 0.667,
       "basis": "cohort",
@@ -854,7 +866,7 @@
       "confidence": 0.875,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 27,
+        "listedDays": 35,
         "cohortMedianDaysListed": 40,
         "priceDrop": {
           "total": 2000,
@@ -983,14 +995,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26019,
-      "expected": 26539,
+      "marketValue": 26023,
+      "expected": 26544,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -641,
-      "dealPct": -0.0242,
+      "dealDelta": -646,
+      "dealPct": -0.0243,
       "rating": "fair",
       "dealScore": 0.556,
       "basis": "cohort",
@@ -1132,14 +1144,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26051,
-      "expected": 26572,
+      "marketValue": 26055,
+      "expected": 26576,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -625,
-      "dealPct": -0.0235,
+      "dealDelta": -629,
+      "dealPct": -0.0237,
       "rating": "fair",
       "dealScore": 0.556,
       "basis": "cohort",
@@ -1188,13 +1200,13 @@
     "powertrain": "electric",
     "powertrainFeed": "electric",
     "fuel": "Electric",
-    "series": "California Route 1 4dr Hatchback AWD (electric DD)",
+    "series": "California Route 1 4dr Hatchback AWD w/Prod. End 07/23 (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2023,
     "mileage": 36381,
-    "price": 31047,
+    "price": 30447,
     "priceBasis": "listing",
     "dealer": "Gwinnett Place Ford",
     "dealerId": "d_7def7625dc21fc03",
@@ -1202,7 +1214,7 @@
     "state": "GA",
     "city": "Duluth",
     "cpo": "manufacturer",
-    "cpoFeed": true,
+    "cpoFeed": false,
     "exteriorColor": "Rapid Red Tinted",
     "interiorColor": "Black Onyx",
     "vin": "3FMTK2SU1PMA77935",
@@ -1220,8 +1232,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-12-07",
-    "listedDays": 40,
+    "lastSeen": "2026-12-15",
+    "listedDays": 48,
     "priceHistory": [
       {
         "date": "2026-11-02",
@@ -1246,6 +1258,10 @@
       {
         "date": "2026-12-07",
         "price": 31047
+      },
+      {
+        "date": "2026-12-15",
+        "price": 30447
       }
     ],
     "sellerType": "franchise",
@@ -1263,25 +1279,30 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 31245,
-      "expected": 30308,
+      "marketValue": 30787,
+      "expected": 29864,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "cpo": 0.03
       },
-      "dealDelta": 739,
-      "dealPct": 0.0244,
+      "dealDelta": 583,
+      "dealPct": 0.0195,
       "rating": "fair",
-      "dealScore": 0.5,
+      "dealScore": 0.75,
       "basis": "pooled",
       "cohortN": 4,
       "confidence": 0.4,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 40,
-        "cohortMedianDaysListed": 44,
-        "negotiability": "medium"
+        "listedDays": 48,
+        "cohortMedianDaysListed": 48,
+        "priceDrop": {
+          "total": 502,
+          "pct": -0.0162,
+          "drops": 4
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -1399,14 +1420,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 31893,
-      "expected": 31414,
+      "marketValue": 31406,
+      "expected": 30935,
       "adjustments": {
         "owners": -0.015
       },
-      "dealDelta": 1495,
-      "dealPct": 0.0476,
-      "rating": "fair",
+      "dealDelta": 1974,
+      "dealPct": 0.0638,
+      "rating": "high",
       "dealScore": 0.0,
       "basis": "pooled",
       "cohortN": 4,
@@ -1414,7 +1435,7 @@
       "ratingConfident": false,
       "signals": {
         "listedDays": 47,
-        "cohortMedianDaysListed": 44,
+        "cohortMedianDaysListed": 48,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -1531,13 +1552,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24713,
-      "expected": 24343,
+      "marketValue": 24546,
+      "expected": 24178,
       "adjustments": {
         "owners": -0.015
       },
-      "dealDelta": 861,
-      "dealPct": 0.0354,
+      "dealDelta": 1026,
+      "dealPct": 0.0424,
       "rating": "fair",
       "dealScore": 0.25,
       "basis": "pooled",
@@ -1546,7 +1567,7 @@
       "ratingConfident": false,
       "signals": {
         "listedDays": 89,
-        "cohortMedianDaysListed": 44,
+        "cohortMedianDaysListed": 48,
         "priceDrop": {
           "total": 300,
           "pct": -0.0118,
@@ -1662,13 +1683,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 31417,
-      "expected": 31731,
+      "marketValue": 30951,
+      "expected": 31261,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -2035,
-      "dealPct": -0.0641,
+      "dealDelta": -1565,
+      "dealPct": -0.0501,
       "rating": "good",
       "dealScore": 0.75,
       "basis": "pooled",
@@ -1677,7 +1698,7 @@
       "ratingConfident": false,
       "signals": {
         "listedDays": 42,
-        "cohortMedianDaysListed": 44,
+        "cohortMedianDaysListed": 48,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -1726,10 +1747,10 @@
     "series": "Premium 4dr Hatchback (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2023,
     "mileage": 22101,
-    "price": 27604,
+    "price": 25504,
     "priceBasis": "listing",
     "dealer": "ALM Ford Marietta",
     "dealerId": "d_1bd625e0ea7fbcf7",
@@ -1755,8 +1776,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-12-07",
-    "listedDays": 96,
+    "lastSeen": "2026-12-15",
+    "listedDays": 104,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -1769,6 +1790,10 @@
       {
         "date": "2026-11-23",
         "price": 27604
+      },
+      {
+        "date": "2026-12-15",
+        "price": 25504
       }
     ],
     "sellerType": "franchise",
@@ -1787,26 +1812,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29657,
-      "expected": 29212,
+      "marketValue": 29410,
+      "expected": 28969,
       "adjustments": {
         "owners": -0.015
       },
-      "dealDelta": -1608,
-      "dealPct": -0.0551,
-      "rating": "good",
-      "dealScore": 0.87,
+      "dealDelta": -3465,
+      "dealPct": -0.1196,
+      "rating": "great",
+      "dealScore": 0.96,
       "basis": "cohort",
-      "cohortN": 23,
+      "cohortN": 25,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 96,
-        "cohortMedianDaysListed": 45,
+        "listedDays": 104,
+        "cohortMedianDaysListed": 41,
         "priceDrop": {
-          "total": 200,
-          "pct": -0.0072,
-          "drops": 2
+          "total": 2300,
+          "pct": -0.0827,
+          "drops": 3
         },
         "negotiability": "high"
       },
@@ -1877,14 +1902,14 @@
     "series": "Premium 4dr Hatchback (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "0.0L 0Cyl electric",
+    "engine": "0.0L 0Cyl Electric",
     "year": 2023,
     "mileage": 19828,
-    "price": 28704,
+    "price": 26404,
     "priceBasis": "listing",
     "dealer": "ALM Ford Marietta",
     "dealerId": "d_1bd625e0ea7fbcf7",
-    "distanceMi": 20,
+    "distanceMi": 14,
     "state": "GA",
     "city": "Marietta",
     "cpo": "none",
@@ -1906,8 +1931,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-12-07",
-    "listedDays": 96,
+    "lastSeen": "2026-12-15",
+    "listedDays": 104,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -1920,6 +1945,10 @@
       {
         "date": "2026-11-23",
         "price": 28704
+      },
+      {
+        "date": "2026-12-15",
+        "price": 26404
       }
     ],
     "sellerType": "franchise",
@@ -1938,26 +1967,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29821,
-      "expected": 30119,
+      "marketValue": 29579,
+      "expected": 29875,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1415,
-      "dealPct": -0.047,
-      "rating": "fair",
-      "dealScore": 0.826,
+      "dealDelta": -3471,
+      "dealPct": -0.1162,
+      "rating": "great",
+      "dealScore": 1.0,
       "basis": "cohort",
-      "cohortN": 23,
+      "cohortN": 25,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 96,
-        "cohortMedianDaysListed": 45,
+        "listedDays": 104,
+        "cohortMedianDaysListed": 41,
         "priceDrop": {
-          "total": 500,
-          "pct": -0.0171,
-          "drops": 2
+          "total": 2800,
+          "pct": -0.0959,
+          "drops": 3
         },
         "negotiability": "high"
       },
@@ -2031,7 +2060,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-21",
     "lastSeen": "2026-12-07",
     "listedDays": 143,
@@ -2077,22 +2106,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28718,
-      "expected": 29005,
+      "marketValue": 28440,
+      "expected": 28725,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 890,
-      "dealPct": 0.0307,
+      "dealDelta": 1170,
+      "dealPct": 0.0407,
       "rating": "fair",
-      "dealScore": 0.174,
+      "dealScore": 0.16,
       "basis": "cohort",
-      "cohortN": 23,
+      "cohortN": 25,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 143,
-        "cohortMedianDaysListed": 45,
+        "cohortMedianDaysListed": 41,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -2125,7 +2154,8 @@
     ],
     "stock": "PMB03836",
     "trimSearch": "Premium",
-    "powertrainSearch": "electric"
+    "powertrainSearch": "electric",
+    "exitReason": "unseen"
   },
   {
     "id": "api-3fmtk3r49pma60702",
@@ -2141,10 +2171,10 @@
     "series": "Premium 4dr Hatchback (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "electric",
+    "engine": "Electric Motor",
     "year": 2023,
     "mileage": 36550,
-    "price": 28799,
+    "price": 27800,
     "priceBasis": "listing",
     "dealer": "Jim Ellis Chevrolet of Atlanta",
     "dealerId": "d_d8299aa8d7d740a3",
@@ -2170,8 +2200,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-07",
-    "listedDays": 16,
+    "lastSeen": "2026-12-15",
+    "listedDays": 24,
     "priceHistory": [
       {
         "date": "2026-11-30",
@@ -2180,6 +2210,10 @@
       {
         "date": "2026-12-07",
         "price": 28799
+      },
+      {
+        "date": "2026-12-15",
+        "price": 27800
       }
     ],
     "sellerType": "independent",
@@ -2197,26 +2231,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28616,
-      "expected": 28187,
+      "marketValue": 28335,
+      "expected": 27910,
       "adjustments": {
         "owners": -0.015
       },
-      "dealDelta": 612,
-      "dealPct": 0.0217,
+      "dealDelta": -110,
+      "dealPct": -0.004,
       "rating": "fair",
-      "dealScore": 0.261,
+      "dealScore": 0.56,
       "basis": "cohort",
-      "cohortN": 23,
+      "cohortN": 25,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 16,
-        "cohortMedianDaysListed": 45,
+        "listedDays": 24,
+        "cohortMedianDaysListed": 41,
         "priceDrop": {
-          "total": 1995,
-          "pct": -0.0648,
-          "drops": 1
+          "total": 2994,
+          "pct": -0.0972,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -2301,7 +2335,7 @@
     "oneOwner": true,
     "usageType": "Lease",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-07",
     "listedDays": 18,
@@ -2330,23 +2364,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29974,
-      "expected": 30574,
+      "marketValue": 29738,
+      "expected": 30332,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -527,
-      "dealPct": -0.0172,
+      "dealDelta": -285,
+      "dealPct": -0.0094,
       "rating": "fair",
-      "dealScore": 0.565,
+      "dealScore": 0.68,
       "basis": "cohort",
-      "cohortN": 23,
+      "cohortN": 25,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 18,
-        "cohortMedianDaysListed": 45,
+        "cohortMedianDaysListed": 41,
         "priceDrop": {
           "total": 1000,
           "pct": -0.0322,
@@ -2406,7 +2440,8 @@
     ],
     "urlOrigin": "search",
     "trimSearch": "Premium",
-    "powertrainSearch": "electric"
+    "powertrainSearch": "electric",
+    "exitReason": "unseen"
   },
   {
     "id": "api-3fmtk3r49pma80609",
@@ -2497,10 +2532,10 @@
     "series": "Premium 4dr Hatchback (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2023,
     "mileage": 46943,
-    "price": 29047,
+    "price": 28897,
     "priceBasis": "listing",
     "dealer": "Gwinnett Place Ford",
     "dealerId": "d_7def7625dc21fc03",
@@ -2526,12 +2561,16 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-08",
-    "listedDays": 13,
+    "lastSeen": "2026-12-15",
+    "listedDays": 21,
     "priceHistory": [
       {
         "date": "2026-11-30",
         "price": 29047
+      },
+      {
+        "date": "2026-12-15",
+        "price": 28897
       }
     ],
     "sellerType": "franchise",
@@ -2549,23 +2588,28 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27867,
-      "expected": 28146,
+      "marketValue": 27562,
+      "expected": 27838,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 901,
-      "dealPct": 0.032,
+      "dealDelta": 1059,
+      "dealPct": 0.038,
       "rating": "fair",
-      "dealScore": 0.13,
+      "dealScore": 0.24,
       "basis": "cohort",
-      "cohortN": 23,
+      "cohortN": 25,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 13,
-        "cohortMedianDaysListed": 45,
-        "negotiability": "low"
+        "listedDays": 21,
+        "cohortMedianDaysListed": 41,
+        "priceDrop": {
+          "total": 150,
+          "pct": -0.0052,
+          "drops": 1
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -2636,14 +2680,14 @@
     "series": "Premium 4dr Hatchback (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "0.0L 0Cyl electric",
+    "engine": "0.0L 0Cyl Electric",
     "year": 2023,
     "mileage": 18664,
-    "price": 29264,
+    "price": 28664,
     "priceBasis": "listing",
     "dealer": "ALM Ford Marietta",
     "dealerId": "d_1bd625e0ea7fbcf7",
-    "distanceMi": 20,
+    "distanceMi": 14,
     "state": "GA",
     "city": "Marietta",
     "cpo": "none",
@@ -2652,25 +2696,29 @@
     "interiorColor": "Black",
     "vin": "3FMTK3R4XPMA93515",
     "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
-    "url": "https://www.genesismacon.com/inventory/used-2023-ford-mustang-mach-e-premium-rwd-4d-sport-utility-3fmtk3r4xpma93515/",
+    "url": "https://www.almfordmarietta.com/inventory/certified-used-2023-ford-mustang-mach-e-premium-rwd-4-door-suv-3fmtk3r4xpma93515/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3FMTK3R4XPMA93515&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3FMTK3R4XPMA93515-1.jpg",
-    "photoCount": 28,
+    "photoCount": 29,
     "baseMsrp": 46995,
     "squishVin": "3FMTK3R4PM",
     "accidentCount": 1,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Lease",
-    "flagged": true,
+    "usageType": "Personal Use",
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-07",
-    "listedDays": 24,
+    "lastSeen": "2026-12-15",
+    "listedDays": 32,
     "priceHistory": [
       {
         "date": "2026-12-07",
         "price": 29264
+      },
+      {
+        "date": "2026-12-15",
+        "price": 28664
       }
     ],
     "sellerType": "franchise",
@@ -2681,16 +2729,91 @@
     "powertrainConflict": false,
     "plantCountry": "Mexico",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
-    "trimFlagged": true,
+    "trimConfidence": 0.992,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 29666,
+      "expected": 27886,
+      "adjustments": {
+        "accidents": -0.07,
+        "oneOwner": 0.01
+      },
+      "dealDelta": 778,
+      "dealPct": 0.0279,
+      "rating": "fair",
+      "dealScore": 0.28,
+      "basis": "cohort",
+      "cohortN": 25,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 32,
+        "cohortMedianDaysListed": 41,
+        "priceDrop": {
+          "total": 600,
+          "pct": -0.0205,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-12-08"
+    "searchedAt": "2026-12-15",
+    "trimSite": "Premium",
+    "verifyLog": [
+      {
+        "date": "2026-12-15",
+        "how": "search",
+        "tier": "site",
+        "host": "almfordmarietta.com",
+        "trim": "Premium",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": 27420
+      },
+      {
+        "date": "2026-12-15",
+        "how": "search",
+        "tier": "search",
+        "host": "almhyundai.com",
+        "trim": "Premium",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 18664,
+        "price": null
+      },
+      {
+        "date": "2026-12-15",
+        "how": "search",
+        "tier": "search",
+        "host": "hyundaiathens.com",
+        "trim": "Premium",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-15",
+        "how": "search",
+        "tier": "search",
+        "host": "almnissanjacksonville.com",
+        "trim": "Premium",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "PMA93515A",
+    "trimSearch": "Premium",
+    "powertrainSearch": "electric"
   },
   {
     "id": "api-3fmtk3r70pma61828",
@@ -2965,23 +3088,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28236,
-      "expected": 28801,
+      "marketValue": 27943,
+      "expected": 28502,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -204,
-      "dealPct": -0.0071,
+      "dealDelta": 95,
+      "dealPct": 0.0033,
       "rating": "fair",
-      "dealScore": 0.348,
+      "dealScore": 0.36,
       "basis": "cohort",
-      "cohortN": 23,
+      "cohortN": 25,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 45,
-        "cohortMedianDaysListed": 45,
+        "cohortMedianDaysListed": 41,
         "priceDrop": {
           "total": 352,
           "pct": -0.0122,
@@ -3020,6 +3143,109 @@
     ],
     "trimSearch": "Premium",
     "exitReason": "unseen"
+  },
+  {
+    "id": "api-3fmtk3r73pma64366",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Premium",
+    "trimFeed": "Premium",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Premium 4dr Hatchback w/Prod. End 07/23 (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "Electric",
+    "year": 2023,
+    "mileage": 31611,
+    "price": 28989,
+    "priceBasis": "listing",
+    "dealer": "Angela Krause Ford",
+    "dealerId": "d_6cb382e0201ff7f8",
+    "distanceMi": 20,
+    "state": "GA",
+    "city": "Alpharetta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Grabber Blue Metallic",
+    "interiorColor": "Light Space Gray",
+    "vin": "3FMTK3R73PMA64366",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.angelakrauseford.com/viewdetails/used/3fmtk3r73pma64366/2023-ford-mustang-mach-e-suv",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3FMTK3R73PMA64366&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3FMTK3R73PMA64366-1.jpg",
+    "photoCount": 6,
+    "baseMsrp": 46995,
+    "squishVin": "3FMTK3R7PM",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15",
+    "listedDays": 2,
+    "priceHistory": [
+      {
+        "date": "2026-12-15",
+        "price": 28989
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.935,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 28703,
+      "expected": 28990,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -1,
+      "dealPct": -0.0,
+      "rating": "fair",
+      "dealScore": 0.4,
+      "basis": "cohort",
+      "cohortN": 25,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 2,
+        "cohortMedianDaysListed": 41,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-15",
+    "trimSite": "Premium",
+    "verifyLog": [
+      {
+        "date": "2026-12-15",
+        "how": "search",
+        "tier": "site",
+        "host": "angelakrauseford.com",
+        "trim": "Premium",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": 27795
+      }
+    ],
+    "urlOrigin": "search"
   },
   {
     "id": "api-3fmtk3r74pma75862",
@@ -3062,7 +3288,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-12-07",
     "lastSeen": "2026-12-08",
     "listedDays": 3,
@@ -3087,22 +3313,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30159,
-      "expected": 30461,
+      "marketValue": 29928,
+      "expected": 30228,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -297,
-      "dealPct": -0.0097,
+      "dealDelta": -64,
+      "dealPct": -0.0021,
       "rating": "fair",
-      "dealScore": 0.435,
+      "dealScore": 0.52,
       "basis": "cohort",
-      "cohortN": 23,
+      "cohortN": 25,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 3,
-        "cohortMedianDaysListed": 45,
+        "cohortMedianDaysListed": 41,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -3157,7 +3383,8 @@
     ],
     "urlOrigin": "search",
     "stock": "1",
-    "trimSearch": "Premium"
+    "trimSearch": "Premium",
+    "exitReason": "unseen"
   },
   {
     "id": "api-3fmtk3r76pma67052",
@@ -3229,24 +3456,24 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28721,
-      "expected": 27285,
+      "marketValue": 28444,
+      "expected": 27022,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 726,
-      "dealPct": 0.0266,
+      "dealDelta": 989,
+      "dealPct": 0.0366,
       "rating": "fair",
-      "dealScore": 0.217,
+      "dealScore": 0.24,
       "basis": "cohort",
-      "cohortN": 23,
+      "cohortN": 25,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 41,
-        "cohortMedianDaysListed": 45,
+        "cohortMedianDaysListed": 41,
         "priceDrop": {
           "total": 2083,
           "pct": -0.0692,
@@ -3362,22 +3589,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27897,
-      "expected": 28176,
+      "marketValue": 27593,
+      "expected": 27869,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 721,
-      "dealPct": 0.0256,
+      "dealDelta": 1028,
+      "dealPct": 0.0369,
       "rating": "fair",
-      "dealScore": 0.217,
+      "dealScore": 0.24,
       "basis": "cohort",
-      "cohortN": 23,
+      "cohortN": 25,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 17,
-        "cohortMedianDaysListed": 45,
+        "cohortMedianDaysListed": 41,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -3637,7 +3864,7 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-21",
     "lastSeen": "2026-12-08",
     "listedDays": 66,
@@ -3671,20 +3898,20 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27015,
-      "expected": 27015,
+      "marketValue": 26683,
+      "expected": 26683,
       "adjustments": {},
-      "dealDelta": -375,
-      "dealPct": -0.0139,
+      "dealDelta": -43,
+      "dealPct": -0.0016,
       "rating": "fair",
-      "dealScore": 0.522,
+      "dealScore": 0.48,
       "basis": "cohort",
-      "cohortN": 23,
+      "cohortN": 25,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 66,
-        "cohortMedianDaysListed": 45,
+        "cohortMedianDaysListed": 41,
         "priceDrop": {
           "total": 150,
           "pct": -0.0056,
@@ -3741,7 +3968,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-3fmtk3r79pma65974",
@@ -3809,23 +4037,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28383,
-      "expected": 28951,
+      "marketValue": 28095,
+      "expected": 28657,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -235,
-      "dealPct": -0.0081,
+      "dealDelta": 59,
+      "dealPct": 0.0021,
       "rating": "fair",
-      "dealScore": 0.391,
+      "dealScore": 0.36,
       "basis": "cohort",
-      "cohortN": 23,
+      "cohortN": 25,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 5,
-        "cohortMedianDaysListed": 45,
+        "cohortMedianDaysListed": 41,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -3923,23 +4151,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28904,
-      "expected": 29482,
+      "marketValue": 28633,
+      "expected": 29205,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -484,
-      "dealPct": -0.0164,
+      "dealDelta": -207,
+      "dealPct": -0.0071,
       "rating": "fair",
-      "dealScore": 0.522,
+      "dealScore": 0.56,
       "basis": "cohort",
-      "cohortN": 23,
+      "cohortN": 25,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 24,
-        "cohortMedianDaysListed": 45,
+        "cohortMedianDaysListed": 41,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -4097,14 +4325,14 @@
     "series": "Premium 4dr Hatchback w/Prod. End 07/23 (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2023,
     "mileage": 37009,
-    "price": 27104,
+    "price": 27004,
     "priceBasis": "listing",
     "dealer": "ALM Ford Marietta",
     "dealerId": "d_1bd625e0ea7fbcf7",
-    "distanceMi": 20,
+    "distanceMi": 14,
     "state": "GA",
     "city": "Marietta",
     "cpo": "none",
@@ -4126,8 +4354,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-12-07",
-    "listedDays": 194,
+    "lastSeen": "2026-12-15",
+    "listedDays": 202,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -4140,6 +4368,10 @@
       {
         "date": "2026-11-23",
         "price": 27104
+      },
+      {
+        "date": "2026-12-15",
+        "price": 27004
       }
     ],
     "sellerType": "franchise",
@@ -4158,26 +4390,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28583,
-      "expected": 28869,
+      "marketValue": 28301,
+      "expected": 28584,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1765,
-      "dealPct": -0.0611,
+      "dealDelta": -1580,
+      "dealPct": -0.0553,
       "rating": "good",
-      "dealScore": 0.957,
+      "dealScore": 0.92,
       "basis": "cohort",
-      "cohortN": 23,
+      "cohortN": 25,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 194,
-        "cohortMedianDaysListed": 45,
+        "listedDays": 202,
+        "cohortMedianDaysListed": 41,
         "priceDrop": {
-          "total": 900,
-          "pct": -0.0321,
-          "drops": 2
+          "total": 1000,
+          "pct": -0.0357,
+          "drops": 3
         },
         "negotiability": "high"
       },
@@ -4225,14 +4457,14 @@
     "series": "Premium 4dr Hatchback w/Prod. End 07/23 (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "0.0L 0Cyl electric",
+    "engine": "0.0L 0Cyl Electric",
     "year": 2023,
     "mileage": 31948,
-    "price": 29010,
+    "price": 27521,
     "priceBasis": "listing",
     "dealer": "Gravity Motor Cars",
     "dealerId": "d_981bf38d3c5be7a2",
-    "distanceMi": 12,
+    "distanceMi": 15,
     "state": "GA",
     "city": "Marietta",
     "cpo": "none",
@@ -4254,8 +4486,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-12-07",
-    "listedDays": 81,
+    "lastSeen": "2026-12-15",
+    "listedDays": 89,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -4284,6 +4516,10 @@
       {
         "date": "2026-12-07",
         "price": 29010
+      },
+      {
+        "date": "2026-12-15",
+        "price": 27521
       }
     ],
     "sellerType": "independent",
@@ -4302,26 +4538,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28948,
-      "expected": 29237,
+      "marketValue": 28678,
+      "expected": 28964,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -227,
-      "dealPct": -0.0078,
+      "dealDelta": -1443,
+      "dealPct": -0.0498,
       "rating": "fair",
-      "dealScore": 0.391,
+      "dealScore": 0.88,
       "basis": "cohort",
-      "cohortN": 23,
+      "cohortN": 25,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 81,
-        "cohortMedianDaysListed": 45,
+        "listedDays": 89,
+        "cohortMedianDaysListed": 41,
         "priceDrop": {
-          "total": 144,
-          "pct": -0.0049,
-          "drops": 4
+          "total": 1633,
+          "pct": -0.056,
+          "drops": 5
         },
         "negotiability": "high"
       },
@@ -4368,13 +4604,13 @@
     "series": "Premium 4dr Hatchback w/Prod. End 07/23 (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2023,
     "mileage": 59650,
     "price": 24999,
     "priceBasis": "listing",
-    "dealer": "1st Choice Autos",
-    "dealerId": "d_a2b79b05d878c80c",
+    "dealer": "1st Choice Automotive Corp.",
+    "dealerId": "d_d4863cdd75186cf4",
     "distanceMi": 12,
     "state": "GA",
     "city": "Smyrna",
@@ -4397,8 +4633,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-12-07",
-    "listedDays": 30,
+    "lastSeen": "2026-12-15",
+    "listedDays": 38,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -4420,23 +4656,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26952,
-      "expected": 25335,
+      "marketValue": 26617,
+      "expected": 25020,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": -336,
-      "dealPct": -0.0132,
+      "dealDelta": -21,
+      "dealPct": -0.0008,
       "rating": "fair",
-      "dealScore": 0.478,
+      "dealScore": 0.44,
       "basis": "cohort",
-      "cohortN": 23,
+      "cohortN": 25,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 30,
-        "cohortMedianDaysListed": 45,
+        "listedDays": 38,
+        "cohortMedianDaysListed": 41,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -4537,22 +4773,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28301,
-      "expected": 28584,
+      "marketValue": 28010,
+      "expected": 28290,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1388,
-      "dealPct": -0.0486,
+      "dealDelta": -1094,
+      "dealPct": -0.0387,
       "rating": "fair",
-      "dealScore": 0.783,
+      "dealScore": 0.8,
       "basis": "cohort",
-      "cohortN": 23,
+      "cohortN": 25,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 22,
-        "cohortMedianDaysListed": 45,
+        "cohortMedianDaysListed": 41,
         "priceDrop": {
           "total": 1300,
           "pct": -0.0456,
@@ -4689,7 +4925,7 @@
     "powertrain": "electric",
     "powertrainFeed": "electric",
     "fuel": "Electric",
-    "series": "Premium 4dr Hatchback AWD (electric DD)",
+    "series": "Premium 4dr Hatchback AWD w/Prod. End 07/23 (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
     "engine": "0.0L 0Cyl electric",
@@ -4721,8 +4957,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-12-07",
-    "listedDays": 197,
+    "lastSeen": "2026-12-15",
+    "listedDays": 205,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -4749,20 +4985,20 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30247,
-      "expected": 30247,
+      "marketValue": 30019,
+      "expected": 30019,
       "adjustments": {},
-      "dealDelta": -797,
-      "dealPct": -0.0263,
+      "dealDelta": -569,
+      "dealPct": -0.0189,
       "rating": "fair",
-      "dealScore": 0.739,
+      "dealScore": 0.76,
       "basis": "cohort",
-      "cohortN": 23,
+      "cohortN": 25,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 197,
-        "cohortMedianDaysListed": 45,
+        "listedDays": 205,
+        "cohortMedianDaysListed": 41,
         "priceDrop": {
           "total": 400,
           "pct": -0.0134,
@@ -4843,7 +5079,7 @@
     "oneOwner": false,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-12-07",
     "listedDays": 41,
@@ -4888,22 +5124,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26563,
-      "expected": 26164,
+      "marketValue": 26216,
+      "expected": 25822,
       "adjustments": {
         "owners": -0.015
       },
-      "dealDelta": -620,
-      "dealPct": -0.0237,
+      "dealDelta": -278,
+      "dealPct": -0.0108,
       "rating": "fair",
-      "dealScore": 0.696,
+      "dealScore": 0.64,
       "basis": "cohort",
-      "cohortN": 23,
+      "cohortN": 25,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 41,
-        "cohortMedianDaysListed": 45,
+        "cohortMedianDaysListed": 41,
         "priceDrop": {
           "total": 2281,
           "pct": -0.082,
@@ -4941,7 +5177,8 @@
     ],
     "urlOrigin": "search",
     "stock": "PMA50765T",
-    "trimSearch": "Premium"
+    "trimSearch": "Premium",
+    "exitReason": "unseen"
   },
   {
     "id": "api-3fmtk3su5pma59069",
@@ -4954,10 +5191,10 @@
     "powertrain": "electric",
     "powertrainFeed": "electric",
     "fuel": "Electric",
-    "series": "Premium 4dr Hatchback AWD (electric DD)",
+    "series": "Premium 4dr Hatchback AWD w/Prod. End 07/23 (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2023,
     "mileage": 30119,
     "price": 29490,
@@ -4986,8 +5223,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-12-07",
-    "listedDays": 73,
+    "lastSeen": "2026-12-15",
+    "listedDays": 81,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -5030,22 +5267,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29079,
-      "expected": 28643,
+      "marketValue": 28814,
+      "expected": 28381,
       "adjustments": {
         "owners": -0.015
       },
-      "dealDelta": 847,
-      "dealPct": 0.0296,
+      "dealDelta": 1109,
+      "dealPct": 0.0391,
       "rating": "fair",
-      "dealScore": 0.217,
+      "dealScore": 0.2,
       "basis": "cohort",
-      "cohortN": 23,
+      "cohortN": 25,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 73,
-        "cohortMedianDaysListed": 45,
+        "listedDays": 81,
+        "cohortMedianDaysListed": 41,
         "priceDrop": {
           "total": 2807,
           "pct": -0.0869,
@@ -5172,22 +5409,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27988,
-      "expected": 28268,
+      "marketValue": 27687,
+      "expected": 27963,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 2386,
-      "dealPct": 0.0844,
+      "dealDelta": 2691,
+      "dealPct": 0.0962,
       "rating": "high",
-      "dealScore": 0.043,
+      "dealScore": 0.04,
       "basis": "cohort",
-      "cohortN": 23,
+      "cohortN": 25,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 47,
-        "cohortMedianDaysListed": 45,
+        "cohortMedianDaysListed": 41,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -5307,22 +5544,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29881,
-      "expected": 30179,
+      "marketValue": 29641,
+      "expected": 29937,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 3704,
-      "dealPct": 0.1227,
+      "dealDelta": 3946,
+      "dealPct": 0.1318,
       "rating": "overpriced",
       "dealScore": 0.0,
       "basis": "cohort",
-      "cohortN": 23,
+      "cohortN": 25,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 47,
-        "cohortMedianDaysListed": 45,
+        "cohortMedianDaysListed": 41,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -5377,13 +5614,13 @@
     "powertrain": "electric",
     "powertrainFeed": "electric",
     "fuel": "Electric",
-    "series": "Premium 4dr Hatchback AWD (electric DD)",
+    "series": "Premium 4dr Hatchback AWD w/Prod. End 07/23 (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
     "engine": "0.0L 0Cyl Electric",
     "year": 2023,
     "mileage": 27954,
-    "price": 27976,
+    "price": 31065,
     "priceBasis": "listing",
     "dealer": "Bella Nissan of Union City",
     "dealerId": "d_0f6a65de8b3a0b75",
@@ -5409,8 +5646,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-12-07",
-    "listedDays": 48,
+    "lastSeen": "2026-12-15",
+    "listedDays": 56,
     "priceHistory": [
       {
         "date": "2026-11-02",
@@ -5423,6 +5660,10 @@
       {
         "date": "2026-11-30",
         "price": 27976
+      },
+      {
+        "date": "2026-12-15",
+        "price": 31065
       }
     ],
     "sellerType": "independent",
@@ -5440,26 +5681,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29235,
-      "expected": 29820,
+      "marketValue": 28975,
+      "expected": 29554,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -1844,
-      "dealPct": -0.0618,
-      "rating": "good",
-      "dealScore": 1.0,
+      "dealDelta": 1511,
+      "dealPct": 0.0511,
+      "rating": "high",
+      "dealScore": 0.12,
       "basis": "cohort",
-      "cohortN": 23,
+      "cohortN": 25,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 48,
-        "cohortMedianDaysListed": 45,
+        "listedDays": 56,
+        "cohortMedianDaysListed": 41,
         "priceDrop": {
-          "total": 4118,
-          "pct": -0.1283,
+          "total": 1029,
+          "pct": -0.0321,
           "drops": 2
         },
         "negotiability": "high"
@@ -5605,15 +5846,15 @@
     "powertrain": "electric",
     "powertrainFeed": "electric",
     "fuel": "Electric",
-    "series": "GT 4dr Hatchback AWD (electric DD)",
+    "series": "GT 4dr Hatchback AWD w/Prod. End 07/23 (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "0.0L 0Cyl electric",
+    "engine": "0.0L 0Cyl Electric",
     "year": 2023,
     "mileage": 32122,
     "price": 32091,
     "priceBasis": "listing",
-    "dealer": "Calavan Chrysler Dodge Jeep Ram West",
+    "dealer": "Calavan Chrysler Dodge Jeep RAM",
     "dealerId": "d_36ef2a496176e521",
     "distanceMi": 12,
     "state": "GA",
@@ -5633,12 +5874,12 @@
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Lease",
+    "usageType": "Personal Use",
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-12-07",
-    "listedDays": 69,
+    "lastSeen": "2026-12-15",
+    "listedDays": 78,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -5669,22 +5910,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32091,
-      "expected": 32412,
+      "marketValue": 32086,
+      "expected": 32407,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -321,
-      "dealPct": -0.0099,
+      "dealDelta": -316,
+      "dealPct": -0.0097,
       "rating": "fair",
-      "dealScore": 0.429,
+      "dealScore": 0.571,
       "basis": "cohort",
       "cohortN": 7,
       "confidence": 0.792,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 69,
-        "cohortMedianDaysListed": 10,
+        "listedDays": 78,
+        "cohortMedianDaysListed": 13,
         "priceDrop": {
           "total": 2899,
           "pct": -0.0829,
@@ -5788,23 +6029,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33624,
-      "expected": 34297,
+      "marketValue": 33608,
+      "expected": 34280,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -348,
-      "dealPct": -0.0101,
+      "dealDelta": -331,
+      "dealPct": -0.0097,
       "rating": "fair",
-      "dealScore": 0.429,
+      "dealScore": 0.571,
       "basis": "cohort",
       "cohortN": 7,
       "confidence": 0.792,
       "ratingConfident": true,
       "signals": {
         "listedDays": 10,
-        "cohortMedianDaysListed": 10,
+        "cohortMedianDaysListed": 13,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -5893,22 +6134,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 36569,
-      "expected": 36935,
+      "marketValue": 36532,
+      "expected": 36897,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 63,
-      "dealPct": 0.0017,
+      "dealDelta": 101,
+      "dealPct": 0.0027,
       "rating": "fair",
-      "dealScore": 0.286,
+      "dealScore": 0.429,
       "basis": "cohort",
       "cohortN": 7,
       "confidence": 0.792,
       "ratingConfident": true,
       "signals": {
         "listedDays": 4,
-        "cohortMedianDaysListed": 10,
+        "cohortMedianDaysListed": 13,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -5963,13 +6204,13 @@
     "powertrain": "electric",
     "powertrainFeed": "electric",
     "fuel": "Electric",
-    "series": "GT 4dr Hatchback AWD (electric DD)",
+    "series": "GT 4dr Hatchback AWD w/Prod. End 07/23 (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2023,
     "mileage": 27446,
-    "price": 31991,
+    "price": 33067,
     "priceBasis": "listing",
     "dealer": "Ocean Mazda Roswell",
     "dealerId": "d_fec5956f85e7458a",
@@ -5995,12 +6236,16 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-08",
-    "listedDays": 5,
+    "lastSeen": "2026-12-15",
+    "listedDays": 13,
     "priceHistory": [
       {
         "date": "2026-12-07",
         "price": 31991
+      },
+      {
+        "date": "2026-12-15",
+        "price": 33067
       }
     ],
     "sellerType": "independent",
@@ -6018,22 +6263,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33167,
-      "expected": 32669,
+      "marketValue": 33154,
+      "expected": 32657,
       "adjustments": {
         "owners": -0.015
       },
-      "dealDelta": -678,
-      "dealPct": -0.0208,
+      "dealDelta": 410,
+      "dealPct": 0.0126,
       "rating": "fair",
-      "dealScore": 0.857,
+      "dealScore": 0.429,
       "basis": "cohort",
       "cohortN": 7,
       "confidence": 0.792,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 5,
-        "cohortMedianDaysListed": 10,
+        "listedDays": 13,
+        "cohortMedianDaysListed": 13,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -6078,7 +6323,7 @@
     "powertrain": "electric",
     "powertrainFeed": "electric",
     "fuel": "Electric",
-    "series": "GT 4dr Hatchback AWD (electric DD)",
+    "series": "GT 4dr Hatchback AWD w/Prod. End 07/23 (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
     "engine": "Electric",
@@ -6091,8 +6336,8 @@
     "distanceMi": 24,
     "state": "GA",
     "city": "Conyers",
-    "cpo": "unknown",
-    "cpoFeed": true,
+    "cpo": "none",
+    "cpoFeed": false,
     "exteriorColor": "Cyber Orange Metallic Tricoat",
     "interiorColor": "Gray/Metallic",
     "vin": "3FMTK4SX3PMA19248",
@@ -6100,7 +6345,7 @@
     "url": "https://www.courtesyatlanta.com/used-Conyers-2023-Ford-Mustang+Mach+E-GT+AWD-3FMTK4SX3PMA19248",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3FMTK4SX3PMA19248&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3FMTK4SX3PMA19248-1.jpg",
-    "photoCount": 10,
+    "photoCount": 45,
     "baseMsrp": 59995,
     "squishVin": "3FMTK4SXPM",
     "accidentCount": 0,
@@ -6110,8 +6355,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-08",
-    "listedDays": 12,
+    "lastSeen": "2026-12-15",
+    "listedDays": 20,
     "priceHistory": [
       {
         "date": "2026-11-30",
@@ -6137,14 +6382,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28140,
-      "expected": 28703,
+      "marketValue": 28163,
+      "expected": 28445,
       "adjustments": {
-        "oneOwner": 0.01,
-        "cpo": 0.01
+        "oneOwner": 0.01
       },
-      "dealDelta": 4386,
-      "dealPct": 0.1528,
+      "dealDelta": 4644,
+      "dealPct": 0.1633,
       "rating": "overpriced",
       "dealScore": 0.143,
       "basis": "cohort",
@@ -6152,8 +6396,8 @@
       "confidence": 0.792,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 12,
-        "cohortMedianDaysListed": 10,
+        "listedDays": 20,
+        "cohortMedianDaysListed": 13,
         "priceDrop": {
           "total": 664,
           "pct": -0.0197,
@@ -6227,15 +6471,15 @@
     "powertrain": "electric",
     "powertrainFeed": "electric",
     "fuel": "Electric",
-    "series": "GT 4dr Hatchback AWD (electric DD)",
+    "series": "GT 4dr Hatchback AWD w/Prod. End 07/23 (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric Motor",
     "year": 2023,
     "mileage": 43672,
     "price": 29063,
     "priceBasis": "listing",
-    "dealer": "Wade Ford Pre Owned Vehicle Center",
+    "dealer": "Wade Ford",
     "dealerId": "d_48862a787c39f9d1",
     "distanceMi": 11,
     "state": "GA",
@@ -6255,12 +6499,12 @@
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Lease",
+    "usageType": "Personal Use",
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-07",
-    "listedDays": 12,
+    "lastSeen": "2026-12-15",
+    "listedDays": 20,
     "priceHistory": [
       {
         "date": "2026-11-30",
@@ -6286,22 +6530,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29434,
-      "expected": 29728,
+      "marketValue": 29447,
+      "expected": 29742,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -665,
-      "dealPct": -0.0224,
+      "dealDelta": -679,
+      "dealPct": -0.0228,
       "rating": "fair",
-      "dealScore": 0.714,
+      "dealScore": 0.857,
       "basis": "cohort",
       "cohortN": 7,
       "confidence": 0.792,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 12,
-        "cohortMedianDaysListed": 10,
+        "listedDays": 20,
+        "cohortMedianDaysListed": 13,
         "priceDrop": {
           "total": 368,
           "pct": -0.0125,
@@ -6374,13 +6618,13 @@
     "powertrain": "electric",
     "powertrainFeed": "electric",
     "fuel": "Electric",
-    "series": "GT 4dr Hatchback AWD (electric DD)",
+    "series": "GT 4dr Hatchback AWD w/Prod. End 07/23 (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2023,
     "mileage": 16470,
-    "price": 36905,
+    "price": 36619,
     "priceBasis": "listing",
     "dealer": "Mercedes-Benz of Buckhead",
     "dealerId": "d_985d1d4fcadb2164",
@@ -6396,7 +6640,7 @@
     "url": "https://www.mercedesofbuckhead.com/inventory/used-2023-ford-mustang-mach-e-gt-awd-sport-utility-3fmtk4sx9pma55249/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3FMTK4SX9PMA55249&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3FMTK4SX9PMA55249-1.jpg",
-    "photoCount": 3,
+    "photoCount": 32,
     "baseMsrp": 59995,
     "squishVin": "3FMTK4SXPM",
     "accidentCount": 0,
@@ -6406,12 +6650,16 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-08",
-    "listedDays": 2,
+    "lastSeen": "2026-12-15",
+    "listedDays": 10,
     "priceHistory": [
       {
         "date": "2026-12-07",
         "price": 36905
+      },
+      {
+        "date": "2026-12-15",
+        "price": 36619
       }
     ],
     "sellerType": "independent",
@@ -6429,13 +6677,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 35692,
-      "expected": 36049,
+      "marketValue": 35661,
+      "expected": 36018,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 856,
-      "dealPct": 0.0237,
+      "dealDelta": 601,
+      "dealPct": 0.0167,
       "rating": "fair",
       "dealScore": 0.286,
       "basis": "cohort",
@@ -6443,9 +6691,14 @@
       "confidence": 0.792,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 2,
-        "cohortMedianDaysListed": 10,
-        "negotiability": "low"
+        "listedDays": 10,
+        "cohortMedianDaysListed": 13,
+        "priceDrop": {
+          "total": 286,
+          "pct": -0.0077,
+          "drops": 1
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },

@@ -40,7 +40,7 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-12-07",
     "listedDays": 40,
@@ -65,11 +65,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 31453,
-      "expected": 31453,
+      "marketValue": 31301,
+      "expected": 31301,
       "adjustments": {},
-      "dealDelta": -3453,
-      "dealPct": -0.1098,
+      "dealDelta": -3301,
+      "dealPct": -0.1055,
       "rating": "great",
       "dealScore": 1.0,
       "basis": "msrp_curve",
@@ -78,7 +78,7 @@
       "ratingConfident": false,
       "signals": {
         "listedDays": 40,
-        "cohortMedianDaysListed": 38,
+        "cohortMedianDaysListed": 42,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -131,7 +131,8 @@
         "price": null
       }
     ],
-    "powertrainSearch": "electric"
+    "powertrainSearch": "electric",
+    "exitReason": "unseen"
   },
   {
     "id": "api-kmukb4saxru022025",
@@ -176,8 +177,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-12-07",
-    "listedDays": 37,
+    "lastSeen": "2026-12-15",
+    "listedDays": 45,
     "priceHistory": [
       {
         "date": "2026-11-02",
@@ -199,13 +200,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30641,
-      "expected": 30948,
+      "marketValue": 30643,
+      "expected": 30950,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": 448,
-      "dealPct": 0.0145,
+      "dealDelta": 446,
+      "dealPct": 0.0144,
       "rating": "fair",
       "dealScore": 0.5,
       "basis": "msrp_curve",
@@ -213,8 +214,8 @@
       "confidence": 0.204,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 37,
-        "cohortMedianDaysListed": 38,
+        "listedDays": 45,
+        "cohortMedianDaysListed": 42,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -301,8 +302,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-12-07",
-    "listedDays": 37,
+    "lastSeen": "2026-12-15",
+    "listedDays": 45,
     "priceHistory": [
       {
         "date": "2026-11-02",
@@ -324,13 +325,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 35574,
-      "expected": 35929,
+      "marketValue": 35596,
+      "expected": 35952,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": 1167,
-      "dealPct": 0.0325,
+      "dealDelta": 1144,
+      "dealPct": 0.0318,
       "rating": "fair",
       "dealScore": 0.5,
       "basis": "msrp_curve",
@@ -338,8 +339,8 @@
       "confidence": 0.204,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 37,
-        "cohortMedianDaysListed": 29,
+        "listedDays": 45,
+        "cohortMedianDaysListed": 37,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -400,9 +401,9 @@
     "engine": "Electric",
     "year": 2024,
     "mileage": 10181,
-    "price": 34396,
+    "price": 33987,
     "priceBasis": "listing",
-    "dealer": "EchoPark Automotive Atlanta",
+    "dealer": "EchoPark Automotive Atlanta (Duluth)",
     "dealerId": "d_bb9c5094e1906d91",
     "distanceMi": 21,
     "state": "GA",
@@ -426,12 +427,16 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-08",
-    "listedDays": 21,
+    "lastSeen": "2026-12-15",
+    "listedDays": 29,
     "priceHistory": [
       {
         "date": "2026-12-07",
         "price": 34396
+      },
+      {
+        "date": "2026-12-15",
+        "price": 33987
       }
     ],
     "sellerType": "independent",
@@ -449,13 +454,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 36214,
-      "expected": 36577,
+      "marketValue": 36115,
+      "expected": 36477,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -2181,
-      "dealPct": -0.0596,
+      "dealDelta": -2490,
+      "dealPct": -0.0682,
       "rating": "good",
       "dealScore": 1.0,
       "basis": "msrp_curve",
@@ -463,9 +468,14 @@
       "confidence": 0.204,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 21,
-        "cohortMedianDaysListed": 29,
-        "negotiability": "medium"
+        "listedDays": 29,
+        "cohortMedianDaysListed": 37,
+        "priceDrop": {
+          "total": 409,
+          "pct": -0.0119,
+          "drops": 1
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -562,13 +572,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 44224,
-      "expected": 44666,
+      "marketValue": 44138,
+      "expected": 44579,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": -1870,
-      "dealPct": -0.0419,
+      "dealDelta": -1783,
+      "dealPct": -0.04,
       "rating": "fair",
       "dealScore": 1.0,
       "basis": "pooled",
@@ -694,13 +704,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 42932,
-      "expected": 43361,
+      "marketValue": 42969,
+      "expected": 43399,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 1515,
-      "dealPct": 0.0349,
+      "dealDelta": 1477,
+      "dealPct": 0.034,
       "rating": "fair",
       "dealScore": 0.0,
       "basis": "pooled",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08",
+  "generatedAt": "2026-12-15",
   "bands": {
     "great": -0.1,
     "good": -0.05,
@@ -11,18 +11,18 @@
       "year": 2024,
       "trim": "EX",
       "powertrain": "electric",
-      "n": 6,
+      "n": 7,
       "mileageRange": [
         9840,
         28995
       ],
       "theilSen": {
-        "slope": -0.0224,
-        "intercept": 25623.41
+        "slope": 0.0595,
+        "intercept": 23272.51
       },
       "ols": {
-        "slope": -0.0576,
-        "intercept": 25932.41
+        "slope": 0.0661,
+        "intercept": 22403.14
       },
       "parentKey": "EX|electric",
       "msrp": 50400
@@ -37,12 +37,12 @@
         53333
       ],
       "theilSen": {
-        "slope": -0.0631,
-        "intercept": 28899.77
+        "slope": -0.0223,
+        "intercept": 27341.65
       },
       "ols": {
-        "slope": -0.0673,
-        "intercept": 29060.31
+        "slope": -0.0365,
+        "intercept": 27686.12
       },
       "parentKey": "Touring|electric",
       "msrp": 54700
@@ -57,12 +57,12 @@
         60313
       ],
       "theilSen": {
-        "slope": -0.0996,
-        "intercept": 33154.5
+        "slope": -0.0903,
+        "intercept": 32326.64
       },
       "ols": {
-        "slope": -0.1044,
-        "intercept": 32477.7
+        "slope": -0.0817,
+        "intercept": 31657.7
       },
       "parentKey": "Elite|electric",
       "msrp": 57900
@@ -91,12 +91,12 @@
         27709
       ],
       "theilSen": {
-        "slope": -0.5019,
-        "intercept": 35323.41
+        "slope": -0.2511,
+        "intercept": 31247.81
       },
       "ols": {
-        "slope": -0.272,
-        "intercept": 33244.52
+        "slope": -0.2431,
+        "intercept": 31517.03
       },
       "parentKey": "Touring|electric",
       "msrp": 54700
@@ -132,16 +132,16 @@
   },
   "parents": {
     "EX|electric": {
-      "slope": -0.0413,
-      "intercept": 26151.21
+      "slope": -0.0087,
+      "intercept": 24625.09
     },
     "Touring|electric": {
-      "slope": -0.1843,
-      "intercept": 31943.99
+      "slope": -0.1375,
+      "intercept": 29944.2
     },
     "Elite|electric": {
-      "slope": -0.0996,
-      "intercept": 33199.46
+      "slope": -0.0903,
+      "intercept": 32738.57
     }
   },
   "depreciation": {
@@ -149,18 +149,18 @@
       {
         "year": 2024,
         "age": 2,
-        "medianMileage": 21282,
-        "marketValue": 25147,
+        "medianMileage": 18597,
+        "marketValue": 24379,
         "msrp": 50400,
-        "retained": 0.499
+        "retained": 0.484
       },
       {
         "year": 2025,
         "age": 1,
         "medianMileage": 6179,
-        "marketValue": 30646,
+        "marketValue": 29775,
         "msrp": 50400,
-        "retained": 0.608
+        "retained": 0.591
       }
     ],
     "Touring|electric": [
@@ -168,25 +168,25 @@
         "year": 2024,
         "age": 2,
         "medianMileage": 21825,
-        "marketValue": 27523,
+        "marketValue": 26854,
         "msrp": 54700,
-        "retained": 0.503
+        "retained": 0.491
       },
       {
         "year": 2025,
         "age": 1,
         "medianMileage": 9131,
-        "marketValue": 30139,
+        "marketValue": 27852,
         "msrp": 54700,
-        "retained": 0.551
+        "retained": 0.509
       },
       {
         "year": 2026,
         "age": 0,
         "medianMileage": 7609,
-        "marketValue": 33128,
+        "marketValue": 32928,
         "msrp": 44200,
-        "retained": 0.75
+        "retained": 0.745
       }
     ],
     "Elite|electric": [
@@ -194,17 +194,17 @@
         "year": 2024,
         "age": 2,
         "medianMileage": 18565,
-        "marketValue": 31306,
+        "marketValue": 30650,
         "msrp": 57900,
-        "retained": 0.541
+        "retained": 0.529
       },
       {
         "year": 2026,
         "age": 0,
         "medianMileage": 7413,
-        "marketValue": 34800,
+        "marketValue": 34309,
         "msrp": 50400,
-        "retained": 0.69
+        "retained": 0.681
       }
     ]
   }
