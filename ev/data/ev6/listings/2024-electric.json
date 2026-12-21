@@ -13,13 +13,13 @@
     "series": "Wind 4dr SUV (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "Electric",
+    "engine": "electric",
     "year": 2024,
     "mileage": 27816,
-    "price": 23997,
+    "price": 23987,
     "priceBasis": "listing",
     "dealer": "EchoPark Automotive Atlanta (Duluth)",
-    "dealerId": "d_bb9c5094e1906d91",
+    "dealerId": "d_41569f38e974ad87",
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
@@ -42,12 +42,16 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-15",
-    "listedDays": 13,
+    "lastSeen": "2026-12-21",
+    "listedDays": 19,
     "priceHistory": [
       {
         "date": "2026-12-15",
         "price": 23997
+      },
+      {
+        "date": "2026-12-21",
+        "price": 23987
       }
     ],
     "sellerType": "independent",
@@ -65,23 +69,28 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23997,
-      "expected": 24237,
+      "marketValue": 24949,
+      "expected": 25198,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -240,
-      "dealPct": -0.0099,
+      "dealDelta": -1211,
+      "dealPct": -0.0481,
       "rating": "fair",
-      "dealScore": 0.571,
+      "dealScore": 0.75,
       "basis": "cohort",
-      "cohortN": 7,
-      "confidence": 0.792,
+      "cohortN": 8,
+      "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 13,
-        "cohortMedianDaysListed": 14,
-        "negotiability": "low"
+        "listedDays": 19,
+        "cohortMedianDaysListed": 20,
+        "priceDrop": {
+          "total": 10,
+          "pct": -0.0004,
+          "drops": 1
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -178,22 +187,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25282,
-      "expected": 25535,
+      "marketValue": 25927,
+      "expected": 26186,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 2463,
-      "dealPct": 0.0964,
+      "dealDelta": 1812,
+      "dealPct": 0.0692,
       "rating": "high",
-      "dealScore": 0.286,
+      "dealScore": 0.25,
       "basis": "cohort",
-      "cohortN": 7,
-      "confidence": 0.792,
+      "cohortN": 8,
+      "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
         "listedDays": 31,
-        "cohortMedianDaysListed": 14,
+        "cohortMedianDaysListed": 20,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -320,23 +329,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27087,
-      "expected": 27629,
+      "marketValue": 27299,
+      "expected": 27845,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -542,
-      "dealPct": -0.0196,
+      "dealDelta": -758,
+      "dealPct": -0.0272,
       "rating": "fair",
-      "dealScore": 0.714,
+      "dealScore": 0.625,
       "basis": "cohort",
-      "cohortN": 7,
-      "confidence": 0.792,
+      "cohortN": 8,
+      "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
         "listedDays": 37,
-        "cohortMedianDaysListed": 14,
+        "cohortMedianDaysListed": 20,
         "priceDrop": {
           "total": 2000,
           "pct": -0.0688,
@@ -430,7 +439,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-12-15",
     "lastSeen": "2026-12-15",
     "listedDays": 6,
@@ -457,7 +466,8 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-15"
+    "searchedAt": "2026-12-15",
+    "exitReason": "unseen"
   },
   {
     "id": "api-kndc34la4r5620110",
@@ -525,22 +535,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24746,
-      "expected": 24994,
+      "marketValue": 25519,
+      "expected": 25774,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1498,
-      "dealPct": -0.0599,
+      "dealDelta": -2278,
+      "dealPct": -0.0884,
       "rating": "good",
-      "dealScore": 0.857,
+      "dealScore": 0.875,
       "basis": "cohort",
-      "cohortN": 7,
-      "confidence": 0.792,
+      "cohortN": 8,
+      "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
         "listedDays": 6,
-        "cohortMedianDaysListed": 14,
+        "cohortMedianDaysListed": 20,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -590,9 +600,9 @@
     "engine": "Other",
     "year": 2024,
     "mileage": 17449,
-    "price": 24105,
+    "price": 24072,
     "priceBasis": "listing",
-    "dealer": "Nalley KIA",
+    "dealer": "Nalley Kia",
     "dealerId": "d_9bbdd0489fe70682",
     "distanceMi": 17,
     "state": "GA",
@@ -616,8 +626,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-12-15",
-    "listedDays": 35,
+    "lastSeen": "2026-12-21",
+    "listedDays": 41,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -638,6 +648,10 @@
       {
         "date": "2026-12-15",
         "price": 24105
+      },
+      {
+        "date": "2026-12-21",
+        "price": 24072
       }
     ],
     "sellerType": "franchise",
@@ -655,15 +669,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23955,
-      "expected": 22757,
+      "marketValue": 23937,
+      "expected": 22740,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 1348,
-      "dealPct": 0.0592,
+      "dealDelta": 1332,
+      "dealPct": 0.0586,
       "rating": "high",
       "dealScore": 0.5,
       "basis": "pooled",
@@ -671,12 +685,12 @@
       "confidence": 0.4,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 35,
-        "cohortMedianDaysListed": 23,
+        "listedDays": 41,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
-          "total": 1382,
-          "pct": -0.0542,
-          "drops": 2
+          "total": 1415,
+          "pct": -0.0555,
+          "drops": 3
         },
         "negotiability": "high"
       },
@@ -712,6 +726,143 @@
     "trimSearch": "Light Long Range"
   },
   {
+    "id": "api-kndc34la5r5205443",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Wind",
+    "trimFeed": "Wind",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Wind 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "Electric Motor",
+    "year": 2024,
+    "mileage": 56778,
+    "price": 22689,
+    "priceBasis": "listing",
+    "dealer": "Five Star Ford Stone Mountain",
+    "dealerId": "d_54c42e6c0971ca74",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Snellville",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Blue",
+    "interiorColor": "Black",
+    "vin": "KNDC34LA5R5205443",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.fivestartoyotaofmilledgeville.com/vehicle/Used/2024/Kia/EV6/KNDC34LA5R5205443/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KNDC34LA5R5205443&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KNDC34LA5R5205443-1.jpg",
+    "photoCount": 2,
+    "baseMsrp": 48700,
+    "squishVin": "KNDC34LAR5",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21",
+    "listedDays": 2,
+    "priceHistory": [
+      {
+        "date": "2026-12-21",
+        "price": 22689
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.992,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 20990,
+      "expected": 20990,
+      "adjustments": {},
+      "dealDelta": 1699,
+      "dealPct": 0.081,
+      "rating": "high",
+      "dealScore": 0.375,
+      "basis": "cohort",
+      "cohortN": 8,
+      "confidence": 0.833,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 2,
+        "cohortMedianDaysListed": 20,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-21",
+    "trimSite": "Wind",
+    "powertrainSite": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-21",
+        "how": "search",
+        "tier": "site",
+        "host": "fivestartoyotaofmilledgeville.com",
+        "trim": "Wind",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-21",
+        "how": "search",
+        "tier": "search",
+        "host": "lafayettegmcin.com",
+        "trim": "Wind",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 56778,
+        "price": null
+      },
+      {
+        "date": "2026-12-21",
+        "how": "search",
+        "tier": "search",
+        "host": "en.bidfax.info",
+        "trim": "Light",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-21",
+        "how": "search",
+        "tier": "search",
+        "host": "mercedesbenzofflorence.com",
+        "trim": "Wind",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "trimSearch": "Wind",
+    "powertrainSearch": "electric"
+  },
+  {
     "id": "api-kndc34la5r5614073",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -728,9 +879,9 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2024,
     "mileage": 70258,
-    "price": 18359,
+    "price": 19359,
     "priceBasis": "listing",
-    "dealer": "AX Auto",
+    "dealer": "Ax Auto",
     "dealerId": "d_031af96d91f26968",
     "distanceMi": 5,
     "state": "GA",
@@ -754,12 +905,16 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-15",
-    "listedDays": 13,
+    "lastSeen": "2026-12-21",
+    "listedDays": 19,
     "priceHistory": [
       {
         "date": "2026-12-07",
         "price": 18359
+      },
+      {
+        "date": "2026-12-21",
+        "price": 19359
       }
     ],
     "sellerType": "independent",
@@ -777,21 +932,21 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 16369,
-      "expected": 16369,
+      "marketValue": 19147,
+      "expected": 19147,
       "adjustments": {},
-      "dealDelta": 1990,
-      "dealPct": 0.1216,
-      "rating": "overpriced",
-      "dealScore": 0.429,
+      "dealDelta": 212,
+      "dealPct": 0.0111,
+      "rating": "fair",
+      "dealScore": 0.5,
       "basis": "cohort",
-      "cohortN": 7,
-      "confidence": 0.792,
+      "cohortN": 8,
+      "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 13,
-        "cohortMedianDaysListed": 14,
-        "negotiability": "low"
+        "listedDays": 19,
+        "cohortMedianDaysListed": 20,
+        "negotiability": "medium"
       },
       "trust": "verified"
     },
@@ -889,13 +1044,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23463,
-      "expected": 23697,
+      "marketValue": 23437,
+      "expected": 23672,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -87,
-      "dealPct": -0.0037,
+      "dealDelta": -62,
+      "dealPct": -0.0026,
       "rating": "fair",
       "dealScore": 0.5,
       "basis": "pooled",
@@ -904,7 +1059,7 @@
       "ratingConfident": false,
       "signals": {
         "listedDays": 11,
-        "cohortMedianDaysListed": 23,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
           "total": 1018,
           "pct": -0.0413,
@@ -974,7 +1129,7 @@
     "oneOwner": false,
     "usageType": "Personal Use",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-21",
     "lastSeen": "2026-12-15",
     "listedDays": 123,
@@ -1026,7 +1181,8 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-15"
+    "searchedAt": "2026-12-15",
+    "exitReason": "unseen"
   },
   {
     "id": "api-kndc34la6r5620948",
@@ -1045,7 +1201,7 @@
     "engine": "Other",
     "year": 2024,
     "mileage": 19460,
-    "price": 25106,
+    "price": 23889,
     "priceBasis": "listing",
     "dealer": "Kia of Alpharetta",
     "dealerId": "d_0bdad7242290f461",
@@ -1071,8 +1227,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-15",
-    "listedDays": 20,
+    "lastSeen": "2026-12-21",
+    "listedDays": 26,
     "priceHistory": [
       {
         "date": "2026-11-30",
@@ -1085,6 +1241,10 @@
       {
         "date": "2026-12-15",
         "price": 25106
+      },
+      {
+        "date": "2026-12-21",
+        "price": 23889
       }
     ],
     "sellerType": "franchise",
@@ -1104,7 +1264,7 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-15"
+    "searchedAt": "2026-12-21"
   },
   {
     "id": "api-kndc34la7r5178536",
@@ -1191,13 +1351,13 @@
     "series": "Light Long Range 4dr SUV (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "Electric",
+    "engine": "electric",
     "year": 2024,
     "mileage": 19250,
-    "price": 22987,
+    "price": 22677,
     "priceBasis": "listing",
     "dealer": "EchoPark Automotive Atlanta (Duluth)",
-    "dealerId": "d_bb9c5094e1906d91",
+    "dealerId": "d_41569f38e974ad87",
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
@@ -1220,8 +1380,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-12-15",
-    "listedDays": 36,
+    "lastSeen": "2026-12-21",
+    "listedDays": 42,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -1242,6 +1402,10 @@
       {
         "date": "2026-12-15",
         "price": 22987
+      },
+      {
+        "date": "2026-12-21",
+        "price": 22677
       }
     ],
     "sellerType": "independent",
@@ -1259,26 +1423,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23747,
-      "expected": 23985,
+      "marketValue": 23726,
+      "expected": 23963,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -998,
-      "dealPct": -0.0416,
-      "rating": "fair",
+      "dealDelta": -1286,
+      "dealPct": -0.0537,
+      "rating": "good",
       "dealScore": 1.0,
       "basis": "pooled",
       "cohortN": 4,
       "confidence": 0.4,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 36,
-        "cohortMedianDaysListed": 23,
+        "listedDays": 42,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
-          "total": 1010,
-          "pct": -0.0421,
-          "drops": 2
+          "total": 1320,
+          "pct": -0.055,
+          "drops": 3
         },
         "negotiability": "high"
       },
@@ -1360,12 +1524,12 @@
     "series": "Light Long Range 4dr SUV (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "Electric",
+    "engine": "Electric Motor",
     "year": 2024,
     "mileage": 15648,
     "price": 23204,
     "priceBasis": "listing",
-    "dealer": "ALM KIA South",
+    "dealer": "Alm Kia South",
     "dealerId": "d_525e1e1bc608ea3a",
     "distanceMi": 15,
     "state": "GA",
@@ -1389,8 +1553,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-15",
-    "listedDays": 26,
+    "lastSeen": "2026-12-21",
+    "listedDays": 32,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -1420,13 +1584,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 22986,
-      "expected": 23216,
+      "marketValue": 23095,
+      "expected": 23326,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -12,
-      "dealPct": -0.0005,
+      "dealDelta": -122,
+      "dealPct": -0.0052,
       "rating": "fair",
       "dealScore": 0.333,
       "basis": "pooled",
@@ -1434,8 +1598,8 @@
       "confidence": 0.375,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 26,
-        "cohortMedianDaysListed": 26,
+        "listedDays": 32,
+        "cohortMedianDaysListed": 32,
         "priceDrop": {
           "total": 500,
           "pct": -0.0211,
@@ -1572,20 +1736,20 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 22714,
-      "expected": 22714,
+      "marketValue": 23973,
+      "expected": 23973,
       "adjustments": {},
-      "dealDelta": -274,
-      "dealPct": -0.012,
-      "rating": "fair",
-      "dealScore": 0.571,
+      "dealDelta": -1533,
+      "dealPct": -0.0639,
+      "rating": "good",
+      "dealScore": 0.75,
       "basis": "cohort",
-      "cohortN": 7,
-      "confidence": 0.792,
+      "cohortN": 8,
+      "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
         "listedDays": 102,
-        "cohortMedianDaysListed": 14,
+        "cohortMedianDaysListed": 20,
         "priceDrop": {
           "total": 1208,
           "pct": -0.0511,
@@ -1664,15 +1828,15 @@
     "engine": "Electric",
     "year": 2024,
     "mileage": 19947,
-    "price": 26795,
+    "price": 26595,
     "priceBasis": "listing",
     "dealer": "Ed Voyles Kia",
     "dealerId": "d_d08b6269bf2b4f38",
     "distanceMi": 12,
     "state": "GA",
     "city": "Smyrna",
-    "cpo": "none",
-    "cpoFeed": false,
+    "cpo": "unknown",
+    "cpoFeed": true,
     "exteriorColor": "Gray",
     "interiorColor": "Black",
     "vin": "KNDC34LAXR5219211",
@@ -1690,8 +1854,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-15",
-    "listedDays": 14,
+    "lastSeen": "2026-12-21",
+    "listedDays": 20,
     "priceHistory": [
       {
         "date": "2026-12-07",
@@ -1700,6 +1864,10 @@
       {
         "date": "2026-12-15",
         "price": 26795
+      },
+      {
+        "date": "2026-12-21",
+        "price": 26595
       }
     ],
     "sellerType": "franchise",
@@ -1717,24 +1885,25 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25411,
-      "expected": 23887,
+      "marketValue": 26025,
+      "expected": 24723,
       "adjustments": {
         "accidents": -0.07,
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": 2908,
-      "dealPct": 0.1218,
-      "rating": "overpriced",
-      "dealScore": 0.143,
+      "dealDelta": 1872,
+      "dealPct": 0.0757,
+      "rating": "high",
+      "dealScore": 0.125,
       "basis": "cohort",
-      "cohortN": 7,
-      "confidence": 0.792,
+      "cohortN": 8,
+      "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 14,
-        "cohortMedianDaysListed": 14,
-        "negotiability": "low"
+        "listedDays": 20,
+        "cohortMedianDaysListed": 20,
+        "negotiability": "medium"
       },
       "trust": "verified"
     },
@@ -1850,13 +2019,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26651,
-      "expected": 26918,
+      "marketValue": 26639,
+      "expected": 26906,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": 73,
-      "dealPct": 0.0027,
+      "dealDelta": 85,
+      "dealPct": 0.0032,
       "rating": "fair",
       "dealScore": 0.0,
       "basis": "pooled",
@@ -1865,7 +2034,7 @@
       "ratingConfident": false,
       "signals": {
         "listedDays": 24,
-        "cohortMedianDaysListed": 26,
+        "cohortMedianDaysListed": 32,
         "priceDrop": {
           "total": 2999,
           "pct": -0.1,
@@ -1983,13 +2152,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 22373,
-      "expected": 22597,
+      "marketValue": 22502,
+      "expected": 22727,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -797,
-      "dealPct": -0.0353,
+      "dealDelta": -927,
+      "dealPct": -0.0408,
       "rating": "fair",
       "dealScore": 1.0,
       "basis": "pooled",
@@ -1998,7 +2167,7 @@
       "ratingConfident": false,
       "signals": {
         "listedDays": 79,
-        "cohortMedianDaysListed": 26,
+        "cohortMedianDaysListed": 32,
         "priceDrop": {
           "total": 2000,
           "pct": -0.084,
@@ -2059,9 +2228,9 @@
     "engine": "Other",
     "year": 2024,
     "mileage": 14636,
-    "price": 27345,
+    "price": 27072,
     "priceBasis": "listing",
-    "dealer": "Nalley KIA",
+    "dealer": "Nalley Kia",
     "dealerId": "d_9bbdd0489fe70682",
     "distanceMi": 17,
     "state": "GA",
@@ -2085,12 +2254,16 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-15",
-    "listedDays": 2,
+    "lastSeen": "2026-12-21",
+    "listedDays": 8,
     "priceHistory": [
       {
         "date": "2026-12-15",
         "price": 27345
+      },
+      {
+        "date": "2026-12-21",
+        "price": 27072
       }
     ],
     "sellerType": "franchise",
@@ -2108,24 +2281,29 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24280,
-      "expected": 24765,
+      "marketValue": 24267,
+      "expected": 24752,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 2580,
-      "dealPct": 0.1042,
-      "rating": "overpriced",
+      "dealDelta": 2320,
+      "dealPct": 0.0937,
+      "rating": "high",
       "dealScore": 0.25,
       "basis": "pooled",
       "cohortN": 4,
       "confidence": 0.4,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 2,
-        "cohortMedianDaysListed": 23,
-        "negotiability": "low"
+        "listedDays": 8,
+        "cohortMedianDaysListed": 26,
+        "priceDrop": {
+          "total": 273,
+          "pct": -0.01,
+          "drops": 1
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -2530,15 +2708,15 @@
     "engine": "Other",
     "year": 2024,
     "mileage": 15672,
-    "price": 29525,
+    "price": 28348,
     "priceBasis": "listing",
     "dealer": "Kia of Alpharetta",
     "dealerId": "d_0bdad7242290f461",
     "distanceMi": 21,
     "state": "GA",
     "city": "Alpharetta",
-    "cpo": "none",
-    "cpoFeed": false,
+    "cpo": "unknown",
+    "cpoFeed": true,
     "exteriorColor": "White",
     "interiorColor": "Black",
     "vin": "KNDC44LA0R5225080",
@@ -2556,8 +2734,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-15",
-    "listedDays": 9,
+    "lastSeen": "2026-12-21",
+    "listedDays": 15,
     "priceHistory": [
       {
         "date": "2026-12-07",
@@ -2566,6 +2744,10 @@
       {
         "date": "2026-12-15",
         "price": 29525
+      },
+      {
+        "date": "2026-12-21",
+        "price": 28348
       }
     ],
     "sellerType": "franchise",
@@ -2576,8 +2758,8 @@
     "powertrainConflict": false,
     "plantCountry": "South Korea",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
+    "trimConfidence": 0.772,
+    "trimVerifiedBy": "search",
     "trimFlagged": true,
     "trimConflict": false,
     "comboConflict": false,
@@ -2585,7 +2767,21 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-15"
+    "searchedAt": "2026-12-21",
+    "trimSearch": "GT-Line",
+    "verifyLog": [
+      {
+        "date": "2026-12-21",
+        "how": "search",
+        "tier": "search",
+        "host": "jacksonautomotive.com",
+        "trim": "GT-Line",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-kndc44la1r5223435",
@@ -2604,7 +2800,7 @@
     "engine": "Electric Motor",
     "year": 2024,
     "mileage": 34898,
-    "price": 29190,
+    "price": 29989,
     "priceBasis": "listing",
     "dealer": "Jim Ellis Kia of Kennesaw",
     "dealerId": "d_1b8ed951babf1982",
@@ -2630,8 +2826,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-12-15",
-    "listedDays": 32,
+    "lastSeen": "2026-12-21",
+    "listedDays": 38,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -2648,6 +2844,10 @@
       {
         "date": "2026-12-15",
         "price": 29190
+      },
+      {
+        "date": "2026-12-21",
+        "price": 29989
       }
     ],
     "sellerType": "franchise",
@@ -2665,13 +2865,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28684,
-      "expected": 28971,
+      "marketValue": 28876,
+      "expected": 29165,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": 219,
-      "dealPct": 0.0076,
+      "dealDelta": 824,
+      "dealPct": 0.0283,
       "rating": "fair",
       "dealScore": 0.5,
       "basis": "cohort",
@@ -2679,14 +2879,9 @@
       "confidence": 0.75,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 32,
-        "cohortMedianDaysListed": 31,
-        "priceDrop": {
-          "total": 1,
-          "pct": -0.0,
-          "drops": 1
-        },
-        "negotiability": "high"
+        "listedDays": 38,
+        "cohortMedianDaysListed": 34,
+        "negotiability": "medium"
       },
       "trust": "verified"
     },
@@ -2774,13 +2969,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28949,
-      "expected": 29238,
+      "marketValue": 28767,
+      "expected": 29054,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1042,
-      "dealPct": -0.0356,
+      "dealDelta": -858,
+      "dealPct": -0.0295,
       "rating": "fair",
       "dealScore": 0.833,
       "basis": "cohort",
@@ -2789,7 +2984,7 @@
       "ratingConfident": true,
       "signals": {
         "listedDays": 19,
-        "cohortMedianDaysListed": 31,
+        "cohortMedianDaysListed": 34,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -2976,22 +3171,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28934,
-      "expected": 29223,
+      "marketValue": 28773,
+      "expected": 29061,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 289,
-      "dealPct": 0.0099,
+      "dealDelta": 451,
+      "dealPct": 0.0155,
       "rating": "fair",
-      "dealScore": 0.333,
+      "dealScore": 0.5,
       "basis": "cohort",
       "cohortN": 6,
       "confidence": 0.75,
       "ratingConfident": true,
       "signals": {
         "listedDays": 30,
-        "cohortMedianDaysListed": 31,
+        "cohortMedianDaysListed": 34,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -3044,7 +3239,7 @@
     "engine": "Electric Motor",
     "year": 2024,
     "mileage": 51863,
-    "price": 28190,
+    "price": 28989,
     "priceBasis": "listing",
     "dealer": "Jim Ellis Kia of Kennesaw",
     "dealerId": "d_1b8ed951babf1982",
@@ -3070,8 +3265,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-12-15",
-    "listedDays": 32,
+    "lastSeen": "2026-12-21",
+    "listedDays": 38,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -3084,6 +3279,10 @@
       {
         "date": "2026-12-15",
         "price": 28190
+      },
+      {
+        "date": "2026-12-21",
+        "price": 28989
       }
     ],
     "sellerType": "franchise",
@@ -3101,25 +3300,25 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28351,
-      "expected": 28634,
+      "marketValue": 29014,
+      "expected": 29304,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": -444,
-      "dealPct": -0.0155,
+      "dealDelta": -315,
+      "dealPct": -0.0107,
       "rating": "fair",
-      "dealScore": 0.667,
+      "dealScore": 0.833,
       "basis": "cohort",
       "cohortN": 6,
       "confidence": 0.75,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 32,
-        "cohortMedianDaysListed": 31,
+        "listedDays": 38,
+        "cohortMedianDaysListed": 34,
         "priceDrop": {
-          "total": 1001,
-          "pct": -0.0343,
+          "total": 202,
+          "pct": -0.0069,
           "drops": 1
         },
         "negotiability": "high"
@@ -3230,14 +3429,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28733,
-      "expected": 27009,
+      "marketValue": 28856,
+      "expected": 27125,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 2253,
-      "dealPct": 0.0834,
+      "dealDelta": 2137,
+      "dealPct": 0.0788,
       "rating": "high",
       "dealScore": 0.167,
       "basis": "cohort",
@@ -3246,7 +3445,7 @@
       "ratingConfident": true,
       "signals": {
         "listedDays": 44,
-        "cohortMedianDaysListed": 31,
+        "cohortMedianDaysListed": 34,
         "priceDrop": {
           "total": 3335,
           "pct": -0.1023,
@@ -3288,6 +3487,76 @@
     "exitReason": "unseen"
   },
   {
+    "id": "api-kndc4dlc4r5166245",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "GT-Line",
+    "trimFeed": "GT-Line",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "GT-Line 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "Other",
+    "year": 2024,
+    "mileage": 53920,
+    "price": 26991,
+    "priceBasis": "listing",
+    "dealer": "Calavan Kia West",
+    "dealerId": "d_272d7497fd7a5047",
+    "distanceMi": 12,
+    "state": "GA",
+    "city": "Lithia Springs",
+    "cpo": "unknown",
+    "cpoFeed": true,
+    "exteriorColor": "Steel Matte Gray",
+    "interiorColor": "Black",
+    "vin": "KNDC4DLC4R5166245",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. CPO per source.",
+    "url": "https://newtonkia.cms.dealer.com/certified/Kia/2024-Kia-EV6-86ac6737ac18081d725f84a9db9b88c7.htm",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KNDC4DLC4R5166245&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KNDC4DLC4R5166245-1.jpg",
+    "photoCount": 10,
+    "baseMsrp": 57600,
+    "squishVin": "KNDC4DLCR5",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21",
+    "listedDays": 3,
+    "priceHistory": [
+      {
+        "date": "2026-12-21",
+        "price": 26991
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.35,
+    "trimVerifiedBy": "feed",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-21"
+  },
+  {
     "id": "api-kndc4dlc9r5209641",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -3304,7 +3573,7 @@
     "engine": "Other",
     "year": 2024,
     "mileage": 11590,
-    "price": 33445,
+    "price": 31642,
     "priceBasis": "listing",
     "dealer": "Kia of Alpharetta",
     "dealerId": "d_0bdad7242290f461",
@@ -3330,8 +3599,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-15",
-    "listedDays": 20,
+    "lastSeen": "2026-12-21",
+    "listedDays": 26,
     "priceHistory": [
       {
         "date": "2026-11-30",
@@ -3344,6 +3613,10 @@
       {
         "date": "2026-12-15",
         "price": 33445
+      },
+      {
+        "date": "2026-12-21",
+        "price": 31642
       }
     ],
     "sellerType": "franchise",
@@ -3361,15 +3634,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29142,
-      "expected": 27685,
+      "marketValue": 28687,
+      "expected": 27252,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 5760,
-      "dealPct": 0.2081,
+      "dealDelta": 4390,
+      "dealPct": 0.1611,
       "rating": "overpriced",
       "dealScore": 0.167,
       "basis": "cohort",
@@ -3377,8 +3650,8 @@
       "confidence": 0.75,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 20,
-        "cohortMedianDaysListed": 31,
+        "listedDays": 26,
+        "cohortMedianDaysListed": 34,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -3574,14 +3847,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 35640,
-      "expected": 35997,
+      "marketValue": 35288,
+      "expected": 35641,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -2007,
-      "dealPct": -0.0557,
-      "rating": "good",
+      "dealDelta": -1651,
+      "dealPct": -0.0463,
+      "rating": "fair",
       "dealScore": 0.0,
       "basis": "msrp_curve",
       "cohortN": 1,

@@ -13,14 +13,14 @@
     "series": "2LT 4dr Hatchback (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "FWD",
-    "engine": "Electric",
+    "engine": "electric",
     "year": 2022,
     "mileage": 73001,
-    "price": 17164,
+    "price": 15920,
     "priceBasis": "listing",
     "dealer": "ALM Marietta",
     "dealerId": "d_39a6548d0a86387c",
-    "distanceMi": 14,
+    "distanceMi": 12,
     "state": "GA",
     "city": "Marietta",
     "cpo": "none",
@@ -42,8 +42,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-15",
-    "listedDays": 27,
+    "lastSeen": "2026-12-21",
+    "listedDays": 33,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -60,6 +60,10 @@
       {
         "date": "2026-12-15",
         "price": 17164
+      },
+      {
+        "date": "2026-12-21",
+        "price": 15920
       }
     ],
     "sellerType": "independent",
@@ -77,12 +81,28 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "basis": "none",
+      "marketValue": 16190,
+      "expected": 16352,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -432,
+      "dealPct": -0.0264,
+      "rating": "fair",
+      "dealScore": 1.0,
+      "basis": "msrp_curve",
       "cohortN": 1,
+      "confidence": 0.19,
+      "ratingConfident": false,
       "signals": {
-        "listedDays": 27,
-        "cohortMedianDaysListed": 27,
-        "negotiability": "medium"
+        "listedDays": 33,
+        "cohortMedianDaysListed": 33,
+        "priceDrop": {
+          "total": 1000,
+          "pct": -0.0591,
+          "drops": 2
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },

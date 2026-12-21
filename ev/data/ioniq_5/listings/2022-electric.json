@@ -74,22 +74,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20789,
-      "expected": 20996,
+      "marketValue": 20671,
+      "expected": 20878,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -61,
-      "dealPct": -0.0029,
+      "dealDelta": 57,
+      "dealPct": 0.0027,
       "rating": "fair",
-      "dealScore": 0.625,
+      "dealScore": 0.375,
       "basis": "cohort",
       "cohortN": 8,
       "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
         "listedDays": 82,
-        "cohortMedianDaysListed": 48,
+        "cohortMedianDaysListed": 51,
         "priceDrop": {
           "total": 1062,
           "pct": -0.0483,
@@ -169,7 +169,7 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-12-15",
     "listedDays": 50,
@@ -202,11 +202,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 16008,
-      "expected": 16008,
+      "marketValue": 16029,
+      "expected": 16029,
       "adjustments": {},
-      "dealDelta": -8,
-      "dealPct": -0.0005,
+      "dealDelta": -29,
+      "dealPct": -0.0018,
       "rating": "fair",
       "dealScore": 0.625,
       "basis": "cohort",
@@ -215,7 +215,7 @@
       "ratingConfident": true,
       "signals": {
         "listedDays": 50,
-        "cohortMedianDaysListed": 48,
+        "cohortMedianDaysListed": 51,
         "priceDrop": {
           "total": 1000,
           "pct": -0.0588,
@@ -262,7 +262,8 @@
         "price": null
       }
     ],
-    "powertrainSearch": "electric"
+    "powertrainSearch": "electric",
+    "exitReason": "unseen"
   },
   {
     "id": "api-km8km4ae4nu054959",
@@ -307,8 +308,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-12-15",
-    "listedDays": 40,
+    "lastSeen": "2026-12-21",
+    "listedDays": 46,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -334,11 +335,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 16991,
-      "expected": 16991,
+      "marketValue": 16983,
+      "expected": 16983,
       "adjustments": {},
-      "dealDelta": -991,
-      "dealPct": -0.0583,
+      "dealDelta": -983,
+      "dealPct": -0.0579,
       "rating": "good",
       "dealScore": 0.875,
       "basis": "cohort",
@@ -346,8 +347,8 @@
       "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 40,
-        "cohortMedianDaysListed": 48,
+        "listedDays": 46,
+        "cohortMedianDaysListed": 51,
         "priceDrop": {
           "total": 500,
           "pct": -0.0303,
@@ -415,11 +416,11 @@
     "fuel": "Electric",
     "series": "SE 4dr SUV (electric DD)",
     "transmission": "Direct Drive",
-    "drivetrain": "RWD",
-    "engine": "electric",
+    "drivetrain": "FWD",
+    "engine": "ELECTRIC",
     "year": 2022,
     "mileage": 55958,
-    "price": 18700,
+    "price": 19749,
     "priceBasis": "listing",
     "dealer": "VC Cars Gwinnett",
     "dealerId": "d_553e6638aa79596a",
@@ -445,8 +446,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-12-15",
-    "listedDays": 89,
+    "lastSeen": "2026-12-21",
+    "listedDays": 95,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -463,6 +464,10 @@
       {
         "date": "2026-11-23",
         "price": 18700
+      },
+      {
+        "date": "2026-12-21",
+        "price": 19749
       }
     ],
     "sellerType": "independent",
@@ -481,27 +486,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 17502,
-      "expected": 17677,
+      "marketValue": 17479,
+      "expected": 17654,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 1023,
-      "dealPct": 0.0579,
-      "rating": "high",
-      "dealScore": 0.375,
+      "dealDelta": 2095,
+      "dealPct": 0.1187,
+      "rating": "overpriced",
+      "dealScore": 0.25,
       "basis": "cohort",
       "cohortN": 8,
       "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 89,
-        "cohortMedianDaysListed": 48,
-        "priceDrop": {
-          "total": 1049,
-          "pct": -0.0531,
-          "drops": 2
-        },
+        "listedDays": 95,
+        "cohortMedianDaysListed": 51,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -626,11 +626,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 17416,
-      "expected": 17416,
+      "marketValue": 17396,
+      "expected": 17396,
       "adjustments": {},
-      "dealDelta": -916,
-      "dealPct": -0.0526,
+      "dealDelta": -896,
+      "dealPct": -0.0515,
       "rating": "good",
       "dealScore": 0.75,
       "basis": "cohort",
@@ -639,7 +639,7 @@
       "ratingConfident": true,
       "signals": {
         "listedDays": 24,
-        "cohortMedianDaysListed": 48,
+        "cohortMedianDaysListed": 51,
         "priceDrop": {
           "total": 500,
           "pct": -0.0294,
@@ -692,10 +692,10 @@
     "series": "SE 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric Motor",
     "year": 2022,
-    "mileage": 49159,
-    "price": 22875,
+    "mileage": 49365,
+    "price": 18875,
     "priceBasis": "listing",
     "dealer": "Carvilla",
     "dealerId": "d_d1b1a05ac2cd3504",
@@ -721,8 +721,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-12-15",
-    "listedDays": 132,
+    "lastSeen": "2026-12-21",
+    "listedDays": 138,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -747,6 +747,10 @@
       {
         "date": "2026-12-07",
         "price": 22875
+      },
+      {
+        "date": "2026-12-21",
+        "price": 18875
       }
     ],
     "sellerType": "independent",
@@ -765,14 +769,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 18324,
-      "expected": 16308,
+      "marketValue": 18253,
+      "expected": 16246,
       "adjustments": {
         "accidents": -0.07,
         "owners": -0.04
       },
-      "dealDelta": 6567,
-      "dealPct": 0.4027,
+      "dealDelta": 2629,
+      "dealPct": 0.1619,
       "rating": "overpriced",
       "dealScore": 0.125,
       "basis": "cohort",
@@ -780,8 +784,13 @@
       "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 132,
-        "cohortMedianDaysListed": 48,
+        "listedDays": 138,
+        "cohortMedianDaysListed": 51,
+        "priceDrop": {
+          "total": 2001,
+          "pct": -0.0959,
+          "drops": 5
+        },
         "negotiability": "high"
       },
       "trust": "verified"
@@ -850,10 +859,10 @@
     "series": "SE 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric Motor",
     "year": 2022,
     "mileage": 62857,
-    "price": 18239,
+    "price": 17942,
     "priceBasis": "listing",
     "dealer": "BMW of Gwinnett Place",
     "dealerId": "d_8cf789a59f93fc69",
@@ -879,8 +888,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-15",
-    "listedDays": 14,
+    "lastSeen": "2026-12-21",
+    "listedDays": 20,
     "priceHistory": [
       {
         "date": "2026-12-07",
@@ -889,6 +898,10 @@
       {
         "date": "2026-12-15",
         "price": 18239
+      },
+      {
+        "date": "2026-12-21",
+        "price": 17942
       }
     ],
     "sellerType": "independent",
@@ -906,24 +919,24 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 16667,
-      "expected": 16667,
+      "marketValue": 16669,
+      "expected": 16669,
       "adjustments": {},
-      "dealDelta": 1572,
-      "dealPct": 0.0943,
+      "dealDelta": 1273,
+      "dealPct": 0.0764,
       "rating": "high",
-      "dealScore": 0.25,
+      "dealScore": 0.375,
       "basis": "cohort",
       "cohortN": 8,
       "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 14,
-        "cohortMedianDaysListed": 48,
+        "listedDays": 20,
+        "cohortMedianDaysListed": 51,
         "priceDrop": {
-          "total": 200,
-          "pct": -0.0108,
-          "drops": 1
+          "total": 497,
+          "pct": -0.027,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -991,8 +1004,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-12-15",
-    "listedDays": 46,
+    "lastSeen": "2026-12-21",
+    "listedDays": 52,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -1022,10 +1035,10 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 16742,
-      "expected": 16742,
+      "marketValue": 16741,
+      "expected": 16741,
       "adjustments": {},
-      "dealDelta": 8,
+      "dealDelta": 9,
       "dealPct": 0.0005,
       "rating": "fair",
       "dealScore": 0.5,
@@ -1034,8 +1047,8 @@
       "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 46,
-        "cohortMedianDaysListed": 48,
+        "listedDays": 52,
+        "cohortMedianDaysListed": 51,
         "priceDrop": {
           "total": 1250,
           "pct": -0.0694,
@@ -1128,7 +1141,7 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-12-15",
     "lastSeen": "2026-12-15",
     "listedDays": 6,
@@ -1153,11 +1166,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21195,
-      "expected": 21195,
+      "marketValue": 21108,
+      "expected": 21108,
       "adjustments": {},
-      "dealDelta": -3445,
-      "dealPct": -0.1625,
+      "dealDelta": -3358,
+      "dealPct": -0.1591,
       "rating": "great",
       "dealScore": 1.0,
       "basis": "msrp_curve",
@@ -1198,7 +1211,92 @@
       }
     ],
     "urlOrigin": "search",
-    "trimSearch": "SEL"
+    "trimSearch": "SEL",
+    "exitReason": "unseen"
+  },
+  {
+    "id": "api-km8kn4ae9nu109628",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Limited",
+    "trimFeed": "SEL",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "SEL 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": null,
+    "engine": "0Cyl electric",
+    "year": 2022,
+    "mileage": 50188,
+    "price": 22990,
+    "priceBasis": "listing",
+    "dealer": "Carvana",
+    "dealerId": null,
+    "distanceMi": 5,
+    "state": "GA",
+    "city": "Atlanta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "White",
+    "interiorColor": "Black",
+    "vin": "KM8KN4AE9NU109628",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.carvana.com/vehicle/4935799",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?partner=CVN_0&vin=KM8KN4AE9NU109628",
+    "primaryImage": "https://retail.photos.vin/KM8KN4AE9NU109628-1.jpg",
+    "photoCount": 5,
+    "baseMsrp": 46250,
+    "squishVin": "KM8KN4AENU",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21",
+    "listedDays": 30,
+    "priceHistory": [
+      {
+        "date": "2026-12-21",
+        "price": 22990
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.65,
+    "trimVerifiedBy": "search",
+    "trimFlagged": true,
+    "trimConflict": true,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-21",
+    "trimSearch": "Limited",
+    "verifyLog": [
+      {
+        "date": "2026-12-21",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "Limited",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-km8krdaf0nu089718",
@@ -1266,12 +1364,12 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 22259,
-      "expected": 22259,
+      "marketValue": 22060,
+      "expected": 22060,
       "adjustments": {},
-      "dealDelta": -1259,
-      "dealPct": -0.0566,
-      "rating": "good",
+      "dealDelta": -1060,
+      "dealPct": -0.0481,
+      "rating": "fair",
       "dealScore": 0.5,
       "basis": "pooled",
       "cohortN": 2,
@@ -1453,8 +1551,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-15",
-    "listedDays": 31,
+    "lastSeen": "2026-12-21",
+    "listedDays": 37,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -1469,8 +1567,8 @@
     "powertrainConflict": false,
     "plantCountry": "South Korea",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
+    "trimConfidence": 0.772,
+    "trimVerifiedBy": "search",
     "trimFlagged": true,
     "trimConflict": false,
     "comboConflict": false,
@@ -1478,7 +1576,22 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-15"
+    "searchedAt": "2026-12-21",
+    "trimSearch": "Limited",
+    "powertrainSearch": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-21",
+        "how": "search",
+        "tier": "search",
+        "host": "usedelectricvehicles.com",
+        "trim": "Limited",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 4887,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-km8krdaf6nu064497",
@@ -1546,11 +1659,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 19706,
-      "expected": 19706,
+      "marketValue": 19886,
+      "expected": 19886,
       "adjustments": {},
-      "dealDelta": 1794,
-      "dealPct": 0.091,
+      "dealDelta": 1614,
+      "dealPct": 0.0811,
       "rating": "high",
       "dealScore": 0.0,
       "basis": "pooled",

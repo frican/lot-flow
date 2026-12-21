@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15",
+  "generatedAt": "2026-12-21",
   "bands": {
     "great": -0.1,
     "good": -0.05,
@@ -7,6 +7,20 @@
     "high": 0.1
   },
   "cohorts": {
+    "2017|Premier|electric": {
+      "year": 2017,
+      "trim": "Premier",
+      "powertrain": "electric",
+      "n": 1,
+      "mileageRange": [
+        61268,
+        61268
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Premier|electric",
+      "msrp": 40905
+    },
     "2021|Premier|electric": {
       "year": 2021,
       "trim": "Premier",
@@ -39,17 +53,67 @@
       "year": 2023,
       "trim": "1LT",
       "powertrain": "electric",
-      "n": 1,
+      "n": 3,
       "mileageRange": [
-        47001,
-        47001
+        12993,
+        49155
       ],
-      "theilSen": null,
-      "ols": null,
+      "theilSen": {
+        "slope": -0.0827,
+        "intercept": 23065.03
+      },
+      "ols": {
+        "slope": -0.0979,
+        "intercept": 23225.1
+      },
       "parentKey": "1LT|electric",
       "msrp": 26500
     }
   },
-  "parents": {},
-  "depreciation": {}
+  "parents": {
+    "1LT|electric": {
+      "slope": -0.0827,
+      "intercept": 23065.03
+    }
+  },
+  "depreciation": {
+    "Premier|electric": [
+      {
+        "year": 2017,
+        "age": 9,
+        "medianMileage": 61268,
+        "marketValue": 14301,
+        "msrp": 40905,
+        "retained": 0.35
+      },
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 78799,
+        "marketValue": 16692,
+        "msrp": 41700,
+        "retained": 0.4
+      }
+    ],
+    "2LT|electric": [
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 73001,
+        "marketValue": 16190,
+        "msrp": 34200,
+        "retained": 0.473
+      }
+    ],
+    "1LT|electric": [
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 47001,
+        "marketValue": 19176,
+        "msrp": 26500,
+        "retained": 0.724
+      }
+    ]
+  }
 }

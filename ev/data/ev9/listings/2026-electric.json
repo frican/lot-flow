@@ -257,13 +257,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 35876,
-      "expected": 36235,
+      "marketValue": 36125,
+      "expected": 36486,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 756,
-      "dealPct": 0.0209,
+      "dealDelta": 505,
+      "dealPct": 0.0138,
       "rating": "fair",
       "dealScore": 0.0,
       "basis": "msrp_curve",
@@ -366,7 +366,7 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-12-15",
     "lastSeen": "2026-12-15",
     "listedDays": 14,
@@ -391,11 +391,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33929,
-      "expected": 33929,
+      "marketValue": 33933,
+      "expected": 33933,
       "adjustments": {},
-      "dealDelta": 3071,
-      "dealPct": 0.0905,
+      "dealDelta": 3067,
+      "dealPct": 0.0904,
       "rating": "high",
       "dealScore": 0.5,
       "basis": "pooled",
@@ -436,7 +436,8 @@
       }
     ],
     "urlOrigin": "search",
-    "trimSearch": "Light Long Range"
+    "trimSearch": "Light Long Range",
+    "exitReason": "unseen"
   },
   {
     "id": "api-5xyab5s19tg006265",
@@ -509,11 +510,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33879,
-      "expected": 33879,
+      "marketValue": 33860,
+      "expected": 33860,
       "adjustments": {},
-      "dealDelta": -2679,
-      "dealPct": -0.0791,
+      "dealDelta": -2660,
+      "dealPct": -0.0786,
       "rating": "good",
       "dealScore": 0.5,
       "basis": "pooled",
@@ -638,6 +639,129 @@
     "exitReason": "unseen"
   },
   {
+    "id": "api-5xyadfs57tg007692",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Land",
+    "trimFeed": "Land",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Land 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "Electric Motor",
+    "year": 2026,
+    "mileage": 18721,
+    "price": 45993,
+    "priceBasis": "listing",
+    "dealer": "United BMW CPO Sales & Service",
+    "dealerId": "d_90454c323969af53",
+    "distanceMi": 22,
+    "state": "GA",
+    "city": "Alpharetta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Ebony Black",
+    "interiorColor": "Gray",
+    "vin": "5XYADFS57TG007692",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.unitedbmw.com/inventory/used-2026-kia-ev9-land-awd-4d-sport-utility-5xyadfs57tg007692/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=5XYADFS57TG007692&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/5XYADFS57TG007692-1.jpg",
+    "photoCount": 24,
+    "baseMsrp": 68900,
+    "squishVin": "5XYADFS5TG",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21",
+    "listedDays": 4,
+    "priceHistory": [
+      {
+        "date": "2026-12-21",
+        "price": 45993
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "United States",
+    "plantSource": "vin1",
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 44145,
+      "expected": 44145,
+      "adjustments": {},
+      "dealDelta": 1848,
+      "dealPct": 0.0419,
+      "rating": "fair",
+      "dealScore": 1.0,
+      "basis": "msrp_curve",
+      "cohortN": 1,
+      "confidence": 0.19,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 4,
+        "cohortMedianDaysListed": 4,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-21",
+    "trimSearch": "Land",
+    "powertrainSearch": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-21",
+        "how": "search",
+        "tier": "search",
+        "host": "usedelectricvehicles.com",
+        "trim": "Land",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 18721,
+        "price": null
+      },
+      {
+        "date": "2026-12-21",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "Land",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-21",
+        "how": "search",
+        "tier": "search",
+        "host": "cars.com",
+        "trim": "Land",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
+  },
+  {
     "id": "api-5xyaefs51tg017342",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -704,11 +828,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 52211,
-      "expected": 52211,
+      "marketValue": 52196,
+      "expected": 52196,
       "adjustments": {},
-      "dealDelta": 1953,
-      "dealPct": 0.0374,
+      "dealDelta": 1968,
+      "dealPct": 0.0377,
       "rating": "fair",
       "dealScore": 0.0,
       "basis": "pooled",
@@ -946,13 +1070,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 52953,
-      "expected": 53482,
+      "marketValue": 52918,
+      "expected": 53447,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": -1143,
-      "dealPct": -0.0214,
+      "dealDelta": -1108,
+      "dealPct": -0.0207,
       "rating": "fair",
       "dealScore": 0.5,
       "basis": "pooled",
@@ -1062,8 +1186,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-12-15",
-    "listedDays": 195,
+    "lastSeen": "2026-12-21",
+    "listedDays": 201,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -1101,7 +1225,7 @@
       "basis": "none",
       "cohortN": 0,
       "signals": {
-        "listedDays": 195,
+        "listedDays": 201,
         "priceDrop": {
           "total": 2600,
           "pct": -0.0636,

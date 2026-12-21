@@ -73,13 +73,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32583,
-      "expected": 32908,
+      "marketValue": 32575,
+      "expected": 32901,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -225,
-      "dealPct": -0.0068,
+      "dealDelta": -218,
+      "dealPct": -0.0066,
       "rating": "fair",
       "dealScore": 0.5,
       "basis": "pooled",
@@ -200,13 +200,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32658,
-      "expected": 32984,
+      "marketValue": 32652,
+      "expected": 32978,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -11,
-      "dealPct": -0.0003,
+      "dealDelta": -5,
+      "dealPct": -0.0002,
       "rating": "fair",
       "dealScore": 0.0,
       "basis": "pooled",
@@ -299,7 +299,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-16",
     "lastSeen": "2026-12-15",
     "listedDays": 31,
@@ -340,13 +340,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 43322,
-      "expected": 43755,
+      "marketValue": 43825,
+      "expected": 44263,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 243,
-      "dealPct": 0.0056,
+      "dealDelta": -265,
+      "dealPct": -0.006,
       "rating": "fair",
       "dealScore": 0.5,
       "basis": "pooled",
@@ -355,7 +355,7 @@
       "ratingConfident": false,
       "signals": {
         "listedDays": 31,
-        "cohortMedianDaysListed": 40,
+        "cohortMedianDaysListed": 43,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -376,7 +376,8 @@
       }
     ],
     "urlOrigin": "search",
-    "stock": "TA16830"
+    "stock": "TA16830",
+    "exitReason": "unseen"
   },
   {
     "id": "api-3fmtk3r77tma11616",
@@ -392,12 +393,12 @@
     "series": "Premium 4dr Hatchback (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "0.0L",
+    "engine": "Electric Motor",
     "year": 2026,
     "mileage": 3245,
-    "price": 42955,
+    "price": 43983,
     "priceBasis": "listing",
-    "dealer": "Group 1 Ford Lincoln of Atlanta",
+    "dealer": "Group 1 Ford of Atlanta",
     "dealerId": "d_f95471f00ee44946",
     "distanceMi": 12,
     "state": "GA",
@@ -415,18 +416,22 @@
     "baseMsrp": 40595,
     "squishVin": "3FMTK3R7TM",
     "accidentCount": 0,
-    "ownerCount": 0,
-    "oneOwner": false,
-    "usageType": "Vehicle Use",
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-15",
-    "listedDays": 49,
+    "lastSeen": "2026-12-21",
+    "listedDays": 55,
     "priceHistory": [
       {
         "date": "2026-12-15",
         "price": 42955
+      },
+      {
+        "date": "2026-12-21",
+        "price": 43983
       }
     ],
     "sellerType": "franchise",
@@ -444,11 +449,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 43631,
-      "expected": 43631,
-      "adjustments": {},
-      "dealDelta": -676,
-      "dealPct": -0.0155,
+      "marketValue": 44156,
+      "expected": 44598,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -615,
+      "dealPct": -0.0138,
       "rating": "fair",
       "dealScore": 1.0,
       "basis": "pooled",
@@ -456,8 +463,8 @@
       "confidence": 0.35,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 49,
-        "cohortMedianDaysListed": 40,
+        "listedDays": 55,
+        "cohortMedianDaysListed": 43,
         "negotiability": "medium"
       },
       "trust": "verified"

@@ -42,8 +42,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-15",
-    "listedDays": 31,
+    "lastSeen": "2026-12-21",
+    "listedDays": 37,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -67,7 +67,7 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-15",
+    "searchedAt": "2026-12-21",
     "trimSearch": "Pro S",
     "powertrainSearch": "electric",
     "verifyLog": [
@@ -124,11 +124,11 @@
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Personal Use",
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-15",
-    "listedDays": 5,
+    "lastSeen": "2026-12-21",
+    "listedDays": 11,
     "priceHistory": [
       {
         "date": "2026-12-15",
@@ -143,16 +143,34 @@
     "powertrainConflict": false,
     "plantCountry": "Germany",
     "plantSource": "vin1",
-    "trimConfidence": 0.772,
+    "trimConfidence": 0.92,
     "trimVerifiedBy": "search",
-    "trimFlagged": true,
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 19931,
+      "expected": 20130,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -132,
+      "dealPct": -0.0066,
+      "rating": "fair",
+      "dealScore": 0.5,
+      "basis": "pooled",
+      "cohortN": 2,
+      "confidence": 0.35,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 11,
+        "cohortMedianDaysListed": 14,
+        "negotiability": "low"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-12-15",
+    "searchedAt": "2026-12-21",
     "trimSearch": "Pro S",
     "verifyLog": [
       {
@@ -176,8 +194,31 @@
         "strength": "snippet",
         "mileage": null,
         "price": null
+      },
+      {
+        "date": "2026-12-21",
+        "how": "search",
+        "tier": "search",
+        "host": "carmax.com",
+        "trim": "Pro S",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 46003,
+        "price": null
+      },
+      {
+        "date": "2026-12-21",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "Pro S",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
       }
-    ]
+    ],
+    "powertrainSearch": "electric"
   },
   {
     "id": "api-wvgkmpe22np051638",
@@ -220,7 +261,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-12-15",
     "lastSeen": "2026-12-15",
     "listedDays": 52,
@@ -247,7 +288,8 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-15"
+    "searchedAt": "2026-12-15",
+    "exitReason": "unseen"
   },
   {
     "id": "api-wvgtmpe25np074898",
@@ -319,22 +361,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 18921,
-      "expected": 19110,
+      "marketValue": 21600,
+      "expected": 21816,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": 2709,
-      "dealPct": 0.1417,
-      "rating": "overpriced",
+      "dealDelta": 3,
+      "dealPct": 0.0001,
+      "rating": "fair",
       "dealScore": 0.0,
-      "basis": "msrp_curve",
-      "cohortN": 1,
-      "confidence": 0.19,
+      "basis": "pooled",
+      "cohortN": 2,
+      "confidence": 0.35,
       "ratingConfident": false,
       "signals": {
         "listedDays": 18,
-        "cohortMedianDaysListed": 18,
+        "cohortMedianDaysListed": 14,
         "priceDrop": {
           "total": 555,
           "pct": -0.0248,
