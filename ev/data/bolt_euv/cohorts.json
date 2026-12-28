@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-28",
   "bands": {
     "great": -0.1,
     "good": -0.05,
@@ -31,12 +31,12 @@
         91530
       ],
       "theilSen": {
-        "slope": -0.0245,
-        "intercept": 19541.51
+        "slope": -0.0239,
+        "intercept": 19497.41
       },
       "ols": {
-        "slope": -0.0302,
-        "intercept": 19694.71
+        "slope": -0.0298,
+        "intercept": 19694.78
       },
       "parentKey": "LT|electric",
       "msrp": 27800
@@ -45,18 +45,18 @@
       "year": 2023,
       "trim": "Premier",
       "powertrain": "electric",
-      "n": 3,
+      "n": 4,
       "mileageRange": [
         27490,
         69130
       ],
       "theilSen": {
-        "slope": -0.1443,
-        "intercept": 26963.72
+        "slope": -0.0991,
+        "intercept": 25860.4
       },
       "ols": {
-        "slope": -0.1464,
-        "intercept": 27658.13
+        "slope": -0.1452,
+        "intercept": 27578.17
       },
       "parentKey": "Premier|electric",
       "msrp": 32300
@@ -64,12 +64,12 @@
   },
   "parents": {
     "Premier|electric": {
-      "slope": -0.0225,
-      "intercept": 23333.67
+      "slope": -0.0492,
+      "intercept": 24349.51
     },
     "LT|electric": {
-      "slope": -0.0245,
-      "intercept": 19541.51
+      "slope": -0.0239,
+      "intercept": 19497.41
     }
   },
   "depreciation": {
@@ -78,17 +78,17 @@
         "year": 2022,
         "age": 4,
         "medianMileage": 128068,
-        "marketValue": 23687,
+        "marketValue": 23817,
         "msrp": 37500,
-        "retained": 0.632
+        "retained": 0.635
       },
       {
         "year": 2023,
         "age": 3,
-        "medianMileage": 46771,
-        "marketValue": 21998,
+        "medianMileage": 39767,
+        "marketValue": 22368,
         "msrp": 32300,
-        "retained": 0.681
+        "retained": 0.693
       }
     ],
     "LT|electric": [
@@ -96,9 +96,9 @@
         "year": 2023,
         "age": 3,
         "medianMileage": 46963,
-        "marketValue": 18390,
+        "marketValue": 18376,
         "msrp": 27800,
-        "retained": 0.662
+        "retained": 0.661
       }
     ]
   }

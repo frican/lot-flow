@@ -118,10 +118,10 @@
     "series": "Performance 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "0.0L",
+    "engine": "0.0L 0Cyl Electric",
     "year": 2023,
     "mileage": 38391,
-    "price": 35998,
+    "price": 34998,
     "priceBasis": "listing",
     "dealer": "CarMax Lithia Springs",
     "dealerId": "d_3b08986731308aca",
@@ -147,12 +147,16 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-21",
-    "listedDays": 9,
+    "lastSeen": "2026-12-28",
+    "listedDays": 16,
     "priceHistory": [
       {
         "date": "2026-12-15",
         "price": 35998
+      },
+      {
+        "date": "2026-12-28",
+        "price": 34998
       }
     ],
     "sellerType": "independent",
@@ -170,23 +174,28 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 34115,
-      "expected": 34456,
+      "marketValue": 34172,
+      "expected": 34513,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 1542,
-      "dealPct": 0.0447,
+      "dealDelta": 485,
+      "dealPct": 0.014,
       "rating": "fair",
-      "dealScore": 0.25,
+      "dealScore": 0.4,
       "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
+      "cohortN": 5,
+      "confidence": 0.425,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 9,
-        "cohortMedianDaysListed": 20,
-        "negotiability": "low"
+        "listedDays": 16,
+        "cohortMedianDaysListed": 16,
+        "priceDrop": {
+          "total": 1000,
+          "pct": -0.0278,
+          "drops": 1
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -308,6 +317,128 @@
     "exitReason": "unseen"
   },
   {
+    "id": "api-kmukedtb1pu014486",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Performance",
+    "trimFeed": "Performance",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Performance 4dr SUV AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "0.0L 0Cyl Electric",
+    "year": 2023,
+    "mileage": 20238,
+    "price": 35998,
+    "priceBasis": "listing",
+    "dealer": "CarMax Southlake",
+    "dealerId": "d_bb55ff73c2c16ac8",
+    "distanceMi": 15,
+    "state": "GA",
+    "city": "Stockbridge",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Himalayan Gray",
+    "interiorColor": "Obsidian Black premium leather",
+    "vin": "KMUKEDTB1PU014486",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.carmax.com/car/29101433",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KMUKEDTB1PU014486&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KMUKEDTB1PU014486-1.jpg",
+    "photoCount": 31,
+    "baseMsrp": 68290,
+    "squishVin": "KMUKEDTBPU",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-28",
+    "listedDays": 2,
+    "priceHistory": [
+      {
+        "date": "2026-12-28",
+        "price": 35998
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 38862,
+      "expected": 38862,
+      "adjustments": {},
+      "dealDelta": -2864,
+      "dealPct": -0.0737,
+      "rating": "good",
+      "dealScore": 1.0,
+      "basis": "pooled",
+      "cohortN": 5,
+      "confidence": 0.425,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 2,
+        "cohortMedianDaysListed": 16,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-28",
+    "trimSearch": "Performance",
+    "verifyLog": [
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "carmax.com",
+        "trim": "Performance",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 20238,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "Performance",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "truecar.com",
+        "trim": "Performance",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
+  },
+  {
     "id": "api-kmukedtb2pu011533",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -394,22 +525,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 31614,
-      "expected": 31930,
+      "marketValue": 32093,
+      "expected": 32414,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -834,
-      "dealPct": -0.0261,
+      "dealDelta": -1318,
+      "dealPct": -0.0407,
       "rating": "fair",
-      "dealScore": 0.75,
+      "dealScore": 0.8,
       "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
+      "cohortN": 5,
+      "confidence": 0.425,
       "ratingConfident": false,
       "signals": {
         "listedDays": 49,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 16,
         "priceDrop": {
           "total": 1978,
           "pct": -0.0598,
@@ -527,22 +658,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 37971,
-      "expected": 38351,
+      "marketValue": 37376,
+      "expected": 37750,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 647,
-      "dealPct": 0.0169,
+      "dealDelta": 1248,
+      "dealPct": 0.0331,
       "rating": "fair",
-      "dealScore": 0.25,
+      "dealScore": 0.0,
       "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
+      "cohortN": 5,
+      "confidence": 0.425,
       "ratingConfident": false,
       "signals": {
         "listedDays": 30,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 16,
         "priceDrop": {
           "total": 3000,
           "pct": -0.0714,
@@ -623,8 +754,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 6,
+    "lastSeen": "2026-12-28",
+    "listedDays": 13,
     "priceHistory": [
       {
         "date": "2026-12-21",
@@ -646,22 +777,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 37516,
-      "expected": 37891,
+      "marketValue": 36998,
+      "expected": 37368,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -893,
-      "dealPct": -0.0236,
+      "dealDelta": -370,
+      "dealPct": -0.0099,
       "rating": "fair",
-      "dealScore": 1.0,
+      "dealScore": 0.6,
       "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
+      "cohortN": 5,
+      "confidence": 0.425,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 6,
-        "cohortMedianDaysListed": 20,
+        "listedDays": 13,
+        "cohortMedianDaysListed": 16,
         "negotiability": "low"
       },
       "trust": "verified"

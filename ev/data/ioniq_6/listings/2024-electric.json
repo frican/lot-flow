@@ -66,11 +66,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21579,
-      "expected": 21579,
+      "marketValue": 21839,
+      "expected": 21839,
       "adjustments": {},
-      "dealDelta": 3419,
-      "dealPct": 0.1584,
+      "dealDelta": 3159,
+      "dealPct": 0.1447,
       "rating": "overpriced",
       "dealScore": 0.167,
       "basis": "cohort",
@@ -79,7 +79,7 @@
       "ratingConfident": true,
       "signals": {
         "listedDays": 2,
-        "cohortMedianDaysListed": 12,
+        "cohortMedianDaysListed": 19,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -137,12 +137,12 @@
     "series": "SE 4dr Sedan (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 29881,
-    "price": 21997,
+    "price": 21787,
     "priceBasis": "listing",
-    "dealer": "EchoPark Automotive Atlanta (Duluth)",
+    "dealer": "EchoPark Automotive Atlanta",
     "dealerId": "d_41569f38e974ad87",
     "distanceMi": 21,
     "state": "GA",
@@ -166,8 +166,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-12-21",
-    "listedDays": 70,
+    "lastSeen": "2026-12-28",
+    "listedDays": 77,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -188,6 +188,10 @@
       {
         "date": "2026-12-15",
         "price": 21997
+      },
+      {
+        "date": "2026-12-28",
+        "price": 21787
       }
     ],
     "sellerType": "independent",
@@ -206,26 +210,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21430,
-      "expected": 21644,
+      "marketValue": 21727,
+      "expected": 21944,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 353,
-      "dealPct": 0.0163,
+      "dealDelta": -157,
+      "dealPct": -0.0072,
       "rating": "fair",
-      "dealScore": 0.667,
+      "dealScore": 0.5,
       "basis": "cohort",
       "cohortN": 6,
       "confidence": 0.75,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 70,
-        "cohortMedianDaysListed": 12,
+        "listedDays": 77,
+        "cohortMedianDaysListed": 19,
         "priceDrop": {
-          "total": 1000,
-          "pct": -0.0435,
-          "drops": 4
+          "total": 1210,
+          "pct": -0.0526,
+          "drops": 5
         },
         "negotiability": "high"
       },
@@ -275,7 +279,7 @@
     "engine": "168kW 225HP Electric",
     "year": 2024,
     "mileage": 26550,
-    "price": 18800,
+    "price": 18400,
     "priceBasis": "listing",
     "dealer": "BMVW Auto Sales",
     "dealerId": "d_9a1299f922cbf553",
@@ -291,7 +295,7 @@
     "url": "https://bmvw.com/vdp/24554602/Used-2024-Hyundai-Ioniq-6-SE-RWD-for-sale-in-Union-City-GA-30291",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KMHM24AA3RA072677&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KMHM24AA3RA072677-1.jpg",
-    "photoCount": 2,
+    "photoCount": 26,
     "baseMsrp": 42450,
     "squishVin": "KMHM24AARA",
     "accidentCount": 1,
@@ -301,12 +305,16 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-21",
-    "listedDays": 16,
+    "lastSeen": "2026-12-28",
+    "listedDays": 23,
     "priceHistory": [
       {
         "date": "2026-12-07",
         "price": 18800
+      },
+      {
+        "date": "2026-12-28",
+        "price": 18400
       }
     ],
     "sellerType": "independent",
@@ -324,24 +332,29 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 19367,
-      "expected": 18205,
+      "marketValue": 20180,
+      "expected": 18969,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 595,
-      "dealPct": 0.0327,
+      "dealDelta": -569,
+      "dealPct": -0.03,
       "rating": "fair",
-      "dealScore": 0.5,
+      "dealScore": 0.667,
       "basis": "cohort",
       "cohortN": 6,
       "confidence": 0.75,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 16,
-        "cohortMedianDaysListed": 12,
-        "negotiability": "medium"
+        "listedDays": 23,
+        "cohortMedianDaysListed": 19,
+        "priceDrop": {
+          "total": 400,
+          "pct": -0.0213,
+          "drops": 1
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -381,7 +394,7 @@
     "engine": "Other",
     "year": 2024,
     "mileage": 30188,
-    "price": 20974,
+    "price": 21809,
     "priceBasis": "listing",
     "dealer": "Nalley Hyundai",
     "dealerId": "d_83a2544bc104bd73",
@@ -397,7 +410,7 @@
     "url": "https://www.nalleycars.com/car/KMHM24AA4RA070792",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KMHM24AA4RA070792&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/KMHM24AA4RA070792-1.jpg",
-    "photoCount": 63,
+    "photoCount": 34,
     "baseMsrp": 42450,
     "squishVin": "KMHM24AARA",
     "accidentCount": null,
@@ -407,8 +420,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-12-21",
-    "listedDays": 59,
+    "lastSeen": "2026-12-28",
+    "listedDays": 66,
     "priceHistory": [
       {
         "date": "2026-11-02",
@@ -441,6 +454,10 @@
       {
         "date": "2026-12-21",
         "price": 20974
+      },
+      {
+        "date": "2026-12-28",
+        "price": 21809
       }
     ],
     "sellerType": "franchise",
@@ -458,25 +475,25 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21620,
-      "expected": 22269,
+      "marketValue": 21869,
+      "expected": 22525,
       "adjustments": {
         "cpo": 0.03
       },
-      "dealDelta": -1295,
-      "dealPct": -0.0581,
-      "rating": "good",
-      "dealScore": 1.0,
+      "dealDelta": -716,
+      "dealPct": -0.0318,
+      "rating": "fair",
+      "dealScore": 0.833,
       "basis": "cohort",
       "cohortN": 6,
       "confidence": 0.75,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 59,
-        "cohortMedianDaysListed": 12,
+        "listedDays": 66,
+        "cohortMedianDaysListed": 19,
         "priceDrop": {
-          "total": 2859,
-          "pct": -0.12,
+          "total": 2024,
+          "pct": -0.0849,
           "drops": 4
         },
         "negotiability": "high"
@@ -601,20 +618,20 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 19230,
-      "expected": 19230,
+      "marketValue": 20076,
+      "expected": 20076,
       "adjustments": {},
-      "dealDelta": -730,
-      "dealPct": -0.0379,
-      "rating": "fair",
-      "dealScore": 0.833,
+      "dealDelta": -1576,
+      "dealPct": -0.0785,
+      "rating": "good",
+      "dealScore": 1.0,
       "basis": "cohort",
       "cohortN": 6,
       "confidence": 0.75,
       "ratingConfident": true,
       "signals": {
         "listedDays": 6,
-        "cohortMedianDaysListed": 12,
+        "cohortMedianDaysListed": 19,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -823,9 +840,9 @@
     "engine": "Other",
     "year": 2024,
     "mileage": 22176,
-    "price": 22202,
+    "price": 22979,
     "priceBasis": "listing",
-    "dealer": "Rick Case Hyundai Roswell",
+    "dealer": "Rick Case Hyundai-Roswell",
     "dealerId": "d_3506a7b858d63182",
     "distanceMi": 21,
     "state": "GA",
@@ -849,8 +866,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-12-21",
-    "listedDays": 66,
+    "lastSeen": "2026-12-28",
+    "listedDays": 73,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -875,6 +892,10 @@
       {
         "date": "2026-12-21",
         "price": 22202
+      },
+      {
+        "date": "2026-12-28",
+        "price": 22979
       }
     ],
     "sellerType": "franchise",
@@ -893,26 +914,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24763,
-      "expected": 25258,
+      "marketValue": 24727,
+      "expected": 25222,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -3056,
-      "dealPct": -0.121,
-      "rating": "great",
+      "dealDelta": -2243,
+      "dealPct": -0.0889,
+      "rating": "good",
       "dealScore": 1.0,
       "basis": "cohort",
       "cohortN": 8,
       "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 66,
-        "cohortMedianDaysListed": 35,
+        "listedDays": 73,
+        "cohortMedianDaysListed": 42,
         "priceDrop": {
-          "total": 2782,
-          "pct": -0.1114,
+          "total": 2005,
+          "pct": -0.0803,
           "drops": 5
         },
         "negotiability": "high"
@@ -1007,8 +1028,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-21",
-    "listedDays": 8,
+    "lastSeen": "2026-12-28",
+    "listedDays": 15,
     "priceHistory": [
       {
         "date": "2026-12-15",
@@ -1030,13 +1051,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 11693,
-      "expected": 11810,
+      "marketValue": 14424,
+      "expected": 14568,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 14188,
-      "dealPct": 1.2014,
+      "dealDelta": 11430,
+      "dealPct": 0.7846,
       "rating": "overpriced",
       "dealScore": 0.167,
       "basis": "cohort",
@@ -1044,9 +1065,9 @@
       "confidence": 0.75,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 8,
-        "cohortMedianDaysListed": 12,
-        "negotiability": "low"
+        "listedDays": 15,
+        "cohortMedianDaysListed": 19,
+        "negotiability": "medium"
       },
       "trust": "verified"
     },
@@ -1113,12 +1134,12 @@
     "series": "SEL 4dr Sedan (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 34579,
-    "price": 23986,
+    "price": 22777,
     "priceBasis": "listing",
-    "dealer": "EchoPark Automotive Atlanta Duluth",
+    "dealer": "EchoPark Automotive Atlanta",
     "dealerId": "d_41569f38e974ad87",
     "distanceMi": 21,
     "state": "GA",
@@ -1142,8 +1163,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-21",
-    "listedDays": 33,
+    "lastSeen": "2026-12-28",
+    "listedDays": 40,
     "priceHistory": [
       {
         "date": "2026-12-15",
@@ -1152,6 +1173,10 @@
       {
         "date": "2026-12-21",
         "price": 23986
+      },
+      {
+        "date": "2026-12-28",
+        "price": 22777
       }
     ],
     "sellerType": "independent",
@@ -1169,23 +1194,28 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23788,
-      "expected": 24026,
+      "marketValue": 23718,
+      "expected": 23956,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -40,
-      "dealPct": -0.0016,
+      "dealDelta": -1179,
+      "dealPct": -0.0492,
       "rating": "fair",
-      "dealScore": 0.375,
+      "dealScore": 0.875,
       "basis": "cohort",
       "cohortN": 8,
       "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 33,
-        "cohortMedianDaysListed": 35,
-        "negotiability": "medium"
+        "listedDays": 40,
+        "cohortMedianDaysListed": 42,
+        "priceDrop": {
+          "total": 710,
+          "pct": -0.0302,
+          "drops": 1
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -1272,8 +1302,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 7,
+    "lastSeen": "2026-12-28",
+    "listedDays": 14,
     "priceHistory": [
       {
         "date": "2026-12-21",
@@ -1297,8 +1327,8 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-21",
-    "trimSearch": "SEL",
+    "searchedAt": "2026-12-28",
+    "trimSearch": "Limited",
     "verifyLog": [
       {
         "date": "2026-12-21",
@@ -1306,6 +1336,28 @@
         "tier": "search",
         "host": "edmunds.com",
         "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "Limited",
         "powertrain": null,
         "strength": "snippet",
         "mileage": null,
@@ -1330,7 +1382,7 @@
     "engine": "0.0L",
     "year": 2024,
     "mileage": 20337,
-    "price": 25998,
+    "price": 24998,
     "priceBasis": "listing",
     "dealer": "CarMax Lithia Springs",
     "dealerId": "d_3b08986731308aca",
@@ -1356,8 +1408,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-21",
-    "listedDays": 39,
+    "lastSeen": "2026-12-28",
+    "listedDays": 46,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -1366,6 +1418,10 @@
       {
         "date": "2026-11-30",
         "price": 25998
+      },
+      {
+        "date": "2026-12-28",
+        "price": 24998
       }
     ],
     "sellerType": "independent",
@@ -1383,27 +1439,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24908,
-      "expected": 23413,
+      "marketValue": 24877,
+      "expected": 23384,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 2585,
-      "dealPct": 0.1104,
-      "rating": "overpriced",
+      "dealDelta": 1614,
+      "dealPct": 0.069,
+      "rating": "high",
       "dealScore": 0.125,
       "basis": "cohort",
       "cohortN": 8,
       "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 39,
-        "cohortMedianDaysListed": 35,
+        "listedDays": 46,
+        "cohortMedianDaysListed": 42,
         "priceDrop": {
-          "total": 1000,
-          "pct": -0.037,
-          "drops": 1
+          "total": 2000,
+          "pct": -0.0741,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -1528,13 +1584,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25904,
-      "expected": 26163,
+      "marketValue": 25908,
+      "expected": 26167,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -173,
-      "dealPct": -0.0066,
+      "dealDelta": -177,
+      "dealPct": -0.0068,
       "rating": "fair",
       "dealScore": 0.625,
       "basis": "cohort",
@@ -1543,7 +1599,7 @@
       "ratingConfident": true,
       "signals": {
         "listedDays": 21,
-        "cohortMedianDaysListed": 35,
+        "cohortMedianDaysListed": 42,
         "priceDrop": {
           "total": 1000,
           "pct": -0.0371,
@@ -1639,8 +1695,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-21",
-    "listedDays": 12,
+    "lastSeen": "2026-12-28",
+    "listedDays": 19,
     "priceHistory": [
       {
         "date": "2026-12-15",
@@ -1662,23 +1718,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24619,
-      "expected": 24865,
+      "marketValue": 24578,
+      "expected": 24824,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 133,
-      "dealPct": 0.0053,
+      "dealDelta": 174,
+      "dealPct": 0.007,
       "rating": "fair",
-      "dealScore": 0.25,
+      "dealScore": 0.375,
       "basis": "cohort",
       "cohortN": 8,
       "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 12,
-        "cohortMedianDaysListed": 35,
-        "negotiability": "low"
+        "listedDays": 19,
+        "cohortMedianDaysListed": 42,
+        "negotiability": "medium"
       },
       "trust": "verified"
     },
@@ -1726,9 +1782,9 @@
     "engine": "Other",
     "year": 2024,
     "mileage": 23669,
-    "price": 22500,
+    "price": 23479,
     "priceBasis": "listing",
-    "dealer": "Rick Case Hyundai Roswell",
+    "dealer": "Rick Case Hyundai-Roswell",
     "dealerId": "d_3506a7b858d63182",
     "distanceMi": 21,
     "state": "GA",
@@ -1752,8 +1808,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-12-21",
-    "listedDays": 81,
+    "lastSeen": "2026-12-28",
+    "listedDays": 88,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -1782,6 +1838,10 @@
       {
         "date": "2026-12-21",
         "price": 22500
+      },
+      {
+        "date": "2026-12-28",
+        "price": 23479
       }
     ],
     "sellerType": "franchise",
@@ -1800,26 +1860,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24646,
-      "expected": 23167,
+      "marketValue": 24606,
+      "expected": 23129,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": -667,
-      "dealPct": -0.0288,
+      "dealDelta": 350,
+      "dealPct": 0.0151,
       "rating": "fair",
-      "dealScore": 0.875,
+      "dealScore": 0.25,
       "basis": "cohort",
       "cohortN": 8,
       "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 81,
-        "cohortMedianDaysListed": 35,
+        "listedDays": 88,
+        "cohortMedianDaysListed": 42,
         "priceDrop": {
-          "total": 4000,
-          "pct": -0.1509,
+          "total": 3021,
+          "pct": -0.114,
           "drops": 6
         },
         "negotiability": "high"
@@ -1842,6 +1902,90 @@
       }
     ],
     "stock": "R059481"
+  },
+  {
+    "id": "api-kmhm34ac6ra060456",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "SE Standard Range",
+    "trimFeed": "SEL",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "SEL 4dr Sedan AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "ELECTRIC",
+    "year": 2024,
+    "mileage": 14333,
+    "price": 26162,
+    "priceBasis": "listing",
+    "dealer": "VC Cars Gwinnett Inc",
+    "dealerId": "d_553e6638aa79596a",
+    "distanceMi": 20,
+    "state": "GA",
+    "city": "Duluth",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Green",
+    "interiorColor": "Leather",
+    "vin": "KMHM34AC6RA060456",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://vccarsg.com/vdp/24610487/Used-2024-Hyundai-Ioniq-6-SEL-for-sale-in-Duluth-GA-30096",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KMHM34AC6RA060456&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KMHM34AC6RA060456-1.jpg",
+    "photoCount": 1,
+    "baseMsrp": 48750,
+    "squishVin": "KMHM34ACRA",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-28",
+    "listedDays": 6,
+    "priceHistory": [
+      {
+        "date": "2026-12-28",
+        "price": 26162
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.65,
+    "trimVerifiedBy": "search",
+    "trimFlagged": true,
+    "trimConflict": true,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-28",
+    "trimSearch": "SE Standard Range",
+    "verifyLog": [
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "SE Standard Range",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-kmhm34ac7ra062278",
@@ -1886,8 +2030,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-21",
-    "listedDays": 37,
+    "lastSeen": "2026-12-28",
+    "listedDays": 44,
     "priceHistory": [
       {
         "date": "2026-11-30",
@@ -1909,11 +2053,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 22685,
-      "expected": 22685,
+      "marketValue": 22577,
+      "expected": 22577,
       "adjustments": {},
-      "dealDelta": -86,
-      "dealPct": -0.0038,
+      "dealDelta": 22,
+      "dealPct": 0.001,
       "rating": "fair",
       "dealScore": 0.5,
       "basis": "cohort",
@@ -1921,8 +2065,8 @@
       "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 37,
-        "cohortMedianDaysListed": 35,
+        "listedDays": 44,
+        "cohortMedianDaysListed": 42,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -2047,22 +2191,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24970,
-      "expected": 25220,
+      "marketValue": 24941,
+      "expected": 25191,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 83,
-      "dealPct": 0.0033,
+      "dealDelta": 112,
+      "dealPct": 0.0045,
       "rating": "fair",
-      "dealScore": 0.25,
+      "dealScore": 0.375,
       "basis": "cohort",
       "cohortN": 8,
       "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
         "listedDays": 23,
-        "cohortMedianDaysListed": 35,
+        "cohortMedianDaysListed": 42,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -2126,7 +2270,7 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-12-15",
     "lastSeen": "2026-12-21",
     "listedDays": 15,
@@ -2155,20 +2299,20 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32391,
-      "expected": 32391,
+      "marketValue": 31459,
+      "expected": 31459,
       "adjustments": {},
-      "dealDelta": -1865,
-      "dealPct": -0.0576,
-      "rating": "good",
-      "dealScore": 1.0,
-      "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
-      "ratingConfident": false,
+      "dealDelta": -933,
+      "dealPct": -0.0297,
+      "rating": "fair",
+      "dealScore": 0.833,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
       "signals": {
         "listedDays": 15,
-        "cohortMedianDaysListed": 18,
+        "cohortMedianDaysListed": 11,
         "priceDrop": {
           "total": 1761,
           "pct": -0.0545,
@@ -2207,7 +2351,132 @@
     ],
     "urlOrigin": "search",
     "stock": "H11531",
-    "trimSearch": "Limited"
+    "trimSearch": "Limited",
+    "exitReason": "unseen"
+  },
+  {
+    "id": "api-kmhm54aa4ra061341",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Limited",
+    "trimFeed": "Limited",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Limited 4dr Sedan (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "0.0L",
+    "year": 2024,
+    "mileage": 31872,
+    "price": 28998,
+    "priceBasis": "listing",
+    "dealer": "CarMax Town Center",
+    "dealerId": "d_18bd36f40629047a",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Kennesaw",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Blue",
+    "interiorColor": "Gray",
+    "vin": "KMHM54AA4RA061341",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.carmax.com/car/29402147",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KMHM54AA4RA061341&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KMHM54AA4RA061341-1.jpg",
+    "photoCount": 30,
+    "baseMsrp": 50150,
+    "squishVin": "KMHM54AARA",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-28",
+    "listedDays": 7,
+    "priceHistory": [
+      {
+        "date": "2026-12-28",
+        "price": 28998
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 29065,
+      "expected": 29356,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -358,
+      "dealPct": -0.0122,
+      "rating": "fair",
+      "dealScore": 0.667,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 7,
+        "cohortMedianDaysListed": 11,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-28",
+    "trimSearch": "Limited",
+    "verifyLog": [
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "carsdirect.bg",
+        "trim": "Limited",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "Limited",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "Limited",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-kmhm54aa5ra058397",
@@ -2372,23 +2641,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30214,
-      "expected": 30516,
+      "marketValue": 29714,
+      "expected": 30011,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 122,
-      "dealPct": 0.004,
+      "dealDelta": 627,
+      "dealPct": 0.0209,
       "rating": "fair",
-      "dealScore": 0.25,
-      "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
-      "ratingConfident": false,
+      "dealScore": 0.333,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
       "signals": {
         "listedDays": 21,
-        "cohortMedianDaysListed": 18,
-        "negotiability": "medium"
+        "cohortMedianDaysListed": 11,
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -2488,22 +2757,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27990,
-      "expected": 28270,
+      "marketValue": 27931,
+      "expected": 28210,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -272,
-      "dealPct": -0.0096,
+      "dealDelta": -212,
+      "dealPct": -0.0075,
       "rating": "fair",
-      "dealScore": 0.75,
-      "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
-      "ratingConfident": false,
+      "dealScore": 0.5,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
       "signals": {
         "listedDays": 6,
-        "cohortMedianDaysListed": 18,
+        "cohortMedianDaysListed": 11,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -2549,6 +2818,111 @@
     "exitReason": "unseen"
   },
   {
+    "id": "api-kmhm54ac8ra054880",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Limited",
+    "trimFeed": "Limited",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Limited 4dr Sedan AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "165kW + 74kW 320HP Dual Electric",
+    "year": 2024,
+    "mileage": 35305,
+    "price": 27800,
+    "priceBasis": "listing",
+    "dealer": "BMVW Auto Sales",
+    "dealerId": "d_9a1299f922cbf553",
+    "distanceMi": 15,
+    "state": "GA",
+    "city": "Union City",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Green",
+    "interiorColor": "Green",
+    "vin": "KMHM54AC8RA054880",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://bmvw.com/vdp/24603343/Used-2024-Hyundai-Ioniq-6-for-sale-in-Union-City-GA",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=KMHM54AC8RA054880&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/KMHM54AC8RA054880-1.jpg",
+    "photoCount": 2,
+    "baseMsrp": 53650,
+    "squishVin": "KMHM54ACRA",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-28",
+    "listedDays": 6,
+    "priceHistory": [
+      {
+        "date": "2026-12-28",
+        "price": 27800
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "South Korea",
+    "plantSource": "vin1",
+    "trimConfidence": 0.935,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 28733,
+      "expected": 29020,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -1220,
+      "dealPct": -0.042,
+      "rating": "fair",
+      "dealScore": 1.0,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 6,
+        "cohortMedianDaysListed": 11,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-28",
+    "trimSite": "Limited",
+    "powertrainSite": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "site",
+        "host": "bmvw.com",
+        "trim": "Limited",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 35305,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "054880"
+  },
+  {
     "id": "api-kmhm54ac8ra055642",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -2589,7 +2963,7 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-12-07",
     "lastSeen": "2026-12-21",
     "listedDays": 22,
@@ -2622,20 +2996,20 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32275,
-      "expected": 32275,
+      "marketValue": 31366,
+      "expected": 31366,
       "adjustments": {},
-      "dealDelta": -8,
-      "dealPct": -0.0002,
+      "dealDelta": 901,
+      "dealPct": 0.0287,
       "rating": "fair",
-      "dealScore": 0.5,
-      "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
-      "ratingConfident": false,
+      "dealScore": 0.167,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
       "signals": {
         "listedDays": 22,
-        "cohortMedianDaysListed": 18,
+        "cohortMedianDaysListed": 11,
         "priceDrop": {
           "total": 2314,
           "pct": -0.0669,
@@ -2684,6 +3058,7 @@
     ],
     "urlOrigin": "search",
     "stock": "H11517",
-    "trimSearch": "Limited"
+    "trimSearch": "Limited",
+    "exitReason": "unseen"
   }
 ]

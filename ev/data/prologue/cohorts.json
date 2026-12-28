@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-28",
   "bands": {
     "great": -0.1,
     "good": -0.05,
@@ -11,18 +11,18 @@
       "year": 2024,
       "trim": "EX",
       "powertrain": "electric",
-      "n": 9,
+      "n": 11,
       "mileageRange": [
-        9840,
+        5895,
         28995
       ],
       "theilSen": {
-        "slope": 0.019,
-        "intercept": 24205.59
+        "slope": -0.0243,
+        "intercept": 24629.03
       },
       "ols": {
-        "slope": 0.0343,
-        "intercept": 23346.49
+        "slope": -0.0214,
+        "intercept": 24247.01
       },
       "parentKey": "EX|electric",
       "msrp": 50400
@@ -31,18 +31,18 @@
       "year": 2024,
       "trim": "Touring",
       "powertrain": "electric",
-      "n": 14,
+      "n": 15,
       "mileageRange": [
         10053,
-        53333
+        53342
       ],
       "theilSen": {
-        "slope": -0.035,
-        "intercept": 27657.41
+        "slope": -0.0453,
+        "intercept": 27814.77
       },
       "ols": {
-        "slope": -0.0383,
-        "intercept": 27666.17
+        "slope": -0.0701,
+        "intercept": 28393.99
       },
       "parentKey": "Touring|electric",
       "msrp": 54700
@@ -57,12 +57,12 @@
         60313
       ],
       "theilSen": {
-        "slope": -0.2396,
-        "intercept": 33616.06
+        "slope": -0.1343,
+        "intercept": 32057.27
       },
       "ols": {
-        "slope": -0.1544,
-        "intercept": 32909.23
+        "slope": -0.1335,
+        "intercept": 32070.06
       },
       "parentKey": "Elite|electric",
       "msrp": 57900
@@ -91,12 +91,12 @@
         27709
       ],
       "theilSen": {
-        "slope": -0.7724,
-        "intercept": 36365.77
+        "slope": -0.5222,
+        "intercept": 34617.95
       },
       "ols": {
-        "slope": -0.25,
-        "intercept": 31626.89
+        "slope": -0.2376,
+        "intercept": 31834.94
       },
       "parentKey": "Touring|electric",
       "msrp": 54700
@@ -125,12 +125,12 @@
         10009
       ],
       "theilSen": {
-        "slope": -0.5667,
-        "intercept": 37569.96
+        "slope": -0.0103,
+        "intercept": 32000.91
       },
       "ols": {
-        "slope": -0.5796,
-        "intercept": 37762.62
+        "slope": -0.064,
+        "intercept": 32801.05
       },
       "parentKey": "Touring|electric",
       "msrp": 44200
@@ -152,16 +152,16 @@
   },
   "parents": {
     "EX|electric": {
-      "slope": -0.0742,
-      "intercept": 25595.45
+      "slope": -0.0894,
+      "intercept": 25615.85
     },
     "Touring|electric": {
-      "slope": -0.1693,
-      "intercept": 30338.08
+      "slope": -0.1414,
+      "intercept": 29887.44
     },
     "Elite|electric": {
-      "slope": -0.234,
-      "intercept": 33592.44
+      "slope": -0.1343,
+      "intercept": 32523.41
     }
   },
   "depreciation": {
@@ -169,42 +169,42 @@
       {
         "year": 2024,
         "age": 2,
-        "medianMileage": 18597,
-        "marketValue": 24558,
+        "medianMileage": 18200,
+        "marketValue": 24187,
         "msrp": 50400,
-        "retained": 0.487
+        "retained": 0.48
       },
       {
         "year": 2025,
         "age": 1,
         "medianMileage": 6179,
-        "marketValue": 31003,
+        "marketValue": 30312,
         "msrp": 50400,
-        "retained": 0.615
+        "retained": 0.601
       },
       {
         "year": 2026,
         "age": 0,
         "medianMileage": 5155,
-        "marketValue": 30366,
+        "marketValue": 29352,
         "msrp": 42000,
-        "retained": 0.723
+        "retained": 0.699
       }
     ],
     "Touring|electric": [
       {
         "year": 2024,
         "age": 2,
-        "medianMileage": 21825,
-        "marketValue": 26893,
+        "medianMileage": 21435,
+        "marketValue": 26843,
         "msrp": 54700,
-        "retained": 0.492
+        "retained": 0.491
       },
       {
         "year": 2025,
         "age": 1,
         "medianMileage": 9131,
-        "marketValue": 28507,
+        "marketValue": 28509,
         "msrp": 54700,
         "retained": 0.521
       },
@@ -212,9 +212,9 @@
         "year": 2026,
         "age": 0,
         "medianMileage": 5209,
-        "marketValue": 34958,
+        "marketValue": 32577,
         "msrp": 44200,
-        "retained": 0.791
+        "retained": 0.737
       }
     ],
     "Elite|electric": [
@@ -222,17 +222,17 @@
         "year": 2024,
         "age": 2,
         "medianMileage": 18565,
-        "marketValue": 29167,
+        "marketValue": 29564,
         "msrp": 57900,
-        "retained": 0.504
+        "retained": 0.511
       },
       {
         "year": 2026,
         "age": 0,
         "medianMileage": 7413,
-        "marketValue": 36257,
+        "marketValue": 35046,
         "msrp": 50400,
-        "retained": 0.719
+        "retained": 0.695
       }
     ]
   }

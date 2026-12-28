@@ -102,7 +102,7 @@
     "engine": "electric",
     "year": 2025,
     "mileage": 20068,
-    "price": 25000,
+    "price": 25001,
     "priceBasis": "listing",
     "dealer": "Malcolm Cunningham Chevrolet North Point Used",
     "dealerId": "d_987480c7e77c1948",
@@ -124,12 +124,12 @@
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Lease",
+    "usageType": "Personal Use",
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-12-21",
-    "listedDays": 40,
+    "lastSeen": "2026-12-28",
+    "listedDays": 47,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -154,6 +154,10 @@
       {
         "date": "2026-12-21",
         "price": 25000
+      },
+      {
+        "date": "2026-12-28",
+        "price": 25001
       }
     ],
     "sellerType": "franchise",
@@ -171,8 +175,8 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25000,
-      "expected": 25250,
+      "marketValue": 25001,
+      "expected": 25251,
       "adjustments": {
         "oneOwner": 0.01
       },
@@ -185,8 +189,8 @@
       "confidence": 0.792,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 40,
-        "cohortMedianDaysListed": 38,
+        "listedDays": 47,
+        "cohortMedianDaysListed": 45,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -300,14 +304,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25017,
-      "expected": 23516,
+      "marketValue": 25018,
+      "expected": 23517,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 2558,
-      "dealPct": 0.1088,
+      "dealDelta": 2557,
+      "dealPct": 0.1087,
       "rating": "overpriced",
       "dealScore": 0.143,
       "basis": "cohort",
@@ -316,7 +320,7 @@
       "ratingConfident": true,
       "signals": {
         "listedDays": 24,
-        "cohortMedianDaysListed": 38,
+        "cohortMedianDaysListed": 45,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -383,8 +387,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-12-21",
-    "listedDays": 38,
+    "lastSeen": "2026-12-28",
+    "listedDays": 45,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -418,13 +422,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25379,
-      "expected": 25633,
+      "marketValue": 25380,
+      "expected": 25634,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1406,
-      "dealPct": -0.0548,
+      "dealDelta": -1407,
+      "dealPct": -0.0549,
       "rating": "good",
       "dealScore": 0.714,
       "basis": "cohort",
@@ -432,8 +436,8 @@
       "confidence": 0.792,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 38,
-        "cohortMedianDaysListed": 38,
+        "listedDays": 45,
+        "cohortMedianDaysListed": 45,
         "priceDrop": {
           "total": 2768,
           "pct": -0.1025,
@@ -502,7 +506,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-21",
     "listedDays": 32,
@@ -527,12 +531,12 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25140,
-      "expected": 25391,
+      "marketValue": 25141,
+      "expected": 25392,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -2391,
+      "dealDelta": -2392,
       "dealPct": -0.0942,
       "rating": "good",
       "dealScore": 0.857,
@@ -542,7 +546,7 @@
       "ratingConfident": true,
       "signals": {
         "listedDays": 32,
-        "cohortMedianDaysListed": 38,
+        "cohortMedianDaysListed": 45,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -577,7 +581,8 @@
     "urlOrigin": "search",
     "stock": "114391",
     "trimSearch": "LT",
-    "powertrainSearch": "electric"
+    "powertrainSearch": "electric",
+    "exitReason": "unseen"
   },
   {
     "id": "api-3gn7dlrp8ss137081",
@@ -699,7 +704,7 @@
     "mileage": 20155,
     "price": 21997,
     "priceBasis": "listing",
-    "dealer": "Malcolm Cunningham Chevrolet North Point Used",
+    "dealer": "Malcolm Cunningham Chevrolet North Point",
     "dealerId": "d_987480c7e77c1948",
     "distanceMi": 21,
     "state": "GA",
@@ -723,8 +728,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-12-21",
-    "listedDays": 117,
+    "lastSeen": "2026-12-28",
+    "listedDays": 124,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -774,13 +779,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25003,
-      "expected": 25253,
+      "marketValue": 25004,
+      "expected": 25254,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -3256,
-      "dealPct": -0.1289,
+      "dealDelta": -3257,
+      "dealPct": -0.129,
       "rating": "great",
       "dealScore": 1.0,
       "basis": "cohort",
@@ -788,8 +793,8 @@
       "confidence": 0.792,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 117,
-        "cohortMedianDaysListed": 38,
+        "listedDays": 124,
+        "cohortMedianDaysListed": 45,
         "priceDrop": {
           "total": 1000,
           "pct": -0.0435,
@@ -895,8 +900,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-21",
-    "listedDays": 12,
+    "lastSeen": "2026-12-28",
+    "listedDays": 19,
     "priceHistory": [
       {
         "date": "2026-12-15",
@@ -940,12 +945,12 @@
     "series": "LT 1 4dr SUV (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "FWD",
-    "engine": "0.0L",
+    "engine": "0.0L 0Cyl Electric",
     "year": 2025,
     "mileage": 14316,
     "price": 24998,
     "priceBasis": "listing",
-    "dealer": "CarMax Southlake",
+    "dealer": "CarMax - Southlake",
     "dealerId": "d_bb55ff73c2c16ac8",
     "distanceMi": 15,
     "state": "GA",
@@ -969,8 +974,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-12-21",
-    "listedDays": 43,
+    "lastSeen": "2026-12-28",
+    "listedDays": 50,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -993,8 +998,8 @@
     "powertrainConflict": false,
     "plantCountry": "Mexico",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
+    "trimConfidence": 0.772,
+    "trimVerifiedBy": "search",
     "trimFlagged": true,
     "trimConflict": false,
     "comboConflict": false,
@@ -1002,7 +1007,22 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-01"
+    "searchedAt": "2026-12-28",
+    "trimSearch": "LT",
+    "powertrainSearch": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "LT",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 14316,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-3gn7dmrp3ss254251",
@@ -1010,7 +1030,7 @@
     "seenBy": [
       "auto.dev"
     ],
-    "trim": "LT",
+    "trim": "1LT",
     "trimFeed": "LT",
     "powertrain": "electric",
     "powertrainFeed": "electric",
@@ -1018,12 +1038,12 @@
     "series": "LT 1 4dr SUV (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "FWD",
-    "engine": "0.0L",
+    "engine": "0.0L 0Cyl Electric",
     "year": 2025,
     "mileage": 6554,
     "price": 26998,
     "priceBasis": "listing",
-    "dealer": "CarMax Southlake",
+    "dealer": "CarMax - Southlake",
     "dealerId": "d_bb55ff73c2c16ac8",
     "distanceMi": 15,
     "state": "GA",
@@ -1047,8 +1067,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-12-21",
-    "listedDays": 66,
+    "lastSeen": "2026-12-28",
+    "listedDays": 73,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -1079,16 +1099,31 @@
     "powertrainConflict": false,
     "plantCountry": "Mexico",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
+    "trimConfidence": 0.65,
+    "trimVerifiedBy": "search",
     "trimFlagged": true,
-    "trimConflict": false,
+    "trimConflict": true,
     "comboConflict": false,
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-01"
+    "searchedAt": "2026-12-28",
+    "trimSearch": "1LT",
+    "powertrainSearch": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "caredge.com",
+        "trim": "1LT",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-3gn7dmrp4ss216740",
@@ -1221,7 +1256,7 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-12-21",
     "lastSeen": "2026-12-21",
     "listedDays": 3,
@@ -1248,7 +1283,8 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-21"
+    "searchedAt": "2026-12-21",
+    "exitReason": "unseen"
   },
   {
     "id": "api-3gn7dmrp8ss211573",
@@ -1339,12 +1375,12 @@
     "series": "LT 2 4dr SUV (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "FWD",
-    "engine": "0.0L",
+    "engine": "0.0L 0Cyl Electric",
     "year": 2025,
     "mileage": 19462,
     "price": 25998,
     "priceBasis": "listing",
-    "dealer": "CarMax Norcross",
+    "dealer": "CarMax - Norcross",
     "dealerId": "d_66a6210ef180e399",
     "distanceMi": 18,
     "state": "GA",
@@ -1368,8 +1404,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-12-21",
-    "listedDays": 45,
+    "lastSeen": "2026-12-28",
+    "listedDays": 52,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -1401,8 +1437,8 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-21",
-    "trimSearch": "RS",
+    "searchedAt": "2026-12-28",
+    "trimSearch": "2LT",
     "powertrainSearch": "electric",
     "verifyLog": [
       {
@@ -1426,6 +1462,17 @@
         "strength": "snippet",
         "mileage": null,
         "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "2LT",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
       }
     ]
   },
@@ -1443,10 +1490,10 @@
     "series": "LT 2 4dr SUV (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "FWD",
-    "engine": "Electric",
+    "engine": "0.0L 0Cyl Electric",
     "year": 2025,
     "mileage": 9939,
-    "price": 27998,
+    "price": 26998,
     "priceBasis": "listing",
     "dealer": "CarMax - Norcross",
     "dealerId": "d_66a6210ef180e399",
@@ -1458,11 +1505,11 @@
     "exteriorColor": "White",
     "interiorColor": "Black",
     "vin": "3GN7DNRP1SS230570",
-    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. Relisted; back in feed.",
     "url": "https://www.carmax.com/car/29311843",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GN7DNRP1SS230570&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GN7DNRP1SS230570-1.jpg",
-    "photoCount": 2,
+    "photoCount": 27,
     "baseMsrp": 41900,
     "squishVin": "3GN7DNRPSS",
     "accidentCount": 0,
@@ -1470,14 +1517,18 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": true,
-    "gone": true,
+    "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-15",
-    "listedDays": 25,
+    "lastSeen": "2026-12-28",
+    "listedDays": 38,
     "priceHistory": [
       {
         "date": "2026-11-23",
         "price": 27998
+      },
+      {
+        "date": "2026-12-28",
+        "price": 26998
       }
     ],
     "sellerType": "independent",
@@ -1497,7 +1548,7 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-15",
+    "searchedAt": "2026-12-28",
     "trimSearch": "RS",
     "powertrainSearch": "electric",
     "verifyLog": [
@@ -1523,8 +1574,7 @@
         "mileage": null,
         "price": null
       }
-    ],
-    "exitReason": "unseen"
+    ]
   },
   {
     "id": "api-3gn7dnrp9ss213306",
@@ -1640,8 +1690,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-21",
-    "listedDays": 34,
+    "lastSeen": "2026-12-28",
+    "listedDays": 41,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -1675,12 +1725,12 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24638,
-      "expected": 24885,
+      "marketValue": 24639,
+      "expected": 24886,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 1078,
+      "dealDelta": 1077,
       "dealPct": 0.0433,
       "rating": "fair",
       "dealScore": 0.429,
@@ -1689,8 +1739,8 @@
       "confidence": 0.792,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 34,
-        "cohortMedianDaysListed": 38,
+        "listedDays": 41,
+        "cohortMedianDaysListed": 45,
         "priceDrop": {
           "total": 27,
           "pct": -0.001,
@@ -1824,7 +1874,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2025,
     "mileage": 31539,
-    "price": 26995,
+    "price": 25994,
     "priceBasis": "listing",
     "dealer": "Courtesy Chrysler Dodge Jeep Ram",
     "dealerId": "d_9054784057b8e8db",
@@ -1850,8 +1900,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-12-21",
-    "listedDays": 85,
+    "lastSeen": "2026-12-28",
+    "listedDays": 92,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -1868,6 +1918,10 @@
       {
         "date": "2026-12-21",
         "price": 26995
+      },
+      {
+        "date": "2026-12-28",
+        "price": 25994
       }
     ],
     "sellerType": "independent",
@@ -1885,28 +1939,28 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26579,
-      "expected": 25250,
+      "marketValue": 25980,
+      "expected": 24681,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 1745,
-      "dealPct": 0.0691,
+      "dealDelta": 1313,
+      "dealPct": 0.0532,
       "rating": "high",
-      "dealScore": 0.2,
-      "basis": "pooled",
-      "cohortN": 5,
-      "confidence": 0.425,
-      "ratingConfident": false,
+      "dealScore": 0.286,
+      "basis": "cohort",
+      "cohortN": 7,
+      "confidence": 0.792,
+      "ratingConfident": true,
       "signals": {
-        "listedDays": 85,
-        "cohortMedianDaysListed": 67,
+        "listedDays": 92,
+        "cohortMedianDaysListed": 38,
         "priceDrop": {
-          "total": 993,
-          "pct": -0.0355,
-          "drops": 2
+          "total": 1994,
+          "pct": -0.0712,
+          "drops": 3
         },
         "negotiability": "high"
       },
@@ -2002,8 +2056,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-21",
-    "listedDays": 14,
+    "lastSeen": "2026-12-28",
+    "listedDays": 21,
     "priceHistory": [
       {
         "date": "2026-12-15",
@@ -2144,7 +2198,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-12-21",
     "lastSeen": "2026-12-21",
     "listedDays": 64,
@@ -2171,7 +2225,8 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-21"
+    "searchedAt": "2026-12-21",
+    "exitReason": "unseen"
   },
   {
     "id": "api-3gn7dsrp6ss145819",
@@ -2187,12 +2242,12 @@
     "series": "RS 4dr SUV (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "FWD",
-    "engine": "0.0L",
+    "engine": "0.0L 0Cyl Electric",
     "year": 2025,
     "mileage": 27080,
     "price": 26998,
     "priceBasis": "listing",
-    "dealer": "CarMax Lithia Springs",
+    "dealer": "CarMax - Lithia Springs",
     "dealerId": "d_3b08986731308aca",
     "distanceMi": 13,
     "state": "GA",
@@ -2216,8 +2271,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-12-21",
-    "listedDays": 39,
+    "lastSeen": "2026-12-28",
+    "listedDays": 46,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -2247,13 +2302,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25245,
-      "expected": 25497,
+      "marketValue": 25246,
+      "expected": 25498,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 1501,
-      "dealPct": 0.0589,
+      "dealDelta": 1500,
+      "dealPct": 0.0588,
       "rating": "high",
       "dealScore": 0.286,
       "basis": "cohort",
@@ -2261,8 +2316,8 @@
       "confidence": 0.792,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 39,
-        "cohortMedianDaysListed": 38,
+        "listedDays": 46,
+        "cohortMedianDaysListed": 45,
         "priceDrop": {
           "total": 2000,
           "pct": -0.069,
@@ -2385,20 +2440,20 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29489,
-      "expected": 29489,
+      "marketValue": 29400,
+      "expected": 29400,
       "adjustments": {},
-      "dealDelta": -90,
-      "dealPct": -0.003,
+      "dealDelta": -1,
+      "dealPct": -0.0,
       "rating": "fair",
-      "dealScore": 0.2,
-      "basis": "pooled",
-      "cohortN": 5,
-      "confidence": 0.425,
-      "ratingConfident": false,
+      "dealScore": 0.571,
+      "basis": "cohort",
+      "cohortN": 7,
+      "confidence": 0.792,
+      "ratingConfident": true,
       "signals": {
         "listedDays": 18,
-        "cohortMedianDaysListed": 67,
+        "cohortMedianDaysListed": 38,
         "priceDrop": {
           "total": 501,
           "pct": -0.0168,
@@ -2503,11 +2558,11 @@
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Corporate Fleet",
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-21",
-    "listedDays": 23,
+    "lastSeen": "2026-12-28",
+    "listedDays": 30,
     "priceHistory": [
       {
         "date": "2026-11-30",
@@ -2522,16 +2577,72 @@
     "powertrainConflict": false,
     "plantCountry": "Mexico",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
-    "trimFlagged": true,
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 26223,
+      "expected": 23863,
+      "adjustments": {
+        "accidents": -0.1,
+        "oneOwner": 0.01
+      },
+      "dealDelta": 2135,
+      "dealPct": 0.0895,
+      "rating": "high",
+      "dealScore": 0.143,
+      "basis": "cohort",
+      "cohortN": 7,
+      "confidence": 0.792,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 30,
+        "cohortMedianDaysListed": 38,
+        "negotiability": "medium"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-12-01"
+    "searchedAt": "2026-12-28",
+    "trimSearch": "2RS",
+    "verifyLog": [
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "carmax.com",
+        "trim": "RS",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 30252,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "RS",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 30252,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "2RS",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "powertrainSearch": "electric"
   },
   {
     "id": "api-3gn7dsrp8ss145837",
@@ -2550,7 +2661,7 @@
     "engine": "electric",
     "year": 2025,
     "mileage": 9954,
-    "price": 29043,
+    "price": 28955,
     "priceBasis": "listing",
     "dealer": "Steve Rayman Chevrolet",
     "dealerId": "d_6424dbd76e63bef4",
@@ -2576,8 +2687,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-21",
-    "listedDays": 31,
+    "lastSeen": "2026-12-28",
+    "listedDays": 38,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -2598,6 +2709,10 @@
       {
         "date": "2026-12-21",
         "price": 29043
+      },
+      {
+        "date": "2026-12-28",
+        "price": 28955
       }
     ],
     "sellerType": "franchise",
@@ -2615,27 +2730,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30050,
-      "expected": 30651,
+      "marketValue": 30059,
+      "expected": 30660,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -1608,
-      "dealPct": -0.0524,
+      "dealDelta": -1705,
+      "dealPct": -0.0556,
       "rating": "good",
       "dealScore": 1.0,
-      "basis": "pooled",
-      "cohortN": 5,
-      "confidence": 0.425,
-      "ratingConfident": false,
+      "basis": "cohort",
+      "cohortN": 7,
+      "confidence": 0.792,
+      "ratingConfident": true,
       "signals": {
-        "listedDays": 31,
-        "cohortMedianDaysListed": 67,
+        "listedDays": 38,
+        "cohortMedianDaysListed": 38,
         "priceDrop": {
-          "total": 511,
-          "pct": -0.0173,
-          "drops": 2
+          "total": 599,
+          "pct": -0.0203,
+          "drops": 3
         },
         "negotiability": "high"
       },
@@ -2703,8 +2818,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-12-21",
-    "listedDays": 85,
+    "lastSeen": "2026-12-28",
+    "listedDays": 92,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -2738,14 +2853,14 @@
       "dealDelta": -300,
       "dealPct": -0.0099,
       "rating": "fair",
-      "dealScore": 0.6,
-      "basis": "pooled",
-      "cohortN": 5,
-      "confidence": 0.425,
-      "ratingConfident": false,
+      "dealScore": 0.857,
+      "basis": "cohort",
+      "cohortN": 7,
+      "confidence": 0.792,
+      "ratingConfident": true,
       "signals": {
-        "listedDays": 85,
-        "cohortMedianDaysListed": 67,
+        "listedDays": 92,
+        "cohortMedianDaysListed": 38,
         "priceDrop": {
           "total": 1000,
           "pct": -0.0323,
@@ -2795,6 +2910,190 @@
     ]
   },
   {
+    "id": "api-3gn7dsrpxss134872",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "RS",
+    "trimFeed": "RS",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "RS 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "FWD",
+    "engine": "0.0L 0Cyl Electric",
+    "year": 2025,
+    "mileage": 12728,
+    "price": 27998,
+    "priceBasis": "listing",
+    "dealer": "CarMax Lithia Springs",
+    "dealerId": "d_3b08986731308aca",
+    "distanceMi": 13,
+    "state": "GA",
+    "city": "Lithia Springs",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Black",
+    "interiorColor": "Adrenaline Red leatherette",
+    "vin": "3GN7DSRPXSS134872",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.carmax.com/car/29402081",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GN7DSRPXSS134872&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GN7DSRPXSS134872-1.jpg",
+    "photoCount": 30,
+    "baseMsrp": 43400,
+    "squishVin": "3GN7DSRPSS",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-28",
+    "listedDays": 1,
+    "priceHistory": [
+      {
+        "date": "2026-12-28",
+        "price": 27998
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.35,
+    "trimVerifiedBy": "feed",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-28"
+  },
+  {
+    "id": "api-3gn7dsrpxss230159",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "RS",
+    "trimFeed": "RS",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "RS 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "FWD",
+    "engine": "0.0L 0Cyl Electric",
+    "year": 2025,
+    "mileage": 7814,
+    "price": 31998,
+    "priceBasis": "listing",
+    "dealer": "CarMax Lithia Springs",
+    "dealerId": "d_3b08986731308aca",
+    "distanceMi": 13,
+    "state": "GA",
+    "city": "Lithia Springs",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Black",
+    "interiorColor": "Adrenaline Red leatherette",
+    "vin": "3GN7DSRPXSS230159",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.carmax.com/car/29401185",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GN7DSRPXSS230159&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/3GN7DSRPXSS230159-1.jpg",
+    "photoCount": 31,
+    "baseMsrp": 43400,
+    "squishVin": "3GN7DSRPSS",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-28",
+    "listedDays": 6,
+    "priceHistory": [
+      {
+        "date": "2026-12-28",
+        "price": 31998
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Mexico",
+    "plantSource": "vin1",
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 30463,
+      "expected": 30768,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": 1230,
+      "dealPct": 0.04,
+      "rating": "fair",
+      "dealScore": 0.429,
+      "basis": "cohort",
+      "cohortN": 7,
+      "confidence": 0.792,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 6,
+        "cohortMedianDaysListed": 38,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-28",
+    "trimSearch": "RS",
+    "powertrainSearch": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "RS",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "truecar.com",
+        "trim": "RS",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": 26998
+      }
+    ]
+  },
+  {
     "id": "api-3gn7dsrr2ss134401",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -2837,8 +3136,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-12-21",
-    "listedDays": 67,
+    "lastSeen": "2026-12-28",
+    "listedDays": 74,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -2868,22 +3167,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27941,
-      "expected": 28221,
+      "marketValue": 27581,
+      "expected": 27856,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -223,
-      "dealPct": -0.0079,
+      "dealDelta": 142,
+      "dealPct": 0.0051,
       "rating": "fair",
-      "dealScore": 0.4,
-      "basis": "pooled",
-      "cohortN": 5,
-      "confidence": 0.425,
-      "ratingConfident": false,
+      "dealScore": 0.571,
+      "basis": "cohort",
+      "cohortN": 7,
+      "confidence": 0.792,
+      "ratingConfident": true,
       "signals": {
-        "listedDays": 67,
-        "cohortMedianDaysListed": 67,
+        "listedDays": 74,
+        "cohortMedianDaysListed": 38,
         "priceDrop": {
           "total": 2000,
           "pct": -0.0667,
@@ -3115,7 +3414,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-12-21",
     "lastSeen": "2026-12-21",
     "listedDays": 16,
@@ -3157,6 +3456,7 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   }
 ]

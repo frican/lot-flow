@@ -16,9 +16,9 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 5895,
-    "price": 23987,
+    "price": 24486,
     "priceBasis": "listing",
-    "dealer": "EchoPark Automotive Atlanta (Duluth)",
+    "dealer": "EchoPark Automotive Atlanta Duluth",
     "dealerId": "d_41569f38e974ad87",
     "distanceMi": 21,
     "state": "GA",
@@ -39,11 +39,11 @@
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Personal Use",
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-21",
-    "listedDays": 26,
+    "lastSeen": "2026-12-28",
+    "listedDays": 33,
     "priceHistory": [
       {
         "date": "2026-12-15",
@@ -52,6 +52,10 @@
       {
         "date": "2026-12-21",
         "price": 23987
+      },
+      {
+        "date": "2026-12-28",
+        "price": 24486
       }
     ],
     "sellerType": "independent",
@@ -62,17 +66,35 @@
     "powertrainConflict": false,
     "plantCountry": "Mexico",
     "plantSource": "vin1",
-    "trimConfidence": 0.772,
+    "trimConfidence": 0.92,
     "trimVerifiedBy": "search",
-    "trimFlagged": true,
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 24486,
+      "expected": 24731,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -245,
+      "dealPct": -0.0099,
+      "rating": "fair",
+      "dealScore": 0.545,
+      "basis": "cohort",
+      "cohortN": 11,
+      "confidence": 0.958,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 33,
+        "cohortMedianDaysListed": 34,
+        "negotiability": "medium"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-12-21",
-    "trimSearch": "Elite",
+    "searchedAt": "2026-12-28",
+    "trimSearch": "EX",
     "verifyLog": [
       {
         "date": "2026-12-15",
@@ -128,6 +150,28 @@
         "strength": "snippet",
         "mileage": null,
         "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "cars.com",
+        "trim": "EX",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "EX",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
       }
     ]
   },
@@ -145,10 +189,10 @@
     "series": "EX 4dr SUV (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "FWD",
-    "engine": "Electric ZEV 212hp",
+    "engine": "0.0L 0Cyl electric",
     "year": 2024,
     "mileage": 18597,
-    "price": 24067,
+    "price": 22031,
     "priceBasis": "listing",
     "dealer": "Honda of Conyers",
     "dealerId": "d_73a38da4df1d6dbb",
@@ -164,7 +208,7 @@
     "url": "https://www.stonecresthonda.com/used-Conyers-2024-Honda-Prologue-EX-3GPKHURM3RS529199",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHURM3RS529199&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GPKHURM3RS529199-1.jpg",
-    "photoCount": 11,
+    "photoCount": 53,
     "baseMsrp": 47400,
     "squishVin": "3GPKHURMRS",
     "accidentCount": 1,
@@ -174,8 +218,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-21",
-    "listedDays": 27,
+    "lastSeen": "2026-12-28",
+    "listedDays": 34,
     "priceHistory": [
       {
         "date": "2026-11-30",
@@ -192,6 +236,10 @@
       {
         "date": "2026-12-21",
         "price": 24067
+      },
+      {
+        "date": "2026-12-28",
+        "price": 22031
       }
     ],
     "sellerType": "franchise",
@@ -209,24 +257,29 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24558,
-      "expected": 23085,
+      "marketValue": 24178,
+      "expected": 22727,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 982,
-      "dealPct": 0.0425,
+      "dealDelta": -696,
+      "dealPct": -0.0306,
       "rating": "fair",
-      "dealScore": 0.222,
+      "dealScore": 0.818,
       "basis": "cohort",
-      "cohortN": 9,
-      "confidence": 0.875,
+      "cohortN": 11,
+      "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 27,
-        "cohortMedianDaysListed": 27,
-        "negotiability": "medium"
+        "listedDays": 34,
+        "cohortMedianDaysListed": 34,
+        "priceDrop": {
+          "total": 1937,
+          "pct": -0.0808,
+          "drops": 2
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -275,9 +328,9 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 13576,
-    "price": 20987,
+    "price": 21486,
     "priceBasis": "listing",
-    "dealer": "EchoPark Automotive Atlanta (Duluth)",
+    "dealer": "EchoPark Automotive Atlanta Duluth",
     "dealerId": "d_41569f38e974ad87",
     "distanceMi": 21,
     "state": "GA",
@@ -301,8 +354,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-21",
-    "listedDays": 28,
+    "lastSeen": "2026-12-28",
+    "listedDays": 35,
     "priceHistory": [
       {
         "date": "2026-12-15",
@@ -311,6 +364,10 @@
       {
         "date": "2026-12-21",
         "price": 20987
+      },
+      {
+        "date": "2026-12-28",
+        "price": 21486
       }
     ],
     "sellerType": "independent",
@@ -328,28 +385,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24463,
-      "expected": 24708,
+      "marketValue": 24300,
+      "expected": 24543,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -3721,
-      "dealPct": -0.1506,
+      "dealDelta": -3057,
+      "dealPct": -0.1245,
       "rating": "great",
       "dealScore": 1.0,
       "basis": "cohort",
-      "cohortN": 9,
-      "confidence": 0.875,
+      "cohortN": 11,
+      "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 28,
-        "cohortMedianDaysListed": 27,
-        "priceDrop": {
-          "total": 10,
-          "pct": -0.0005,
-          "drops": 1
-        },
-        "negotiability": "high"
+        "listedDays": 35,
+        "cohortMedianDaysListed": 34,
+        "negotiability": "medium"
       },
       "trust": "verified"
     },
@@ -394,18 +446,18 @@
     "series": "EX 4dr SUV (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "FWD",
-    "engine": "Other",
+    "engine": "electric",
     "year": 2024,
     "mileage": 18200,
-    "price": 23442,
+    "price": 23745,
     "priceBasis": "listing",
     "dealer": "Curry Honda",
     "dealerId": "d_c39e2b82ac07cf86",
     "distanceMi": 11,
     "state": "GA",
     "city": "Atlanta",
-    "cpo": "unknown",
-    "cpoFeed": true,
+    "cpo": "none",
+    "cpoFeed": false,
     "exteriorColor": "Snowfall Pearl",
     "interiorColor": "Black",
     "vin": "3GPKHURM6RS542285",
@@ -420,11 +472,11 @@
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Personal Use",
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-21",
-    "listedDays": 11,
+    "lastSeen": "2026-12-28",
+    "listedDays": 18,
     "priceHistory": [
       {
         "date": "2026-12-15",
@@ -433,6 +485,10 @@
       {
         "date": "2026-12-21",
         "price": 23442
+      },
+      {
+        "date": "2026-12-28",
+        "price": 23745
       }
     ],
     "sellerType": "franchise",
@@ -443,17 +499,35 @@
     "powertrainConflict": false,
     "plantCountry": "Mexico",
     "plantSource": "vin1",
-    "trimConfidence": 0.772,
+    "trimConfidence": 0.92,
     "trimVerifiedBy": "search",
-    "trimFlagged": true,
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 24187,
+      "expected": 24429,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -684,
+      "dealPct": -0.028,
+      "rating": "fair",
+      "dealScore": 0.727,
+      "basis": "cohort",
+      "cohortN": 11,
+      "confidence": 0.958,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 18,
+        "cohortMedianDaysListed": 34,
+        "negotiability": "medium"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-12-21",
-    "trimSearch": "Touring",
+    "searchedAt": "2026-12-28",
+    "trimSearch": "EX",
     "verifyLog": [
       {
         "date": "2026-12-21",
@@ -476,8 +550,31 @@
         "strength": "snippet",
         "mileage": null,
         "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "drivershub.com",
+        "trim": "EX",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "EX",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
       }
-    ]
+    ],
+    "powertrainSearch": "electric"
   },
   {
     "id": "api-3gpkhurm8rs505805",
@@ -522,8 +619,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 15,
+    "lastSeen": "2026-12-28",
+    "listedDays": 22,
     "priceHistory": [
       {
         "date": "2026-12-21",
@@ -545,20 +642,20 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24636,
-      "expected": 24636,
+      "marketValue": 24079,
+      "expected": 24079,
       "adjustments": {},
-      "dealDelta": -1046,
-      "dealPct": -0.0424,
+      "dealDelta": -489,
+      "dealPct": -0.0203,
       "rating": "fair",
-      "dealScore": 0.778,
+      "dealScore": 0.636,
       "basis": "cohort",
-      "cohortN": 9,
-      "confidence": 0.875,
+      "cohortN": 11,
+      "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 15,
-        "cohortMedianDaysListed": 27,
+        "listedDays": 22,
+        "cohortMedianDaysListed": 34,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -656,22 +753,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24735,
-      "expected": 24983,
+      "marketValue": 23952,
+      "expected": 24191,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 15,
-      "dealPct": 0.0006,
+      "dealDelta": 807,
+      "dealPct": 0.0334,
       "rating": "fair",
-      "dealScore": 0.333,
+      "dealScore": 0.182,
       "basis": "cohort",
-      "cohortN": 9,
-      "confidence": 0.875,
+      "cohortN": 11,
+      "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
         "listedDays": 15,
-        "cohortMedianDaysListed": 27,
+        "cohortMedianDaysListed": 34,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -729,11 +826,11 @@
     "fuel": "Electric",
     "series": "EX 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
-    "drivetrain": "Na",
-    "engine": "Electric Motor",
+    "drivetrain": "AWD",
+    "engine": "electric",
     "year": 2024,
     "mileage": 15515,
-    "price": 24500,
+    "price": 25299,
     "priceBasis": "listing",
     "dealer": "Jim Ellis Cadillac",
     "dealerId": "d_6734a27a9bb8ace2",
@@ -759,8 +856,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-21",
-    "listedDays": 27,
+    "lastSeen": "2026-12-28",
+    "listedDays": 34,
     "priceHistory": [
       {
         "date": "2026-11-30",
@@ -777,6 +874,10 @@
       {
         "date": "2026-12-21",
         "price": 24500
+      },
+      {
+        "date": "2026-12-28",
+        "price": 25299
       }
     ],
     "sellerType": "independent",
@@ -794,25 +895,25 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24500,
-      "expected": 24745,
+      "marketValue": 24253,
+      "expected": 24495,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -245,
-      "dealPct": -0.0099,
+      "dealDelta": 804,
+      "dealPct": 0.0328,
       "rating": "fair",
-      "dealScore": 0.667,
+      "dealScore": 0.273,
       "basis": "cohort",
-      "cohortN": 9,
-      "confidence": 0.875,
+      "cohortN": 11,
+      "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 27,
-        "cohortMedianDaysListed": 27,
+        "listedDays": 34,
+        "cohortMedianDaysListed": 34,
         "priceDrop": {
-          "total": 1294,
-          "pct": -0.0502,
+          "total": 495,
+          "pct": -0.0192,
           "drops": 3
         },
         "negotiability": "high"
@@ -899,7 +1000,7 @@
     "oneOwner": true,
     "usageType": "Corporate Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-01",
     "lastSeen": "2026-12-21",
     "listedDays": 100,
@@ -948,22 +1049,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24392,
-      "expected": 24636,
+      "marketValue": 24390,
+      "expected": 24634,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 9,
+      "dealDelta": 11,
       "dealPct": 0.0004,
       "rating": "fair",
-      "dealScore": 0.444,
+      "dealScore": 0.364,
       "basis": "cohort",
-      "cohortN": 9,
-      "confidence": 0.875,
+      "cohortN": 11,
+      "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
         "listedDays": 100,
-        "cohortMedianDaysListed": 27,
+        "cohortMedianDaysListed": 34,
         "priceDrop": {
           "total": 1150,
           "pct": -0.0446,
@@ -1001,7 +1102,8 @@
     ],
     "urlOrigin": "search",
     "stock": "of",
-    "trimSearch": "EX"
+    "trimSearch": "EX",
+    "exitReason": "unseen"
   },
   {
     "id": "api-3gpkhvrj5rs520936",
@@ -1017,12 +1119,12 @@
     "series": "EX 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Electric",
+    "engine": "0.0L",
     "year": 2024,
     "mileage": 28995,
-    "price": 24998,
+    "price": 23998,
     "priceBasis": "listing",
-    "dealer": "CarMax - Norcross",
+    "dealer": "CarMax Norcross",
     "dealerId": "d_66a6210ef180e399",
     "distanceMi": 18,
     "state": "GA",
@@ -1032,11 +1134,11 @@
     "exteriorColor": "Blue",
     "interiorColor": "Black",
     "vin": "3GPKHVRJ5RS520936",
-    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. Relisted; back in feed.",
     "url": "https://www.carmax.com/car/29317411",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHVRJ5RS520936&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GPKHVRJ5RS520936-1.jpg",
-    "photoCount": 2,
+    "photoCount": 28,
     "baseMsrp": 50400,
     "squishVin": "3GPKHVRJRS",
     "accidentCount": 0,
@@ -1044,14 +1146,18 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": true,
+    "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-15",
-    "listedDays": 26,
+    "lastSeen": "2026-12-28",
+    "listedDays": 39,
     "priceHistory": [
       {
         "date": "2026-11-23",
         "price": 24998
+      },
+      {
+        "date": "2026-12-28",
+        "price": 23998
       }
     ],
     "sellerType": "independent",
@@ -1069,23 +1175,28 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24756,
-      "expected": 25003,
+      "marketValue": 23926,
+      "expected": 24165,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -5,
-      "dealPct": -0.0002,
+      "dealDelta": -167,
+      "dealPct": -0.0069,
       "rating": "fair",
-      "dealScore": 0.556,
+      "dealScore": 0.455,
       "basis": "cohort",
-      "cohortN": 9,
-      "confidence": 0.875,
+      "cohortN": 11,
+      "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 26,
-        "cohortMedianDaysListed": 27,
-        "negotiability": "medium"
+        "listedDays": 39,
+        "cohortMedianDaysListed": 34,
+        "priceDrop": {
+          "total": 1000,
+          "pct": -0.04,
+          "drops": 1
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -1114,8 +1225,7 @@
         "mileage": null,
         "price": null
       }
-    ],
-    "exitReason": "unseen"
+    ]
   },
   {
     "id": "api-3gpkhvrj5rs523240",
@@ -1191,22 +1301,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24503,
-      "expected": 24748,
+      "marketValue": 24249,
+      "expected": 24492,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 1160,
-      "dealPct": 0.0469,
-      "rating": "fair",
-      "dealScore": 0.111,
+      "dealDelta": 1416,
+      "dealPct": 0.0578,
+      "rating": "high",
+      "dealScore": 0.091,
       "basis": "cohort",
-      "cohortN": 9,
-      "confidence": 0.875,
+      "cohortN": 11,
+      "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
         "listedDays": 20,
-        "cohortMedianDaysListed": 27,
+        "cohortMedianDaysListed": 34,
         "priceDrop": {
           "total": 1086,
           "pct": -0.0402,
@@ -1344,7 +1454,7 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 23968,
-    "price": 22486,
+    "price": 22226,
     "priceBasis": "listing",
     "dealer": "EchoPark Automotive Atlanta Duluth",
     "dealerId": "d_41569f38e974ad87",
@@ -1370,8 +1480,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-21",
-    "listedDays": 31,
+    "lastSeen": "2026-12-28",
+    "listedDays": 38,
     "priceHistory": [
       {
         "date": "2026-12-07",
@@ -1384,6 +1494,10 @@
       {
         "date": "2026-12-21",
         "price": 22486
+      },
+      {
+        "date": "2026-12-28",
+        "price": 22226
       }
     ],
     "sellerType": "independent",
@@ -1401,26 +1515,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24660,
-      "expected": 24907,
+      "marketValue": 24048,
+      "expected": 24288,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -2421,
-      "dealPct": -0.0972,
+      "dealDelta": -2062,
+      "dealPct": -0.0849,
       "rating": "good",
-      "dealScore": 0.889,
+      "dealScore": 0.909,
       "basis": "cohort",
-      "cohortN": 9,
-      "confidence": 0.875,
+      "cohortN": 11,
+      "confidence": 0.958,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 31,
-        "cohortMedianDaysListed": 27,
+        "listedDays": 38,
+        "cohortMedianDaysListed": 34,
         "priceDrop": {
-          "total": 10,
-          "pct": -0.0004,
-          "drops": 1
+          "total": 270,
+          "pct": -0.012,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -1535,18 +1649,18 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26712,
-      "expected": 27247,
+      "marketValue": 26592,
+      "expected": 27124,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -1134,
-      "dealPct": -0.0416,
+      "dealDelta": -1011,
+      "dealPct": -0.0373,
       "rating": "fair",
-      "dealScore": 0.714,
+      "dealScore": 0.8,
       "basis": "cohort",
-      "cohortN": 14,
+      "cohortN": 15,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
@@ -1625,14 +1739,14 @@
     "series": "Touring 4dr SUV (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "FWD",
-    "engine": "electric",
+    "engine": "0Cyl electric",
     "year": 2024,
-    "mileage": 53333,
-    "price": 26074,
+    "mileage": 53342,
+    "price": 22990,
     "priceBasis": "listing",
-    "dealer": "Nalley Honda",
+    "dealer": "Carvana",
     "dealerId": "d_653d519837f52532",
-    "distanceMi": 15,
+    "distanceMi": 5,
     "state": "GA",
     "city": "Union City",
     "cpo": "dealer",
@@ -1640,11 +1754,11 @@
     "exteriorColor": "Gray",
     "interiorColor": "Gray",
     "vin": "3GPKHWRM1RS537345",
-    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. Relisted; back in feed.",
     "url": "https://www.nalleycars.com/car/3GPKHWRM1RS537345",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHWRM1RS537345&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GPKHWRM1RS537345-1.jpg",
-    "photoCount": 4,
+    "photoCount": 6,
     "baseMsrp": 51700,
     "squishVin": "3GPKHWRMRS",
     "accidentCount": 0,
@@ -1652,10 +1766,10 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": true,
+    "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-01",
-    "listedDays": 12,
+    "lastSeen": "2026-12-28",
+    "listedDays": 39,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -1664,9 +1778,13 @@
       {
         "date": "2026-11-30",
         "price": 26074
+      },
+      {
+        "date": "2026-12-28",
+        "price": 22990
       }
     ],
-    "sellerType": "franchise",
+    "sellerType": "independent",
     "powertrainVin": "electric",
     "powertrainConfidence": 1.0,
     "powertrainVerifiedBy": "single",
@@ -1681,24 +1799,29 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25789,
-      "expected": 26305,
+      "marketValue": 25396,
+      "expected": 25904,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -231,
-      "dealPct": -0.0088,
-      "rating": "fair",
-      "dealScore": 0.571,
+      "dealDelta": -2914,
+      "dealPct": -0.1125,
+      "rating": "great",
+      "dealScore": 1.0,
       "basis": "cohort",
-      "cohortN": 14,
+      "cohortN": 15,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 12,
+        "listedDays": 39,
         "cohortMedianDaysListed": 48,
-        "negotiability": "low"
+        "priceDrop": {
+          "total": 2184,
+          "pct": -0.0868,
+          "drops": 1
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -1732,7 +1855,6 @@
     "stock": "TB012318T",
     "trimSearch": "Touring",
     "powertrainSearch": "electric",
-    "exitReason": "unseen",
     "cpoSite": "dealer"
   },
   {
@@ -1864,18 +1986,18 @@
     "series": "Touring 4dr SUV (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "FWD",
-    "engine": "Other",
+    "engine": "electric",
     "year": 2024,
     "mileage": 29958,
-    "price": 25514,
+    "price": 27909,
     "priceBasis": "listing",
     "dealer": "Curry Honda",
     "dealerId": "d_c39e2b82ac07cf86",
     "distanceMi": 11,
     "state": "GA",
     "city": "Atlanta",
-    "cpo": "unknown",
-    "cpoFeed": true,
+    "cpo": "none",
+    "cpoFeed": false,
     "exteriorColor": "Sonic Gray Pearl",
     "interiorColor": "Gray",
     "vin": "3GPKHWRM5RS510875",
@@ -1893,8 +2015,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-21",
-    "listedDays": 11,
+    "lastSeen": "2026-12-28",
+    "listedDays": 18,
     "priceHistory": [
       {
         "date": "2026-12-15",
@@ -1903,6 +2025,10 @@
       {
         "date": "2026-12-21",
         "price": 25514
+      },
+      {
+        "date": "2026-12-28",
+        "price": 27909
       }
     ],
     "sellerType": "franchise",
@@ -1920,24 +2046,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26608,
-      "expected": 27140,
+      "marketValue": 26457,
+      "expected": 26721,
       "adjustments": {
-        "oneOwner": 0.01,
-        "cpo": 0.01
+        "oneOwner": 0.01
       },
-      "dealDelta": -1626,
-      "dealPct": -0.0599,
-      "rating": "good",
-      "dealScore": 0.857,
+      "dealDelta": 1188,
+      "dealPct": 0.0445,
+      "rating": "fair",
+      "dealScore": 0.267,
       "basis": "cohort",
-      "cohortN": 14,
+      "cohortN": 15,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 11,
+        "listedDays": 18,
         "cohortMedianDaysListed": 48,
-        "negotiability": "low"
+        "negotiability": "medium"
       },
       "trust": "verified"
     },
@@ -2055,17 +2180,17 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26969,
-      "expected": 27238,
+      "marketValue": 26923,
+      "expected": 27192,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -440,
-      "dealPct": -0.0162,
+      "dealDelta": -394,
+      "dealPct": -0.0145,
       "rating": "fair",
-      "dealScore": 0.643,
+      "dealScore": 0.667,
       "basis": "cohort",
-      "cohortN": 14,
+      "cohortN": 15,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
@@ -2189,17 +2314,17 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26827,
-      "expected": 27095,
+      "marketValue": 26740,
+      "expected": 27008,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 376,
-      "dealPct": 0.0139,
+      "dealDelta": 463,
+      "dealPct": 0.0172,
       "rating": "fair",
-      "dealScore": 0.357,
+      "dealScore": 0.4,
       "basis": "cohort",
-      "cohortN": 14,
+      "cohortN": 15,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
@@ -2254,10 +2379,10 @@
     "series": "Touring 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Other",
+    "engine": "electric",
     "year": 2024,
     "mileage": 20089,
-    "price": 24931,
+    "price": 25139,
     "priceBasis": "listing",
     "dealer": "Nalley Honda",
     "dealerId": "d_653d519837f52532",
@@ -2273,7 +2398,7 @@
     "url": "https://www.nalleyinfinitiatlanta.com/viewdetails/used/3gpkhxrj0rs509631/2024-honda-prologue-sport-utility",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHXRJ0RS509631&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GPKHXRJ0RS509631-1.jpg",
-    "photoCount": 36,
+    "photoCount": 34,
     "baseMsrp": 54700,
     "squishVin": "3GPKHXRJRS",
     "accidentCount": 0,
@@ -2283,8 +2408,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-12-21",
-    "listedDays": 68,
+    "lastSeen": "2026-12-28",
+    "listedDays": 75,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -2317,6 +2442,10 @@
       {
         "date": "2026-12-21",
         "price": 24931
+      },
+      {
+        "date": "2026-12-28",
+        "price": 25139
       }
     ],
     "sellerType": "franchise",
@@ -2334,26 +2463,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26954,
-      "expected": 27493,
+      "marketValue": 26904,
+      "expected": 27442,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -2562,
-      "dealPct": -0.0932,
+      "dealDelta": -2303,
+      "dealPct": -0.0839,
       "rating": "good",
-      "dealScore": 1.0,
+      "dealScore": 0.933,
       "basis": "cohort",
-      "cohortN": 14,
+      "cohortN": 15,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 68,
+        "listedDays": 75,
         "cohortMedianDaysListed": 48,
         "priceDrop": {
-          "total": 2367,
-          "pct": -0.0867,
+          "total": 2159,
+          "pct": -0.0791,
           "drops": 4
         },
         "negotiability": "high"
@@ -2504,18 +2633,18 @@
     "series": "Touring 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Electric",
+    "engine": "electric",
     "year": 2024,
     "mileage": 21435,
-    "price": 25500,
+    "price": 26698,
     "priceBasis": "listing",
-    "dealer": "Driveway",
-    "dealerId": "d_067ad66d142367ee",
+    "dealer": "Curry Honda",
+    "dealerId": "d_c39e2b82ac07cf86",
     "distanceMi": 11,
     "state": "GA",
     "city": "Atlanta",
-    "cpo": "none",
-    "cpoFeed": false,
+    "cpo": "unknown",
+    "cpoFeed": true,
     "exteriorColor": "Blue",
     "interiorColor": "Black",
     "vin": "3GPKHXRJ0RS524274",
@@ -2533,8 +2662,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-12-21",
-    "listedDays": 111,
+    "lastSeen": "2026-12-28",
+    "listedDays": 118,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -2563,9 +2692,13 @@
       {
         "date": "2026-12-21",
         "price": 25500
+      },
+      {
+        "date": "2026-12-28",
+        "price": 26698
       }
     ],
-    "sellerType": "independent",
+    "sellerType": "franchise",
     "powertrainVin": "electric",
     "powertrainConfidence": 1.0,
     "powertrainVerifiedBy": "single",
@@ -2580,25 +2713,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26907,
-      "expected": 27176,
+      "marketValue": 26843,
+      "expected": 27380,
       "adjustments": {
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": -1676,
-      "dealPct": -0.0617,
-      "rating": "good",
-      "dealScore": 0.929,
+      "dealDelta": -682,
+      "dealPct": -0.0249,
+      "rating": "fair",
+      "dealScore": 0.733,
       "basis": "cohort",
-      "cohortN": 14,
+      "cohortN": 15,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 111,
+        "listedDays": 118,
         "cohortMedianDaysListed": 48,
         "priceDrop": {
-          "total": 1300,
-          "pct": -0.0485,
+          "total": 102,
+          "pct": -0.0038,
           "drops": 4
         },
         "negotiability": "high"
@@ -2671,10 +2805,10 @@
     "series": "Touring 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Electric",
+    "engine": "electric",
     "year": 2024,
     "mileage": 10053,
-    "price": 28358,
+    "price": 27359,
     "priceBasis": "listing",
     "dealer": "Gwinnett Place Honda",
     "dealerId": "d_67dd54f93f030d18",
@@ -2700,8 +2834,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-12-21",
-    "listedDays": 48,
+    "lastSeen": "2026-12-28",
+    "listedDays": 55,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -2730,6 +2864,10 @@
       {
         "date": "2026-12-21",
         "price": 28358
+      },
+      {
+        "date": "2026-12-28",
+        "price": 27359
       }
     ],
     "sellerType": "franchise",
@@ -2747,26 +2885,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27305,
-      "expected": 27578,
+      "marketValue": 27359,
+      "expected": 27633,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 780,
-      "dealPct": 0.0283,
+      "dealDelta": -274,
+      "dealPct": -0.0099,
       "rating": "fair",
-      "dealScore": 0.286,
+      "dealScore": 0.6,
       "basis": "cohort",
-      "cohortN": 14,
+      "cohortN": 15,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 48,
+        "listedDays": 55,
         "cohortMedianDaysListed": 48,
         "priceDrop": {
-          "total": 2950,
-          "pct": -0.0942,
-          "drops": 5
+          "total": 3949,
+          "pct": -0.1261,
+          "drops": 6
         },
         "negotiability": "high"
       },
@@ -2892,17 +3030,17 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26258,
-      "expected": 26521,
+      "marketValue": 26004,
+      "expected": 26264,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 275,
-      "dealPct": 0.0104,
+      "dealDelta": 532,
+      "dealPct": 0.0202,
       "rating": "fair",
-      "dealScore": 0.429,
+      "dealScore": 0.333,
       "basis": "cohort",
-      "cohortN": 14,
+      "cohortN": 15,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
@@ -2962,9 +3100,9 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 14875,
-    "price": 26987,
+    "price": 27486,
     "priceBasis": "listing",
-    "dealer": "EchoPark Automotive Atlanta (Duluth)",
+    "dealer": "EchoPark Automotive Atlanta Duluth",
     "dealerId": "d_41569f38e974ad87",
     "distanceMi": 21,
     "state": "GA",
@@ -2985,11 +3123,11 @@
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Personal Use",
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-21",
-    "listedDays": 12,
+    "lastSeen": "2026-12-28",
+    "listedDays": 19,
     "priceHistory": [
       {
         "date": "2026-12-15",
@@ -2998,6 +3136,10 @@
       {
         "date": "2026-12-21",
         "price": 26987
+      },
+      {
+        "date": "2026-12-28",
+        "price": 27486
       }
     ],
     "sellerType": "independent",
@@ -3008,16 +3150,34 @@
     "powertrainConflict": false,
     "plantCountry": "Mexico",
     "plantSource": "vin1",
-    "trimConfidence": 0.772,
+    "trimConfidence": 0.92,
     "trimVerifiedBy": "search",
-    "trimFlagged": true,
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 27140,
+      "expected": 27412,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": 74,
+      "dealPct": 0.0027,
+      "rating": "fair",
+      "dealScore": 0.533,
+      "basis": "cohort",
+      "cohortN": 15,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 19,
+        "cohortMedianDaysListed": 48,
+        "negotiability": "medium"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-12-21",
+    "searchedAt": "2026-12-28",
     "trimSearch": "EX",
     "verifyLog": [
       {
@@ -3037,6 +3197,17 @@
         "tier": "search",
         "host": "edmunds.com",
         "trim": "EX",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "autostoday.com",
+        "trim": "Touring",
         "powertrain": null,
         "strength": "snippet",
         "mileage": null,
@@ -3085,7 +3256,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-01",
     "lastSeen": "2026-12-21",
     "listedDays": 115,
@@ -3138,18 +3309,18 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27275,
-      "expected": 25639,
+      "marketValue": 27320,
+      "expected": 25681,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 1236,
-      "dealPct": 0.0482,
+      "dealDelta": 1194,
+      "dealPct": 0.0465,
       "rating": "fair",
-      "dealScore": 0.214,
+      "dealScore": 0.2,
       "basis": "cohort",
-      "cohortN": 14,
+      "cohortN": 15,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
@@ -3203,7 +3374,8 @@
     ],
     "urlOrigin": "search",
     "stock": "RS506408",
-    "trimSearch": "Touring"
+    "trimSearch": "Touring",
+    "exitReason": "unseen"
   },
   {
     "id": "api-3gpkhxrj5rs502934",
@@ -3219,18 +3391,18 @@
     "series": "Touring 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Other",
+    "engine": "electric",
     "year": 2024,
     "mileage": 10287,
-    "price": 28537,
+    "price": 28124,
     "priceBasis": "listing",
     "dealer": "Curry Honda",
     "dealerId": "d_c39e2b82ac07cf86",
     "distanceMi": 11,
     "state": "GA",
     "city": "Atlanta",
-    "cpo": "unknown",
-    "cpoFeed": true,
+    "cpo": "none",
+    "cpoFeed": false,
     "exteriorColor": "Sonic Gray Pearl",
     "interiorColor": "Black",
     "vin": "3GPKHXRJ5RS502934",
@@ -3244,12 +3416,12 @@
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Personal Use",
+    "usageType": "Corporate Fleet",
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-21",
-    "listedDays": 11,
+    "lastSeen": "2026-12-28",
+    "listedDays": 18,
     "priceHistory": [
       {
         "date": "2026-12-15",
@@ -3258,6 +3430,10 @@
       {
         "date": "2026-12-21",
         "price": 28537
+      },
+      {
+        "date": "2026-12-28",
+        "price": 28124
       }
     ],
     "sellerType": "franchise",
@@ -3275,24 +3451,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27297,
-      "expected": 27843,
+      "marketValue": 27348,
+      "expected": 27622,
       "adjustments": {
-        "oneOwner": 0.01,
-        "cpo": 0.01
+        "oneOwner": 0.01
       },
-      "dealDelta": 694,
-      "dealPct": 0.0249,
+      "dealDelta": 502,
+      "dealPct": 0.0182,
       "rating": "fair",
-      "dealScore": 0.357,
+      "dealScore": 0.4,
       "basis": "cohort",
-      "cohortN": 14,
+      "cohortN": 15,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 11,
+        "listedDays": 18,
         "cohortMedianDaysListed": 48,
-        "negotiability": "low"
+        "negotiability": "medium"
       },
       "trust": "verified"
     },
@@ -3448,18 +3623,18 @@
     "series": "Touring 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Other",
+    "engine": "electric",
     "year": 2024,
     "mileage": 17570,
-    "price": 26698,
+    "price": 26398,
     "priceBasis": "listing",
     "dealer": "Curry Honda",
     "dealerId": "d_c39e2b82ac07cf86",
     "distanceMi": 11,
     "state": "GA",
     "city": "Atlanta",
-    "cpo": "unknown",
-    "cpoFeed": true,
+    "cpo": "none",
+    "cpoFeed": false,
     "exteriorColor": "Blue",
     "interiorColor": "Gray",
     "vin": "3GPKHXRJ7RS527172",
@@ -3477,8 +3652,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-12-21",
-    "listedDays": 126,
+    "lastSeen": "2026-12-28",
+    "listedDays": 133,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -3503,6 +3678,10 @@
       {
         "date": "2026-12-21",
         "price": 26698
+      },
+      {
+        "date": "2026-12-28",
+        "price": 26398
       }
     ],
     "sellerType": "franchise",
@@ -3520,27 +3699,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27042,
-      "expected": 27583,
+      "marketValue": 27018,
+      "expected": 27288,
       "adjustments": {
-        "oneOwner": 0.01,
-        "cpo": 0.01
+        "oneOwner": 0.01
       },
-      "dealDelta": -885,
-      "dealPct": -0.0321,
+      "dealDelta": -890,
+      "dealPct": -0.0326,
       "rating": "fair",
-      "dealScore": 0.714,
+      "dealScore": 0.8,
       "basis": "cohort",
-      "cohortN": 14,
+      "cohortN": 15,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 126,
+        "listedDays": 133,
         "cohortMedianDaysListed": 48,
         "priceDrop": {
-          "total": 1400,
-          "pct": -0.0498,
-          "drops": 3
+          "total": 1700,
+          "pct": -0.0605,
+          "drops": 4
         },
         "negotiability": "high"
       },
@@ -3704,18 +3882,18 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26527,
-      "expected": 24936,
+      "marketValue": 26352,
+      "expected": 24771,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 1762,
-      "dealPct": 0.0707,
+      "dealDelta": 1927,
+      "dealPct": 0.0778,
       "rating": "high",
-      "dealScore": 0.071,
+      "dealScore": 0.067,
       "basis": "cohort",
-      "cohortN": 14,
+      "cohortN": 15,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
@@ -3847,17 +4025,17 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26879,
-      "expected": 27148,
+      "marketValue": 26808,
+      "expected": 27076,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 1550,
-      "dealPct": 0.0571,
+      "dealDelta": 1622,
+      "dealPct": 0.0599,
       "rating": "high",
-      "dealScore": 0.143,
+      "dealScore": 0.133,
       "basis": "cohort",
-      "cohortN": 14,
+      "cohortN": 15,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
@@ -3921,10 +4099,10 @@
     "series": "Elite 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Electric",
+    "engine": "electric",
     "year": 2024,
     "mileage": 4203,
-    "price": 32958,
+    "price": 31959,
     "priceBasis": "listing",
     "dealer": "Gwinnett Place Honda",
     "dealerId": "d_67dd54f93f030d18",
@@ -3940,7 +4118,7 @@
     "url": "https://www.gphonda.com/inventory/used-2024-honda-prologue-elite-awd-awd-suv-3gpkhzrj1rs500027/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHZRJ1RS500027&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GPKHZRJ1RS500027-1.jpg",
-    "photoCount": 42,
+    "photoCount": 43,
     "baseMsrp": 57900,
     "squishVin": "3GPKHZRJRS",
     "accidentCount": 0,
@@ -3950,8 +4128,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-21",
-    "listedDays": 37,
+    "lastSeen": "2026-12-28",
+    "listedDays": 44,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -3972,6 +4150,10 @@
       {
         "date": "2026-12-21",
         "price": 32958
+      },
+      {
+        "date": "2026-12-28",
+        "price": 31959
       }
     ],
     "sellerType": "franchise",
@@ -3989,11 +4171,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32609,
-      "expected": 32609,
+      "marketValue": 31493,
+      "expected": 31493,
       "adjustments": {},
-      "dealDelta": 349,
-      "dealPct": 0.0107,
+      "dealDelta": 466,
+      "dealPct": 0.0148,
       "rating": "fair",
       "dealScore": 0.5,
       "basis": "cohort",
@@ -4001,12 +4183,12 @@
       "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 37,
-        "cohortMedianDaysListed": 40,
+        "listedDays": 44,
+        "cohortMedianDaysListed": 46,
         "priceDrop": {
-          "total": 1400,
-          "pct": -0.0407,
-          "drops": 3
+          "total": 2399,
+          "pct": -0.0698,
+          "drops": 4
         },
         "negotiability": "high"
       },
@@ -4065,10 +4247,10 @@
     "series": "Elite 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Electric",
+    "engine": "electric",
     "year": 2024,
     "mileage": 4725,
-    "price": 32487,
+    "price": 30888,
     "priceBasis": "listing",
     "dealer": "Gwinnett Place Honda",
     "dealerId": "d_67dd54f93f030d18",
@@ -4094,8 +4276,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-12-21",
-    "listedDays": 46,
+    "lastSeen": "2026-12-28",
+    "listedDays": 53,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -4124,6 +4306,10 @@
       {
         "date": "2026-12-21",
         "price": 32487
+      },
+      {
+        "date": "2026-12-28",
+        "price": 30888
       }
     ],
     "sellerType": "franchise",
@@ -4141,24 +4327,24 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32484,
-      "expected": 32484,
+      "marketValue": 31423,
+      "expected": 31423,
       "adjustments": {},
-      "dealDelta": 3,
-      "dealPct": 0.0001,
+      "dealDelta": -535,
+      "dealPct": -0.017,
       "rating": "fair",
-      "dealScore": 0.625,
+      "dealScore": 0.75,
       "basis": "cohort",
       "cohortN": 8,
       "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 46,
-        "cohortMedianDaysListed": 40,
+        "listedDays": 53,
+        "cohortMedianDaysListed": 46,
         "priceDrop": {
-          "total": 2457,
-          "pct": -0.0703,
-          "drops": 5
+          "total": 4056,
+          "pct": -0.1161,
+          "drops": 6
         },
         "negotiability": "high"
       },
@@ -4219,7 +4405,7 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 7213,
-    "price": 31618,
+    "price": 32481,
     "priceBasis": "listing",
     "dealer": "Mercedes-Benz of Atlanta Northeast",
     "dealerId": "d_bc2200e21818b75c",
@@ -4245,8 +4431,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-21",
-    "listedDays": 30,
+    "lastSeen": "2026-12-28",
+    "listedDays": 37,
     "priceHistory": [
       {
         "date": "2026-11-30",
@@ -4255,6 +4441,10 @@
       {
         "date": "2026-12-21",
         "price": 31618
+      },
+      {
+        "date": "2026-12-28",
+        "price": 32481
       }
     ],
     "sellerType": "independent",
@@ -4272,28 +4462,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 31887,
-      "expected": 32206,
+      "marketValue": 31089,
+      "expected": 31400,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": -588,
-      "dealPct": -0.0183,
+      "dealDelta": 1081,
+      "dealPct": 0.0344,
       "rating": "fair",
-      "dealScore": 1.0,
+      "dealScore": 0.25,
       "basis": "cohort",
       "cohortN": 8,
       "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 30,
-        "cohortMedianDaysListed": 40,
-        "priceDrop": {
-          "total": 863,
-          "pct": -0.0266,
-          "drops": 1
-        },
-        "negotiability": "high"
+        "listedDays": 37,
+        "cohortMedianDaysListed": 46,
+        "negotiability": "medium"
       },
       "trust": "verified"
     },
@@ -4426,24 +4611,24 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24824,
-      "expected": 23582,
+      "marketValue": 27130,
+      "expected": 25774,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 1415,
-      "dealPct": 0.06,
-      "rating": "high",
-      "dealScore": 0.25,
+      "dealDelta": -777,
+      "dealPct": -0.0301,
+      "rating": "fair",
+      "dealScore": 0.75,
       "basis": "cohort",
       "cohortN": 8,
       "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
         "listedDays": 7,
-        "cohortMedianDaysListed": 40,
+        "cohortMedianDaysListed": 46,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -4517,8 +4702,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-21",
-    "listedDays": 43,
+    "lastSeen": "2026-12-28",
+    "listedDays": 50,
     "priceHistory": [
       {
         "date": "2026-11-30",
@@ -4540,22 +4725,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25792,
-      "expected": 26050,
+      "marketValue": 27673,
+      "expected": 27950,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 3948,
-      "dealPct": 0.1516,
-      "rating": "overpriced",
-      "dealScore": 0.25,
+      "dealDelta": 2048,
+      "dealPct": 0.0733,
+      "rating": "high",
+      "dealScore": 0.125,
       "basis": "cohort",
       "cohortN": 8,
       "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 43,
-        "cohortMedianDaysListed": 40,
+        "listedDays": 50,
+        "cohortMedianDaysListed": 46,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -4639,7 +4824,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-21",
     "listedDays": 26,
@@ -4672,22 +4857,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 19162,
-      "expected": 19354,
+      "marketValue": 23958,
+      "expected": 24198,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 5546,
-      "dealPct": 0.2866,
-      "rating": "overpriced",
-      "dealScore": 0.125,
+      "dealDelta": 702,
+      "dealPct": 0.029,
+      "rating": "fair",
+      "dealScore": 0.375,
       "basis": "cohort",
       "cohortN": 8,
       "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
         "listedDays": 26,
-        "cohortMedianDaysListed": 40,
+        "cohortMedianDaysListed": 46,
         "priceDrop": {
           "total": 4393,
           "pct": -0.15,
@@ -4747,7 +4932,8 @@
       }
     ],
     "urlOrigin": "search",
-    "trimSearch": "Elite"
+    "trimSearch": "Elite",
+    "exitReason": "unseen"
   },
   {
     "id": "api-3gpkhzrj9rs526911",
@@ -4831,22 +5017,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26447,
-      "expected": 26711,
+      "marketValue": 28040,
+      "expected": 28320,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -16,
-      "dealPct": -0.0006,
-      "rating": "fair",
-      "dealScore": 0.75,
+      "dealDelta": -1625,
+      "dealPct": -0.0574,
+      "rating": "good",
+      "dealScore": 0.875,
       "basis": "cohort",
       "cohortN": 8,
       "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
         "listedDays": 49,
-        "cohortMedianDaysListed": 40,
+        "cohortMedianDaysListed": 46,
         "priceDrop": {
           "total": 303,
           "pct": -0.0112,
@@ -4899,10 +5085,10 @@
     "series": "Elite 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Electric",
+    "engine": "electric",
     "year": 2024,
     "mileage": 5236,
-    "price": 32358,
+    "price": 30888,
     "priceBasis": "listing",
     "dealer": "Gwinnett Place Honda",
     "dealerId": "d_67dd54f93f030d18",
@@ -4928,8 +5114,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-12-21",
-    "listedDays": 46,
+    "lastSeen": "2026-12-28",
+    "listedDays": 53,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -4958,6 +5144,10 @@
       {
         "date": "2026-12-21",
         "price": 32358
+      },
+      {
+        "date": "2026-12-28",
+        "price": 30888
       }
     ],
     "sellerType": "franchise",
@@ -4975,24 +5165,24 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32361,
-      "expected": 32361,
+      "marketValue": 31354,
+      "expected": 31354,
       "adjustments": {},
-      "dealDelta": -3,
-      "dealPct": -0.0001,
+      "dealDelta": -466,
+      "dealPct": -0.0149,
       "rating": "fair",
-      "dealScore": 0.75,
+      "dealScore": 0.625,
       "basis": "cohort",
       "cohortN": 8,
       "confidence": 0.833,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 46,
-        "cohortMedianDaysListed": 40,
+        "listedDays": 53,
+        "cohortMedianDaysListed": 46,
         "priceDrop": {
-          "total": 2586,
-          "pct": -0.074,
-          "drops": 4
+          "total": 4056,
+          "pct": -0.1161,
+          "drops": 5
         },
         "negotiability": "high"
       },

@@ -66,13 +66,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21749,
-      "expected": 21967,
+      "marketValue": 21866,
+      "expected": 22085,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -581,
-      "dealPct": -0.0264,
+      "dealDelta": -699,
+      "dealPct": -0.0316,
       "rating": "fair",
       "dealScore": 0.5,
       "basis": "pooled",
@@ -81,7 +81,7 @@
       "ratingConfident": false,
       "signals": {
         "listedDays": 11,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 33,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -185,14 +185,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21414,
-      "expected": 21843,
+      "marketValue": 21534,
+      "expected": 21964,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 488,
-      "dealPct": 0.0224,
+      "dealDelta": 367,
+      "dealPct": 0.0167,
       "rating": "fair",
       "dealScore": 0.5,
       "basis": "pooled",
@@ -201,7 +201,7 @@
       "ratingConfident": false,
       "signals": {
         "listedDays": 14,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 33,
         "priceDrop": {
           "total": 618,
           "pct": -0.0269,
@@ -291,7 +291,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-21",
     "lastSeen": "2026-12-21",
     "listedDays": 153,
@@ -341,13 +341,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 22396,
-      "expected": 22620,
+      "marketValue": 22508,
+      "expected": 22733,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 1703,
-      "dealPct": 0.0753,
+      "dealDelta": 1590,
+      "dealPct": 0.0699,
       "rating": "high",
       "dealScore": 0.25,
       "basis": "pooled",
@@ -356,7 +356,7 @@
       "ratingConfident": false,
       "signals": {
         "listedDays": 153,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 33,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -410,7 +410,8 @@
       }
     ],
     "stock": "PU153424",
-    "trimSearch": "SE"
+    "trimSearch": "SE",
+    "exitReason": "unseen"
   },
   {
     "id": "api-km8km4aexpu150047",
@@ -429,7 +430,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2023,
     "mileage": 50072,
-    "price": 17500,
+    "price": 17000,
     "priceBasis": "listing",
     "dealer": "Gas Charged Motors",
     "dealerId": "d_f0a3aff6b6dbddda",
@@ -455,8 +456,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-12-21",
-    "listedDays": 45,
+    "lastSeen": "2026-12-28",
+    "listedDays": 52,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -465,6 +466,10 @@
       {
         "date": "2026-12-15",
         "price": 17500
+      },
+      {
+        "date": "2026-12-28",
+        "price": 17000
       }
     ],
     "sellerType": "independent",
@@ -482,24 +487,24 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 19042,
-      "expected": 19042,
+      "marketValue": 19179,
+      "expected": 19179,
       "adjustments": {},
-      "dealDelta": -1542,
-      "dealPct": -0.081,
-      "rating": "good",
+      "dealDelta": -2179,
+      "dealPct": -0.1136,
+      "rating": "great",
       "dealScore": 1.0,
       "basis": "pooled",
       "cohortN": 4,
       "confidence": 0.4,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 45,
-        "cohortMedianDaysListed": 30,
+        "listedDays": 52,
+        "cohortMedianDaysListed": 33,
         "priceDrop": {
-          "total": 500,
-          "pct": -0.0278,
-          "drops": 1
+          "total": 1000,
+          "pct": -0.0556,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -617,11 +622,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23962,
-      "expected": 23962,
+      "marketValue": 23843,
+      "expected": 23843,
       "adjustments": {},
-      "dealDelta": -4462,
-      "dealPct": -0.1862,
+      "dealDelta": -4343,
+      "dealPct": -0.1822,
       "rating": "great",
       "dealScore": 0.8,
       "basis": "cohort",
@@ -630,7 +635,7 @@
       "ratingConfident": true,
       "signals": {
         "listedDays": 23,
-        "cohortMedianDaysListed": 40,
+        "cohortMedianDaysListed": 44,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -751,8 +756,8 @@
     "mileage": 43632,
     "price": 25291,
     "priceBasis": "listing",
-    "dealer": "Carzone",
-    "dealerId": "d_f6c3d4a86d118d9e",
+    "dealer": "Conyers Mitsubishi",
+    "dealerId": "d_b4e484ddef810258",
     "distanceMi": 20,
     "state": "GA",
     "city": "Conyers",
@@ -775,8 +780,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 153,
+    "lastSeen": "2026-12-28",
+    "listedDays": 160,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -819,11 +824,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23832,
-      "expected": 23832,
+      "marketValue": 23728,
+      "expected": 23728,
       "adjustments": {},
-      "dealDelta": 1459,
-      "dealPct": 0.0612,
+      "dealDelta": 1563,
+      "dealPct": 0.0659,
       "rating": "high",
       "dealScore": 0.2,
       "basis": "cohort",
@@ -831,8 +836,8 @@
       "confidence": 0.917,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 153,
-        "cohortMedianDaysListed": 40,
+        "listedDays": 160,
+        "cohortMedianDaysListed": 44,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -1008,11 +1013,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25354,
-      "expected": 25354,
+      "marketValue": 25071,
+      "expected": 25071,
       "adjustments": {},
-      "dealDelta": -4854,
-      "dealPct": -0.1914,
+      "dealDelta": -4571,
+      "dealPct": -0.1823,
       "rating": "great",
       "dealScore": 1.0,
       "basis": "cohort",
@@ -1021,7 +1026,7 @@
       "ratingConfident": true,
       "signals": {
         "listedDays": 42,
-        "cohortMedianDaysListed": 40,
+        "cohortMedianDaysListed": 44,
         "priceDrop": {
           "total": 500,
           "pct": -0.0238,
@@ -1244,7 +1249,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2023,
     "mileage": 59639,
-    "price": 19000,
+    "price": 18500,
     "priceBasis": "listing",
     "dealer": "Gas Charged Motors",
     "dealerId": "d_f0a3aff6b6dbddda",
@@ -1270,8 +1275,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-12-21",
-    "listedDays": 61,
+    "lastSeen": "2026-12-28",
+    "listedDays": 68,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -1280,6 +1285,10 @@
       {
         "date": "2026-11-16",
         "price": 19000
+      },
+      {
+        "date": "2026-12-28",
+        "price": 18500
       }
     ],
     "sellerType": "independent",
@@ -1297,11 +1306,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21593,
-      "expected": 21593,
+      "marketValue": 21753,
+      "expected": 21753,
       "adjustments": {},
-      "dealDelta": -2593,
-      "dealPct": -0.1201,
+      "dealDelta": -3253,
+      "dealPct": -0.1496,
       "rating": "great",
       "dealScore": 0.8,
       "basis": "cohort",
@@ -1309,12 +1318,12 @@
       "confidence": 0.917,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 61,
-        "cohortMedianDaysListed": 40,
+        "listedDays": 68,
+        "cohortMedianDaysListed": 44,
         "priceDrop": {
-          "total": 500,
-          "pct": -0.0256,
-          "drops": 1
+          "total": 1000,
+          "pct": -0.0513,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -1435,22 +1444,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25266,
-      "expected": 25519,
+      "marketValue": 24994,
+      "expected": 25244,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": 1384,
-      "dealPct": 0.0542,
+      "dealDelta": 1659,
+      "dealPct": 0.0657,
       "rating": "high",
-      "dealScore": 0.2,
+      "dealScore": 0.1,
       "basis": "cohort",
       "cohortN": 10,
       "confidence": 0.917,
       "ratingConfident": true,
       "signals": {
         "listedDays": 15,
-        "cohortMedianDaysListed": 40,
+        "cohortMedianDaysListed": 44,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -1573,14 +1582,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26380,
-      "expected": 24797,
+      "marketValue": 25976,
+      "expected": 24418,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 2491,
-      "dealPct": 0.1005,
+      "dealDelta": 2870,
+      "dealPct": 0.1175,
       "rating": "overpriced",
       "dealScore": 0.1,
       "basis": "cohort",
@@ -1589,7 +1598,7 @@
       "ratingConfident": true,
       "signals": {
         "listedDays": 118,
-        "cohortMedianDaysListed": 40,
+        "cohortMedianDaysListed": 44,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -1747,7 +1756,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-12-07",
     "lastSeen": "2026-12-21",
     "listedDays": 19,
@@ -1772,22 +1781,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27325,
-      "expected": 27598,
+      "marketValue": 26811,
+      "expected": 27079,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -600,
-      "dealPct": -0.0218,
+      "dealDelta": -81,
+      "dealPct": -0.003,
       "rating": "fair",
-      "dealScore": 0.7,
+      "dealScore": 0.6,
       "basis": "cohort",
       "cohortN": 10,
       "confidence": 0.917,
       "ratingConfident": true,
       "signals": {
         "listedDays": 19,
-        "cohortMedianDaysListed": 40,
+        "cohortMedianDaysListed": 44,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -1828,7 +1837,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-km8kndaf6pu143537",
@@ -1873,8 +1883,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 3,
+    "lastSeen": "2026-12-28",
+    "listedDays": 10,
     "priceHistory": [
       {
         "date": "2026-12-21",
@@ -1898,7 +1908,7 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-21",
+    "searchedAt": "2026-12-28",
     "trimSearch": "SEL",
     "verifyLog": [
       {
@@ -1957,8 +1967,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 154,
+    "lastSeen": "2026-12-28",
+    "listedDays": 161,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -2009,24 +2019,24 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20178,
-      "expected": 19169,
+      "marketValue": 20505,
+      "expected": 19480,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 1336,
-      "dealPct": 0.0697,
+      "dealDelta": 1025,
+      "dealPct": 0.0526,
       "rating": "high",
-      "dealScore": 0.3,
+      "dealScore": 0.4,
       "basis": "cohort",
       "cohortN": 10,
       "confidence": 0.917,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 154,
-        "cohortMedianDaysListed": 40,
+        "listedDays": 161,
+        "cohortMedianDaysListed": 44,
         "priceDrop": {
           "total": 2960,
           "pct": -0.1261,
@@ -2080,7 +2090,7 @@
     "engine": "0.0L 0Cyl Electric",
     "year": 2023,
     "mileage": 9031,
-    "price": 28998,
+    "price": 27998,
     "priceBasis": "listing",
     "dealer": "CarMax Southlake",
     "dealerId": "d_bb55ff73c2c16ac8",
@@ -2106,8 +2116,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-12-21",
-    "listedDays": 39,
+    "lastSeen": "2026-12-28",
+    "listedDays": 46,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -2116,6 +2126,10 @@
       {
         "date": "2026-12-07",
         "price": 28998
+      },
+      {
+        "date": "2026-12-28",
+        "price": 27998
       }
     ],
     "sellerType": "independent",
@@ -2133,26 +2147,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28671,
-      "expected": 28958,
+      "marketValue": 27998,
+      "expected": 28278,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 40,
-      "dealPct": 0.0014,
+      "dealDelta": -280,
+      "dealPct": -0.0099,
       "rating": "fair",
-      "dealScore": 0.6,
+      "dealScore": 0.7,
       "basis": "cohort",
       "cohortN": 10,
       "confidence": 0.917,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 39,
-        "cohortMedianDaysListed": 40,
+        "listedDays": 46,
+        "cohortMedianDaysListed": 44,
         "priceDrop": {
-          "total": 1000,
-          "pct": -0.0333,
-          "drops": 1
+          "total": 2000,
+          "pct": -0.0667,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -2385,7 +2399,7 @@
     "mileage": 38716,
     "price": 23317,
     "priceBasis": "listing",
-    "dealer": "VC Cars Gwinnett",
+    "dealer": "VC Cars Gwinnett Inc",
     "dealerId": "d_553e6638aa79596a",
     "distanceMi": 20,
     "state": "GA",
@@ -2409,8 +2423,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-21",
-    "listedDays": 10,
+    "lastSeen": "2026-12-28",
+    "listedDays": 17,
     "priceHistory": [
       {
         "date": "2026-12-15",
@@ -2436,14 +2450,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24519,
-      "expected": 23048,
+      "marketValue": 24335,
+      "expected": 22875,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 269,
-      "dealPct": 0.0117,
+      "dealDelta": 442,
+      "dealPct": 0.0193,
       "rating": "fair",
       "dealScore": 0.5,
       "basis": "cohort",
@@ -2451,8 +2465,8 @@
       "confidence": 0.917,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 10,
-        "cohortMedianDaysListed": 40,
+        "listedDays": 17,
+        "cohortMedianDaysListed": 44,
         "priceDrop": {
           "total": 245,
           "pct": -0.0104,
@@ -2738,13 +2752,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 31488,
-      "expected": 31803,
+      "marketValue": 31660,
+      "expected": 31977,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 939,
-      "dealPct": 0.0295,
+      "dealDelta": 765,
+      "dealPct": 0.0239,
       "rating": "fair",
       "dealScore": 0.167,
       "basis": "cohort",
@@ -2851,14 +2865,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 31435,
-      "expected": 32064,
+      "marketValue": 31608,
+      "expected": 32240,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -1255,
-      "dealPct": -0.0391,
+      "dealDelta": -1431,
+      "dealPct": -0.0444,
       "rating": "fair",
       "dealScore": 0.833,
       "basis": "cohort",
@@ -2919,18 +2933,18 @@
     "series": "Limited 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "electric",
+    "engine": "Electric",
     "year": 2023,
     "mileage": 32918,
-    "price": 30490,
+    "price": 30195,
     "priceBasis": "listing",
-    "dealer": "Hyundai of Kennesaw",
-    "dealerId": "d_5f6ca56e352c6171",
-    "distanceMi": 21,
+    "dealer": "ALM Kennesaw",
+    "dealerId": "d_ce152b218e144b05",
+    "distanceMi": 22,
     "state": "GA",
     "city": "Kennesaw",
-    "cpo": "unknown",
-    "cpoFeed": true,
+    "cpo": "none",
+    "cpoFeed": false,
     "exteriorColor": "Lucid Blue",
     "interiorColor": "Gray leatherette",
     "vin": "KM8KRDAF3PU220269",
@@ -2948,8 +2962,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-12-21",
-    "listedDays": 46,
+    "lastSeen": "2026-12-28",
+    "listedDays": 53,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -2966,9 +2980,13 @@
       {
         "date": "2026-12-15",
         "price": 30490
+      },
+      {
+        "date": "2026-12-28",
+        "price": 30195
       }
     ],
-    "sellerType": "franchise",
+    "sellerType": "independent",
     "powertrainVin": "electric",
     "powertrainConfidence": 1.0,
     "powertrainVerifiedBy": "single",
@@ -2983,14 +3001,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26086,
-      "expected": 26608,
+      "marketValue": 26315,
+      "expected": 26579,
       "adjustments": {
-        "oneOwner": 0.01,
-        "cpo": 0.01
+        "oneOwner": 0.01
       },
-      "dealDelta": 3882,
-      "dealPct": 0.1459,
+      "dealDelta": 3616,
+      "dealPct": 0.1361,
       "rating": "overpriced",
       "dealScore": 0.167,
       "basis": "cohort",
@@ -2998,12 +3015,12 @@
       "confidence": 0.75,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 46,
+        "listedDays": 53,
         "cohortMedianDaysListed": 32,
         "priceDrop": {
-          "total": 1423,
-          "pct": -0.0446,
-          "drops": 2
+          "total": 1718,
+          "pct": -0.0538,
+          "drops": 3
         },
         "negotiability": "high"
       },
@@ -3093,11 +3110,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20252,
-      "expected": 20252,
+      "marketValue": 20544,
+      "expected": 20544,
       "adjustments": {},
-      "dealDelta": 248,
-      "dealPct": 0.0122,
+      "dealDelta": -44,
+      "dealPct": -0.0021,
       "rating": "fair",
       "dealScore": 0.333,
       "basis": "cohort",
@@ -3232,14 +3249,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 31138,
-      "expected": 31761,
+      "marketValue": 31314,
+      "expected": 31941,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 224,
-      "dealPct": 0.007,
+      "dealDelta": 44,
+      "dealPct": 0.0014,
       "rating": "fair",
       "dealScore": 0.333,
       "basis": "cohort",
@@ -3276,14 +3293,14 @@
     "seenBy": [
       "auto.dev"
     ],
-    "trim": "Limited",
+    "trim": "SEL",
     "trimFeed": "Limited",
     "powertrain": "electric",
     "powertrainFeed": "electric",
     "fuel": "Electric",
     "series": "Limited 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
-    "drivetrain": null,
+    "drivetrain": "AWD",
     "engine": "0Cyl electric",
     "year": 2023,
     "mileage": 6774,
@@ -3303,18 +3320,18 @@
     "url": "https://www.carvana.com/vehicle/5012125",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?partner=CVN_0&vin=KM8KRDAF6PU218290",
     "primaryImage": "https://retail.photos.vin/KM8KRDAF6PU218290-1.jpg",
-    "photoCount": 1,
+    "photoCount": 6,
     "baseMsrp": 56500,
     "squishVin": "KM8KRDAFPU",
-    "accidentCount": null,
-    "ownerCount": null,
-    "oneOwner": null,
-    "usageType": null,
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Lease",
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 3,
+    "lastSeen": "2026-12-28",
+    "listedDays": 10,
     "priceHistory": [
       {
         "date": "2026-12-21",
@@ -3329,16 +3346,30 @@
     "powertrainConflict": false,
     "plantCountry": "South Korea",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
+    "trimConfidence": 0.65,
+    "trimVerifiedBy": "search",
     "trimFlagged": true,
-    "trimConflict": false,
+    "trimConflict": true,
     "comboConflict": false,
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-21"
+    "searchedAt": "2026-12-28",
+    "trimSearch": "SEL",
+    "verifyLog": [
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "SEL",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-km8krdaf9pu183079",
@@ -3383,8 +3414,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 74,
+    "lastSeen": "2026-12-28",
+    "listedDays": 81,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -3415,21 +3446,21 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 31017,
-      "expected": 31327,
+      "marketValue": 31194,
+      "expected": 31506,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -329,
-      "dealPct": -0.0105,
+      "dealDelta": -508,
+      "dealPct": -0.0161,
       "rating": "fair",
-      "dealScore": 0.667,
+      "dealScore": 0.833,
       "basis": "cohort",
       "cohortN": 6,
       "confidence": 0.75,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 74,
+        "listedDays": 81,
         "cohortMedianDaysListed": 32,
         "priceDrop": {
           "total": 2000,

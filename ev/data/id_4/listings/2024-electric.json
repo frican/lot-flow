@@ -13,10 +13,10 @@
     "series": "S 4dr SUV (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "Other",
+    "engine": "Electric",
     "year": 2024,
     "mileage": 14890,
-    "price": 21991,
+    "price": 23170,
     "priceBasis": "listing",
     "dealer": "Audi Gwinnett",
     "dealerId": "d_b6eae41d686153cc",
@@ -39,15 +39,19 @@
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Personal Use",
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-21",
-    "listedDays": 27,
+    "lastSeen": "2026-12-28",
+    "listedDays": 34,
     "priceHistory": [
       {
         "date": "2026-12-15",
         "price": 21991
+      },
+      {
+        "date": "2026-12-28",
+        "price": 23170
       }
     ],
     "sellerType": "independent",
@@ -58,16 +62,60 @@
     "powertrainConflict": false,
     "plantCountry": "United States",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
-    "trimFlagged": true,
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 23165,
+      "expected": 23397,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -227,
+      "dealPct": -0.0097,
+      "rating": "fair",
+      "dealScore": 0.556,
+      "basis": "cohort",
+      "cohortN": 9,
+      "confidence": 0.875,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 34,
+        "cohortMedianDaysListed": 40,
+        "negotiability": "medium"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-12-15"
+    "searchedAt": "2026-12-28",
+    "trimSearch": "S",
+    "powertrainSearch": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "rickcasehyundaiatlanta.com",
+        "trim": "S",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "autosales.com",
+        "trim": "S",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-1v25mpe83rc005429",
@@ -110,7 +158,7 @@
     "oneOwner": true,
     "usageType": "Lease",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-12-21",
     "listedDays": 230,
@@ -139,23 +187,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23791,
-      "expected": 24267,
+      "marketValue": 23157,
+      "expected": 23620,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -2080,
-      "dealPct": -0.0857,
+      "dealDelta": -1433,
+      "dealPct": -0.0607,
       "rating": "good",
-      "dealScore": 1.0,
+      "dealScore": 0.889,
       "basis": "cohort",
-      "cohortN": 7,
-      "confidence": 0.792,
+      "cohortN": 9,
+      "confidence": 0.875,
       "ratingConfident": true,
       "signals": {
         "listedDays": 230,
-        "cohortMedianDaysListed": 42,
+        "cohortMedianDaysListed": 40,
         "priceDrop": {
           "total": 1600,
           "pct": -0.0673,
@@ -208,7 +256,8 @@
     "options": [
       "Adaptive Cruise",
       "Panoramic Roof"
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-1v25mpe84rc016987",
@@ -227,7 +276,7 @@
     "engine": "Electric Motor",
     "year": 2024,
     "mileage": 14735,
-    "price": 23989,
+    "price": 22989,
     "priceBasis": "listing",
     "dealer": "Jim Ellis Volkswagen Kennesaw",
     "dealerId": "d_5b5e85b9d35c98d0",
@@ -253,8 +302,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-21",
-    "listedDays": 14,
+    "lastSeen": "2026-12-28",
+    "listedDays": 21,
     "priceHistory": [
       {
         "date": "2026-12-15",
@@ -263,6 +312,10 @@
       {
         "date": "2026-12-21",
         "price": 23989
+      },
+      {
+        "date": "2026-12-28",
+        "price": 22989
       }
     ],
     "sellerType": "franchise",
@@ -280,24 +333,29 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23860,
-      "expected": 24337,
+      "marketValue": 23218,
+      "expected": 23683,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -348,
-      "dealPct": -0.0143,
+      "dealDelta": -694,
+      "dealPct": -0.0293,
       "rating": "fair",
-      "dealScore": 0.571,
+      "dealScore": 0.778,
       "basis": "cohort",
-      "cohortN": 7,
-      "confidence": 0.792,
+      "cohortN": 9,
+      "confidence": 0.875,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 14,
-        "cohortMedianDaysListed": 42,
-        "negotiability": "low"
+        "listedDays": 21,
+        "cohortMedianDaysListed": 40,
+        "priceDrop": {
+          "total": 201,
+          "pct": -0.0087,
+          "drops": 1
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -352,6 +410,119 @@
     "urlOrigin": "search",
     "stock": "KP8041",
     "trimSearch": "S"
+  },
+  {
+    "id": "api-1v25mpe86rc014125",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "S",
+    "trimFeed": "S",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "S 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "Electric",
+    "year": 2024,
+    "mileage": 16843,
+    "price": 20396,
+    "priceBasis": "listing",
+    "dealer": "EchoPark Automotive Atlanta",
+    "dealerId": "d_41569f38e974ad87",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Duluth",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "White",
+    "interiorColor": "Gray",
+    "vin": "1V25MPE86RC014125",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://sonicvipservices.com/used/Volkswagen/2024-Volkswagen-ID.4-9fb6c0aaac184f9a5ccb3f1a673ca4f4.htm",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V25MPE86RC014125&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/1V25MPE86RC014125-1.jpg",
+    "photoCount": 30,
+    "baseMsrp": 44855,
+    "squishVin": "1V25MPE8RC",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-28",
+    "listedDays": 12,
+    "priceHistory": [
+      {
+        "date": "2026-12-28",
+        "price": 20396
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "United States",
+    "plantSource": "vin1",
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 22499,
+      "expected": 22724,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -2328,
+      "dealPct": -0.1024,
+      "rating": "great",
+      "dealScore": 1.0,
+      "basis": "cohort",
+      "cohortN": 9,
+      "confidence": 0.875,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 12,
+        "cohortMedianDaysListed": 40,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-28",
+    "trimSearch": "S",
+    "verifyLog": [
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "autosales.com",
+        "trim": "S",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "S",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-1v25mpe86rc014531",
@@ -520,22 +691,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23826,
-      "expected": 24064,
+      "marketValue": 23188,
+      "expected": 23420,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 934,
-      "dealPct": 0.0388,
-      "rating": "fair",
+      "dealDelta": 1578,
+      "dealPct": 0.0674,
+      "rating": "high",
       "dealScore": 0.0,
       "basis": "cohort",
-      "cohortN": 7,
-      "confidence": 0.792,
+      "cohortN": 9,
+      "confidence": 0.875,
       "ratingConfident": true,
       "signals": {
         "listedDays": 40,
-        "cohortMedianDaysListed": 42,
+        "cohortMedianDaysListed": 40,
         "priceDrop": {
           "total": 1000,
           "pct": -0.0385,
@@ -637,7 +808,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-21",
     "listedDays": 34,
@@ -674,23 +845,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23048,
-      "expected": 23509,
+      "marketValue": 22501,
+      "expected": 22951,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -570,
-      "dealPct": -0.0243,
+      "dealDelta": -12,
+      "dealPct": -0.0005,
       "rating": "fair",
-      "dealScore": 0.714,
+      "dealScore": 0.333,
       "basis": "cohort",
-      "cohortN": 7,
-      "confidence": 0.792,
+      "cohortN": 9,
+      "confidence": 0.875,
       "ratingConfident": true,
       "signals": {
         "listedDays": 34,
-        "cohortMedianDaysListed": 42,
+        "cohortMedianDaysListed": 40,
         "priceDrop": {
           "total": 812,
           "pct": -0.0342,
@@ -718,7 +889,8 @@
     ],
     "urlOrigin": "search",
     "stock": "V7688",
-    "cpoSite": "dealer"
+    "cpoSite": "dealer",
+    "exitReason": "unseen"
   },
   {
     "id": "api-1v25mpe88rc015535",
@@ -734,18 +906,18 @@
     "series": "S 4dr SUV (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "Electric Motor",
+    "engine": "Electric",
     "year": 2024,
-    "mileage": 20671,
-    "price": 21989,
+    "mileage": 20677,
+    "price": 21190,
     "priceBasis": "listing",
-    "dealer": "Jim Ellis Volkswagen Kennesaw",
-    "dealerId": "d_5b5e85b9d35c98d0",
+    "dealer": "Jim Ellis Volkswagen of Kennesaw",
+    "dealerId": "d_16ea90711e9e2b44",
     "distanceMi": 21,
     "state": "GA",
     "city": "Kennesaw",
-    "cpo": "unknown",
-    "cpoFeed": true,
+    "cpo": "none",
+    "cpoFeed": false,
     "exteriorColor": "Pure Gray",
     "interiorColor": "Black w/Gray Bolsters",
     "vin": "1V25MPE88RC015535",
@@ -753,7 +925,7 @@
     "url": "https://www.jimellisvolkswagenkennesaw.com/inventory/used-2024-volkswagen-id-4-s-rear-wheel-drive-sport-utility-1v25mpe88rc015535/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V25MPE88RC015535&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/1V25MPE88RC015535-1.jpg",
-    "photoCount": 58,
+    "photoCount": 38,
     "baseMsrp": 44855,
     "squishVin": "1V25MPE8RC",
     "accidentCount": 0,
@@ -763,8 +935,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-12-21",
-    "listedDays": 42,
+    "lastSeen": "2026-12-28",
+    "listedDays": 48,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -789,6 +961,10 @@
       {
         "date": "2026-12-21",
         "price": 21989
+      },
+      {
+        "date": "2026-12-28",
+        "price": 21190
       }
     ],
     "sellerType": "franchise",
@@ -806,27 +982,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21566,
-      "expected": 21998,
+      "marketValue": 21190,
+      "expected": 21402,
       "adjustments": {
-        "oneOwner": 0.01,
-        "cpo": 0.01
+        "oneOwner": 0.01
       },
-      "dealDelta": -9,
-      "dealPct": -0.0004,
+      "dealDelta": -212,
+      "dealPct": -0.0099,
       "rating": "fair",
-      "dealScore": 0.429,
+      "dealScore": 0.444,
       "basis": "cohort",
-      "cohortN": 7,
-      "confidence": 0.792,
+      "cohortN": 9,
+      "confidence": 0.875,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 42,
-        "cohortMedianDaysListed": 42,
+        "listedDays": 48,
+        "cohortMedianDaysListed": 40,
         "priceDrop": {
-          "total": 1710,
-          "pct": -0.0722,
-          "drops": 3
+          "total": 2509,
+          "pct": -0.1059,
+          "drops": 4
         },
         "negotiability": "high"
       },
@@ -946,22 +1121,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23757,
-      "expected": 23995,
+      "marketValue": 23127,
+      "expected": 23359,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1008,
-      "dealPct": -0.042,
+      "dealDelta": -372,
+      "dealPct": -0.0159,
       "rating": "fair",
-      "dealScore": 0.714,
+      "dealScore": 0.556,
       "basis": "cohort",
-      "cohortN": 7,
-      "confidence": 0.792,
+      "cohortN": 9,
+      "confidence": 0.875,
       "ratingConfident": true,
       "signals": {
         "listedDays": 48,
-        "cohortMedianDaysListed": 42,
+        "cohortMedianDaysListed": 40,
         "priceDrop": {
           "total": 1085,
           "pct": -0.0451,
@@ -1082,13 +1257,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 19730,
-      "expected": 19927,
+      "marketValue": 19841,
+      "expected": 20039,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 65,
-      "dealPct": 0.0032,
+      "dealDelta": -47,
+      "dealPct": -0.0024,
       "rating": "fair",
       "dealScore": 0.333,
       "basis": "pooled",
@@ -1166,7 +1341,7 @@
     "oneOwner": true,
     "usageType": "Corporate Fleet",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-12-21",
     "listedDays": 204,
@@ -1195,24 +1370,24 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 18487,
-      "expected": 17563,
+      "marketValue": 18472,
+      "expected": 17548,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 924,
-      "dealPct": 0.0526,
+      "dealDelta": 939,
+      "dealPct": 0.0535,
       "rating": "high",
-      "dealScore": 0.143,
+      "dealScore": 0.222,
       "basis": "cohort",
-      "cohortN": 7,
-      "confidence": 0.792,
+      "cohortN": 9,
+      "confidence": 0.875,
       "ratingConfident": true,
       "signals": {
         "listedDays": 204,
-        "cohortMedianDaysListed": 42,
+        "cohortMedianDaysListed": 40,
         "priceDrop": {
           "total": 500,
           "pct": -0.0263,
@@ -1274,7 +1449,8 @@
     "options": [
       "Adaptive Cruise",
       "Heated Seats"
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-1v2bmpe86rc007968",
@@ -1346,15 +1522,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 19891,
-      "expected": 18896,
+      "marketValue": 19990,
+      "expected": 18991,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -804,
-      "dealPct": -0.0426,
+      "dealDelta": -899,
+      "dealPct": -0.0473,
       "rating": "fair",
       "dealScore": 1.0,
       "basis": "pooled",
@@ -1482,13 +1658,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 19570,
-      "expected": 19766,
+      "marketValue": 19693,
+      "expected": 19890,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 2232,
-      "dealPct": 0.1129,
+      "dealDelta": 2108,
+      "dealPct": 0.106,
       "rating": "overpriced",
       "dealScore": 0.0,
       "basis": "pooled",
@@ -1616,13 +1792,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24061,
-      "expected": 24301,
+      "marketValue": 24230,
+      "expected": 24472,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -401,
-      "dealPct": -0.0165,
+      "dealDelta": -572,
+      "dealPct": -0.0234,
       "rating": "fair",
       "dealScore": 0.0,
       "basis": "msrp_curve",
@@ -1724,7 +1900,7 @@
     "oneOwner": true,
     "usageType": "Corporate Fleet",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-12-21",
     "lastSeen": "2026-12-21",
     "listedDays": 67,
@@ -1765,6 +1941,7 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   }
 ]

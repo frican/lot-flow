@@ -65,14 +65,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 16258,
-      "expected": 15282,
+      "marketValue": 16016,
+      "expected": 15055,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 5170,
-      "dealPct": 0.3383,
+      "dealDelta": 5397,
+      "dealPct": 0.3585,
       "rating": "overpriced",
       "dealScore": 1.0,
       "basis": "msrp_curve",
@@ -161,8 +161,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 8,
+    "lastSeen": "2026-12-28",
+    "listedDays": 15,
     "priceHistory": [
       {
         "date": "2026-12-21",
@@ -186,7 +186,7 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-21",
+    "searchedAt": "2026-12-28",
     "trimSearch": "Select",
     "verifyLog": [
       {
@@ -255,7 +255,7 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-12-21",
     "lastSeen": "2026-12-21",
     "listedDays": 9,
@@ -296,7 +296,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-3fmtk1ss8mma00922",
@@ -339,7 +340,7 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-12-21",
     "lastSeen": "2026-12-21",
     "listedDays": 25,
@@ -380,7 +381,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-3fmtk3r77mma65452",
@@ -388,7 +390,7 @@
     "seenBy": [
       "auto.dev"
     ],
-    "trim": "GT",
+    "trim": "California Route 1",
     "trimFeed": "Premium",
     "powertrain": "electric",
     "powertrainFeed": "electric",
@@ -425,8 +427,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 18,
+    "lastSeen": "2026-12-28",
+    "listedDays": 25,
     "priceHistory": [
       {
         "date": "2026-12-21",
@@ -450,8 +452,8 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-21",
-    "trimSearch": "GT",
+    "searchedAt": "2026-12-28",
+    "trimSearch": "California Route 1",
     "verifyLog": [
       {
         "date": "2026-12-21",
@@ -459,6 +461,17 @@
         "tier": "search",
         "host": "edmunds.com",
         "trim": "GT",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "California Route 1",
         "powertrain": null,
         "strength": "snippet",
         "mileage": null,
@@ -545,13 +558,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24410,
-      "expected": 24654,
+      "marketValue": 24400,
+      "expected": 24644,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1083,
-      "dealPct": -0.0439,
+      "dealDelta": -1073,
+      "dealPct": -0.0436,
       "rating": "fair",
       "dealScore": 0.667,
       "basis": "pooled",
@@ -560,7 +573,7 @@
       "ratingConfident": false,
       "signals": {
         "listedDays": 89,
-        "cohortMedianDaysListed": 21,
+        "cohortMedianDaysListed": 28,
         "priceDrop": {
           "total": 1326,
           "pct": -0.0533,
@@ -603,12 +616,12 @@
     "series": "Premium 4dr Hatchback (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "Electric Motor",
+    "engine": "electric",
     "year": 2021,
     "mileage": 34907,
     "price": 24754,
     "priceBasis": "listing",
-    "dealer": "Jim Ellis Hyundai of Atlanta",
+    "dealer": "Jim Ellis Hyundai Jim Ellis Auto Dealerships Commercial Division",
     "dealerId": "d_a9774011dfd1b527",
     "distanceMi": 12,
     "state": "GA",
@@ -632,8 +645,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 9,
+    "lastSeen": "2026-12-28",
+    "listedDays": 16,
     "priceHistory": [
       {
         "date": "2026-12-21",
@@ -667,9 +680,9 @@
       "confidence": 0.375,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 9,
-        "cohortMedianDaysListed": 21,
-        "negotiability": "low"
+        "listedDays": 16,
+        "cohortMedianDaysListed": 28,
+        "negotiability": "medium"
       },
       "trust": "verified"
     },
@@ -757,7 +770,7 @@
     "oneOwner": false,
     "usageType": "Lease",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-12-21",
     "lastSeen": "2026-12-21",
     "listedDays": 88,
@@ -810,7 +823,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-3fmtk3ss7mma49279",
@@ -853,7 +867,7 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-12-21",
     "lastSeen": "2026-12-21",
     "listedDays": 4,
@@ -880,7 +894,8 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-21"
+    "searchedAt": "2026-12-21",
+    "exitReason": "unseen"
   },
   {
     "id": "api-3fmtk3ss7mma62095",
@@ -899,7 +914,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2021,
     "mileage": 45731,
-    "price": 26208,
+    "price": 24108,
     "priceBasis": "listing",
     "dealer": "Platinum Cars Marietta",
     "dealerId": "d_357a45061ffa3b8b",
@@ -925,8 +940,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 115,
+    "lastSeen": "2026-12-28",
+    "listedDays": 122,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -959,6 +974,10 @@
       {
         "date": "2026-12-21",
         "price": 26208
+      },
+      {
+        "date": "2026-12-28",
+        "price": 24108
       }
     ],
     "sellerType": "independent",
@@ -977,13 +996,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26638,
-      "expected": 25839,
+      "marketValue": 25882,
+      "expected": 25106,
       "adjustments": {
         "owners": -0.03
       },
-      "dealDelta": 369,
-      "dealPct": 0.0143,
+      "dealDelta": -998,
+      "dealPct": -0.0397,
       "rating": "fair",
       "dealScore": 1.0,
       "basis": "pooled",
@@ -991,8 +1010,13 @@
       "confidence": 0.35,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 115,
-        "cohortMedianDaysListed": 58,
+        "listedDays": 122,
+        "cohortMedianDaysListed": 62,
+        "priceDrop": {
+          "total": 1770,
+          "pct": -0.0684,
+          "drops": 5
+        },
         "negotiability": "high"
       },
       "trust": "verified"
@@ -1027,10 +1051,10 @@
     "series": "Premium 4dr Hatchback AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Electric",
+    "engine": "electric",
     "year": 2021,
     "mileage": 78122,
-    "price": 26789,
+    "price": 26040,
     "priceBasis": "listing",
     "dealer": "Carl Black Hiram",
     "dealerId": "d_67dbc2560a491104",
@@ -1056,12 +1080,16 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-21",
-    "listedDays": 21,
+    "lastSeen": "2026-12-28",
+    "listedDays": 28,
     "priceHistory": [
       {
         "date": "2026-12-15",
         "price": 26789
+      },
+      {
+        "date": "2026-12-28",
+        "price": 26040
       }
     ],
     "sellerType": "independent",
@@ -1079,11 +1107,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 18562,
-      "expected": 18562,
+      "marketValue": 18382,
+      "expected": 18382,
       "adjustments": {},
-      "dealDelta": 8227,
-      "dealPct": 0.4432,
+      "dealDelta": 7658,
+      "dealPct": 0.4166,
       "rating": "overpriced",
       "dealScore": 0.333,
       "basis": "pooled",
@@ -1091,9 +1119,14 @@
       "confidence": 0.375,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 21,
-        "cohortMedianDaysListed": 21,
-        "negotiability": "medium"
+        "listedDays": 28,
+        "cohortMedianDaysListed": 28,
+        "priceDrop": {
+          "total": 749,
+          "pct": -0.028,
+          "drops": 1
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -1252,12 +1285,12 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28269,
-      "expected": 28269,
+      "marketValue": 27085,
+      "expected": 27085,
       "adjustments": {},
-      "dealDelta": 809,
-      "dealPct": 0.0286,
-      "rating": "fair",
+      "dealDelta": 1993,
+      "dealPct": 0.0736,
+      "rating": "high",
       "dealScore": 0.0,
       "basis": "pooled",
       "cohortN": 2,
@@ -1265,7 +1298,7 @@
       "ratingConfident": false,
       "signals": {
         "listedDays": 1,
-        "cohortMedianDaysListed": 58,
+        "cohortMedianDaysListed": 62,
         "negotiability": "low"
       },
       "trust": "verified"

@@ -42,8 +42,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 5,
+    "lastSeen": "2026-12-28",
+    "listedDays": 12,
     "priceHistory": [
       {
         "date": "2026-12-21",
@@ -65,20 +65,20 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 22352,
-      "expected": 22352,
+      "marketValue": 22689,
+      "expected": 22689,
       "adjustments": {},
-      "dealDelta": 1238,
-      "dealPct": 0.0554,
-      "rating": "high",
-      "dealScore": 0.5,
+      "dealDelta": 901,
+      "dealPct": 0.0397,
+      "rating": "fair",
+      "dealScore": 0.333,
       "basis": "pooled",
-      "cohortN": 2,
-      "confidence": 0.35,
+      "cohortN": 3,
+      "confidence": 0.375,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 5,
-        "cohortMedianDaysListed": 22,
+        "listedDays": 12,
+        "cohortMedianDaysListed": 12,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -197,12 +197,12 @@
     "series": "Select 4dr Hatchback (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "Electric Motor",
+    "engine": "electric",
     "year": 2022,
     "mileage": 60960,
-    "price": 19993,
+    "price": 17458,
     "priceBasis": "listing",
-    "dealer": "United BMW CPO Sales & Service",
+    "dealer": "United BMW",
     "dealerId": "d_90454c323969af53",
     "distanceMi": 22,
     "state": "GA",
@@ -226,8 +226,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-12-21",
-    "listedDays": 39,
+    "lastSeen": "2026-12-28",
+    "listedDays": 46,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -244,6 +244,10 @@
       {
         "date": "2026-12-21",
         "price": 19993
+      },
+      {
+        "date": "2026-12-28",
+        "price": 17458
       }
     ],
     "sellerType": "independent",
@@ -261,24 +265,24 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21231,
-      "expected": 21231,
+      "marketValue": 21540,
+      "expected": 21540,
       "adjustments": {},
-      "dealDelta": -1238,
-      "dealPct": -0.0583,
-      "rating": "good",
+      "dealDelta": -4082,
+      "dealPct": -0.1895,
+      "rating": "great",
       "dealScore": 1.0,
       "basis": "pooled",
-      "cohortN": 2,
-      "confidence": 0.35,
+      "cohortN": 3,
+      "confidence": 0.375,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 39,
-        "cohortMedianDaysListed": 22,
+        "listedDays": 46,
+        "cohortMedianDaysListed": 12,
         "priceDrop": {
-          "total": 2000,
-          "pct": -0.0909,
-          "drops": 3
+          "total": 4535,
+          "pct": -0.2062,
+          "drops": 4
         },
         "negotiability": "high"
       },
@@ -340,7 +344,7 @@
     "engine": "Electric Motor",
     "year": 2022,
     "mileage": 26334,
-    "price": 27590,
+    "price": 26983,
     "priceBasis": "listing",
     "dealer": "Paulding Chrysler Dodge Jeep Ram",
     "dealerId": "d_5e2fc539c04ff65c",
@@ -353,25 +357,29 @@
     "interiorColor": "Black Onyx",
     "vin": "3FMTK1SS0NMA29042",
     "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
-    "url": "https://www.mcdonoughnissan.com/auto/used-2022-ford-mustangmach-e-select/127696183/",
+    "url": "https://www.pauldingchryslerdodgejeepram.net/auto/used-2022-ford-mustangmach-e-select/127695452/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3FMTK1SS0NMA29042&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3FMTK1SS0NMA29042-1.jpg",
-    "photoCount": 2,
+    "photoCount": 3,
     "baseMsrp": 46595,
     "squishVin": "3FMTK1SSNM",
-    "accidentCount": null,
-    "ownerCount": null,
-    "oneOwner": null,
-    "usageType": null,
-    "flagged": true,
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Commercial Use",
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 3,
+    "lastSeen": "2026-12-28",
+    "listedDays": 10,
     "priceHistory": [
       {
         "date": "2026-12-21",
         "price": 27590
+      },
+      {
+        "date": "2026-12-28",
+        "price": 26983
       }
     ],
     "sellerType": "independent",
@@ -382,16 +390,39 @@
     "powertrainConflict": false,
     "plantCountry": "Mexico",
     "plantSource": "vin1",
-    "trimConfidence": 0.772,
-    "trimVerifiedBy": "search",
-    "trimFlagged": true,
+    "trimConfidence": 0.992,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 26983,
+      "expected": 27253,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -270,
+      "dealPct": -0.0099,
+      "rating": "fair",
+      "dealScore": 0.667,
+      "basis": "pooled",
+      "cohortN": 3,
+      "confidence": 0.375,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 10,
+        "cohortMedianDaysListed": 12,
+        "priceDrop": {
+          "total": 607,
+          "pct": -0.022,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-12-21",
+    "searchedAt": "2026-12-28",
     "trimSearch": "Select",
     "verifyLog": [
       {
@@ -404,8 +435,55 @@
         "strength": "snippet",
         "mileage": null,
         "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "site",
+        "host": "pauldingchryslerdodgejeepram.net",
+        "trim": "Select",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": 29137
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "mcdonoughnissan.com",
+        "trim": "Select",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 26334,
+        "price": 27589
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "Select",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "Select",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
       }
-    ]
+    ],
+    "trimSite": "Select",
+    "urlOrigin": "search",
+    "powertrainSearch": "electric"
   },
   {
     "id": "api-3fmtk1ss2nma18575",
@@ -549,14 +627,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 16245,
-      "expected": 15270,
+      "marketValue": 16202,
+      "expected": 15230,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 6527,
-      "dealPct": 0.4275,
+      "dealDelta": 6567,
+      "dealPct": 0.4312,
       "rating": "overpriced",
       "dealScore": 0.0,
       "basis": "pooled",
@@ -765,13 +843,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21709,
-      "expected": 21057,
+      "marketValue": 21825,
+      "expected": 21170,
       "adjustments": {
         "owners": -0.03
       },
-      "dealDelta": 933,
-      "dealPct": 0.0443,
+      "dealDelta": 820,
+      "dealPct": 0.0387,
       "rating": "fair",
       "dealScore": 0.6,
       "basis": "pooled",
@@ -872,7 +950,7 @@
     "oneOwner": false,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-12-07",
     "lastSeen": "2026-12-21",
     "listedDays": 18,
@@ -905,14 +983,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24451,
-      "expected": 22373,
+      "marketValue": 24647,
+      "expected": 22552,
       "adjustments": {
         "accidents": -0.07,
         "owners": -0.015
       },
-      "dealDelta": 2078,
-      "dealPct": 0.0929,
+      "dealDelta": 1899,
+      "dealPct": 0.0842,
       "rating": "high",
       "dealScore": 0.4,
       "basis": "pooled",
@@ -974,7 +1052,8 @@
         "price": null
       }
     ],
-    "powertrainSearch": "electric"
+    "powertrainSearch": "electric",
+    "exitReason": "unseen"
   },
   {
     "id": "api-3fmtk3su4nma56581",
@@ -1017,7 +1096,7 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-21",
     "lastSeen": "2026-12-21",
     "listedDays": 76,
@@ -1047,11 +1126,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23117,
-      "expected": 23117,
+      "marketValue": 23274,
+      "expected": 23274,
       "adjustments": {},
-      "dealDelta": 1683,
-      "dealPct": 0.0728,
+      "dealDelta": 1526,
+      "dealPct": 0.0656,
       "rating": "high",
       "dealScore": 0.6,
       "basis": "pooled",
@@ -1102,7 +1181,8 @@
         "price": null
       }
     ],
-    "powertrainSearch": "electric"
+    "powertrainSearch": "electric",
+    "exitReason": "unseen"
   },
   {
     "id": "api-3fmtk3su9nma23625",
@@ -1145,7 +1225,7 @@
     "oneOwner": false,
     "usageType": "Corporate Fleet",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-12-21",
     "listedDays": 46,
@@ -1182,15 +1262,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32072,
-      "expected": 29667,
+      "marketValue": 32489,
+      "expected": 30052,
       "adjustments": {
         "accidents": -0.07,
         "owners": -0.015,
         "cpo": 0.01
       },
-      "dealDelta": -5169,
-      "dealPct": -0.1742,
+      "dealDelta": -5554,
+      "dealPct": -0.1848,
       "rating": "great",
       "dealScore": 1.0,
       "basis": "pooled",
@@ -1219,7 +1299,8 @@
         "price": null
       }
     ],
-    "urlOrigin": "search"
+    "urlOrigin": "search",
+    "exitReason": "unseen"
   },
   {
     "id": "api-3fmtk4se2nma45917",
@@ -1287,14 +1368,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33467,
-      "expected": 32965,
+      "marketValue": 31840,
+      "expected": 31363,
       "adjustments": {
         "owners": -0.015
       },
-      "dealDelta": -1974,
-      "dealPct": -0.0599,
-      "rating": "good",
+      "dealDelta": -372,
+      "dealPct": -0.0119,
+      "rating": "fair",
       "dealScore": 0.667,
       "basis": "pooled",
       "cohortN": 3,
@@ -1378,8 +1459,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 171,
+    "lastSeen": "2026-12-28",
+    "listedDays": 178,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -1429,7 +1510,7 @@
       "confidence": 0.375,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 171,
+        "listedDays": 178,
         "cohortMedianDaysListed": 37,
         "priceDrop": {
           "total": 1527,
@@ -1511,7 +1592,7 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-12-21",
     "lastSeen": "2026-12-21",
     "listedDays": 37,
@@ -1536,12 +1617,12 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30821,
-      "expected": 30821,
+      "marketValue": 29889,
+      "expected": 29889,
       "adjustments": {},
-      "dealDelta": 1169,
-      "dealPct": 0.0379,
-      "rating": "fair",
+      "dealDelta": 2101,
+      "dealPct": 0.0703,
+      "rating": "high",
       "dealScore": 0.667,
       "basis": "pooled",
       "cohortN": 3,
@@ -1590,6 +1671,7 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-28",
   "bands": {
     "great": -0.1,
     "good": -0.05,
@@ -17,12 +17,12 @@
         19263
       ],
       "theilSen": {
-        "slope": -0.6961,
-        "intercept": 112398.5
+        "slope": -0.9579,
+        "intercept": 113411.88
       },
       "ols": {
-        "slope": -0.8114,
-        "intercept": 111236.59
+        "slope": -1.0317,
+        "intercept": 112668.23
       },
       "parentKey": "Luxury 2|electric",
       "msrp": 147700
@@ -31,18 +31,18 @@
       "year": 2025,
       "trim": "Sport 1",
       "powertrain": "electric",
-      "n": 6,
+      "n": 8,
       "mileageRange": [
         5668,
-        25960
+        31712
       ],
       "theilSen": {
-        "slope": -0.0357,
-        "intercept": 98551.36
+        "slope": -0.0201,
+        "intercept": 98574.48
       },
       "ols": {
-        "slope": 0.0222,
-        "intercept": 97404.03
+        "slope": -0.0039,
+        "intercept": 97870.54
       },
       "parentKey": "Sport 1|electric",
       "msrp": 128200
@@ -57,12 +57,12 @@
         34498
       ],
       "theilSen": {
-        "slope": -0.4498,
-        "intercept": 112487.83
+        "slope": -0.4507,
+        "intercept": 112496.48
       },
       "ols": {
-        "slope": -0.4989,
-        "intercept": 113532.15
+        "slope": -0.4991,
+        "intercept": 113533.27
       },
       "parentKey": "Sport 2|electric",
       "msrp": 148200
@@ -126,16 +126,16 @@
   },
   "parents": {
     "Luxury 2|electric": {
-      "slope": -0.6961,
-      "intercept": 112398.5
+      "slope": -0.9579,
+      "intercept": 113411.88
     },
     "Sport 1|electric": {
-      "slope": -0.0357,
-      "intercept": 98551.36
+      "slope": -0.0201,
+      "intercept": 98574.48
     },
     "Sport 2|electric": {
-      "slope": -0.4498,
-      "intercept": 112487.83
+      "slope": -0.4507,
+      "intercept": 112496.48
     }
   },
   "depreciation": {
@@ -144,19 +144,19 @@
         "year": 2025,
         "age": 1,
         "medianMileage": 14236,
-        "marketValue": 102489,
+        "marketValue": 99775,
         "msrp": 147700,
-        "retained": 0.694
+        "retained": 0.676
       }
     ],
     "Sport 1|electric": [
       {
         "year": 2025,
         "age": 1,
-        "medianMileage": 16150,
-        "marketValue": 97974,
+        "medianMileage": 18628,
+        "marketValue": 98200,
         "msrp": 128200,
-        "retained": 0.764
+        "retained": 0.766
       }
     ],
     "Sport 2|electric": [
@@ -164,7 +164,7 @@
         "year": 2025,
         "age": 1,
         "medianMileage": 22325,
-        "marketValue": 102446,
+        "marketValue": 102434,
         "msrp": 148200,
         "retained": 0.691
       }
@@ -174,9 +174,9 @@
         "year": 2026,
         "age": 0,
         "medianMileage": 10280,
-        "marketValue": 104561,
+        "marketValue": 103720,
         "msrp": 127405,
-        "retained": 0.821
+        "retained": 0.814
       }
     ],
     "Premium Luxury|electric": [
@@ -184,9 +184,9 @@
         "year": 2026,
         "age": 0,
         "medianMileage": 8042,
-        "marketValue": 122011,
+        "marketValue": 120708,
         "msrp": 147705,
-        "retained": 0.826
+        "retained": 0.817
       }
     ],
     "Sport|electric": [
@@ -194,9 +194,9 @@
         "year": 2026,
         "age": 0,
         "medianMileage": 15546,
-        "marketValue": 103362,
+        "marketValue": 103184,
         "msrp": 127905,
-        "retained": 0.808
+        "retained": 0.807
       }
     ],
     "Premium Sport|electric": [
@@ -204,9 +204,9 @@
         "year": 2026,
         "age": 0,
         "medianMileage": 3955,
-        "marketValue": 123871,
+        "marketValue": 121965,
         "msrp": 148205,
-        "retained": 0.836
+        "retained": 0.823
       }
     ]
   }

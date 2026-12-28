@@ -13,10 +13,10 @@
     "series": "Pro 4dr SUV (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "Electric Motor",
+    "engine": "0.0L 0Cyl Electric",
     "year": 2025,
     "mileage": 27966,
-    "price": 24596,
+    "price": 25495,
     "priceBasis": "listing",
     "dealer": "Heritage Volkswagen",
     "dealerId": "d_99d49283866589a7",
@@ -42,8 +42,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-21",
-    "listedDays": 30,
+    "lastSeen": "2026-12-28",
+    "listedDays": 37,
     "priceHistory": [
       {
         "date": "2026-12-07",
@@ -56,6 +56,10 @@
       {
         "date": "2026-12-21",
         "price": 24596
+      },
+      {
+        "date": "2026-12-28",
+        "price": 25495
       }
     ],
     "sellerType": "franchise",
@@ -75,7 +79,7 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-08"
+    "searchedAt": "2026-12-28"
   },
   {
     "id": "api-1v2dspe88sc016224",
@@ -174,6 +178,131 @@
     "exitReason": "unseen"
   },
   {
+    "id": "api-1v2vrpe80sc017576",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Pro S",
+    "trimFeed": "Pro S",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Pro S 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "Electric",
+    "year": 2025,
+    "mileage": 1474,
+    "price": 33998,
+    "priceBasis": "listing",
+    "dealer": "CarMax Norcross",
+    "dealerId": "d_66a6210ef180e399",
+    "distanceMi": 18,
+    "state": "GA",
+    "city": "Norcross",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Blue",
+    "interiorColor": "Gray",
+    "vin": "1V2VRPE80SC017576",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.carmax.com/car/29436312",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=1V2VRPE80SC017576&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/1V2VRPE80SC017576-1.jpg",
+    "photoCount": 2,
+    "baseMsrp": 50195,
+    "squishVin": "1V2VRPE8SC",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Corporate Fleet",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-28",
+    "listedDays": 6,
+    "priceHistory": [
+      {
+        "date": "2026-12-28",
+        "price": 33998
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "United States",
+    "plantSource": "vin1",
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 34149,
+      "expected": 34491,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -493,
+      "dealPct": -0.0143,
+      "rating": "fair",
+      "dealScore": 0.667,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 6,
+        "cohortMedianDaysListed": 58,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-28",
+    "trimSearch": "Pro S",
+    "powertrainSearch": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "autosales.com",
+        "trim": "Pro S",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "carsdirect.bg",
+        "trim": "Pro S",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "carmax.com",
+        "trim": "Pro S",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": 1474,
+        "price": null
+      }
+    ]
+  },
+  {
     "id": "api-1v2vrpe81sc012239",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -247,22 +376,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32645,
-      "expected": 32971,
+      "marketValue": 32774,
+      "expected": 33102,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -973,
-      "dealPct": -0.0295,
+      "dealDelta": -1104,
+      "dealPct": -0.0334,
       "rating": "fair",
-      "dealScore": 0.6,
-      "basis": "pooled",
-      "cohortN": 5,
-      "confidence": 0.425,
-      "ratingConfident": false,
+      "dealScore": 0.667,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
       "signals": {
         "listedDays": 31,
-        "cohortMedianDaysListed": 68,
+        "cohortMedianDaysListed": 58,
         "priceDrop": {
           "total": 2000,
           "pct": -0.0588,
@@ -381,20 +510,20 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32671,
-      "expected": 32671,
+      "marketValue": 32807,
+      "expected": 32807,
       "adjustments": {},
-      "dealDelta": 327,
-      "dealPct": 0.01,
+      "dealDelta": 191,
+      "dealPct": 0.0058,
       "rating": "fair",
-      "dealScore": 0.2,
-      "basis": "pooled",
-      "cohortN": 5,
-      "confidence": 0.425,
-      "ratingConfident": false,
+      "dealScore": 0.167,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
       "signals": {
         "listedDays": 68,
-        "cohortMedianDaysListed": 68,
+        "cohortMedianDaysListed": 58,
         "priceDrop": {
           "total": 1000,
           "pct": -0.0294,
@@ -534,22 +663,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32992,
-      "expected": 33322,
+      "marketValue": 33207,
+      "expected": 33539,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -2822,
-      "dealPct": -0.0847,
+      "dealDelta": -3039,
+      "dealPct": -0.0906,
       "rating": "good",
       "dealScore": 1.0,
-      "basis": "pooled",
-      "cohortN": 5,
-      "confidence": 0.425,
-      "ratingConfident": false,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
       "signals": {
         "listedDays": 80,
-        "cohortMedianDaysListed": 68,
+        "cohortMedianDaysListed": 58,
         "priceDrop": {
           "total": 4400,
           "pct": -0.1261,
@@ -643,22 +772,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33017,
-      "expected": 33347,
+      "marketValue": 33238,
+      "expected": 33570,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 553,
-      "dealPct": 0.0166,
+      "dealDelta": 330,
+      "dealPct": 0.0098,
       "rating": "fair",
       "dealScore": 0.0,
-      "basis": "pooled",
-      "cohortN": 5,
-      "confidence": 0.425,
-      "ratingConfident": false,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
       "signals": {
         "listedDays": 70,
-        "cohortMedianDaysListed": 68,
+        "cohortMedianDaysListed": 58,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -781,22 +910,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33221,
-      "expected": 33554,
+      "marketValue": 33492,
+      "expected": 33827,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": 346,
-      "dealPct": 0.0103,
+      "dealDelta": 73,
+      "dealPct": 0.0021,
       "rating": "fair",
-      "dealScore": 0.0,
-      "basis": "pooled",
-      "cohortN": 5,
-      "confidence": 0.425,
-      "ratingConfident": false,
+      "dealScore": 0.167,
+      "basis": "cohort",
+      "cohortN": 6,
+      "confidence": 0.75,
+      "ratingConfident": true,
       "signals": {
         "listedDays": 47,
-        "cohortMedianDaysListed": 68,
+        "cohortMedianDaysListed": 58,
         "priceDrop": {
           "total": 2700,
           "pct": -0.0738,

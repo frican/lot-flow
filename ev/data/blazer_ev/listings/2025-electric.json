@@ -16,7 +16,7 @@
     "engine": "electric",
     "year": 2025,
     "mileage": 12774,
-    "price": 24990,
+    "price": 23940,
     "priceBasis": "listing",
     "dealer": "Buddy Chevrolet",
     "dealerId": "d_7b6d7d976effa9bc",
@@ -32,22 +32,26 @@
     "url": "https://buddychevy.com/used/Chevrolet/2025-Chevrolet-Blazer-EV-8e908692ac183b79e2f63c2225c85b53.htm",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GNKDBRM6SS176312&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GNKDBRM6SS176312-1.jpg",
-    "photoCount": 6,
+    "photoCount": 7,
     "baseMsrp": 44600,
     "squishVin": "3GNKDBRMSS",
-    "accidentCount": null,
-    "ownerCount": null,
-    "oneOwner": null,
-    "usageType": null,
-    "flagged": true,
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 3,
+    "lastSeen": "2026-12-28",
+    "listedDays": 10,
     "priceHistory": [
       {
         "date": "2026-12-21",
         "price": 24990
+      },
+      {
+        "date": "2026-12-28",
+        "price": 23940
       }
     ],
     "sellerType": "franchise",
@@ -58,16 +62,39 @@
     "powertrainConflict": false,
     "plantCountry": "Mexico",
     "plantSource": "vin1",
-    "trimConfidence": 0.772,
+    "trimConfidence": 0.92,
     "trimVerifiedBy": "search",
-    "trimFlagged": true,
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 24427,
+      "expected": 24671,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -731,
+      "dealPct": -0.0296,
+      "rating": "fair",
+      "dealScore": 1.0,
+      "basis": "pooled",
+      "cohortN": 2,
+      "confidence": 0.35,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 10,
+        "cohortMedianDaysListed": 17,
+        "priceDrop": {
+          "total": 1050,
+          "pct": -0.042,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-12-21",
+    "searchedAt": "2026-12-28",
     "trimSearch": "LT",
     "powertrainSearch": "electric",
     "verifyLog": [
@@ -76,6 +103,28 @@
         "how": "search",
         "tier": "search",
         "host": "capitalone.com",
+        "trim": "LT",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "carsdirect.bg",
+        "trim": "LT",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
         "trim": "LT",
         "powertrain": "electric",
         "strength": "snippet",
@@ -98,7 +147,7 @@
     "series": "RS 4dr SUV w/FWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "FWD",
-    "engine": "0.0L",
+    "engine": "0.0L 0Cyl Electric",
     "year": 2025,
     "mileage": 29425,
     "price": 31998,
@@ -127,8 +176,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-12-21",
-    "listedDays": 62,
+    "lastSeen": "2026-12-28",
+    "listedDays": 69,
     "priceHistory": [
       {
         "date": "2026-11-01",
@@ -150,13 +199,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 31654,
-      "expected": 31970,
+      "marketValue": 31023,
+      "expected": 31333,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 28,
-      "dealPct": 0.0009,
+      "dealDelta": 665,
+      "dealPct": 0.0212,
       "rating": "fair",
       "dealScore": 0.5,
       "basis": "pooled",
@@ -164,8 +213,8 @@
       "confidence": 0.35,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 62,
-        "cohortMedianDaysListed": 36,
+        "listedDays": 69,
+        "cohortMedianDaysListed": 42,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -301,7 +350,7 @@
     "engine": "electric",
     "year": 2025,
     "mileage": 19864,
-    "price": 24999,
+    "price": 24389,
     "priceBasis": "listing",
     "dealer": "Malcolm Cunningham Chevrolet North Point Used",
     "dealerId": "d_987480c7e77c1948",
@@ -327,8 +376,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-21",
-    "listedDays": 17,
+    "lastSeen": "2026-12-28",
+    "listedDays": 24,
     "priceHistory": [
       {
         "date": "2026-12-07",
@@ -341,6 +390,10 @@
       {
         "date": "2026-12-21",
         "price": 24999
+      },
+      {
+        "date": "2026-12-28",
+        "price": 24389
       }
     ],
     "sellerType": "franchise",
@@ -358,26 +411,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28790,
-      "expected": 29078,
+      "marketValue": 23902,
+      "expected": 24141,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -4079,
-      "dealPct": -0.1403,
-      "rating": "great",
-      "dealScore": 1.0,
-      "basis": "msrp_curve",
-      "cohortN": 1,
-      "confidence": 0.19,
+      "dealDelta": 248,
+      "dealPct": 0.0103,
+      "rating": "fair",
+      "dealScore": 0.5,
+      "basis": "pooled",
+      "cohortN": 2,
+      "confidence": 0.35,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 17,
+        "listedDays": 24,
         "cohortMedianDaysListed": 17,
         "priceDrop": {
-          "total": 4187,
-          "pct": -0.1435,
-          "drops": 2
+          "total": 4797,
+          "pct": -0.1644,
+          "drops": 3
         },
         "negotiability": "high"
       },
@@ -431,7 +484,7 @@
     "drivetrain": "RWD",
     "engine": "electric",
     "year": 2025,
-    "mileage": 7649,
+    "mileage": 7653,
     "price": 34354,
     "priceBasis": "listing",
     "dealer": "Steve Rayman Chevrolet",
@@ -458,8 +511,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-21",
-    "listedDays": 9,
+    "lastSeen": "2026-12-28",
+    "listedDays": 16,
     "priceHistory": [
       {
         "date": "2026-12-15",
@@ -485,14 +538,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 34698,
-      "expected": 35392,
+      "marketValue": 35329,
+      "expected": 36036,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -1038,
-      "dealPct": -0.0293,
+      "dealDelta": -1682,
+      "dealPct": -0.0467,
       "rating": "fair",
       "dealScore": 1.0,
       "basis": "pooled",
@@ -500,9 +553,9 @@
       "confidence": 0.35,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 9,
-        "cohortMedianDaysListed": 36,
-        "negotiability": "low"
+        "listedDays": 16,
+        "cohortMedianDaysListed": 42,
+        "negotiability": "medium"
       },
       "trust": "verified"
     },

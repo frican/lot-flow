@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-28",
   "bands": {
     "great": -0.1,
     "good": -0.05,
@@ -31,12 +31,12 @@
         28291
       ],
       "theilSen": {
-        "slope": 0.5587,
-        "intercept": 28030.26
+        "slope": 0.6158,
+        "intercept": 26888.8
       },
       "ols": {
-        "slope": 0.5973,
-        "intercept": 27519.1
+        "slope": 0.5989,
+        "intercept": 27396.43
       },
       "parentKey": "M50|electric",
       "msrp": 67300
@@ -45,18 +45,18 @@
       "year": 2023,
       "trim": "eDrive35",
       "powertrain": "electric",
-      "n": 24,
+      "n": 26,
       "mileageRange": [
         12728,
         56792
       ],
       "theilSen": {
-        "slope": -0.2805,
-        "intercept": 38460.35
+        "slope": -0.2395,
+        "intercept": 37534.6
       },
       "ols": {
-        "slope": -0.248,
-        "intercept": 38051.87
+        "slope": -0.2086,
+        "intercept": 37131.52
       },
       "parentKey": "eDrive35|electric",
       "msrp": 51400
@@ -65,18 +65,18 @@
       "year": 2023,
       "trim": "eDrive40",
       "powertrain": "electric",
-      "n": 15,
+      "n": 16,
       "mileageRange": [
         15184,
         51890
       ],
       "theilSen": {
-        "slope": -0.1316,
-        "intercept": 37921.17
+        "slope": -0.1391,
+        "intercept": 38170.65
       },
       "ols": {
         "slope": -0.1468,
-        "intercept": 37954.59
+        "intercept": 38141.95
       },
       "parentKey": "eDrive40|electric",
       "msrp": 55900
@@ -85,18 +85,18 @@
       "year": 2024,
       "trim": "M50",
       "powertrain": "electric",
-      "n": 5,
+      "n": 7,
       "mileageRange": [
         13115,
-        27451
+        35889
       ],
       "theilSen": {
-        "slope": -0.098,
-        "intercept": 50534.05
+        "slope": -0.1331,
+        "intercept": 50943.77
       },
       "ols": {
-        "slope": -0.1003,
-        "intercept": 50489.43
+        "slope": -0.1245,
+        "intercept": 50874.16
       },
       "parentKey": "M50|electric",
       "msrp": 69700
@@ -105,18 +105,18 @@
       "year": 2024,
       "trim": "eDrive35",
       "powertrain": "electric",
-      "n": 29,
+      "n": 33,
       "mileageRange": [
         11907,
-        47661
+        47732
       ],
       "theilSen": {
-        "slope": -0.106,
-        "intercept": 37139.18
+        "slope": -0.1137,
+        "intercept": 36989.75
       },
       "ols": {
-        "slope": -0.0918,
-        "intercept": 36521.71
+        "slope": -0.1039,
+        "intercept": 36778.21
       },
       "parentKey": "eDrive35|electric",
       "msrp": 52200
@@ -125,38 +125,52 @@
       "year": 2024,
       "trim": "eDrive40",
       "powertrain": "electric",
-      "n": 17,
+      "n": 18,
       "mileageRange": [
         10864,
         94858
       ],
       "theilSen": {
-        "slope": -0.2008,
-        "intercept": 43262.86
+        "slope": -0.2095,
+        "intercept": 43491.16
       },
       "ols": {
-        "slope": -0.2032,
-        "intercept": 43255.55
+        "slope": -0.2066,
+        "intercept": 43264.33
       },
       "parentKey": "eDrive40|electric",
       "msrp": 57300
+    },
+    "2024|xDrive40|electric": {
+      "year": 2024,
+      "trim": "xDrive40",
+      "powertrain": "electric",
+      "n": 1,
+      "mileageRange": [
+        28540,
+        28540
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "xDrive40|electric",
+      "msrp": 61600
     },
     "2025|eDrive40|electric": {
       "year": 2025,
       "trim": "eDrive40",
       "powertrain": "electric",
-      "n": 12,
+      "n": 13,
       "mileageRange": [
         2721,
         43384
       ],
       "theilSen": {
-        "slope": -0.2905,
-        "intercept": 46292.01
+        "slope": -0.2877,
+        "intercept": 46224.83
       },
       "ols": {
-        "slope": -0.269,
-        "intercept": 45794.22
+        "slope": -0.2645,
+        "intercept": 45766.09
       },
       "parentKey": "eDrive40|electric",
       "msrp": 57900
@@ -185,12 +199,12 @@
         11853
       ],
       "theilSen": {
-        "slope": -0.3429,
-        "intercept": 55050.98
+        "slope": -0.7669,
+        "intercept": 57522.97
       },
       "ols": {
-        "slope": -0.4184,
-        "intercept": 54855.2
+        "slope": -0.4887,
+        "intercept": 55410.89
       },
       "parentKey": "eDrive40|electric",
       "msrp": 57900
@@ -198,16 +212,20 @@
   },
   "parents": {
     "eDrive40|electric": {
-      "slope": -0.3366,
-      "intercept": 46810.72
+      "slope": -0.3272,
+      "intercept": 46688.43
     },
     "M50|electric": {
-      "slope": -0.3134,
-      "intercept": 53272.73
+      "slope": -0.129,
+      "intercept": 50665.76
     },
     "eDrive35|electric": {
-      "slope": -0.2034,
-      "intercept": 38488.53
+      "slope": -0.18,
+      "intercept": 38221.46
+    },
+    "xDrive40|electric": {
+      "slope": -0.0799,
+      "intercept": 43752.09
     }
   },
   "depreciation": {
@@ -216,41 +234,41 @@
         "year": 2022,
         "age": 4,
         "medianMileage": 31812,
-        "marketValue": 31406,
+        "marketValue": 31486,
         "msrp": 55400,
-        "retained": 0.567
+        "retained": 0.568
       },
       {
         "year": 2023,
         "age": 3,
-        "medianMileage": 29691,
-        "marketValue": 34013,
+        "medianMileage": 29880,
+        "marketValue": 34015,
         "msrp": 55900,
         "retained": 0.608
       },
       {
         "year": 2024,
         "age": 2,
-        "medianMileage": 26128,
-        "marketValue": 38017,
+        "medianMileage": 26777,
+        "marketValue": 37881,
         "msrp": 57300,
-        "retained": 0.663
+        "retained": 0.661
       },
       {
         "year": 2025,
         "age": 1,
-        "medianMileage": 16123,
-        "marketValue": 41608,
+        "medianMileage": 13570,
+        "marketValue": 42320,
         "msrp": 57900,
-        "retained": 0.719
+        "retained": 0.731
       },
       {
         "year": 2026,
         "age": 0,
         "medianMileage": 4409,
-        "marketValue": 53539,
+        "marketValue": 54142,
         "msrp": 57900,
-        "retained": 0.925
+        "retained": 0.935
       }
     ],
     "M50|electric": [
@@ -258,45 +276,53 @@
         "year": 2023,
         "age": 3,
         "medianMileage": 25237,
-        "marketValue": 43657,
+        "marketValue": 42552,
         "msrp": 67300,
-        "retained": 0.649
+        "retained": 0.632
       },
       {
         "year": 2024,
         "age": 2,
-        "medianMileage": 15365,
-        "marketValue": 48974,
+        "medianMileage": 23635,
+        "marketValue": 47798,
         "msrp": 69700,
-        "retained": 0.703
+        "retained": 0.686
       }
     ],
     "eDrive35|electric": [
       {
         "year": 2023,
         "age": 3,
-        "medianMileage": 30882,
-        "marketValue": 29798,
+        "medianMileage": 31707,
+        "marketValue": 29940,
         "msrp": 51400,
-        "retained": 0.58
+        "retained": 0.582
       },
       {
         "year": 2024,
         "age": 2,
-        "medianMileage": 27104,
-        "marketValue": 34267,
+        "medianMileage": 30556,
+        "marketValue": 33515,
         "msrp": 52200,
-        "retained": 0.656
+        "retained": 0.642
       }
     ],
     "xDrive40|electric": [
       {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 28540,
+        "marketValue": 40303,
+        "msrp": 61600,
+        "retained": 0.654
+      },
+      {
         "year": 2025,
         "age": 1,
         "medianMileage": 30419,
-        "marketValue": 43591,
+        "marketValue": 41322,
         "msrp": 62300,
-        "retained": 0.7
+        "retained": 0.663
       }
     ]
   }

@@ -64,13 +64,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 16536,
-      "expected": 16701,
+      "marketValue": 16528,
+      "expected": 16693,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1103,
-      "dealPct": -0.066,
+      "dealDelta": -1095,
+      "dealPct": -0.0656,
       "rating": "good",
       "dealScore": 0.889,
       "basis": "cohort",
@@ -146,8 +146,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-12-21",
-    "listedDays": 52,
+    "lastSeen": "2026-12-28",
+    "listedDays": 59,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -189,7 +189,7 @@
       "confidence": 0.875,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 52,
+        "listedDays": 59,
         "cohortMedianDaysListed": 68,
         "priceDrop": {
           "total": 2500,
@@ -322,10 +322,10 @@
     "fuel": "Electric",
     "series": "Long Range Dual Motor 4dr Hatchback AWD (electric DD)",
     "transmission": "Direct Drive",
-    "drivetrain": null,
+    "drivetrain": "AWD",
     "engine": "0Cyl electric",
     "year": 2022,
-    "mileage": 69702,
+    "mileage": 69706,
     "price": 20990,
     "priceBasis": "listing",
     "dealer": "Carvana",
@@ -342,18 +342,18 @@
     "url": "https://www.carvana.com/vehicle/4906211",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?partner=CVN_0&vin=LPSED3KA2NL055632",
     "primaryImage": "https://retail.photos.vin/LPSED3KA2NL055632-1.jpg",
-    "photoCount": 1,
+    "photoCount": 7,
     "baseMsrp": 49900,
     "squishVin": "LPSED3KANL",
-    "accidentCount": null,
-    "ownerCount": null,
-    "oneOwner": null,
-    "usageType": null,
+    "accidentCount": 0,
+    "ownerCount": 2,
+    "oneOwner": false,
+    "usageType": "Personal Use",
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 38,
+    "lastSeen": "2026-12-28",
+    "listedDays": 45,
     "priceHistory": [
       {
         "date": "2026-12-21",
@@ -366,8 +366,8 @@
     "powertrainVerifiedBy": "single",
     "powertrainFlagged": false,
     "powertrainConflict": false,
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
+    "trimConfidence": 0.772,
+    "trimVerifiedBy": "search",
     "trimFlagged": true,
     "trimConflict": false,
     "comboConflict": false,
@@ -375,7 +375,21 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-21"
+    "searchedAt": "2026-12-28",
+    "trimSearch": "Long Range Dual Motor",
+    "verifyLog": [
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "carvana.com",
+        "trim": "Long Range Dual Motor",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-lpsed3ka3nl075856",
@@ -442,13 +456,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 18338,
-      "expected": 18521,
+      "marketValue": 18336,
+      "expected": 18519,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 2954,
-      "dealPct": 0.1595,
+      "dealDelta": 2956,
+      "dealPct": 0.1596,
       "rating": "overpriced",
       "dealScore": 0.0,
       "basis": "cohort",
@@ -571,13 +585,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 19241,
-      "expected": 19433,
+      "marketValue": 19242,
+      "expected": 19434,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 855,
-      "dealPct": 0.044,
+      "dealDelta": 854,
+      "dealPct": 0.0439,
       "rating": "fair",
       "dealScore": 0.222,
       "basis": "cohort",
@@ -759,7 +773,7 @@
     "oneOwner": true,
     "usageType": "Lease",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-12-15",
     "lastSeen": "2026-12-21",
     "listedDays": 13,
@@ -786,13 +800,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 19330,
-      "expected": 19524,
+      "marketValue": 19332,
+      "expected": 19525,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -524,
-      "dealPct": -0.0268,
+      "dealDelta": -525,
+      "dealPct": -0.0269,
       "rating": "fair",
       "dealScore": 0.889,
       "basis": "cohort",
@@ -833,7 +847,8 @@
       }
     ],
     "urlOrigin": "search",
-    "trimSearch": "Long Range Dual Motor"
+    "trimSearch": "Long Range Dual Motor",
+    "exitReason": "unseen"
   },
   {
     "id": "api-lpsed3ka6nl060669",
@@ -841,7 +856,7 @@
     "seenBy": [
       "auto.dev"
     ],
-    "trim": "Long Range Dual Motor Performance",
+    "trim": "Long Range Dual Motor",
     "trimFeed": "Long Range Dual Motor",
     "powertrain": "electric",
     "powertrainFeed": "electric",
@@ -852,7 +867,7 @@
     "engine": "electric",
     "year": 2022,
     "mileage": 51600,
-    "price": 16900,
+    "price": 15900,
     "priceBasis": "listing",
     "dealer": "100hp Auto Sales",
     "dealerId": "d_c43595371350e1eb",
@@ -878,8 +893,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-12-21",
-    "listedDays": 101,
+    "lastSeen": "2026-12-28",
+    "listedDays": 108,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -892,6 +907,10 @@
       {
         "date": "2026-11-30",
         "price": 16900
+      },
+      {
+        "date": "2026-12-28",
+        "price": 15900
       }
     ],
     "sellerType": "independent",
@@ -901,10 +920,10 @@
     "powertrainVerifiedBy": "single",
     "powertrainFlagged": false,
     "powertrainConflict": false,
-    "trimConfidence": 0.65,
+    "trimConfidence": 0.772,
     "trimVerifiedBy": "search",
     "trimFlagged": true,
-    "trimConflict": true,
+    "trimConflict": false,
     "comboConflict": false,
     "cohortReady": false,
     "valuation": {
@@ -914,8 +933,8 @@
       "rating": "branded",
       "ratingConfident": true
     },
-    "searchedAt": "2026-12-21",
-    "trimSearch": "Long Range Dual Motor Performance",
+    "searchedAt": "2026-12-28",
+    "trimSearch": "Long Range Dual Motor",
     "verifyLog": [
       {
         "date": "2026-10-22",
@@ -946,6 +965,17 @@
         "host": "facebook.com",
         "trim": "Long Range Dual Motor Performance",
         "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "Long Range Dual Motor",
+        "powertrain": null,
         "strength": "snippet",
         "mileage": null,
         "price": null
@@ -1029,11 +1059,11 @@
     "cohortReady": true,
     "valuation": {
       "marketValue": 18842,
-      "expected": 19031,
+      "expected": 19030,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 469,
+      "dealDelta": 470,
       "dealPct": 0.0247,
       "rating": "fair",
       "dealScore": 0.333,
@@ -1154,13 +1184,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 17756,
-      "expected": 17223,
+      "marketValue": 17752,
+      "expected": 17219,
       "adjustments": {
         "owners": -0.03
       },
-      "dealDelta": -246,
-      "dealPct": -0.0143,
+      "dealDelta": -242,
+      "dealPct": -0.0141,
       "rating": "fair",
       "dealScore": 0.556,
       "basis": "cohort",
@@ -1323,8 +1353,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-12-21",
-    "listedDays": 80,
+    "lastSeen": "2026-12-28",
+    "listedDays": 87,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -1358,11 +1388,11 @@
     "cohortReady": true,
     "valuation": {
       "marketValue": 19048,
-      "expected": 19238,
+      "expected": 19239,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -488,
+      "dealDelta": -489,
       "dealPct": -0.0254,
       "rating": "fair",
       "dealScore": 0.778,
@@ -1371,7 +1401,7 @@
       "confidence": 0.875,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 80,
+        "listedDays": 87,
         "cohortMedianDaysListed": 68,
         "priceDrop": {
           "total": 2250,
@@ -1450,7 +1480,7 @@
     "oneOwner": true,
     "usageType": "Lease",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-16",
     "lastSeen": "2026-12-21",
     "listedDays": 44,
@@ -1477,13 +1507,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 18665,
-      "expected": 18852,
+      "marketValue": 18664,
+      "expected": 18851,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 1148,
-      "dealPct": 0.0609,
+      "dealDelta": 1149,
+      "dealPct": 0.061,
       "rating": "high",
       "dealScore": 0.222,
       "basis": "cohort",
@@ -1527,7 +1557,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-lpsed3ka9nl081175",
@@ -1663,13 +1694,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 17263,
-      "expected": 16745,
+      "marketValue": 17299,
+      "expected": 16780,
       "adjustments": {
         "owners": -0.03
       },
-      "dealDelta": 2139,
-      "dealPct": 0.1278,
+      "dealDelta": 2104,
+      "dealPct": 0.1254,
       "rating": "overpriced",
       "dealScore": 1.0,
       "basis": "msrp_curve",
@@ -1748,7 +1779,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-12-21",
     "lastSeen": "2026-12-21",
     "listedDays": 26,
@@ -1787,6 +1818,7 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   }
 ]

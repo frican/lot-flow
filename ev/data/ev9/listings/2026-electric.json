@@ -257,13 +257,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 36125,
-      "expected": 36486,
+      "marketValue": 36379,
+      "expected": 36742,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 505,
-      "dealPct": 0.0138,
+      "dealDelta": 249,
+      "dealPct": 0.0068,
       "rating": "fair",
       "dealScore": 0.0,
       "basis": "msrp_curve",
@@ -391,11 +391,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33933,
-      "expected": 33933,
+      "marketValue": 34014,
+      "expected": 34014,
       "adjustments": {},
-      "dealDelta": 3067,
-      "dealPct": 0.0904,
+      "dealDelta": 2986,
+      "dealPct": 0.0878,
       "rating": "high",
       "dealScore": 0.5,
       "basis": "pooled",
@@ -510,11 +510,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33860,
-      "expected": 33860,
+      "marketValue": 33948,
+      "expected": 33948,
       "adjustments": {},
-      "dealDelta": -2660,
-      "dealPct": -0.0786,
+      "dealDelta": -2748,
+      "dealPct": -0.0809,
       "rating": "good",
       "dealScore": 0.5,
       "basis": "pooled",
@@ -655,7 +655,7 @@
     "engine": "Electric Motor",
     "year": 2026,
     "mileage": 18721,
-    "price": 45993,
+    "price": 46993,
     "priceBasis": "listing",
     "dealer": "United BMW CPO Sales & Service",
     "dealerId": "d_90454c323969af53",
@@ -681,12 +681,16 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 4,
+    "lastSeen": "2026-12-28",
+    "listedDays": 11,
     "priceHistory": [
       {
         "date": "2026-12-21",
         "price": 45993
+      },
+      {
+        "date": "2026-12-28",
+        "price": 46993
       }
     ],
     "sellerType": "independent",
@@ -704,11 +708,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 44145,
-      "expected": 44145,
+      "marketValue": 44963,
+      "expected": 44963,
       "adjustments": {},
-      "dealDelta": 1848,
-      "dealPct": 0.0419,
+      "dealDelta": 2030,
+      "dealPct": 0.0451,
       "rating": "fair",
       "dealScore": 1.0,
       "basis": "msrp_curve",
@@ -716,8 +720,8 @@
       "confidence": 0.19,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 4,
-        "cohortMedianDaysListed": 4,
+        "listedDays": 11,
+        "cohortMedianDaysListed": 11,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -828,11 +832,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 52196,
-      "expected": 52196,
+      "marketValue": 52470,
+      "expected": 52470,
       "adjustments": {},
-      "dealDelta": 1968,
-      "dealPct": 0.0377,
+      "dealDelta": 1694,
+      "dealPct": 0.0323,
       "rating": "fair",
       "dealScore": 0.0,
       "basis": "pooled",
@@ -1070,13 +1074,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 52918,
-      "expected": 53447,
+      "marketValue": 53222,
+      "expected": 53754,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": -1108,
-      "dealPct": -0.0207,
+      "dealDelta": -1415,
+      "dealPct": -0.0263,
       "rating": "fair",
       "dealScore": 0.5,
       "basis": "pooled",
@@ -1157,10 +1161,10 @@
     "series": "Wind 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Electric Motor",
+    "engine": "Electric",
     "year": 2026,
     "mileage": 14971,
-    "price": 38276,
+    "price": 38875,
     "priceBasis": "listing",
     "dealer": "Automax Atlanta",
     "dealerId": "d_78f165d5201f63bc",
@@ -1186,8 +1190,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-12-21",
-    "listedDays": 201,
+    "lastSeen": "2026-12-28",
+    "listedDays": 208,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -1204,6 +1208,10 @@
       {
         "date": "2026-12-07",
         "price": 38276
+      },
+      {
+        "date": "2026-12-28",
+        "price": 38875
       }
     ],
     "sellerType": "independent",
@@ -1225,10 +1233,10 @@
       "basis": "none",
       "cohortN": 0,
       "signals": {
-        "listedDays": 201,
+        "listedDays": 208,
         "priceDrop": {
-          "total": 2600,
-          "pct": -0.0636,
+          "total": 2001,
+          "pct": -0.049,
           "drops": 2
         },
         "negotiability": "high"

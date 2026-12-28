@@ -19,7 +19,7 @@
     "price": 102687,
     "priceBasis": "listing",
     "dealer": "Heritage Mitsubishi Morrow",
-    "dealerId": "d_3a9a68f198a5f420",
+    "dealerId": "d_25cdf7458a7919f4",
     "distanceMi": 13,
     "state": "GA",
     "city": "Morrow",
@@ -38,12 +38,12 @@
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Personal Use",
+    "usageType": "Corporate Use",
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-12-21",
-    "listedDays": 172,
+    "lastSeen": "2026-12-28",
+    "listedDays": 179,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -81,23 +81,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 103128,
-      "expected": 105191,
+      "marketValue": 102881,
+      "expected": 104938,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -2504,
-      "dealPct": -0.0238,
+      "dealDelta": -2251,
+      "dealPct": -0.0215,
       "rating": "fair",
-      "dealScore": 1.0,
+      "dealScore": 0.5,
       "basis": "msrp_curve",
       "cohortN": 2,
       "confidence": 0.204,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 172,
-        "cohortMedianDaysListed": 88,
+        "listedDays": 179,
+        "cohortMedianDaysListed": 96,
         "priceDrop": {
           "total": 2210,
           "pct": -0.0211,
@@ -153,7 +153,7 @@
     "engine": "electric",
     "year": 2026,
     "mileage": 5573,
-    "price": 106990,
+    "price": 99990,
     "priceBasis": "listing",
     "dealer": "Buddy Chevrolet",
     "dealerId": "d_7b6d7d976effa9bc",
@@ -179,12 +179,16 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 5,
+    "lastSeen": "2026-12-28",
+    "listedDays": 12,
     "priceHistory": [
       {
         "date": "2026-12-21",
         "price": 106990
+      },
+      {
+        "date": "2026-12-28",
+        "price": 99990
       }
     ],
     "sellerType": "independent",
@@ -202,23 +206,28 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 105994,
-      "expected": 107054,
+      "marketValue": 104559,
+      "expected": 105604,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -64,
-      "dealPct": -0.0006,
-      "rating": "fair",
-      "dealScore": 0.5,
+      "dealDelta": -5614,
+      "dealPct": -0.0532,
+      "rating": "good",
+      "dealScore": 1.0,
       "basis": "msrp_curve",
       "cohortN": 2,
       "confidence": 0.204,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 5,
-        "cohortMedianDaysListed": 88,
-        "negotiability": "low"
+        "listedDays": 12,
+        "cohortMedianDaysListed": 96,
+        "priceDrop": {
+          "total": 7000,
+          "pct": -0.0654,
+          "drops": 1
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -335,14 +344,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 121814,
-      "expected": 124250,
+      "marketValue": 120593,
+      "expected": 123005,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -5255,
-      "dealPct": -0.0423,
+      "dealDelta": -4010,
+      "dealPct": -0.0326,
       "rating": "fair",
       "dealScore": 0.5,
       "basis": "msrp_curve",
@@ -461,13 +470,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 122208,
-      "expected": 113654,
+      "marketValue": 120824,
+      "expected": 112366,
       "adjustments": {
         "accidents": -0.07
       },
-      "dealDelta": -2000,
-      "dealPct": -0.0176,
+      "dealDelta": -712,
+      "dealPct": -0.0063,
       "rating": "fair",
       "dealScore": 0.0,
       "basis": "msrp_curve",
@@ -554,14 +563,14 @@
     "baseMsrp": 127905,
     "squishVin": "1GYTEEKLTU",
     "accidentCount": 0,
-    "ownerCount": 1,
-    "oneOwner": true,
-    "usageType": "Personal Use",
+    "ownerCount": 2,
+    "oneOwner": false,
+    "usageType": "Corporate Use",
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-12-21",
-    "listedDays": 52,
+    "lastSeen": "2026-12-28",
+    "listedDays": 59,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -595,23 +604,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 105107,
-      "expected": 107209,
+      "marketValue": 104206,
+      "expected": 103685,
       "adjustments": {
-        "oneOwner": 0.01,
+        "owners": -0.015,
         "cpo": 0.01
       },
-      "dealDelta": 3786,
-      "dealPct": 0.0353,
-      "rating": "fair",
-      "dealScore": 1.0,
+      "dealDelta": 7310,
+      "dealPct": 0.0705,
+      "rating": "high",
+      "dealScore": 0.5,
       "basis": "msrp_curve",
       "cohortN": 2,
       "confidence": 0.204,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 52,
-        "cohortMedianDaysListed": 28,
+        "listedDays": 59,
+        "cohortMedianDaysListed": 35,
         "priceDrop": {
           "total": 2000,
           "pct": -0.0177,
@@ -705,8 +714,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 4,
+    "lastSeen": "2026-12-28",
+    "listedDays": 11,
     "priceHistory": [
       {
         "date": "2026-12-21",
@@ -728,22 +737,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 101618,
-      "expected": 102634,
+      "marketValue": 102163,
+      "expected": 103184,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 5153,
-      "dealPct": 0.0502,
-      "rating": "high",
-      "dealScore": 0.5,
+      "dealDelta": 4603,
+      "dealPct": 0.0446,
+      "rating": "fair",
+      "dealScore": 1.0,
       "basis": "msrp_curve",
       "cohortN": 2,
       "confidence": 0.204,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 4,
-        "cohortMedianDaysListed": 28,
+        "listedDays": 11,
+        "cohortMedianDaysListed": 35,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -819,7 +828,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-12-15",
     "lastSeen": "2026-12-21",
     "listedDays": 11,
@@ -850,7 +859,8 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-21"
+    "searchedAt": "2026-12-21",
+    "exitReason": "unseen"
   },
   {
     "id": "api-1gytefkl4tu107682",
@@ -918,13 +928,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 123871,
-      "expected": 125110,
+      "marketValue": 121965,
+      "expected": 123184,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 579,
-      "dealPct": 0.0046,
+      "dealDelta": 2505,
+      "dealPct": 0.0203,
       "rating": "fair",
       "dealScore": 1.0,
       "basis": "msrp_curve",

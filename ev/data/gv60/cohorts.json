@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-28",
   "bands": {
     "great": -0.1,
     "good": -0.05,
@@ -11,18 +11,18 @@
       "year": 2023,
       "trim": "Performance",
       "powertrain": "electric",
-      "n": 4,
+      "n": 5,
       "mileageRange": [
-        25989,
+        20238,
         46436
       ],
       "theilSen": {
-        "slope": -0.3362,
-        "intercept": 46968.99
+        "slope": -0.2429,
+        "intercept": 43667.58
       },
       "ols": {
-        "slope": -0.3099,
-        "intercept": 46356.58
+        "slope": -0.2221,
+        "intercept": 42601.03
       },
       "parentKey": "Performance|electric",
       "msrp": 68290
@@ -31,13 +31,19 @@
       "year": 2024,
       "trim": "Standard",
       "powertrain": "electric",
-      "n": 2,
+      "n": 4,
       "mileageRange": [
         2880,
-        19708
+        22370
       ],
-      "theilSen": null,
-      "ols": null,
+      "theilSen": {
+        "slope": 0.2417,
+        "intercept": 27050.44
+      },
+      "ols": {
+        "slope": 0.2316,
+        "intercept": 27299.18
+      },
       "parentKey": "Standard|electric",
       "msrp": 52000
     },
@@ -62,7 +68,7 @@
       "n": 2,
       "mileageRange": [
         8199,
-        11965
+        11985
       ],
       "theilSen": null,
       "ols": null,
@@ -72,8 +78,12 @@
   },
   "parents": {
     "Performance|electric": {
-      "slope": -0.3109,
-      "intercept": 46051.47
+      "slope": -0.2584,
+      "intercept": 44091.74
+    },
+    "Standard|electric": {
+      "slope": 0.2417,
+      "intercept": 27050.44
     }
   },
   "depreciation": {
@@ -81,28 +91,28 @@
       {
         "year": 2023,
         "age": 3,
-        "medianMileage": 32922,
-        "marketValue": 35816,
+        "medianMileage": 27453,
+        "marketValue": 36998,
         "msrp": 68290,
-        "retained": 0.524
+        "retained": 0.542
       },
       {
         "year": 2024,
         "age": 2,
-        "medianMileage": 10082,
-        "marketValue": 43544,
+        "medianMileage": 10092,
+        "marketValue": 41397,
         "msrp": 69550,
-        "retained": 0.626
+        "retained": 0.595
       }
     ],
     "Standard|electric": [
       {
         "year": 2024,
         "age": 2,
-        "medianMileage": 11294,
-        "marketValue": 30912,
+        "medianMileage": 20629,
+        "marketValue": 32036,
         "msrp": 52000,
-        "retained": 0.594
+        "retained": 0.616
       }
     ],
     "Advanced|electric": [
@@ -110,9 +120,9 @@
         "year": 2024,
         "age": 2,
         "medianMileage": 15886,
-        "marketValue": 35725,
+        "marketValue": 35995,
         "msrp": 60550,
-        "retained": 0.59
+        "retained": 0.594
       }
     ]
   }

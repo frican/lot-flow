@@ -13,10 +13,10 @@
     "series": "EX 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Electric",
+    "engine": "electric",
     "year": 2026,
     "mileage": 5155,
-    "price": 32994,
+    "price": 30959,
     "priceBasis": "listing",
     "dealer": "Gwinnett Place Honda",
     "dealerId": "d_67dd54f93f030d18",
@@ -32,22 +32,26 @@
     "url": "https://www.mallofgamini.com/inventory/used-2026-honda-prologue-ex-awd-awd-suv-3gpkhvrj4ts503133/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3GPKHVRJ4TS503133&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3GPKHVRJ4TS503133-1.jpg",
-    "photoCount": 13,
+    "photoCount": 50,
     "baseMsrp": 42000,
     "squishVin": "3GPKHVRJTS",
-    "accidentCount": null,
-    "ownerCount": null,
-    "oneOwner": null,
-    "usageType": null,
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 4,
+    "lastSeen": "2026-12-28",
+    "listedDays": 11,
     "priceHistory": [
       {
         "date": "2026-12-21",
         "price": 32994
+      },
+      {
+        "date": "2026-12-28",
+        "price": 30959
       }
     ],
     "sellerType": "franchise",
@@ -65,21 +69,28 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30366,
-      "expected": 30366,
-      "adjustments": {},
-      "dealDelta": 2628,
-      "dealPct": 0.0866,
-      "rating": "high",
+      "marketValue": 29352,
+      "expected": 29646,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": 1313,
+      "dealPct": 0.0443,
+      "rating": "fair",
       "dealScore": 1.0,
       "basis": "msrp_curve",
       "cohortN": 1,
       "confidence": 0.19,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 4,
-        "cohortMedianDaysListed": 4,
-        "negotiability": "low"
+        "listedDays": 11,
+        "cohortMedianDaysListed": 11,
+        "priceDrop": {
+          "total": 2035,
+          "pct": -0.0617,
+          "drops": 1
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -196,15 +207,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 34146,
-      "expected": 34487,
+      "marketValue": 31898,
+      "expected": 32217,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -2589,
-      "dealPct": -0.0751,
-      "rating": "good",
-      "dealScore": 1.0,
+      "dealDelta": -319,
+      "dealPct": -0.0099,
+      "rating": "fair",
+      "dealScore": 0.667,
       "basis": "pooled",
       "cohortN": 3,
       "confidence": 0.375,
@@ -258,10 +269,10 @@
     "series": "Touring 4dr SUV (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "FWD",
-    "engine": "Electric",
+    "engine": "electric",
     "year": 2026,
     "mileage": 5209,
-    "price": 34958,
+    "price": 33359,
     "priceBasis": "listing",
     "dealer": "Gwinnett Place Honda",
     "dealerId": "d_67dd54f93f030d18",
@@ -287,8 +298,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-21",
-    "listedDays": 31,
+    "lastSeen": "2026-12-28",
+    "listedDays": 38,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -309,6 +320,10 @@
       {
         "date": "2026-12-21",
         "price": 34958
+      },
+      {
+        "date": "2026-12-28",
+        "price": 33359
       }
     ],
     "sellerType": "franchise",
@@ -326,26 +341,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 34958,
-      "expected": 35308,
+      "marketValue": 32577,
+      "expected": 32903,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -350,
-      "dealPct": -0.0099,
+      "dealDelta": 456,
+      "dealPct": 0.0139,
       "rating": "fair",
-      "dealScore": 0.667,
+      "dealScore": 0.333,
       "basis": "pooled",
       "cohortN": 3,
       "confidence": 0.375,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 31,
+        "listedDays": 38,
         "cohortMedianDaysListed": 105,
         "priceDrop": {
-          "total": 2036,
-          "pct": -0.055,
-          "drops": 3
+          "total": 3635,
+          "pct": -0.0983,
+          "drops": 4
         },
         "negotiability": "high"
       },
@@ -584,10 +599,10 @@
     "series": "Touring 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Electric ZEV",
+    "engine": "0.0L 0Cyl electric",
     "year": 2026,
     "mileage": 3201,
-    "price": 35756,
+    "price": 31968,
     "priceBasis": "listing",
     "dealer": "Honda of Conyers",
     "dealerId": "d_73a38da4df1d6dbb",
@@ -613,8 +628,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-21",
-    "listedDays": 256,
+    "lastSeen": "2026-12-28",
+    "listedDays": 263,
     "priceHistory": [
       {
         "date": "2026-12-15",
@@ -623,6 +638,10 @@
       {
         "date": "2026-12-21",
         "price": 35756
+      },
+      {
+        "date": "2026-12-28",
+        "price": 31968
       }
     ],
     "sellerType": "franchise",
@@ -640,26 +659,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 35298,
-      "expected": 35651,
+      "marketValue": 32861,
+      "expected": 33189,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": 105,
-      "dealPct": 0.0029,
+      "dealDelta": -1221,
+      "dealPct": -0.0368,
       "rating": "fair",
-      "dealScore": 0.333,
+      "dealScore": 1.0,
       "basis": "pooled",
       "cohortN": 3,
       "confidence": 0.375,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 256,
+        "listedDays": 263,
         "cohortMedianDaysListed": 105,
         "priceDrop": {
-          "total": 11224,
-          "pct": -0.2389,
-          "drops": 1
+          "total": 15012,
+          "pct": -0.3195,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -866,15 +885,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 36257,
-      "expected": 34081,
+      "marketValue": 35046,
+      "expected": 32943,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 2664,
-      "dealPct": 0.0782,
-      "rating": "high",
+      "dealDelta": 3802,
+      "dealPct": 0.1154,
+      "rating": "overpriced",
       "dealScore": 1.0,
       "basis": "msrp_curve",
       "cohortN": 1,

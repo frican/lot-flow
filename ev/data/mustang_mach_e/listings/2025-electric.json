@@ -65,13 +65,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30479,
-      "expected": 30784,
+      "marketValue": 30687,
+      "expected": 30994,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 501,
-      "dealPct": 0.0163,
+      "dealDelta": 291,
+      "dealPct": 0.0094,
       "rating": "fair",
       "dealScore": 0.0,
       "basis": "msrp_curve",
@@ -179,7 +179,7 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-12-21",
     "lastSeen": "2026-12-21",
     "listedDays": 12,
@@ -220,7 +220,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-3fmtk3r43sma12511",
@@ -311,7 +312,7 @@
     "engine": "electric",
     "year": 2025,
     "mileage": 45100,
-    "price": 32995,
+    "price": 30655,
     "priceBasis": "listing",
     "dealer": "Motorvation",
     "dealerId": "d_887b6a14d81fa63e",
@@ -337,12 +338,16 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 6,
+    "lastSeen": "2026-12-28",
+    "listedDays": 13,
     "priceHistory": [
       {
         "date": "2026-12-21",
         "price": 32995
+      },
+      {
+        "date": "2026-12-28",
+        "price": 30655
       }
     ],
     "sellerType": "independent",
@@ -360,21 +365,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32528,
-      "expected": 32528,
+      "marketValue": 31428,
+      "expected": 31428,
       "adjustments": {},
-      "dealDelta": 467,
-      "dealPct": 0.0144,
+      "dealDelta": -773,
+      "dealPct": -0.0246,
       "rating": "fair",
-      "dealScore": 0.75,
+      "dealScore": 1.0,
       "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
+      "cohortN": 5,
+      "confidence": 0.425,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 6,
-        "cohortMedianDaysListed": 10,
-        "negotiability": "low"
+        "listedDays": 13,
+        "cohortMedianDaysListed": 13,
+        "priceDrop": {
+          "total": 2340,
+          "pct": -0.0709,
+          "drops": 1
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -435,38 +445,42 @@
     "engine": "electric",
     "year": 2025,
     "mileage": 31060,
-    "price": 33499,
+    "price": 33998,
     "priceBasis": "listing",
     "dealer": "Gwinnett Place Ford",
     "dealerId": "d_7def7625dc21fc03",
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "none",
-    "cpoFeed": false,
+    "cpo": "unknown",
+    "cpoFeed": true,
     "exteriorColor": "Star White Tri-Coat",
     "interiorColor": "Black Onyx",
     "vin": "3FMTK3R73SMA41825",
     "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
-    "url": "https://gwinnettplaceford.com/used/Ford/2025-Ford-Mustang-Mach-E-7c4715f5ac185b5a31a319241f834309.htm",
+    "url": "https://www.gwinnettplaceford.com/used/Ford/2025-Ford-Mustang-Mach-E-7c4715f5ac185b5a31a319241f834309.htm?srsltid=AY6E960WMt2MWLJdvwxEDlFUlZky5QVXZaIInbjT-VjSGdSwUzc7prKB",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=3FMTK3R73SMA41825&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/3FMTK3R73SMA41825-1.jpg",
-    "photoCount": 1,
+    "photoCount": 36,
     "baseMsrp": 41995,
     "squishVin": "3FMTK3R7SM",
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Corporate Use",
-    "flagged": true,
+    "usageType": "Personal Use",
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 5,
+    "lastSeen": "2026-12-28",
+    "listedDays": 12,
     "priceHistory": [
       {
         "date": "2026-12-21",
         "price": 33499
+      },
+      {
+        "date": "2026-12-28",
+        "price": 33998
       }
     ],
     "sellerType": "franchise",
@@ -477,16 +491,62 @@
     "powertrainConflict": false,
     "plantCountry": "Mexico",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
-    "trimFlagged": true,
+    "trimConfidence": 0.977,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 33498,
+      "expected": 34168,
+      "adjustments": {
+        "oneOwner": 0.01,
+        "cpo": 0.01
+      },
+      "dealDelta": -170,
+      "dealPct": -0.005,
+      "rating": "fair",
+      "dealScore": 0.6,
+      "basis": "pooled",
+      "cohortN": 5,
+      "confidence": 0.425,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 12,
+        "cohortMedianDaysListed": 13,
+        "negotiability": "low"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-12-21"
+    "searchedAt": "2026-12-28",
+    "trimSite": "Premium",
+    "verifyLog": [
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "site",
+        "host": "gwinnettplaceford.com",
+        "trim": "Premium",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "cars.com",
+        "trim": "Premium",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "trimSearch": "Premium"
   },
   {
     "id": "api-3fmtk3r77sma09850",
@@ -573,12 +633,12 @@
     "series": "Premium 4dr Hatchback (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "RWD",
-    "engine": "Electric Motor",
+    "engine": "electric",
     "year": 2025,
     "mileage": 12760,
-    "price": 36695,
+    "price": 36196,
     "priceBasis": "listing",
-    "dealer": "Jim Ellis Ford - Sandy Springs",
+    "dealer": "Jim Ellis Ford Sandy Springs",
     "dealerId": "d_7c9480e9a821bb00",
     "distanceMi": 15,
     "state": "GA",
@@ -602,8 +662,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-21",
-    "listedDays": 11,
+    "lastSeen": "2026-12-28",
+    "listedDays": 18,
     "priceHistory": [
       {
         "date": "2026-12-15",
@@ -612,6 +672,10 @@
       {
         "date": "2026-12-21",
         "price": 36695
+      },
+      {
+        "date": "2026-12-28",
+        "price": 36196
       }
     ],
     "sellerType": "franchise",
@@ -629,23 +693,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 37162,
-      "expected": 37534,
+      "marketValue": 36196,
+      "expected": 36558,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -839,
-      "dealPct": -0.0223,
+      "dealDelta": -362,
+      "dealPct": -0.0099,
       "rating": "fair",
-      "dealScore": 1.0,
+      "dealScore": 0.8,
       "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
+      "cohortN": 5,
+      "confidence": 0.425,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 11,
-        "cohortMedianDaysListed": 10,
-        "negotiability": "low"
+        "listedDays": 18,
+        "cohortMedianDaysListed": 13,
+        "negotiability": "medium"
       },
       "trust": "verified"
     },
@@ -770,23 +834,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 35989,
-      "expected": 33829,
+      "marketValue": 34989,
+      "expected": 32889,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 1161,
-      "dealPct": 0.0343,
-      "rating": "fair",
-      "dealScore": 0.25,
+      "dealDelta": 2101,
+      "dealPct": 0.0639,
+      "rating": "high",
+      "dealScore": 0.2,
       "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
+      "cohortN": 5,
+      "confidence": 0.425,
       "ratingConfident": false,
       "signals": {
         "listedDays": 106,
-        "cohortMedianDaysListed": 10,
+        "cohortMedianDaysListed": 13,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -1016,23 +1080,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 37768,
-      "expected": 34557,
+      "marketValue": 36819,
+      "expected": 33690,
       "adjustments": {
         "accidents": -0.07,
         "owners": -0.015
       },
-      "dealDelta": 5229,
-      "dealPct": 0.1513,
+      "dealDelta": 6096,
+      "dealPct": 0.181,
       "rating": "overpriced",
       "dealScore": 0.0,
       "basis": "pooled",
-      "cohortN": 4,
-      "confidence": 0.4,
+      "cohortN": 5,
+      "confidence": 0.425,
       "ratingConfident": false,
       "signals": {
         "listedDays": 8,
-        "cohortMedianDaysListed": 10,
+        "cohortMedianDaysListed": 13,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -1122,11 +1186,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 43678,
-      "expected": 43678,
+      "marketValue": 43976,
+      "expected": 43976,
       "adjustments": {},
-      "dealDelta": -3378,
-      "dealPct": -0.0773,
+      "dealDelta": -3676,
+      "dealPct": -0.0836,
       "rating": "good",
       "dealScore": 0.0,
       "basis": "msrp_curve",
@@ -1252,7 +1316,7 @@
     "fuel": "Electric",
     "series": "GT 4dr Hatchback AWD (electric DD)",
     "transmission": "Direct Drive",
-    "drivetrain": null,
+    "drivetrain": "AWD",
     "engine": "0Cyl electric",
     "year": 2025,
     "mileage": 1778,
@@ -1275,15 +1339,15 @@
     "photoCount": 6,
     "baseMsrp": 54495,
     "squishVin": "3FMTK4SXSM",
-    "accidentCount": null,
-    "ownerCount": null,
-    "oneOwner": null,
-    "usageType": null,
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 3,
+    "lastSeen": "2026-12-28",
+    "listedDays": 11,
     "priceHistory": [
       {
         "date": "2026-12-21",
@@ -1307,8 +1371,8 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-21",
-    "trimSearch": "GT",
+    "searchedAt": "2026-12-28",
+    "trimSearch": "Select",
     "verifyLog": [
       {
         "date": "2026-12-21",
@@ -1316,6 +1380,17 @@
         "tier": "search",
         "host": "jimhudson.com",
         "trim": "GT",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "Select",
         "powertrain": null,
         "strength": "snippet",
         "mileage": null,

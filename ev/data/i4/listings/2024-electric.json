@@ -1,5 +1,107 @@
 [
   {
+    "id": "api-wby33aw02rfs21478",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "M50",
+    "trimFeed": "M50",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "M50 4dr Sedan AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 35889,
+    "price": 45993,
+    "priceBasis": "listing",
+    "dealer": "United BMW",
+    "dealerId": "d_90454c323969af53",
+    "distanceMi": 22,
+    "state": "GA",
+    "city": "Alpharetta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Gray",
+    "interiorColor": "Red",
+    "vin": "WBY33AW02RFS21478",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.unitedbmw.com/inventory/used-2024-bmw-i4-m50-awd-4d-hatchback-wby33aw02rfs21478/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY33AW02RFS21478&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/WBY33AW02RFS21478-1.jpg",
+    "photoCount": 3,
+    "baseMsrp": 69700,
+    "squishVin": "WBY33AW0RF",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-28",
+    "listedDays": 1,
+    "priceHistory": [
+      {
+        "date": "2026-12-28",
+        "price": 45993
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Germany",
+    "plantSource": "vin1",
+    "trimConfidence": 0.935,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 46166,
+      "expected": 46166,
+      "adjustments": {},
+      "dealDelta": -173,
+      "dealPct": -0.0038,
+      "rating": "fair",
+      "dealScore": 0.571,
+      "basis": "cohort",
+      "cohortN": 7,
+      "confidence": 0.792,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 1,
+        "cohortMedianDaysListed": 9,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-28",
+    "trimSite": "M50",
+    "powertrainSite": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "site",
+        "host": "unitedbmw.com",
+        "trim": "M50",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search"
+  },
+  {
     "id": "api-wby33aw03rfr87932",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -16,7 +118,7 @@
     "engine": "0Cyl electric",
     "year": 2024,
     "mileage": 26112,
-    "price": 46990,
+    "price": 46590,
     "priceBasis": "listing",
     "dealer": "Carvana",
     "dealerId": null,
@@ -42,12 +144,16 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 31,
+    "lastSeen": "2026-12-28",
+    "listedDays": 38,
     "priceHistory": [
       {
         "date": "2026-12-21",
         "price": 46990
+      },
+      {
+        "date": "2026-12-28",
+        "price": 46590
       }
     ],
     "sellerType": "independent",
@@ -58,8 +164,8 @@
     "powertrainConflict": false,
     "plantCountry": "Germany",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
+    "trimConfidence": 0.772,
+    "trimVerifiedBy": "search",
     "trimFlagged": true,
     "trimConflict": false,
     "comboConflict": false,
@@ -67,7 +173,32 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-21"
+    "searchedAt": "2026-12-28",
+    "trimSearch": "eDrive40",
+    "verifyLog": [
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "visor.vin",
+        "trim": "M50",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "eDrive40",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-wby33aw04rfr93822",
@@ -135,23 +266,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 48974,
-      "expected": 49953,
+      "marketValue": 48898,
+      "expected": 49876,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -855,
-      "dealPct": -0.0171,
+      "dealDelta": -778,
+      "dealPct": -0.0156,
       "rating": "fair",
-      "dealScore": 0.4,
-      "basis": "pooled",
-      "cohortN": 5,
-      "confidence": 0.425,
-      "ratingConfident": false,
+      "dealScore": 0.571,
+      "basis": "cohort",
+      "cohortN": 7,
+      "confidence": 0.792,
+      "ratingConfident": true,
       "signals": {
         "listedDays": 9,
-        "cohortMedianDaysListed": 10,
+        "cohortMedianDaysListed": 9,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -202,7 +333,7 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 13115,
-    "price": 49249,
+    "price": 49198,
     "priceBasis": "listing",
     "dealer": "BmwOfSouthAtlanta Used",
     "dealerId": "d_07f12a7c3c5b9788",
@@ -228,8 +359,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-12-21",
-    "listedDays": 52,
+    "lastSeen": "2026-12-28",
+    "listedDays": 59,
     "priceHistory": [
       {
         "date": "2026-11-02",
@@ -262,6 +393,10 @@
       {
         "date": "2026-12-21",
         "price": 49249
+      },
+      {
+        "date": "2026-12-28",
+        "price": 49198
       }
     ],
     "sellerType": "independent",
@@ -279,27 +414,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 49679,
-      "expected": 50672,
+      "marketValue": 49198,
+      "expected": 50182,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -1423,
-      "dealPct": -0.0281,
+      "dealDelta": -984,
+      "dealPct": -0.0196,
       "rating": "fair",
-      "dealScore": 0.8,
-      "basis": "pooled",
-      "cohortN": 5,
-      "confidence": 0.425,
-      "ratingConfident": false,
+      "dealScore": 0.714,
+      "basis": "cohort",
+      "cohortN": 7,
+      "confidence": 0.792,
+      "ratingConfident": true,
       "signals": {
-        "listedDays": 52,
-        "cohortMedianDaysListed": 10,
+        "listedDays": 59,
+        "cohortMedianDaysListed": 9,
         "priceDrop": {
-          "total": 3872,
-          "pct": -0.0729,
-          "drops": 5
+          "total": 3923,
+          "pct": -0.0739,
+          "drops": 6
         },
         "negotiability": "high"
       },
@@ -347,6 +482,132 @@
     "trimSearch": "M50"
   },
   {
+    "id": "api-wby33aw06rfs06708",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "M50",
+    "trimFeed": "M50",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "M50 4dr Sedan AWD (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "AWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 29983,
+    "price": 46986,
+    "priceBasis": "listing",
+    "dealer": "BMW of Gwinnett Place",
+    "dealerId": "d_8cf789a59f93fc69",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Duluth",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Blue",
+    "interiorColor": "Red",
+    "vin": "WBY33AW06RFS06708",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.bmwofgwinnettplace.com/inventory/certified-used-2024-bmw-i4-m50-awd-gran-coupe-wby33aw06rfs06708/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY33AW06RFS06708&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/WBY33AW06RFS06708-1.jpg",
+    "photoCount": 29,
+    "baseMsrp": 69700,
+    "squishVin": "WBY33AW0RF",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-28",
+    "listedDays": 4,
+    "priceHistory": [
+      {
+        "date": "2026-12-28",
+        "price": 46986
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Germany",
+    "plantSource": "vin1",
+    "trimConfidence": 0.992,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 46953,
+      "expected": 46953,
+      "adjustments": {},
+      "dealDelta": 33,
+      "dealPct": 0.0007,
+      "rating": "fair",
+      "dealScore": 0.143,
+      "basis": "cohort",
+      "cohortN": 7,
+      "confidence": 0.792,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 4,
+        "cohortMedianDaysListed": 9,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-28",
+    "trimSite": "M50",
+    "verifyLog": [
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "site",
+        "host": "bmwofgwinnettplace.com",
+        "trim": "M50",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "penskeautomotive.com",
+        "trim": "M50",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "M50",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "M47974",
+    "trimSearch": "M50",
+    "powertrainSearch": "electric"
+  },
+  {
     "id": "api-wby33aw08rfr73167",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -363,7 +624,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2024,
     "mileage": 13360,
-    "price": 49602,
+    "price": 49096,
     "priceBasis": "listing",
     "dealer": "BmwOfSouthAtlanta Used",
     "dealerId": "d_07f12a7c3c5b9788",
@@ -389,8 +650,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-21",
-    "listedDays": 19,
+    "lastSeen": "2026-12-28",
+    "listedDays": 26,
     "priceHistory": [
       {
         "date": "2026-12-07",
@@ -403,6 +664,10 @@
       {
         "date": "2026-12-21",
         "price": 49602
+      },
+      {
+        "date": "2026-12-28",
+        "price": 49096
       }
     ],
     "sellerType": "independent",
@@ -420,27 +685,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 49602,
-      "expected": 50594,
+      "marketValue": 49165,
+      "expected": 50149,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -992,
-      "dealPct": -0.0196,
+      "dealDelta": -1053,
+      "dealPct": -0.021,
       "rating": "fair",
-      "dealScore": 0.6,
-      "basis": "pooled",
-      "cohortN": 5,
-      "confidence": 0.425,
-      "ratingConfident": false,
+      "dealScore": 0.857,
+      "basis": "cohort",
+      "cohortN": 7,
+      "confidence": 0.792,
+      "ratingConfident": true,
       "signals": {
-        "listedDays": 19,
-        "cohortMedianDaysListed": 10,
+        "listedDays": 26,
+        "cohortMedianDaysListed": 9,
         "priceDrop": {
-          "total": 1398,
-          "pct": -0.0274,
-          "drops": 2
+          "total": 1904,
+          "pct": -0.0373,
+          "drops": 3
         },
         "negotiability": "high"
       },
@@ -517,7 +782,7 @@
     "url": "https://momentumcars.com/certified/BMW/2024-BMW-i4-6cd146ceac183c07180dbe3c662750cf.htm",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY33AW08RFS18844&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/WBY33AW08RFS18844-1.jpg",
-    "photoCount": 14,
+    "photoCount": 34,
     "baseMsrp": 69700,
     "squishVin": "WBY33AW0RF",
     "accidentCount": 0,
@@ -527,8 +792,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-21",
-    "listedDays": 10,
+    "lastSeen": "2026-12-28",
+    "listedDays": 17,
     "priceHistory": [
       {
         "date": "2026-12-15",
@@ -554,24 +819,24 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 45185,
-      "expected": 46089,
+      "marketValue": 47290,
+      "expected": 48235,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 2009,
-      "dealPct": 0.0436,
+      "dealDelta": -137,
+      "dealPct": -0.0029,
       "rating": "fair",
-      "dealScore": 0.2,
-      "basis": "pooled",
-      "cohortN": 5,
-      "confidence": 0.425,
-      "ratingConfident": false,
+      "dealScore": 0.429,
+      "basis": "cohort",
+      "cohortN": 7,
+      "confidence": 0.792,
+      "ratingConfident": true,
       "signals": {
-        "listedDays": 10,
-        "cohortMedianDaysListed": 10,
-        "negotiability": "low"
+        "listedDays": 17,
+        "cohortMedianDaysListed": 9,
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -680,22 +945,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 46382,
-      "expected": 46845,
+      "marketValue": 47798,
+      "expected": 48276,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": 2145,
-      "dealPct": 0.0458,
+      "dealDelta": 714,
+      "dealPct": 0.0148,
       "rating": "fair",
       "dealScore": 0.0,
-      "basis": "pooled",
-      "cohortN": 5,
-      "confidence": 0.425,
-      "ratingConfident": false,
+      "basis": "cohort",
+      "cohortN": 7,
+      "confidence": 0.792,
+      "ratingConfident": true,
       "signals": {
         "listedDays": 4,
-        "cohortMedianDaysListed": 10,
+        "cohortMedianDaysListed": 9,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -770,7 +1035,7 @@
     "interiorColor": "Tan",
     "vin": "WBY43AW00RFR90453",
     "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
-    "url": "https://vc-car.com/vdp/24596131/Used-2024-BMW-i4-eDrive35-Gran-Coupe-Sports-Premium-Tech-LED-HID-XM-for-sale-in-Alpharetta-GA-30075",
+    "url": "https://versatilecollections.com/make/BMW",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY43AW00RFR90453&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/WBY43AW00RFR90453-1.jpg",
     "photoCount": 66,
@@ -780,11 +1045,11 @@
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Lease",
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 4,
+    "lastSeen": "2026-12-28",
+    "listedDays": 11,
     "priceHistory": [
       {
         "date": "2026-12-21",
@@ -799,16 +1064,75 @@
     "powertrainConflict": false,
     "plantCountry": "Germany",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
-    "trimFlagged": true,
+    "trimConfidence": 0.992,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 33014,
+      "expected": 33344,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -1357,
+      "dealPct": -0.0407,
+      "rating": "fair",
+      "dealScore": 0.909,
+      "basis": "cohort",
+      "cohortN": 33,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 11,
+        "cohortMedianDaysListed": 13,
+        "negotiability": "low"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-12-21"
+    "searchedAt": "2026-12-28",
+    "trimSite": "eDrive35",
+    "powertrainSite": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "site",
+        "host": "versatilecollections.com",
+        "trim": "eDrive35",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 34956,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "visor.vin",
+        "trim": "eDrive35",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "eDrive35",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "br90453",
+    "trimSearch": "eDrive35",
+    "powertrainSearch": "electric"
   },
   {
     "id": "api-wby43aw00rfs13030",
@@ -853,8 +1177,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-21",
-    "listedDays": 23,
+    "lastSeen": "2026-12-28",
+    "listedDays": 30,
     "priceHistory": [
       {
         "date": "2026-11-30",
@@ -884,22 +1208,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33880,
-      "expected": 34219,
+      "marketValue": 33492,
+      "expected": 33827,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": -1233,
-      "dealPct": -0.036,
+      "dealDelta": -841,
+      "dealPct": -0.0249,
       "rating": "fair",
-      "dealScore": 0.759,
+      "dealScore": 0.758,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 33,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 23,
-        "cohortMedianDaysListed": 16,
+        "listedDays": 30,
+        "cohortMedianDaysListed": 13,
         "priceDrop": {
           "total": 1000,
           "pct": -0.0294,
@@ -1038,22 +1362,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 34267,
-      "expected": 34609,
+      "marketValue": 33907,
+      "expected": 34246,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": 884,
-      "dealPct": 0.0255,
+      "dealDelta": 1247,
+      "dealPct": 0.0364,
       "rating": "fair",
-      "dealScore": 0.241,
+      "dealScore": 0.273,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 33,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 11,
-        "cohortMedianDaysListed": 16,
+        "cohortMedianDaysListed": 13,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -1179,23 +1503,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 34400,
-      "expected": 32336,
+      "marketValue": 34051,
+      "expected": 32007,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 651,
-      "dealPct": 0.0201,
+      "dealDelta": 980,
+      "dealPct": 0.0306,
       "rating": "fair",
-      "dealScore": 0.379,
+      "dealScore": 0.333,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 33,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 67,
-        "cohortMedianDaysListed": 16,
+        "cohortMedianDaysListed": 13,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -1272,8 +1596,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-12-21",
-    "listedDays": 39,
+    "lastSeen": "2026-12-28",
+    "listedDays": 46,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -1303,22 +1627,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 35093,
-      "expected": 35444,
+      "marketValue": 34794,
+      "expected": 35141,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1780,
-      "dealPct": -0.0502,
-      "rating": "good",
-      "dealScore": 0.931,
+      "dealDelta": -1477,
+      "dealPct": -0.042,
+      "rating": "fair",
+      "dealScore": 0.939,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 33,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 39,
-        "cohortMedianDaysListed": 16,
+        "listedDays": 46,
+        "cohortMedianDaysListed": 13,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -1428,23 +1752,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 34354,
-      "expected": 32293,
+      "marketValue": 34001,
+      "expected": 31961,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 1700,
-      "dealPct": 0.0526,
+      "dealDelta": 2032,
+      "dealPct": 0.0636,
       "rating": "high",
-      "dealScore": 0.069,
+      "dealScore": 0.061,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 33,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 8,
-        "cohortMedianDaysListed": 16,
+        "cohortMedianDaysListed": 13,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -1509,6 +1833,121 @@
     ]
   },
   {
+    "id": "api-wby43aw01rfs90330",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "eDrive35",
+    "trimFeed": "eDrive35",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "eDrive35 4dr Sedan (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 30556,
+    "price": 31987,
+    "priceBasis": "listing",
+    "dealer": "Versatile Collection",
+    "dealerId": "d_0ace63eb219d3d6e",
+    "distanceMi": 20,
+    "state": "GA",
+    "city": "Alpharetta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Black",
+    "interiorColor": "Brown",
+    "vin": "WBY43AW01RFS90330",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://vc-car.com/vdp/24614273/Used-2024-BMW-i4-eDrive35-Gran-Coupe-Premium-Sports-Tech-BSM-HID-XM-for-sale-in-Alpharetta-GA-30075",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY43AW01RFS90330&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/WBY43AW01RFS90330-1.jpg",
+    "photoCount": 61,
+    "baseMsrp": 52200,
+    "squishVin": "WBY43AW0RF",
+    "accidentCount": 2,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Lease",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-28",
+    "listedDays": 5,
+    "priceHistory": [
+      {
+        "date": "2026-12-28",
+        "price": 31987
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Germany",
+    "plantSource": "vin1",
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 33515,
+      "expected": 30498,
+      "adjustments": {
+        "accidents": -0.1,
+        "oneOwner": 0.01
+      },
+      "dealDelta": 1489,
+      "dealPct": 0.0488,
+      "rating": "fair",
+      "dealScore": 0.182,
+      "basis": "cohort",
+      "cohortN": 33,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 5,
+        "cohortMedianDaysListed": 13,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-28",
+    "trimSearch": "eDrive35",
+    "verifyLog": [
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "vingurus.com",
+        "trim": "eDrive35",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "eDrive35",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "powertrainSearch": "electric"
+  },
+  {
     "id": "api-wby43aw02rfr83956",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -1549,7 +1988,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-12-15",
     "lastSeen": "2026-12-21",
     "listedDays": 12,
@@ -1578,22 +2017,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33380,
-      "expected": 33714,
+      "marketValue": 32956,
+      "expected": 33285,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 1170,
-      "dealPct": 0.0347,
+      "dealDelta": 1599,
+      "dealPct": 0.048,
       "rating": "fair",
-      "dealScore": 0.138,
+      "dealScore": 0.121,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 33,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 12,
-        "cohortMedianDaysListed": 16,
+        "cohortMedianDaysListed": 13,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -1618,7 +2057,8 @@
       "Blind Spot Monitor",
       "Power Liftgate",
       "Surround View"
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-wby43aw03rfr84887",
@@ -1637,7 +2077,7 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 32480,
-    "price": 33697,
+    "price": 33059,
     "priceBasis": "listing",
     "dealer": "NalleyBmwOfDecatur Used",
     "dealerId": "d_6033ac664aca579f",
@@ -1663,12 +2103,16 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 6,
+    "lastSeen": "2026-12-28",
+    "listedDays": 13,
     "priceHistory": [
       {
         "date": "2026-12-21",
         "price": 33697
+      },
+      {
+        "date": "2026-12-28",
+        "price": 33059
       }
     ],
     "sellerType": "independent",
@@ -1686,24 +2130,29 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33697,
-      "expected": 31675,
+      "marketValue": 33296,
+      "expected": 31298,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 2022,
-      "dealPct": 0.0638,
+      "dealDelta": 1761,
+      "dealPct": 0.0563,
       "rating": "high",
-      "dealScore": 0.069,
+      "dealScore": 0.091,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 33,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 6,
-        "cohortMedianDaysListed": 16,
-        "negotiability": "low"
+        "listedDays": 13,
+        "cohortMedianDaysListed": 13,
+        "priceDrop": {
+          "total": 638,
+          "pct": -0.0189,
+          "drops": 1
+        },
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -1873,7 +2322,7 @@
     "oneOwner": true,
     "usageType": "Lease",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-12-15",
     "lastSeen": "2026-12-21",
     "listedDays": 13,
@@ -1898,22 +2347,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33189,
-      "expected": 33521,
+      "marketValue": 32750,
+      "expected": 33078,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 466,
-      "dealPct": 0.0139,
+      "dealDelta": 909,
+      "dealPct": 0.0275,
       "rating": "fair",
-      "dealScore": 0.414,
+      "dealScore": 0.364,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 33,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 13,
-        "cohortMedianDaysListed": 16,
+        "cohortMedianDaysListed": 13,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -1968,7 +2417,8 @@
     ],
     "urlOrigin": "search",
     "trimSearch": "eDrive35",
-    "powertrainSearch": "electric"
+    "powertrainSearch": "electric",
+    "exitReason": "unseen"
   },
   {
     "id": "api-wby43aw04rfr80248",
@@ -2036,24 +2486,24 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 34110,
-      "expected": 32404,
+      "marketValue": 33739,
+      "expected": 32052,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -1317,
-      "dealPct": -0.0407,
+      "dealDelta": -965,
+      "dealPct": -0.0301,
       "rating": "fair",
-      "dealScore": 0.759,
+      "dealScore": 0.818,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 33,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 6,
-        "cohortMedianDaysListed": 16,
+        "cohortMedianDaysListed": 13,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -2159,8 +2609,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-21",
-    "listedDays": 13,
+    "lastSeen": "2026-12-28",
+    "listedDays": 20,
     "priceHistory": [
       {
         "date": "2026-12-15",
@@ -2182,23 +2632,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 34939,
-      "expected": 35289,
+      "marketValue": 34629,
+      "expected": 34975,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": 704,
-      "dealPct": 0.02,
+      "dealDelta": 1018,
+      "dealPct": 0.0291,
       "rating": "fair",
-      "dealScore": 0.379,
+      "dealScore": 0.333,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 33,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 13,
-        "cohortMedianDaysListed": 16,
-        "negotiability": "low"
+        "listedDays": 20,
+        "cohortMedianDaysListed": 13,
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -2309,22 +2759,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 35531,
-      "expected": 35887,
+      "marketValue": 35264,
+      "expected": 35617,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": 1099,
-      "dealPct": 0.0306,
+      "dealDelta": 1369,
+      "dealPct": 0.0384,
       "rating": "fair",
-      "dealScore": 0.172,
+      "dealScore": 0.242,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 33,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 9,
-        "cohortMedianDaysListed": 16,
+        "cohortMedianDaysListed": 13,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -2422,12 +2872,12 @@
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Lease",
+    "usageType": "Personal Use",
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-12-21",
-    "listedDays": 53,
+    "lastSeen": "2026-12-28",
+    "listedDays": 60,
     "priceHistory": [
       {
         "date": "2026-11-02",
@@ -2473,22 +2923,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 35173,
-      "expected": 35525,
+      "marketValue": 34880,
+      "expected": 35229,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -2935,
-      "dealPct": -0.0826,
+      "dealDelta": -2639,
+      "dealPct": -0.0749,
       "rating": "good",
-      "dealScore": 0.966,
+      "dealScore": 0.97,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 33,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 53,
-        "cohortMedianDaysListed": 16,
+        "listedDays": 60,
+        "cohortMedianDaysListed": 13,
         "priceDrop": {
           "total": 3405,
           "pct": -0.0946,
@@ -2566,7 +3016,7 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 45725,
-    "price": 31493,
+    "price": 30493,
     "priceBasis": "listing",
     "dealer": "United BMW",
     "dealerId": "d_90454c323969af53",
@@ -2582,7 +3032,7 @@
     "url": "https://www.unitedbmw.com/inventory/certified-used-2024-bmw-i4-edrive35-rwd-4d-hatchback-wby43aw04rfs70086/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY43AW04RFS70086&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/WBY43AW04RFS70086-1.jpg",
-    "photoCount": 22,
+    "photoCount": 24,
     "baseMsrp": 52200,
     "squishVin": "WBY43AW0RF",
     "accidentCount": 1,
@@ -2592,8 +3042,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-21",
-    "listedDays": 22,
+    "lastSeen": "2026-12-28",
+    "listedDays": 29,
     "priceHistory": [
       {
         "date": "2026-11-30",
@@ -2602,6 +3052,10 @@
       {
         "date": "2026-12-21",
         "price": 31493
+      },
+      {
+        "date": "2026-12-28",
+        "price": 30493
       }
     ],
     "sellerType": "franchise",
@@ -2619,28 +3073,28 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32293,
-      "expected": 30679,
+      "marketValue": 31789,
+      "expected": 30200,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 814,
-      "dealPct": 0.0265,
+      "dealDelta": 293,
+      "dealPct": 0.0097,
       "rating": "fair",
-      "dealScore": 0.345,
+      "dealScore": 0.576,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 33,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 22,
-        "cohortMedianDaysListed": 16,
+        "listedDays": 29,
+        "cohortMedianDaysListed": 13,
         "priceDrop": {
-          "total": 1500,
-          "pct": -0.0455,
-          "drops": 1
+          "total": 2500,
+          "pct": -0.0758,
+          "drops": 2
         },
         "negotiability": "high"
       },
@@ -2765,22 +3219,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33272,
-      "expected": 33605,
+      "marketValue": 32840,
+      "expected": 33168,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": 381,
-      "dealPct": 0.0113,
+      "dealDelta": 818,
+      "dealPct": 0.0247,
       "rating": "fair",
-      "dealScore": 0.448,
+      "dealScore": 0.364,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 33,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 12,
-        "cohortMedianDaysListed": 16,
+        "cohortMedianDaysListed": 13,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -2820,7 +3274,7 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 24174,
-    "price": 35031,
+    "price": 34686,
     "priceBasis": "listing",
     "dealer": "NalleyBmwOfDecatur Used",
     "dealerId": "d_6033ac664aca579f",
@@ -2846,8 +3300,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-21",
-    "listedDays": 32,
+    "lastSeen": "2026-12-28",
+    "listedDays": 39,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -2868,6 +3322,10 @@
       {
         "date": "2026-12-21",
         "price": 35031
+      },
+      {
+        "date": "2026-12-28",
+        "price": 34686
       }
     ],
     "sellerType": "independent",
@@ -2885,22 +3343,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 34577,
-      "expected": 34923,
+      "marketValue": 34240,
+      "expected": 34583,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 108,
-      "dealPct": 0.0031,
+      "dealDelta": 103,
+      "dealPct": 0.003,
       "rating": "fair",
-      "dealScore": 0.552,
+      "dealScore": 0.636,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 33,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 32,
-        "cohortMedianDaysListed": 16,
+        "listedDays": 39,
+        "cohortMedianDaysListed": 13,
+        "priceDrop": {
+          "total": 4,
+          "pct": -0.0001,
+          "drops": 4
+        },
         "negotiability": "high"
       },
       "trust": "verified"
@@ -3038,23 +3501,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 34552,
-      "expected": 32479,
+      "marketValue": 34214,
+      "expected": 32161,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 1416,
-      "dealPct": 0.0436,
-      "rating": "fair",
-      "dealScore": 0.103,
+      "dealDelta": 1734,
+      "dealPct": 0.0539,
+      "rating": "high",
+      "dealScore": 0.091,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 33,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 13,
-        "cohortMedianDaysListed": 16,
+        "cohortMedianDaysListed": 13,
         "priceDrop": {
           "total": 50,
           "pct": -0.0015,
@@ -3155,8 +3618,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 30,
+    "lastSeen": "2026-12-28",
+    "listedDays": 37,
     "priceHistory": [
       {
         "date": "2026-12-21",
@@ -3178,22 +3641,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 35772,
-      "expected": 36129,
+      "marketValue": 35522,
+      "expected": 35878,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 869,
-      "dealPct": 0.024,
+      "dealDelta": 1120,
+      "dealPct": 0.0312,
       "rating": "fair",
-      "dealScore": 0.276,
+      "dealScore": 0.303,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 33,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 30,
-        "cohortMedianDaysListed": 16,
+        "listedDays": 37,
+        "cohortMedianDaysListed": 13,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -3268,8 +3731,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-21",
-    "listedDays": 18,
+    "lastSeen": "2026-12-28",
+    "listedDays": 25,
     "priceHistory": [
       {
         "date": "2026-12-07",
@@ -3299,23 +3762,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33256,
-      "expected": 33921,
+      "marketValue": 32823,
+      "expected": 33479,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 178,
-      "dealPct": 0.0052,
+      "dealDelta": 620,
+      "dealPct": 0.0185,
       "rating": "fair",
-      "dealScore": 0.517,
+      "dealScore": 0.485,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 33,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 18,
-        "cohortMedianDaysListed": 16,
+        "listedDays": 25,
+        "cohortMedianDaysListed": 13,
         "priceDrop": {
           "total": 1357,
           "pct": -0.0383,
@@ -3407,8 +3870,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-09",
-    "lastSeen": "2026-12-21",
-    "listedDays": 45,
+    "lastSeen": "2026-12-28",
+    "listedDays": 52,
     "priceHistory": [
       {
         "date": "2026-11-09",
@@ -3438,22 +3901,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33163,
-      "expected": 33494,
+      "marketValue": 32723,
+      "expected": 33050,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1406,
-      "dealPct": -0.042,
+      "dealDelta": -962,
+      "dealPct": -0.0291,
       "rating": "fair",
-      "dealScore": 0.828,
+      "dealScore": 0.818,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 33,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 45,
-        "cohortMedianDaysListed": 16,
+        "listedDays": 52,
+        "cohortMedianDaysListed": 13,
         "priceDrop": {
           "total": 1000,
           "pct": -0.0302,
@@ -3575,20 +4038,20 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33834,
-      "expected": 33834,
+      "marketValue": 33443,
+      "expected": 33443,
       "adjustments": {},
-      "dealDelta": 3159,
-      "dealPct": 0.0934,
-      "rating": "high",
-      "dealScore": 0.034,
+      "dealDelta": 3550,
+      "dealPct": 0.1062,
+      "rating": "overpriced",
+      "dealScore": 0.03,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 33,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 4,
-        "cohortMedianDaysListed": 16,
+        "cohortMedianDaysListed": 13,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -3690,22 +4153,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 35241,
-      "expected": 35593,
+      "marketValue": 34953,
+      "expected": 35302,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": 393,
-      "dealPct": 0.011,
+      "dealDelta": 684,
+      "dealPct": 0.0194,
       "rating": "fair",
-      "dealScore": 0.448,
+      "dealScore": 0.455,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 33,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 17,
-        "cohortMedianDaysListed": 16,
+        "cohortMedianDaysListed": 13,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -3805,22 +4268,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33847,
-      "expected": 34186,
+      "marketValue": 33457,
+      "expected": 33791,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -893,
-      "dealPct": -0.0261,
+      "dealDelta": -498,
+      "dealPct": -0.0147,
       "rating": "fair",
-      "dealScore": 0.724,
+      "dealScore": 0.697,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 33,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 16,
-        "cohortMedianDaysListed": 16,
+        "cohortMedianDaysListed": 13,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -3922,23 +4385,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 35653,
-      "expected": 35118,
+      "marketValue": 35395,
+      "expected": 34864,
       "adjustments": {
         "owners": -0.015
       },
-      "dealDelta": -3698,
-      "dealPct": -0.1053,
-      "rating": "great",
-      "dealScore": 0.966,
+      "dealDelta": -3444,
+      "dealPct": -0.0988,
+      "rating": "good",
+      "dealScore": 0.97,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 33,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 20,
-        "cohortMedianDaysListed": 16,
-        "negotiability": "medium"
+        "cohortMedianDaysListed": 13,
+        "negotiability": "high"
       },
       "trust": "verified"
     },
@@ -3980,6 +4443,107 @@
       }
     ],
     "exitReason": "unseen"
+  },
+  {
+    "id": "api-wby43aw07rfs65903",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "eDrive35",
+    "trimFeed": "eDrive35",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "eDrive35 4dr Sedan (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 35204,
+    "price": 32986,
+    "priceBasis": "listing",
+    "dealer": "BMW of Gwinnett Place",
+    "dealerId": "d_8cf789a59f93fc69",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Duluth",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Gray",
+    "interiorColor": "Red",
+    "vin": "WBY43AW07RFS65903",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.bmwofgwinnettplace.com/inventory/certified-used-2024-bmw-i4-edrive35-edrive35-rwd-gran-coupe-wby43aw07rfs65903/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY43AW07RFS65903&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/WBY43AW07RFS65903-1.jpg",
+    "photoCount": 27,
+    "baseMsrp": 52200,
+    "squishVin": "WBY43AW0RF",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-28",
+    "listedDays": 6,
+    "priceHistory": [
+      {
+        "date": "2026-12-28",
+        "price": 32986
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Germany",
+    "plantSource": "vin1",
+    "trimConfidence": 0.935,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 32986,
+      "expected": 32986,
+      "adjustments": {},
+      "dealDelta": 0,
+      "dealPct": 0.0,
+      "rating": "fair",
+      "dealScore": 0.667,
+      "basis": "cohort",
+      "cohortN": 33,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 6,
+        "cohortMedianDaysListed": 13,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-28",
+    "trimSite": "eDrive35",
+    "verifyLog": [
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "site",
+        "host": "bmwofgwinnettplace.com",
+        "trim": "eDrive35",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search"
   },
   {
     "id": "api-wby43aw08rfr53084",
@@ -4048,23 +4612,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 35877,
-      "expected": 36595,
+      "marketValue": 35636,
+      "expected": 36348,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 1049,
-      "dealPct": 0.0287,
+      "dealDelta": 1296,
+      "dealPct": 0.0356,
       "rating": "fair",
-      "dealScore": 0.172,
+      "dealScore": 0.242,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 33,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 5,
-        "cohortMedianDaysListed": 16,
+        "cohortMedianDaysListed": 13,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -4174,22 +4738,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 35128,
-      "expected": 35480,
+      "marketValue": 34832,
+      "expected": 35180,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": 513,
-      "dealPct": 0.0145,
+      "dealDelta": 813,
+      "dealPct": 0.0231,
       "rating": "fair",
-      "dealScore": 0.379,
+      "dealScore": 0.364,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 33,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 6,
-        "cohortMedianDaysListed": 16,
+        "cohortMedianDaysListed": 13,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -4305,22 +4869,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32982,
-      "expected": 33312,
+      "marketValue": 32529,
+      "expected": 32854,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -366,
-      "dealPct": -0.011,
+      "dealDelta": 92,
+      "dealPct": 0.0028,
       "rating": "fair",
-      "dealScore": 0.655,
+      "dealScore": 0.636,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 33,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 28,
-        "cohortMedianDaysListed": 16,
+        "cohortMedianDaysListed": 13,
         "priceDrop": {
           "total": 1152,
           "pct": -0.0338,
@@ -4513,22 +5077,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33426,
-      "expected": 33760,
+      "marketValue": 33005,
+      "expected": 33335,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 2359,
-      "dealPct": 0.0699,
+      "dealDelta": 2784,
+      "dealPct": 0.0835,
       "rating": "high",
-      "dealScore": 0.034,
+      "dealScore": 0.03,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 33,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 11,
-        "cohortMedianDaysListed": 16,
+        "cohortMedianDaysListed": 13,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -4573,6 +5137,120 @@
     "exitReason": "unseen"
   },
   {
+    "id": "api-wby43aw0xrfs04934",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "eDrive35",
+    "trimFeed": "eDrive35",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "eDrive35 4dr Sedan (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 47732,
+    "price": 32098,
+    "priceBasis": "listing",
+    "dealer": "Global Imports BMW",
+    "dealerId": "d_da2c46d7beb1242f",
+    "distanceMi": 11,
+    "state": "GA",
+    "city": "Atlanta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Gray",
+    "interiorColor": "Brown",
+    "vin": "WBY43AW0XRFS04934",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://atlantabmw.com/certified/BMW/2024-BMW-i4-atlanta-ga-a0b25be0ac181757888731c734b3bbc2.htm",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY43AW0XRFS04934&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/WBY43AW0XRFS04934-1.jpg",
+    "photoCount": 12,
+    "baseMsrp": 52200,
+    "squishVin": "WBY43AW0RF",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-28",
+    "listedDays": 6,
+    "priceHistory": [
+      {
+        "date": "2026-12-28",
+        "price": 32098
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Germany",
+    "plantSource": "vin1",
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 31561,
+      "expected": 31877,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": 221,
+      "dealPct": 0.0069,
+      "rating": "fair",
+      "dealScore": 0.606,
+      "basis": "cohort",
+      "cohortN": 33,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 6,
+        "cohortMedianDaysListed": 13,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-28",
+    "trimSearch": "eDrive35",
+    "powertrainSearch": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "eDrive35",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "eDrive35",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 121,
+        "price": null
+      }
+    ]
+  },
+  {
     "id": "api-wby43aw0xrfs54779",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -4589,15 +5267,15 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 19313,
-    "price": 34852,
+    "price": 34457,
     "priceBasis": "listing",
     "dealer": "NalleyBmwOfDecatur Used",
     "dealerId": "d_6033ac664aca579f",
     "distanceMi": 7,
     "state": "GA",
     "city": "Decatur",
-    "cpo": "none",
-    "cpoFeed": false,
+    "cpo": "unknown",
+    "cpoFeed": true,
     "exteriorColor": "Gray",
     "interiorColor": "Tan",
     "vin": "WBY43AW0XRFS54779",
@@ -4615,8 +5293,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-21",
-    "listedDays": 26,
+    "lastSeen": "2026-12-28",
+    "listedDays": 33,
     "priceHistory": [
       {
         "date": "2026-11-30",
@@ -4633,6 +5311,10 @@
       {
         "date": "2026-12-21",
         "price": 34852
+      },
+      {
+        "date": "2026-12-28",
+        "price": 34457
       }
     ],
     "sellerType": "independent",
@@ -4650,26 +5332,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 35092,
-      "expected": 35443,
+      "marketValue": 34793,
+      "expected": 35489,
       "adjustments": {
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": -591,
-      "dealPct": -0.0167,
+      "dealDelta": -1032,
+      "dealPct": -0.0291,
       "rating": "fair",
-      "dealScore": 0.69,
+      "dealScore": 0.848,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 33,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 26,
-        "cohortMedianDaysListed": 16,
+        "listedDays": 33,
+        "cohortMedianDaysListed": 13,
         "priceDrop": {
-          "total": 2776,
-          "pct": -0.0738,
-          "drops": 3
+          "total": 3171,
+          "pct": -0.0843,
+          "drops": 4
         },
         "negotiability": "high"
       },
@@ -4756,8 +5439,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-21",
-    "listedDays": 21,
+    "lastSeen": "2026-12-28",
+    "listedDays": 28,
     "priceHistory": [
       {
         "date": "2026-12-07",
@@ -4787,22 +5470,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32088,
-      "expected": 32409,
+      "marketValue": 31569,
+      "expected": 31885,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": -1423,
-      "dealPct": -0.0439,
+      "dealDelta": -899,
+      "dealPct": -0.0282,
       "rating": "fair",
-      "dealScore": 0.862,
+      "dealScore": 0.788,
       "basis": "cohort",
-      "cohortN": 29,
+      "cohortN": 33,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 21,
-        "cohortMedianDaysListed": 16,
+        "listedDays": 28,
+        "cohortMedianDaysListed": 13,
         "priceDrop": {
           "total": 1993,
           "pct": -0.0604,
@@ -4896,23 +5579,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25482,
-      "expected": 23953,
+      "marketValue": 24937,
+      "expected": 23441,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 5040,
-      "dealPct": 0.2104,
+      "dealDelta": 5552,
+      "dealPct": 0.2369,
       "rating": "overpriced",
-      "dealScore": 0.059,
+      "dealScore": 0.056,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 14,
-        "cohortMedianDaysListed": 19,
+        "cohortMedianDaysListed": 18,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -4959,7 +5642,7 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 45778,
-    "price": 33757,
+    "price": 33657,
     "priceBasis": "listing",
     "dealer": "Gravity Autos Sandy Springs",
     "dealerId": "d_f6dfdfc088cf7f90",
@@ -4985,8 +5668,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-12-21",
-    "listedDays": 102,
+    "lastSeen": "2026-12-28",
+    "listedDays": 109,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -5003,6 +5686,10 @@
       {
         "date": "2026-12-07",
         "price": 33757
+      },
+      {
+        "date": "2026-12-28",
+        "price": 33657
       }
     ],
     "sellerType": "independent",
@@ -5021,26 +5708,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 34072,
-      "expected": 34412,
+      "marketValue": 33900,
+      "expected": 34239,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -655,
-      "dealPct": -0.019,
+      "dealDelta": -582,
+      "dealPct": -0.017,
       "rating": "fair",
-      "dealScore": 0.765,
+      "dealScore": 0.667,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 102,
-        "cohortMedianDaysListed": 19,
+        "listedDays": 109,
+        "cohortMedianDaysListed": 18,
         "priceDrop": {
-          "total": 326,
-          "pct": -0.0096,
-          "drops": 3
+          "total": 426,
+          "pct": -0.0125,
+          "drops": 4
         },
         "negotiability": "high"
       },
@@ -5111,7 +5798,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-12-21",
     "listedDays": 60,
@@ -5156,22 +5843,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 34741,
-      "expected": 35089,
+      "marketValue": 34599,
+      "expected": 34945,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 75,
-      "dealPct": 0.0022,
+      "dealDelta": 219,
+      "dealPct": 0.0063,
       "rating": "fair",
-      "dealScore": 0.588,
+      "dealScore": 0.444,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 60,
-        "cohortMedianDaysListed": 19,
+        "cohortMedianDaysListed": 18,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -5212,7 +5899,8 @@
         "mileage": null,
         "price": 32920
       }
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-wby73aw01rfr94248",
@@ -5422,22 +6110,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 41082,
-      "expected": 41492,
+      "marketValue": 41215,
+      "expected": 41627,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": 1001,
-      "dealPct": 0.0241,
+      "dealDelta": 866,
+      "dealPct": 0.0208,
       "rating": "fair",
-      "dealScore": 0.353,
+      "dealScore": 0.333,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 17,
-        "cohortMedianDaysListed": 19,
+        "cohortMedianDaysListed": 18,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -5540,23 +6228,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 38078,
-      "expected": 35793,
+      "marketValue": 38080,
+      "expected": 35795,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": -705,
-      "dealPct": -0.0197,
+      "dealDelta": -707,
+      "dealPct": -0.0198,
       "rating": "fair",
-      "dealScore": 0.765,
+      "dealScore": 0.667,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 5,
-        "cohortMedianDaysListed": 19,
+        "cohortMedianDaysListed": 18,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -5679,23 +6367,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 36043,
-      "expected": 33880,
+      "marketValue": 35957,
+      "expected": 33800,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 3697,
-      "dealPct": 0.1091,
+      "dealDelta": 3777,
+      "dealPct": 0.1118,
       "rating": "overpriced",
-      "dealScore": 0.118,
+      "dealScore": 0.111,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 31,
-        "cohortMedianDaysListed": 19,
+        "cohortMedianDaysListed": 18,
         "priceDrop": {
           "total": 389,
           "pct": -0.0102,
@@ -5870,23 +6558,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 38259,
-      "expected": 39024,
+      "marketValue": 38269,
+      "expected": 39034,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 875,
-      "dealPct": 0.0224,
+      "dealDelta": 865,
+      "dealPct": 0.0221,
       "rating": "fair",
-      "dealScore": 0.353,
+      "dealScore": 0.333,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 6,
-        "cohortMedianDaysListed": 19,
+        "cohortMedianDaysListed": 18,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -5984,7 +6672,7 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-12-15",
     "lastSeen": "2026-12-21",
     "listedDays": 12,
@@ -6009,20 +6697,20 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 38903,
-      "expected": 38903,
+      "marketValue": 38942,
+      "expected": 38942,
       "adjustments": {},
-      "dealDelta": 39,
-      "dealPct": 0.001,
+      "dealDelta": 0,
+      "dealPct": 0.0,
       "rating": "fair",
-      "dealScore": 0.647,
+      "dealScore": 0.556,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 12,
-        "cohortMedianDaysListed": 19,
+        "cohortMedianDaysListed": 18,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -6068,7 +6756,8 @@
     "urlOrigin": "search",
     "stock": "Market",
     "trimSearch": "eDrive40",
-    "powertrainSearch": "electric"
+    "powertrainSearch": "electric",
+    "exitReason": "unseen"
   },
   {
     "id": "api-wby73aw06rfr63660",
@@ -6153,22 +6842,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 37243,
-      "expected": 37616,
+      "marketValue": 37210,
+      "expected": 37582,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": -658,
-      "dealPct": -0.0175,
+      "dealDelta": -624,
+      "dealPct": -0.0166,
       "rating": "fair",
-      "dealScore": 0.765,
+      "dealScore": 0.667,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 54,
-        "cohortMedianDaysListed": 19,
+        "cohortMedianDaysListed": 18,
         "priceDrop": {
           "total": 2035,
           "pct": -0.0522,
@@ -6274,22 +6963,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 39485,
-      "expected": 39880,
+      "marketValue": 39549,
+      "expected": 39945,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 218,
-      "dealPct": 0.0055,
+      "dealDelta": 153,
+      "dealPct": 0.0038,
       "rating": "fair",
-      "dealScore": 0.529,
+      "dealScore": 0.5,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 16,
-        "cohortMedianDaysListed": 19,
+        "cohortMedianDaysListed": 18,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -6408,24 +7097,24 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 37406,
-      "expected": 35536,
+      "marketValue": 37379,
+      "expected": 35510,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 2360,
-      "dealPct": 0.0664,
+      "dealDelta": 2386,
+      "dealPct": 0.0672,
       "rating": "high",
-      "dealScore": 0.176,
+      "dealScore": 0.167,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 18,
-        "cohortMedianDaysListed": 19,
+        "cohortMedianDaysListed": 18,
         "priceDrop": {
           "total": 1730,
           "pct": -0.0437,
@@ -6541,22 +7230,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24218,
-      "expected": 24460,
+      "marketValue": 23617,
+      "expected": 23853,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -3710,
-      "dealPct": -0.1517,
+      "dealDelta": -3103,
+      "dealPct": -0.1301,
       "rating": "great",
-      "dealScore": 0.941,
+      "dealScore": 0.944,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 20,
-        "cohortMedianDaysListed": 19,
+        "cohortMedianDaysListed": 18,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -6590,6 +7279,111 @@
     "exitReason": "unseen"
   },
   {
+    "id": "api-wby73aw06rfr86694",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "eDrive40",
+    "trimFeed": "eDrive40",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "eDrive40 4dr Sedan (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "electric",
+    "year": 2024,
+    "mileage": 54659,
+    "price": 29500,
+    "priceBasis": "listing",
+    "dealer": "Bmvw",
+    "dealerId": "d_9a1299f922cbf553",
+    "distanceMi": 15,
+    "state": "GA",
+    "city": "Union City",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Blue",
+    "interiorColor": "Black",
+    "vin": "WBY73AW06RFR86694",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://bmvw.com/brochure?dealer=19862&id=24613146&pricetype=Retail",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WBY73AW06RFR86694&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/WBY73AW06RFR86694-1.jpg",
+    "photoCount": 2,
+    "baseMsrp": 57300,
+    "squishVin": "WBY73AW0RF",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-28",
+    "listedDays": 4,
+    "priceHistory": [
+      {
+        "date": "2026-12-28",
+        "price": 29500
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Germany",
+    "plantSource": "vin1",
+    "trimConfidence": 0.935,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 32039,
+      "expected": 32360,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -2860,
+      "dealPct": -0.0884,
+      "rating": "good",
+      "dealScore": 0.944,
+      "basis": "cohort",
+      "cohortN": 18,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 4,
+        "cohortMedianDaysListed": 18,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-28",
+    "trimSite": "eDrive40",
+    "powertrainSite": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "site",
+        "host": "bmvw.com",
+        "trim": "eDrive40",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": 54659,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "R86694"
+  },
+  {
     "id": "api-wby73aw07rfr62789",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -6606,7 +7400,7 @@
     "engine": "0.0L 0Cyl electric",
     "year": 2024,
     "mileage": 22709,
-    "price": 36595,
+    "price": 36486,
     "priceBasis": "listing",
     "dealer": "Gravity Autos Roswell",
     "dealerId": "d_9eae2f1387f958f3",
@@ -6628,12 +7422,12 @@
     "accidentCount": 0,
     "ownerCount": 1,
     "oneOwner": true,
-    "usageType": "Lease",
+    "usageType": "Personal Use",
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-12-21",
-    "listedDays": 73,
+    "lastSeen": "2026-12-28",
+    "listedDays": 80,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -6662,6 +7456,10 @@
       {
         "date": "2026-12-07",
         "price": 36595
+      },
+      {
+        "date": "2026-12-28",
+        "price": 36486
       }
     ],
     "sellerType": "independent",
@@ -6680,26 +7478,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 38703,
-      "expected": 39090,
+      "marketValue": 38733,
+      "expected": 39121,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -2495,
-      "dealPct": -0.0638,
+      "dealDelta": -2635,
+      "dealPct": -0.0673,
       "rating": "good",
-      "dealScore": 0.941,
+      "dealScore": 0.889,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 73,
-        "cohortMedianDaysListed": 19,
+        "listedDays": 80,
+        "cohortMedianDaysListed": 18,
         "priceDrop": {
-          "total": 3502,
-          "pct": -0.0873,
-          "drops": 5
+          "total": 3611,
+          "pct": -0.0901,
+          "drops": 6
         },
         "negotiability": "high"
       },
@@ -6853,14 +7651,14 @@
       "dealDelta": 2281,
       "dealPct": 0.0638,
       "rating": "high",
-      "dealScore": 0.235,
+      "dealScore": 0.222,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 31,
-        "cohortMedianDaysListed": 19,
+        "cohortMedianDaysListed": 18,
         "priceDrop": {
           "total": 177,
           "pct": -0.0046,
@@ -6976,20 +7774,20 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 37756,
-      "expected": 37756,
+      "marketValue": 37745,
+      "expected": 37745,
       "adjustments": {},
-      "dealDelta": 4230,
-      "dealPct": 0.112,
+      "dealDelta": 4241,
+      "dealPct": 0.1124,
       "rating": "overpriced",
-      "dealScore": 0.059,
+      "dealScore": 0.056,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 0,
-        "cohortMedianDaysListed": 19,
+        "cohortMedianDaysListed": 18,
         "negotiability": "low"
       },
       "trust": "verified"
@@ -7110,22 +7908,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 38344,
-      "expected": 38727,
+      "marketValue": 38358,
+      "expected": 38742,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -395,
-      "dealPct": -0.0102,
+      "dealDelta": -410,
+      "dealPct": -0.0106,
       "rating": "fair",
-      "dealScore": 0.706,
+      "dealScore": 0.611,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 19,
-        "cohortMedianDaysListed": 19,
+        "cohortMedianDaysListed": 18,
         "priceDrop": {
           "total": 960,
           "pct": -0.0244,
@@ -7191,7 +7989,7 @@
     "engine": "electric",
     "year": 2024,
     "mileage": 14588,
-    "price": 38145,
+    "price": 37285,
     "priceBasis": "listing",
     "dealer": "NalleyBmwOfDecatur Used",
     "dealerId": "d_6033ac664aca579f",
@@ -7217,8 +8015,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-21",
-    "listedDays": 24,
+    "lastSeen": "2026-12-28",
+    "listedDays": 31,
     "priceHistory": [
       {
         "date": "2026-11-30",
@@ -7235,6 +8033,10 @@
       {
         "date": "2026-12-21",
         "price": 38145
+      },
+      {
+        "date": "2026-12-28",
+        "price": 37285
       }
     ],
     "sellerType": "independent",
@@ -7252,27 +8054,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 40334,
-      "expected": 37914,
+      "marketValue": 40435,
+      "expected": 38009,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 231,
-      "dealPct": 0.0061,
+      "dealDelta": -724,
+      "dealPct": -0.019,
       "rating": "fair",
-      "dealScore": 0.471,
+      "dealScore": 0.722,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 18,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 24,
-        "cohortMedianDaysListed": 19,
+        "listedDays": 31,
+        "cohortMedianDaysListed": 18,
         "priceDrop": {
-          "total": 1925,
-          "pct": -0.048,
-          "drops": 3
+          "total": 2785,
+          "pct": -0.0695,
+          "drops": 4
         },
         "negotiability": "high"
       },
@@ -7334,7 +8136,7 @@
     "engine": "0Cyl electric",
     "year": 2024,
     "mileage": 28540,
-    "price": 38590,
+    "price": 37990,
     "priceBasis": "listing",
     "dealer": "Carvana",
     "dealerId": null,
@@ -7357,15 +8159,19 @@
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Lease",
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 107,
+    "lastSeen": "2026-12-28",
+    "listedDays": 114,
     "priceHistory": [
       {
         "date": "2026-12-21",
         "price": 38590
+      },
+      {
+        "date": "2026-12-28",
+        "price": 37990
       }
     ],
     "sellerType": "independent",
@@ -7376,15 +8182,63 @@
     "powertrainConflict": false,
     "plantCountry": "Germany",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
-    "trimFlagged": true,
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 40303,
+      "expected": 40706,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -2716,
+      "dealPct": -0.0667,
+      "rating": "good",
+      "dealScore": 1.0,
+      "basis": "msrp_curve",
+      "cohortN": 1,
+      "confidence": 0.19,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 114,
+        "cohortMedianDaysListed": 114,
+        "priceDrop": {
+          "total": 600,
+          "pct": -0.0155,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-12-21"
+    "searchedAt": "2026-12-28",
+    "trimSearch": "xDrive40",
+    "verifyLog": [
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "carvana.com",
+        "trim": "xDrive40",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "xDrive40",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
   }
 ]

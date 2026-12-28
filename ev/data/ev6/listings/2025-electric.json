@@ -39,11 +39,11 @@
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Corporate Fleet",
-    "flagged": true,
+    "flagged": false,
     "gone": false,
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 72,
+    "lastSeen": "2026-12-28",
+    "listedDays": 79,
     "priceHistory": [
       {
         "date": "2026-12-21",
@@ -58,17 +58,36 @@
     "powertrainConflict": false,
     "plantCountry": "United States",
     "plantSource": "vin1",
-    "trimConfidence": 0.772,
+    "trimConfidence": 0.92,
     "trimVerifiedBy": "search",
-    "trimFlagged": true,
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
+      "marketValue": 27081,
+      "expected": 25456,
+      "adjustments": {
+        "accidents": -0.07,
+        "oneOwner": 0.01
+      },
+      "dealDelta": 1134,
+      "dealPct": 0.0445,
+      "rating": "fair",
+      "dealScore": 0.5,
+      "basis": "pooled",
+      "cohortN": 4,
+      "confidence": 0.4,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 79,
+        "cohortMedianDaysListed": 58,
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
-    "searchedAt": "2026-12-21",
-    "trimSearch": "GT-Line",
+    "searchedAt": "2026-12-28",
+    "trimSearch": "Light Long Range",
     "verifyLog": [
       {
         "date": "2026-12-21",
@@ -87,6 +106,17 @@
         "tier": "search",
         "host": "edmunds.com",
         "trim": "GT-Line",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "Light Long Range",
         "powertrain": null,
         "strength": "snippet",
         "mileage": null,
@@ -165,23 +195,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28708,
-      "expected": 29282,
+      "marketValue": 26234,
+      "expected": 26759,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -195,
-      "dealPct": -0.0067,
-      "rating": "fair",
+      "dealDelta": 2328,
+      "dealPct": 0.087,
+      "rating": "high",
       "dealScore": 0.0,
       "basis": "pooled",
-      "cohortN": 2,
-      "confidence": 0.35,
+      "cohortN": 4,
+      "confidence": 0.4,
       "ratingConfident": false,
       "signals": {
         "listedDays": 38,
-        "cohortMedianDaysListed": 85,
+        "cohortMedianDaysListed": 58,
         "priceDrop": {
           "total": 10,
           "pct": -0.0003,
@@ -209,6 +239,107 @@
     "exitReason": "unseen"
   },
   {
+    "id": "api-5xyc34ja7sg013604",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Light Long Range",
+    "trimFeed": "Light Long Range",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Light Long Range 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "0.0L 0Cyl electric",
+    "year": 2025,
+    "mileage": 6192,
+    "price": 23750,
+    "priceBasis": "listing",
+    "dealer": "Gas Charged Motors",
+    "dealerId": "d_f0a3aff6b6dbddda",
+    "distanceMi": 16,
+    "state": "GA",
+    "city": "Marietta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Blue",
+    "interiorColor": "Black",
+    "vin": "5XYC34JA7SG013604",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://gaschargedmotors.com/inventory/used-2025-kia-ev6-light-long-range-5xyc34ja7sg013604-in-marietta-ga",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=5XYC34JA7SG013604&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/5XYC34JA7SG013604-1.jpg",
+    "photoCount": 54,
+    "baseMsrp": 46200,
+    "squishVin": "5XYC34JASG",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-28",
+    "listedDays": 13,
+    "priceHistory": [
+      {
+        "date": "2026-12-28",
+        "price": 23750
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "United States",
+    "plantSource": "vin1",
+    "trimConfidence": 0.935,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 26162,
+      "expected": 26162,
+      "adjustments": {},
+      "dealDelta": -2412,
+      "dealPct": -0.0922,
+      "rating": "good",
+      "dealScore": 1.0,
+      "basis": "pooled",
+      "cohortN": 4,
+      "confidence": 0.4,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 13,
+        "cohortMedianDaysListed": 58,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-28",
+    "trimSite": "Light Long Range",
+    "verifyLog": [
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "site",
+        "host": "gaschargedmotors.com",
+        "trim": "Light Long Range",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search"
+  },
+  {
     "id": "api-5xyc34jaxsg010776",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -225,9 +356,9 @@
     "engine": "Electric",
     "year": 2025,
     "mileage": 23990,
-    "price": 26800,
+    "price": 27499,
     "priceBasis": "listing",
-    "dealer": "Georgia Auto World",
+    "dealer": "GEORGIA AUTO WORLD LLC",
     "dealerId": "d_d4389b3c114a44ee",
     "distanceMi": 16,
     "state": "GA",
@@ -251,8 +382,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 132,
+    "lastSeen": "2026-12-28",
+    "listedDays": 139,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -269,6 +400,10 @@
       {
         "date": "2026-12-21",
         "price": 26800
+      },
+      {
+        "date": "2026-12-28",
+        "price": 27499
       }
     ],
     "sellerType": "independent",
@@ -287,28 +422,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26800,
-      "expected": 27336,
+      "marketValue": 27008,
+      "expected": 27548,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -536,
-      "dealPct": -0.0196,
+      "dealDelta": -49,
+      "dealPct": -0.0018,
       "rating": "fair",
-      "dealScore": 0.5,
+      "dealScore": 0.75,
       "basis": "pooled",
-      "cohortN": 2,
-      "confidence": 0.35,
+      "cohortN": 4,
+      "confidence": 0.4,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 132,
-        "cohortMedianDaysListed": 85,
-        "priceDrop": {
-          "total": 190,
-          "pct": -0.007,
-          "drops": 2
-        },
+        "listedDays": 139,
+        "cohortMedianDaysListed": 58,
         "negotiability": "high"
       },
       "trust": "verified"
@@ -395,7 +525,7 @@
     "mileage": 6251,
     "price": 27164,
     "priceBasis": "listing",
-    "dealer": "Alm Kia South",
+    "dealer": "ALM KIA South",
     "dealerId": "d_525e1e1bc608ea3a",
     "distanceMi": 15,
     "state": "GA",
@@ -419,8 +549,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 89,
+    "lastSeen": "2026-12-28",
+    "listedDays": 96,
     "priceHistory": [
       {
         "date": "2026-10-21",
@@ -471,22 +601,22 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25838,
-      "expected": 26096,
+      "marketValue": 25594,
+      "expected": 25849,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 1068,
-      "dealPct": 0.0409,
-      "rating": "fair",
+      "dealDelta": 1315,
+      "dealPct": 0.0509,
+      "rating": "high",
       "dealScore": 1.0,
       "basis": "msrp_curve",
       "cohortN": 1,
       "confidence": 0.19,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 89,
-        "cohortMedianDaysListed": 89,
+        "listedDays": 96,
+        "cohortMedianDaysListed": 96,
         "priceDrop": {
           "total": 2000,
           "pct": -0.0686,
@@ -576,7 +706,7 @@
     "oneOwner": false,
     "usageType": "Corporate Fleet",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-12-21",
     "lastSeen": "2026-12-21",
     "listedDays": 40,
@@ -603,7 +733,8 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-21"
+    "searchedAt": "2026-12-21",
+    "exitReason": "unseen"
   },
   {
     "id": "api-5xyc4djc8sg001007",
@@ -619,18 +750,18 @@
     "series": "GT-Line 4dr SUV AWD (electric DD)",
     "transmission": "Direct Drive",
     "drivetrain": "AWD",
-    "engine": "Other",
+    "engine": "Electric",
     "year": 2025,
     "mileage": 10058,
-    "price": 38072,
+    "price": 37572,
     "priceBasis": "listing",
-    "dealer": "Nalley Kia",
+    "dealer": "Nalley KIA",
     "dealerId": "d_9bbdd0489fe70682",
     "distanceMi": 17,
     "state": "GA",
     "city": "Lithonia",
-    "cpo": "unknown",
-    "cpoFeed": true,
+    "cpo": "none",
+    "cpoFeed": false,
     "exteriorColor": "Ebony Black",
     "interiorColor": "Saturn Black w/White leatherette/sueded microfiber",
     "vin": "5XYC4DJC8SG001007",
@@ -648,8 +779,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-12-21",
-    "listedDays": 42,
+    "lastSeen": "2026-12-28",
+    "listedDays": 49,
     "priceHistory": [
       {
         "date": "2026-11-16",
@@ -674,6 +805,10 @@
       {
         "date": "2026-12-21",
         "price": 38072
+      },
+      {
+        "date": "2026-12-28",
+        "price": 37572
       }
     ],
     "sellerType": "franchise",
@@ -691,13 +826,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 35053,
-      "expected": 35403,
-      "adjustments": {
-        "cpo": 0.01
-      },
-      "dealDelta": 2669,
-      "dealPct": 0.0754,
+      "marketValue": 34676,
+      "expected": 34676,
+      "adjustments": {},
+      "dealDelta": 2896,
+      "dealPct": 0.0835,
       "rating": "high",
       "dealScore": 1.0,
       "basis": "msrp_curve",
@@ -705,12 +838,12 @@
       "confidence": 0.19,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 42,
-        "cohortMedianDaysListed": 42,
+        "listedDays": 49,
+        "cohortMedianDaysListed": 49,
         "priceDrop": {
-          "total": 3010,
-          "pct": -0.0733,
-          "drops": 5
+          "total": 3510,
+          "pct": -0.0854,
+          "drops": 6
         },
         "negotiability": "high"
       },

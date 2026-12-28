@@ -40,7 +40,7 @@
     "oneOwner": null,
     "usageType": null,
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-22",
     "lastSeen": "2026-12-21",
     "listedDays": 76,
@@ -94,20 +94,20 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 18790,
-      "expected": 18790,
+      "marketValue": 18732,
+      "expected": 18732,
       "adjustments": {},
-      "dealDelta": 3303,
-      "dealPct": 0.1758,
+      "dealDelta": 3361,
+      "dealPct": 0.1794,
       "rating": "overpriced",
-      "dealScore": 1.0,
+      "dealScore": 0.5,
       "basis": "msrp_curve",
-      "cohortN": 1,
-      "confidence": 0.19,
+      "cohortN": 2,
+      "confidence": 0.204,
       "ratingConfident": false,
       "signals": {
         "listedDays": 76,
-        "cohortMedianDaysListed": 76,
+        "cohortMedianDaysListed": 48,
         "priceDrop": {
           "total": 100,
           "pct": -0.0045,
@@ -156,7 +156,133 @@
     ],
     "stock": "MP008181B",
     "trimSearch": "1st Edition",
-    "powertrainSearch": "electric"
+    "powertrainSearch": "electric",
+    "exitReason": "unseen"
+  },
+  {
+    "id": "api-wvgdmpe27mp022403",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "1st Edition",
+    "trimFeed": "1st Edition",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "1st Edition 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": "RWD",
+    "engine": "Electric",
+    "year": 2021,
+    "mileage": 42119,
+    "price": 16896,
+    "priceBasis": "listing",
+    "dealer": "EchoPark Automotive Atlanta",
+    "dealerId": "d_41569f38e974ad87",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Duluth",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Blue",
+    "interiorColor": "Black",
+    "vin": "WVGDMPE27MP022403",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://sonicvipservices.com/used/Volkswagen/2021-Volkswagen-ID.4-a47dce2aac18228a522319e7888b3bc8.htm",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=WVGDMPE27MP022403&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/WVGDMPE27MP022403-1.jpg",
+    "photoCount": 29,
+    "baseMsrp": 43995,
+    "squishVin": "WVGDMPE2MP",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-28",
+    "listedDays": 20,
+    "priceHistory": [
+      {
+        "date": "2026-12-28",
+        "price": 16896
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Germany",
+    "plantSource": "vin1",
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 16543,
+      "expected": 16709,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": 187,
+      "dealPct": 0.0112,
+      "rating": "fair",
+      "dealScore": 1.0,
+      "basis": "msrp_curve",
+      "cohortN": 2,
+      "confidence": 0.204,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 20,
+        "cohortMedianDaysListed": 48,
+        "negotiability": "medium"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-28",
+    "trimSearch": "1st Edition",
+    "powertrainSearch": "electric",
+    "verifyLog": [
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "autosales.com",
+        "trim": "1st Edition",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "1st Edition",
+        "powertrain": "electric",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "1st Edition",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-wvgjnpe27mp062299",
@@ -175,7 +301,7 @@
     "engine": "electric",
     "year": 2021,
     "mileage": 87426,
-    "price": 17135,
+    "price": 16125,
     "priceBasis": "listing",
     "dealer": "Olympic Auto Sales",
     "dealerId": "d_4559149db499c287",
@@ -201,8 +327,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-12-21",
-    "listedDays": 248,
+    "lastSeen": "2026-12-28",
+    "listedDays": 255,
     "priceHistory": [
       {
         "date": "2026-10-22",
@@ -223,6 +349,10 @@
       {
         "date": "2026-12-21",
         "price": 17135
+      },
+      {
+        "date": "2026-12-28",
+        "price": 16125
       }
     ],
     "sellerType": "independent",
@@ -241,11 +371,11 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 12348,
-      "expected": 12348,
+      "marketValue": 12138,
+      "expected": 12138,
       "adjustments": {},
-      "dealDelta": 4787,
-      "dealPct": 0.3877,
+      "dealDelta": 3987,
+      "dealPct": 0.3284,
       "rating": "overpriced",
       "dealScore": 1.0,
       "basis": "msrp_curve",
@@ -253,8 +383,13 @@
       "confidence": 0.19,
       "ratingConfident": false,
       "signals": {
-        "listedDays": 248,
-        "cohortMedianDaysListed": 248,
+        "listedDays": 255,
+        "cohortMedianDaysListed": 255,
+        "priceDrop": {
+          "total": 335,
+          "pct": -0.0204,
+          "drops": 3
+        },
         "negotiability": "high"
       },
       "trust": "verified"
@@ -340,8 +475,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-21",
-    "listedDays": 37,
+    "lastSeen": "2026-12-28",
+    "listedDays": 44,
     "priceHistory": [
       {
         "date": "2026-11-23",
@@ -365,7 +500,7 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-21",
+    "searchedAt": "2026-12-28",
     "trimSearch": "Pro S",
     "powertrainSearch": "electric",
     "verifyLog": [
@@ -381,6 +516,76 @@
         "price": null
       }
     ]
+  },
+  {
+    "id": "api-wvgkmpe26mp060289",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Pro S",
+    "trimFeed": "Pro S",
+    "powertrain": "electric",
+    "powertrainFeed": "electric",
+    "fuel": "Electric",
+    "series": "Pro S (Statement) 4dr SUV (electric DD)",
+    "transmission": "Direct Drive",
+    "drivetrain": null,
+    "engine": "0Cyl electric",
+    "year": 2021,
+    "mileage": 50146,
+    "price": 18990,
+    "priceBasis": "listing",
+    "dealer": "Carvana",
+    "dealerId": null,
+    "distanceMi": 5,
+    "state": "GA",
+    "city": "Atlanta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Red",
+    "interiorColor": "Black",
+    "vin": "WVGKMPE26MP060289",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.carvana.com/vehicle/4989873",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?partner=CVN_0&vin=WVGKMPE26MP060289",
+    "primaryImage": "https://retail.photos.vin/WVGKMPE26MP060289-1.jpg",
+    "photoCount": 5,
+    "baseMsrp": 44495,
+    "squishVin": "WVGKMPE2MP",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": true,
+    "gone": false,
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-28",
+    "listedDays": 12,
+    "priceHistory": [
+      {
+        "date": "2026-12-28",
+        "price": 18990
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "electric",
+    "powertrainConfidence": 1.0,
+    "powertrainVerifiedBy": "single",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Germany",
+    "plantSource": "vin1",
+    "trimConfidence": 0.35,
+    "trimVerifiedBy": "feed",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-28"
   },
   {
     "id": "api-wvgtmpe26mp056232",
@@ -425,8 +630,8 @@
     "flagged": true,
     "gone": false,
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-21",
-    "listedDays": 54,
+    "lastSeen": "2026-12-28",
+    "listedDays": 61,
     "priceHistory": [
       {
         "date": "2026-12-21",
@@ -441,8 +646,8 @@
     "powertrainConflict": false,
     "plantCountry": "Germany",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
+    "trimConfidence": 0.772,
+    "trimVerifiedBy": "search",
     "trimFlagged": true,
     "trimConflict": false,
     "comboConflict": false,
@@ -450,7 +655,21 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-21"
+    "searchedAt": "2026-12-28",
+    "trimSearch": "Pro S",
+    "verifyLog": [
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "Pro S",
+        "powertrain": null,
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
   },
   {
     "id": "api-wvgtmpe28mp040131",
@@ -564,7 +783,7 @@
     "oneOwner": false,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-22",
     "lastSeen": "2026-12-21",
     "listedDays": 96,
@@ -618,13 +837,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21185,
-      "expected": 20867,
+      "marketValue": 21313,
+      "expected": 20993,
       "adjustments": {
         "owners": -0.015
       },
-      "dealDelta": 866,
-      "dealPct": 0.0415,
+      "dealDelta": 740,
+      "dealPct": 0.0352,
       "rating": "fair",
       "dealScore": 0.5,
       "basis": "pooled",
@@ -672,7 +891,8 @@
       "Heated Seats",
       "Heated Steering Wheel",
       "Power Liftgate"
-    ]
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-wvgtmpe29mp029915",
@@ -813,13 +1033,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 17833,
-      "expected": 17565,
+      "marketValue": 17900,
+      "expected": 17631,
       "adjustments": {
         "owners": -0.015
       },
-      "dealDelta": 182,
-      "dealPct": 0.0103,
+      "dealDelta": 116,
+      "dealPct": 0.0066,
       "rating": "fair",
       "dealScore": 0.5,
       "basis": "pooled",
