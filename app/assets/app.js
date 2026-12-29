@@ -63,15 +63,21 @@ const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g,
 // How a field's value was confirmed, mapped to a strength. manual/vin/site are independently
 // trustworthy; "search" means aggregators only (one listing's echoes can't run away, but it's
 // weaker); feed/none never clear on their own. See confidence.py for the tiers.
+// GRADUATION(G3): duplicates Python's tier knowledge; to be replaced by a stamped evidence strength.
 const TIER_STRENGTH = { manual: "strong", vin: "strong", site: "strong", search: "mid", vin_pattern: "mid", feed: "weak", none: "weak" };
 const TIER_ABBR     = { manual: "man", vin: "VIN", site: "site", search: "agg", vin_pattern: "VINp", feed: "feed", none: "—" };
 
 // A record is only as trustworthy as its WEAKER field — a rock-solid VIN powertrain doesn't
-// help if the trim that completes the cohort key was a bare feed guess. Drive the badge off
-// whichever of (trim, powertrain) has the lower confidence.
+// help if the trim that completes the cohort key was a bare feed guess. The weaker field is the
+// one whose TIER is weaker; confidence only breaks a tie between equal tiers. (Until 2026-10-26
+// it was picked by confidence alone, so a near-tie went to the VIN powertrain and ~51 deals with
+// only a search-verified trim showed the bright color; the founder chose to mute them.)
+const STRENGTH_RANK = { strong: 2, mid: 1, weak: 0 };
 function trustOf(r) {
   const pc = r.powertrainConfidence, tc = r.trimConfidence;
-  const weakPt = (pc == null ? -1 : pc) <= (tc == null ? -1 : tc);
+  const rank = t => STRENGTH_RANK[TIER_STRENGTH[t || "none"] || "weak"];
+  const pr = rank(r.powertrainVerifiedBy), trr = rank(r.trimVerifiedBy);
+  const weakPt = pr !== trr ? pr < trr : (pc == null ? -1 : pc) <= (tc == null ? -1 : tc);
   const tier = (weakPt ? r.powertrainVerifiedBy : r.trimVerifiedBy) || "none";
   return {
     strength: TIER_STRENGTH[tier] || "weak",
@@ -110,6 +116,7 @@ function basisBadge(v) {
   const b = v && v.basis;
   if (b === "msrp_curve") return `<span class="badge b-rare" title="Rare spec — no direct comps; priced off the model's MSRP-retention curve">Rare spec</span>`;
   if (b === "pooled") return `<span class="badge b-thin" title="Few comps — pooled across similar trims for a fair-value fit">Few comps</span>`;
+  if (b === "price-suspect") return `<span class="badge b-unverified" title="Listed price is far below similar cars (often a fee or a cut-off number), or there are too few cars to tell, so no market value">Check price</span>`;
   if (b === "not-ready" || b == null) return `<span class="badge b-unverified" title="Not cohort-ready — trim/powertrain not verified yet, so no market value">Unverified</span>`;
   return "";
 }
@@ -189,7 +196,7 @@ let PEER_MED = {};
 function buildPeerMedians() {
   const groups = {};
   for (const r of ALL) {
-    if (!r.cohortReady || r.gone || r.price == null) continue;
+    if (!r.cohortReady || r.gone || r.price == null || r.priceCheck) continue;
     (groups[`${r.year}|${r.powertrain}`] ||= []).push(r.price);
   }
   PEER_MED = {};
@@ -291,6 +298,8 @@ function renderDeals() {
     // not-ready = not cohort-ready (trim/powertrain unverified): no market value to rank by, so
     // hidden by default; the toggle lists them unpriced (null dealPct sorts them to the bottom).
     if ((b === "not-ready" || b == null) && !showUnverified) return false;
+    if (b === "price-suspect" && !showUnverified) return false;   // price_sanity: price not believable
+    if (b === "new-inventory") return false;             // new cars: not part of a used-car view
     if (lens.filter && !lens.filter(r)) return false;   // lens row filter (e.g. profit = over-market only)
     return true;
   });
@@ -301,10 +310,11 @@ function renderDeals() {
     // an underpriced deal only earns the bright "good" color when BOTH the classification
     // behind its cohort is solid AND the valuation basis is dense enough to trust the band;
     // otherwise show it muted so a shaky clear or a thin fit can't masquerade as a steal.
-    // A VIN-matched trim is never "solid" on its own: trustOf follows the weaker field and a
-    // confidence tie goes to the (VIN-decoded, strong) powertrain, which would hide it.
+    // A provisional price (trust.py: a tier still on probation) is never highlighted, whatever
+    // the evidence strength below says. Records valued before trust.py carry no stamp: not provisional.
+    // GRADUATION(G2): flip to `v.trust === "verified"` once every published snapshot is stamped.
     const solid = tr.strength === "strong" && v.ratingConfident !== false
-      && r.trimVerifiedBy !== "vin_pattern";
+      && v.trust !== "provisional";
     const cls = dp == null ? ""
       : dp < -0.03 ? (solid ? "pct-good" : "pct-tentative")
       : dp > 0.03 ? "pct-bad" : "";
@@ -429,7 +439,7 @@ function scatterYRange(datasets) {
   const ys = [];
   datasets.forEach(d => { if (d.type === "line") return; (d.data || []).forEach(p => {
     if (typeof p.y === "number") ys.push(p.y);
-    const h = p._r && p._r.priceHistory;
+    const h = p._r && realHistory(p._r);
     if (h && h.length > 1 && typeof h[0].price === "number") ys.push(h[0].price);
   }); });
   if (!ys.length) return null;
@@ -554,7 +564,7 @@ function replayPriceDrops() {
   const ds = detailChart.data.datasets.filter(d => d.type !== "line");
   const frames = [];
   ds.forEach(d => d.data.forEach(p => {
-    const h = p._r && p._r.priceHistory;
+    const h = p._r && realHistory(p._r);
     if (h && h.length > 1) frames.push({ p, from: h[0].price, to: p.y });
   }));
   if (!frames.length) return;
@@ -580,6 +590,8 @@ function replayPriceDrops() {
   requestAnimationFrame(step);
 }
 
+// Price history without junk entries (fees, cut-off numbers) flagged by price_sanity.py.
+function realHistory(rec) { return (rec.priceHistory || []).filter(h => !h.junk); }
 function sparkline(history) {
   if (!history || history.length < 2) return "";
   const ps = history.map(h => h.price), n = ps.length;
@@ -643,8 +655,8 @@ function openDetail(rec) {
       : '<p class="vlog">Chart library unavailable offline.</p>'}
     </div>
     <div class="sect"><h3>Price history</h3>
-      ${sparkline(rec.priceHistory)}
-      <div class="vlog">${(rec.priceHistory || []).map(h => `${h.date}: ${f$(h.price)}`).join(" &nbsp;→&nbsp; ") || "Single observation."}</div>
+      ${sparkline(realHistory(rec))}
+      <div class="vlog">${realHistory(rec).map(h => `${h.date}: ${f$(h.price)}`).join(" &nbsp;→&nbsp; ") || "Single observation."}</div>
       ${signalsCell(v) !== "—" ? `<div style="margin-top:6px">Market: ${signalsCell(v)}</div>` : ""}
     </div>
     <div class="sect"><h3>Carfax &amp; provenance</h3>

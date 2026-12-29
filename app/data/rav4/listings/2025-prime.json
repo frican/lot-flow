@@ -40,7 +40,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-08-17",
     "lastSeen": "2026-10-19",
     "listedDays": 69,
@@ -75,7 +75,8 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "exitReason": "out-of-scope"
   },
   {
     "id": "api-jtmab3fv7sd241570",
@@ -207,25 +208,7 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 49986,
-      "expected": 50462,
-      "adjustments": {
-        "franchise": 0.01,
-        "distance": -24.3
-      },
-      "dealDelta": -3868,
-      "dealPct": -0.0766,
-      "rating": "good",
-      "dealScore": 1.0,
-      "basis": "msrp_curve",
-      "cohortN": 1,
-      "confidence": 0.19,
-      "ratingConfident": false,
-      "signals": {
-        "listedDays": 30,
-        "cohortMedianDaysListed": 30,
-        "negotiability": "medium"
-      }
+      "basis": "new-inventory"
     },
     "powertrainVin": "prime",
     "trimSearch": "SE",
@@ -350,41 +333,41 @@
     "trimFeed": "XSE",
     "powertrain": "prime",
     "powertrainFeed": "prime",
-    "fuel": "Gasoline",
+    "fuel": "Plug-in Hybrid",
     "series": "XSE 4dr SUV AWD (2.5L 4cyl gas/electric plug-in hybrid CVT)",
     "transmission": "Automatic",
     "drivetrain": "AWD",
-    "engine": "2.5L 4Cyl Gasoline",
+    "engine": "2.5L 4Cyl regular unleaded",
     "year": 2025,
     "mileage": 25737,
-    "price": 46875,
+    "price": 42192,
     "priceBasis": "listing",
     "dealer": "World Toyota",
     "dealerId": "d_33da7bd3e2de089f",
-    "distanceMi": 13,
+    "distanceMi": 12,
     "state": "GA",
     "city": "Atlanta",
-    "cpo": "none",
-    "cpoFeed": false,
+    "cpo": "unknown",
+    "cpoFeed": true,
     "exteriorColor": "White",
     "interiorColor": "Unspecified",
     "vin": "JTMEB3FV0SD249236",
-    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
-    "url": "https://www.autolist.com/toyota-rav4+plug+in+hybrid#vin=JTMEB3FV0SD249236",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. Relisted; back in feed. Relisted; back in feed.",
+    "url": "https://www.worldtoyota.com/inventory/certified-used-2025-toyota-rav4-plug-in-hybrid-xse-awd-sport-utility-jtmeb3fv0sd249236/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JTMEB3FV0SD249236&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/JTMEB3FV0SD249236-1.jpg",
-    "photoCount": 34,
+    "photoCount": 37,
     "baseMsrp": 48685,
     "squishVin": "JTMEB3FVSD",
     "accidentCount": 1,
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Personal Use",
-    "flagged": true,
-    "gone": false,
+    "flagged": false,
+    "gone": true,
     "firstSeen": "2026-10-12",
-    "lastSeen": "2026-10-19",
-    "listedDays": 12,
+    "lastSeen": "2026-11-30",
+    "listedDays": 60,
     "priceHistory": [
       {
         "date": "2026-10-12",
@@ -393,26 +376,117 @@
       {
         "date": "2026-10-19",
         "price": 46875
+      },
+      {
+        "date": "2026-10-26",
+        "price": 47945
+      },
+      {
+        "date": "2026-11-09",
+        "price": 44692
+      },
+      {
+        "date": "2026-11-30",
+        "price": 42192
       }
     ],
     "sellerType": "franchise",
-    "urlOrigin": "stored",
+    "urlOrigin": "search",
     "powertrainVin": "prime",
-    "powertrainConfidence": 0.87,
-    "powertrainVerifiedBy": "vin",
+    "powertrainConfidence": 0.998,
+    "powertrainVerifiedBy": "site",
     "powertrainFlagged": false,
     "powertrainConflict": false,
     "plantCountry": "Japan",
     "plantSource": "vin1",
-    "trimConfidence": 0.35,
-    "trimVerifiedBy": "feed",
-    "trimFlagged": true,
+    "trimConfidence": 0.992,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
     "trimConflict": false,
     "comboConflict": false,
-    "cohortReady": false,
+    "cohortReady": true,
     "valuation": {
-      "basis": "not-ready"
-    }
+      "marketValue": 41721,
+      "expected": 40052,
+      "adjustments": {
+        "accidents": -0.07,
+        "oneOwner": 0.01,
+        "cpo": 0.01,
+        "franchise": 0.01
+      },
+      "dealDelta": 2140,
+      "dealPct": 0.0534,
+      "rating": "high",
+      "dealScore": 0.5,
+      "basis": "pooled",
+      "cohortN": 4,
+      "confidence": 0.4,
+      "ratingConfident": false,
+      "signals": {
+        "listedDays": 60,
+        "cohortMedianDaysListed": 50,
+        "priceDrop": {
+          "total": 7377,
+          "pct": -0.1488,
+          "drops": 3
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-10-26",
+    "trimSite": "XSE",
+    "powertrainSite": "prime",
+    "verifyLog": [
+      {
+        "date": "2026-10-26",
+        "how": "search",
+        "tier": "site",
+        "host": "worldtoyota.com",
+        "trim": "XSE",
+        "powertrain": "prime",
+        "strength": "snippet",
+        "mileage": 25737,
+        "price": null
+      },
+      {
+        "date": "2026-10-26",
+        "how": "search",
+        "tier": "search",
+        "host": "group1gmcrivertown.com",
+        "trim": "XSE",
+        "powertrain": "prime",
+        "strength": "snippet",
+        "mileage": 25736,
+        "price": null
+      },
+      {
+        "date": "2026-10-26",
+        "how": "search",
+        "tier": "search",
+        "host": "group1auto.com",
+        "trim": "XSE",
+        "powertrain": "prime",
+        "strength": "snippet",
+        "mileage": 25737,
+        "price": 45876
+      },
+      {
+        "date": "2026-10-26",
+        "how": "search",
+        "tier": "search",
+        "host": "group1fordofkennesaw.com",
+        "trim": "XSE",
+        "powertrain": "prime",
+        "strength": "snippet",
+        "mileage": 25737,
+        "price": null
+      }
+    ],
+    "stock": "Engine",
+    "trimSearch": "XSE",
+    "powertrainSearch": "prime",
+    "exitReason": "unseen"
   },
   {
     "id": "api-jtmeb3fv4sd249031",
@@ -483,7 +557,9 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "exitReason": "unseen"
+    "exitReason": "unseen",
+    "trimVinPatternLast": "XSE",
+    "trimVinPatternSince": "2026-10-26"
   },
   {
     "id": "api-jtmeb3fv5sd255551",
@@ -544,31 +620,32 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 49061,
-      "expected": 50532,
+      "marketValue": 45888,
+      "expected": 47265,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01,
         "franchise": 0.01
       },
-      "dealDelta": 468,
-      "dealPct": 0.0093,
-      "rating": "fair",
-      "dealScore": 0.75,
+      "dealDelta": 3735,
+      "dealPct": 0.079,
+      "rating": "high",
+      "dealScore": 0.25,
       "basis": "pooled",
       "cohortN": 4,
       "confidence": 0.4,
       "ratingConfident": false,
       "signals": {
         "listedDays": 86,
-        "cohortMedianDaysListed": 56,
+        "cohortMedianDaysListed": 50,
         "priceDrop": {
           "total": 2937,
           "pct": -0.0545,
           "drops": 1
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "prime",
     "trimSite": "XSE",
@@ -692,32 +769,33 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 48586,
-      "expected": 46113,
+      "marketValue": 45454,
+      "expected": 43137,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "franchise": 0.01,
         "distance": -44.1
       },
-      "dealDelta": 534,
-      "dealPct": 0.0116,
-      "rating": "fair",
-      "dealScore": 0.5,
+      "dealDelta": 3510,
+      "dealPct": 0.0814,
+      "rating": "high",
+      "dealScore": 0.25,
       "basis": "pooled",
       "cohortN": 4,
       "confidence": 0.4,
       "ratingConfident": false,
       "signals": {
         "listedDays": 41,
-        "cohortMedianDaysListed": 56,
+        "cohortMedianDaysListed": 50,
         "priceDrop": {
           "total": 1222,
           "pct": -0.0255,
           "drops": 4
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "prime",
     "trimSearch": "XSE",
@@ -865,7 +943,9 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "exitReason": "unseen"
+    "exitReason": "unseen",
+    "trimVinPatternLast": "XSE",
+    "trimVinPatternSince": "2026-10-26"
   },
   {
     "id": "api-jtmeb3fv8sd243877",
@@ -902,7 +982,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-06-19",
     "lastSeen": "2026-10-19",
     "listedDays": 71,
@@ -974,29 +1054,30 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 47666,
-      "expected": 48143,
+      "marketValue": 44611,
+      "expected": 45057,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 3731,
-      "dealPct": 0.0775,
-      "rating": "high",
-      "dealScore": 0.25,
+      "dealDelta": 6817,
+      "dealPct": 0.1513,
+      "rating": "overpriced",
+      "dealScore": 0.0,
       "basis": "pooled",
       "cohortN": 4,
       "confidence": 0.4,
       "ratingConfident": false,
       "signals": {
         "listedDays": 71,
-        "cohortMedianDaysListed": 56,
+        "cohortMedianDaysListed": 50,
         "priceDrop": {
           "total": 763,
           "pct": -0.0145,
           "drops": 10
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "prime",
     "trimSite": "XSE",
@@ -1039,7 +1120,8 @@
     "plantCountry": "Japan",
     "plantCity": "Nagakusa",
     "plantSource": "vpic",
-    "urlOrigin": "stored"
+    "urlOrigin": "stored",
+    "exitReason": "out-of-scope"
   },
   {
     "id": "api-jtmeb3fv9sd234993",
@@ -1110,7 +1192,9 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "exitReason": "unseen"
+    "exitReason": "unseen",
+    "trimVinPatternLast": "XSE",
+    "trimVinPatternSince": "2026-10-26"
   },
   {
     "id": "api-jtmeb3fv9sd290769",
@@ -1185,7 +1269,9 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "exitReason": "unseen"
+    "exitReason": "unseen",
+    "trimVinPatternLast": "XSE",
+    "trimVinPatternSince": "2026-10-26"
   },
   {
     "id": "api-jtmeb3fvxsd241371",
@@ -1228,7 +1314,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-08-10",
     "lastSeen": "2026-10-19",
     "listedDays": 71,
@@ -1271,7 +1357,10 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "exitReason": "out-of-scope",
+    "trimVinPatternLast": "XSE",
+    "trimVinPatternSince": "2026-10-26"
   },
   {
     "id": "api-jtmeb3fvxsd246697",
@@ -1340,31 +1429,32 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 47445,
-      "expected": 48352,
+      "marketValue": 44408,
+      "expected": 45255,
       "adjustments": {
         "oneOwner": 0.01,
         "franchise": 0.01,
         "distance": -41.85
       },
-      "dealDelta": -4452,
-      "dealPct": -0.0921,
-      "rating": "good",
-      "dealScore": 1.0,
+      "dealDelta": -1355,
+      "dealPct": -0.0299,
+      "rating": "fair",
+      "dealScore": 0.75,
       "basis": "pooled",
       "cohortN": 4,
       "confidence": 0.4,
       "ratingConfident": false,
       "signals": {
         "listedDays": 30,
-        "cohortMedianDaysListed": 56,
+        "cohortMedianDaysListed": 50,
         "priceDrop": {
           "total": 2000,
           "pct": -0.0436,
           "drops": 3
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "prime",
     "trimSite": "XSE",

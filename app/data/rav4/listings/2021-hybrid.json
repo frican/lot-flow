@@ -40,7 +40,7 @@
     "oneOwner": false,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-08-31",
     "lastSeen": "2026-10-19",
     "listedDays": 51,
@@ -82,19 +82,19 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 31629,
-      "expected": 28902,
+      "marketValue": 29863,
+      "expected": 27286,
       "adjustments": {
         "accidents": -0.07,
         "owners": -0.015,
         "distance": -38.25
       },
-      "dealDelta": -1716,
-      "dealPct": -0.0594,
-      "rating": "good",
-      "dealScore": 0.864,
+      "dealDelta": -100,
+      "dealPct": -0.0037,
+      "rating": "fair",
+      "dealScore": 0.542,
       "basis": "cohort",
-      "cohortN": 22,
+      "cohortN": 24,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
@@ -106,7 +106,8 @@
           "drops": 4
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-09-07",
     "trimSite": "XLE Premium",
@@ -123,7 +124,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "out-of-scope"
   },
   {
     "id": "api-2t3b6rfv6mw014386",
@@ -166,7 +168,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-19",
     "lastSeen": "2026-10-19",
     "listedDays": 12,
@@ -192,25 +194,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33745,
-      "expected": 34044,
+      "marketValue": 32053,
+      "expected": 32335,
       "adjustments": {
         "oneOwner": 0.01,
         "distance": -38.25
       },
-      "dealDelta": -2348,
-      "dealPct": -0.069,
-      "rating": "good",
-      "dealScore": 0.909,
+      "dealDelta": -639,
+      "dealPct": -0.0198,
+      "rating": "fair",
+      "dealScore": 0.75,
       "basis": "cohort",
-      "cohortN": 22,
+      "cohortN": 24,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 12,
         "cohortMedianDaysListed": 16,
         "negotiability": "low"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-10-19",
     "trimSite": "XLE Premium",
@@ -227,7 +230,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "out-of-scope"
   },
   {
     "id": "api-2t3b6rfv6mw020348",
@@ -300,32 +304,33 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24822,
-      "expected": 23531,
+      "marketValue": 24109,
+      "expected": 22854,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "franchise": 0.01,
         "distance": -49.5
       },
-      "dealDelta": 2406,
-      "dealPct": 0.1022,
+      "dealDelta": 3083,
+      "dealPct": 0.1349,
       "rating": "overpriced",
-      "dealScore": 0.194,
+      "dealScore": 0.143,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 19,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
           "total": 1806,
           "pct": -0.0651,
           "drops": 1
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-09-21",
     "trimSite": "XLE",
@@ -426,19 +431,19 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 31726,
-      "expected": 29757,
+      "marketValue": 29964,
+      "expected": 28101,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "distance": -65.25
       },
-      "dealDelta": 501,
-      "dealPct": 0.0168,
-      "rating": "fair",
-      "dealScore": 0.455,
+      "dealDelta": 2157,
+      "dealPct": 0.0768,
+      "rating": "high",
+      "dealScore": 0.208,
       "basis": "cohort",
-      "cohortN": 22,
+      "cohortN": 24,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
@@ -450,7 +455,8 @@
           "drops": 2
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSite": "XLE Premium",
@@ -552,17 +558,17 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 37322,
-      "expected": 38019,
+      "marketValue": 36666,
+      "expected": 37350,
       "adjustments": {
         "oneOwner": 0.01,
         "franchise": 0.01,
         "distance": -49.5
       },
-      "dealDelta": -697,
-      "dealPct": -0.0183,
+      "dealDelta": -28,
+      "dealPct": -0.0008,
       "rating": "fair",
-      "dealScore": 0.667,
+      "dealScore": 0.5,
       "basis": "cohort",
       "cohortN": 12,
       "confidence": 1.0,
@@ -576,7 +582,8 @@
           "drops": 1
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-07-20",
     "trimSearch": "Limited",
@@ -617,18 +624,18 @@
     "trimFeed": "Limited",
     "powertrain": "hybrid",
     "powertrainFeed": "hybrid",
-    "fuel": "Gasoline",
+    "fuel": "Hybrid",
     "series": "Limited 4dr SUV AWD (2.5L 4cyl gas/electric hybrid CVT)",
     "transmission": "Automatic",
     "drivetrain": "AWD",
     "engine": "2.5L 4Cyl regular unleaded",
     "year": 2021,
-    "mileage": 23178,
-    "price": 34961,
+    "mileage": 23180,
+    "price": 29991,
     "priceBasis": "listing",
     "dealer": "Classic Cadillac",
     "dealerId": "d_5f6fbb6d381a7a95",
-    "distanceMi": 17,
+    "distanceMi": 15,
     "state": "GA",
     "city": "Atlanta",
     "cpo": "none",
@@ -636,22 +643,22 @@
     "exteriorColor": "Gray",
     "interiorColor": "Black",
     "vin": "2T3D6RFV1MW024767",
-    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. Relisted; back in feed.",
     "url": "https://www.classiccadillacatlanta.com/used/Toyota/2021-Toyota-RAV4-for-Sale-Atlanta-Georgia-425df1e6ac18541152113ed6f40a6e36.htm",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=2T3D6RFV1MW024767&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/2T3D6RFV1MW024767-1.jpg",
-    "photoCount": 30,
+    "photoCount": 121,
     "baseMsrp": 37430,
     "squishVin": "2T3D6RFVMW",
-    "accidentCount": null,
-    "ownerCount": null,
-    "oneOwner": null,
-    "usageType": null,
+    "accidentCount": 1,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
     "flagged": false,
     "gone": true,
     "firstSeen": "2026-07-13",
-    "lastSeen": "2026-08-03",
-    "listedDays": 26,
+    "lastSeen": "2026-11-16",
+    "listedDays": 131,
     "priceHistory": [
       {
         "date": "2026-07-13",
@@ -668,6 +675,18 @@
       {
         "date": "2026-08-03",
         "price": 34961
+      },
+      {
+        "date": "2026-11-02",
+        "price": 34995
+      },
+      {
+        "date": "2026-11-09",
+        "price": 34330
+      },
+      {
+        "date": "2026-11-16",
+        "price": 29991
       }
     ],
     "powertrainVin": "hybrid",
@@ -682,27 +701,31 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 36992,
-      "expected": 36992,
-      "adjustments": {},
-      "dealDelta": -2031,
-      "dealPct": -0.0549,
-      "rating": "good",
-      "dealScore": 0.833,
+      "marketValue": 36341,
+      "expected": 34161,
+      "adjustments": {
+        "accidents": -0.07,
+        "oneOwner": 0.01
+      },
+      "dealDelta": -4170,
+      "dealPct": -0.1221,
+      "rating": "great",
+      "dealScore": 0.917,
       "basis": "cohort",
       "cohortN": 12,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 26,
+        "listedDays": 131,
         "cohortMedianDaysListed": 17,
         "priceDrop": {
-          "total": 2958,
-          "pct": -0.078,
-          "drops": 3
+          "total": 7928,
+          "pct": -0.2091,
+          "drops": 5
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "sellerType": "independent",
     "searchedAt": "2026-08-03",
@@ -751,6 +774,92 @@
     "exitReason": "unseen"
   },
   {
+    "id": "api-2t3d6rfv7mw011957",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Limited",
+    "trimFeed": "Limited",
+    "powertrain": "hybrid",
+    "powertrainFeed": "hybrid",
+    "fuel": "Hybrid",
+    "series": "Limited 4dr SUV AWD (2.5L 4cyl gas/electric hybrid CVT)",
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "engine": "2.5L 4Cyl regular unleaded",
+    "year": 2021,
+    "mileage": 45077,
+    "price": 29800,
+    "priceBasis": "listing",
+    "dealer": "Bmvw",
+    "dealerId": "d_9a1299f922cbf553",
+    "distanceMi": 15,
+    "state": "GA",
+    "city": "Union City",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Silver",
+    "interiorColor": "Black",
+    "vin": "2T3D6RFV7MW011957",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://bmvw.com/vdp/24516838/Used-2021-Toyota-RAV4-Hybrid-Limited-AWD-Natl-for-sale-in-Union-City-GA-30291",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=2T3D6RFV7MW011957&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/2T3D6RFV7MW011957-1.jpg",
+    "photoCount": 3,
+    "baseMsrp": 37430,
+    "squishVin": "2T3D6RFVMW",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": true,
+    "gone": true,
+    "firstSeen": "2026-11-30",
+    "lastSeen": "2026-12-01",
+    "listedDays": 4,
+    "priceHistory": [
+      {
+        "date": "2026-11-30",
+        "price": 29800
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "hybrid",
+    "powertrainConfidence": 0.955,
+    "powertrainVerifiedBy": "vin",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Canada",
+    "plantSource": "vin1",
+    "trimConfidence": 0.772,
+    "trimVerifiedBy": "search",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-01",
+    "trimSearch": "Limited",
+    "powertrainSearch": "hybrid",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "Limited",
+        "powertrain": "hybrid",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "exitReason": "unseen"
+  },
+  {
     "id": "api-2t3d6rfv7mw017953",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -791,7 +900,7 @@
     "oneOwner": false,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-09-21",
     "lastSeen": "2026-10-19",
     "listedDays": 35,
@@ -829,16 +938,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29815,
-      "expected": 29338,
+      "marketValue": 29272,
+      "expected": 28803,
       "adjustments": {
         "owners": -0.015,
         "distance": -29.7
       },
-      "dealDelta": 477,
-      "dealPct": 0.0163,
+      "dealDelta": 1012,
+      "dealPct": 0.0351,
       "rating": "fair",
-      "dealScore": 0.5,
+      "dealScore": 0.083,
       "basis": "cohort",
       "cohortN": 12,
       "confidence": 1.0,
@@ -852,7 +961,8 @@
           "drops": 3
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-09-21",
     "trimSite": "Limited",
@@ -870,7 +980,8 @@
         "price": 33488
       }
     ],
-    "stock": "Retail"
+    "stock": "Retail",
+    "exitReason": "out-of-scope"
   },
   {
     "id": "api-2t3e6rfv0mw010332",
@@ -959,29 +1070,30 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33066,
-      "expected": 33396,
+      "marketValue": 31918,
+      "expected": 32237,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -3402,
-      "dealPct": -0.1019,
-      "rating": "great",
-      "dealScore": 1.0,
+      "dealDelta": -2243,
+      "dealPct": -0.0696,
+      "rating": "good",
+      "dealScore": 0.963,
       "basis": "cohort",
-      "cohortN": 30,
+      "cohortN": 27,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 29,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 27,
         "priceDrop": {
           "total": 4465,
           "pct": -0.1296,
           "drops": 6
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "sellerType": "independent",
     "searchedAt": "2026-07-13",
@@ -1113,31 +1225,32 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 34590,
-      "expected": 32459,
+      "marketValue": 33455,
+      "expected": 31393,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "distance": -55.35
       },
-      "dealDelta": 1430,
-      "dealPct": 0.044,
-      "rating": "fair",
-      "dealScore": 0.267,
+      "dealDelta": 2496,
+      "dealPct": 0.0795,
+      "rating": "high",
+      "dealScore": 0.259,
       "basis": "cohort",
-      "cohortN": 30,
+      "cohortN": 27,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 33,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 27,
         "priceDrop": {
           "total": 1111,
           "pct": -0.0317,
           "drops": 2
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "trimSite": "XSE",
     "powertrainSite": "hybrid",
@@ -1248,7 +1361,9 @@
       "basis": "not-ready"
     },
     "searchedAt": "2026-09-28",
-    "exitReason": "unseen"
+    "exitReason": "unseen",
+    "trimVinPatternLast": "XSE",
+    "trimVinPatternSince": "2026-10-26"
   },
   {
     "id": "api-2t3e6rfv0mw020259",
@@ -1291,7 +1406,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-12",
     "lastSeen": "2026-10-19",
     "listedDays": 8,
@@ -1319,7 +1434,10 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-10-12"
+    "searchedAt": "2026-10-12",
+    "exitReason": "out-of-scope",
+    "trimVinPatternLast": "XSE",
+    "trimVinPatternSince": "2026-10-26"
   },
   {
     "id": "api-2t3e6rfv0mw024344",
@@ -1392,30 +1510,31 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28739,
-      "expected": 28259,
+      "marketValue": 27555,
+      "expected": 27093,
       "adjustments": {
         "owners": -0.015,
         "distance": -49.050000000000004
       },
-      "dealDelta": -278,
-      "dealPct": -0.0098,
+      "dealDelta": 888,
+      "dealPct": 0.0328,
       "rating": "fair",
-      "dealScore": 0.633,
+      "dealScore": 0.481,
       "basis": "cohort",
-      "cohortN": 30,
+      "cohortN": 27,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 36,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 27,
         "priceDrop": {
           "total": 1070,
           "pct": -0.0368,
           "drops": 1
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-08-10",
     "trimSite": "XSE",
@@ -1515,24 +1634,25 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29921,
-      "expected": 29853,
+      "marketValue": 28747,
+      "expected": 28680,
       "adjustments": {
         "distance": -67.05
       },
-      "dealDelta": 1046,
-      "dealPct": 0.035,
-      "rating": "fair",
-      "dealScore": 0.433,
+      "dealDelta": 2219,
+      "dealPct": 0.0774,
+      "rating": "high",
+      "dealScore": 0.259,
       "basis": "cohort",
-      "cohortN": 30,
+      "cohortN": 27,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 6,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 27,
         "negotiability": "low"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSearch": "XSE",
@@ -1656,31 +1776,32 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30104,
-      "expected": 30678,
+      "marketValue": 28931,
+      "expected": 29483,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01,
         "distance": -27.45
       },
-      "dealDelta": -728,
-      "dealPct": -0.0237,
+      "dealDelta": 467,
+      "dealPct": 0.0159,
       "rating": "fair",
-      "dealScore": 0.833,
+      "dealScore": 0.556,
       "basis": "cohort",
-      "cohortN": 30,
+      "cohortN": 27,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 19,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 27,
         "priceDrop": {
           "total": 317,
           "pct": -0.0105,
           "drops": 1
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-08-17",
     "trimSite": "XSE",
@@ -1755,7 +1876,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-12",
     "lastSeen": "2026-10-19",
     "listedDays": 12,
@@ -1785,30 +1906,31 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 35056,
-      "expected": 35757,
+      "marketValue": 33925,
+      "expected": 34604,
       "adjustments": {
         "oneOwner": 0.01,
         "franchise": 0.01
       },
-      "dealDelta": -370,
-      "dealPct": -0.0104,
+      "dealDelta": 783,
+      "dealPct": 0.0226,
       "rating": "fair",
-      "dealScore": 0.733,
+      "dealScore": 0.481,
       "basis": "cohort",
-      "cohortN": 30,
+      "cohortN": 27,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 12,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 27,
         "priceDrop": {
           "total": 100,
           "pct": -0.0028,
           "drops": 1
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-10-12",
     "trimSite": "XSE",
@@ -1839,7 +1961,8 @@
     ],
     "stock": "Engine",
     "trimSearch": "XSE",
-    "powertrainSearch": "hybrid"
+    "powertrainSearch": "hybrid",
+    "exitReason": "out-of-scope"
   },
   {
     "id": "api-2t3e6rfv2mw017184",
@@ -1882,7 +2005,7 @@
     "oneOwner": false,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-19",
     "lastSeen": "2026-10-19",
     "listedDays": 3,
@@ -1908,25 +2031,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30255,
-      "expected": 29763,
+      "marketValue": 29084,
+      "expected": 28609,
       "adjustments": {
         "owners": -0.015,
         "distance": -38.25
       },
-      "dealDelta": -567,
-      "dealPct": -0.019,
+      "dealDelta": 587,
+      "dealPct": 0.0205,
       "rating": "fair",
-      "dealScore": 0.8,
+      "dealScore": 0.519,
       "basis": "cohort",
-      "cohortN": 30,
+      "cohortN": 27,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 3,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 27,
         "negotiability": "low"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-10-19",
     "trimSite": "XSE",
@@ -1943,7 +2067,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "out-of-scope"
   },
   {
     "id": "api-2t3e6rfv3mw007733",
@@ -2004,30 +2129,31 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30003,
-      "expected": 29507,
+      "marketValue": 28830,
+      "expected": 28351,
       "adjustments": {
         "owners": -0.015,
         "distance": -46.35
       },
-      "dealDelta": 1080,
-      "dealPct": 0.0366,
-      "rating": "fair",
-      "dealScore": 0.367,
+      "dealDelta": 2236,
+      "dealPct": 0.0789,
+      "rating": "high",
+      "dealScore": 0.259,
       "basis": "cohort",
-      "cohortN": 30,
+      "cohortN": 27,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 6,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 27,
         "priceDrop": {
           "total": 595,
           "pct": -0.0191,
           "drops": 1
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSearch": "XSE",
@@ -2124,26 +2250,27 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28869,
-      "expected": 29403,
+      "marketValue": 27687,
+      "expected": 28196,
       "adjustments": {
         "oneOwner": 0.01,
         "franchise": 0.01,
         "distance": -44.1
       },
-      "dealDelta": 186,
-      "dealPct": 0.0063,
+      "dealDelta": 1393,
+      "dealPct": 0.0494,
       "rating": "fair",
-      "dealScore": 0.567,
+      "dealScore": 0.407,
       "basis": "cohort",
-      "cohortN": 30,
+      "cohortN": 27,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 3,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 27,
         "negotiability": "low"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSearch": "XSE",
@@ -2245,25 +2372,26 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29669,
-      "expected": 29178,
+      "marketValue": 28492,
+      "expected": 28020,
       "adjustments": {
         "owners": -0.015,
         "distance": -45.45
       },
-      "dealDelta": 772,
-      "dealPct": 0.0265,
-      "rating": "fair",
-      "dealScore": 0.5,
+      "dealDelta": 1930,
+      "dealPct": 0.0689,
+      "rating": "high",
+      "dealScore": 0.259,
       "basis": "cohort",
-      "cohortN": 30,
+      "cohortN": 27,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 15,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 27,
         "negotiability": "medium"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSite": "XSE",
@@ -2369,31 +2497,32 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32939,
-      "expected": 33554,
+      "marketValue": 31790,
+      "expected": 32382,
       "adjustments": {
         "oneOwner": 0.01,
         "franchise": 0.01,
         "distance": -43.65
       },
-      "dealDelta": 657,
-      "dealPct": 0.0196,
-      "rating": "fair",
-      "dealScore": 0.533,
+      "dealDelta": 1829,
+      "dealPct": 0.0565,
+      "rating": "high",
+      "dealScore": 0.259,
       "basis": "cohort",
-      "cohortN": 30,
+      "cohortN": 27,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 9,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 27,
         "priceDrop": {
           "total": 411,
           "pct": -0.0119,
           "drops": 1
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "trimSearch": "XSE",
     "powertrainSearch": "hybrid",
@@ -2468,7 +2597,7 @@
     "oneOwner": false,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-08-31",
     "lastSeen": "2026-10-19",
     "listedDays": 52,
@@ -2518,29 +2647,30 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30357,
-      "expected": 29902,
+      "marketValue": 29187,
+      "expected": 28749,
       "adjustments": {
         "owners": -0.015
       },
-      "dealDelta": -347,
-      "dealPct": -0.0116,
+      "dealDelta": 806,
+      "dealPct": 0.028,
       "rating": "fair",
-      "dealScore": 0.667,
+      "dealScore": 0.481,
       "basis": "cohort",
-      "cohortN": 30,
+      "cohortN": 27,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 52,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 27,
         "priceDrop": {
           "total": 941,
           "pct": -0.0309,
           "drops": 5
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-09-07",
     "trimSite": "XSE",
@@ -2558,7 +2688,8 @@
         "price": null
       }
     ],
-    "stock": "K1170"
+    "stock": "K1170",
+    "exitReason": "out-of-scope"
   },
   {
     "id": "api-2t3e6rfv8mw009851",
@@ -2615,25 +2746,26 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 31743,
-      "expected": 32001,
+      "marketValue": 30584,
+      "expected": 30830,
       "adjustments": {
         "oneOwner": 0.01,
         "distance": -59.85
       },
-      "dealDelta": -502,
-      "dealPct": -0.0157,
+      "dealDelta": 669,
+      "dealPct": 0.0217,
       "rating": "fair",
-      "dealScore": 0.767,
+      "dealScore": 0.481,
       "basis": "cohort",
-      "cohortN": 30,
+      "cohortN": 27,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 41,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 27,
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSite": "XSE",
@@ -2753,7 +2885,9 @@
       "basis": "not-ready"
     },
     "searchedAt": "2026-08-24",
-    "exitReason": "unseen"
+    "exitReason": "unseen",
+    "trimVinPatternLast": "XSE",
+    "trimVinPatternSince": "2026-10-26"
   },
   {
     "id": "api-2t3e6rfvxmw029096",
@@ -2826,30 +2960,31 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 31531,
-      "expected": 30542,
+      "marketValue": 30370,
+      "expected": 29416,
       "adjustments": {
         "owners": -0.03,
         "distance": -43.2
       },
-      "dealDelta": -1042,
-      "dealPct": -0.0341,
+      "dealDelta": 84,
+      "dealPct": 0.0029,
       "rating": "fair",
-      "dealScore": 0.933,
+      "dealScore": 0.704,
       "basis": "cohort",
-      "cohortN": 30,
+      "cohortN": 27,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 36,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 27,
         "priceDrop": {
           "total": 200,
           "pct": -0.0067,
           "drops": 3
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSite": "XSE",
@@ -2974,24 +3109,25 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20959,
-      "expected": 21168,
+      "marketValue": 22275,
+      "expected": 22498,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 2832,
-      "dealPct": 0.1338,
-      "rating": "overpriced",
-      "dealScore": 0.294,
+      "dealDelta": 1502,
+      "dealPct": 0.0668,
+      "rating": "high",
+      "dealScore": 0.375,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 16,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 22,
-        "cohortMedianDaysListed": 22,
+        "cohortMedianDaysListed": 25,
         "negotiability": "medium"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-09-07",
     "trimSite": "LE",
@@ -3053,7 +3189,7 @@
     "oneOwner": true,
     "usageType": "Commercial Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-09-21",
     "lastSeen": "2026-10-19",
     "listedDays": 28,
@@ -3083,24 +3219,25 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21487,
-      "expected": 21702,
+      "marketValue": 22659,
+      "expected": 22885,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 8298,
-      "dealPct": 0.3824,
+      "dealDelta": 7115,
+      "dealPct": 0.3109,
       "rating": "overpriced",
-      "dealScore": 0.118,
+      "dealScore": 0.188,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 16,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 28,
-        "cohortMedianDaysListed": 22,
+        "cohortMedianDaysListed": 25,
         "negotiability": "medium"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-09-21",
     "trimSite": "LE",
@@ -3131,7 +3268,8 @@
     ],
     "stock": "116847",
     "trimSearch": "LE",
-    "powertrainSearch": "hybrid"
+    "powertrainSearch": "hybrid",
+    "exitReason": "unseen"
   },
   {
     "id": "api-2t3r6rfv1mw016335",
@@ -3192,32 +3330,33 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26414,
-      "expected": 25086,
+      "marketValue": 25641,
+      "expected": 24352,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "franchise": 0.01,
         "distance": -7.2
       },
-      "dealDelta": 2713,
-      "dealPct": 0.1082,
+      "dealDelta": 3447,
+      "dealPct": 0.1416,
       "rating": "overpriced",
-      "dealScore": 0.139,
+      "dealScore": 0.143,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 32,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
           "total": 799,
           "pct": -0.0279,
           "drops": 1
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSite": "XLE",
@@ -3304,25 +3443,26 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 22035,
-      "expected": 21639,
+      "marketValue": 21428,
+      "expected": 21041,
       "adjustments": {
         "owners": -0.015,
         "distance": -65.25
       },
-      "dealDelta": -649,
-      "dealPct": -0.03,
+      "dealDelta": -51,
+      "dealPct": -0.0024,
       "rating": "fair",
-      "dealScore": 0.778,
+      "dealScore": 0.643,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 30,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "negotiability": "medium"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSite": "XLE",
@@ -3377,6 +3517,139 @@
     "plantCity": "Woodstock",
     "plantSource": "vpic",
     "urlOrigin": "stored",
+    "exitReason": "unseen"
+  },
+  {
+    "id": "api-2t3r6rfv9mw018981",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "XLE",
+    "trimFeed": "XLE",
+    "powertrain": "hybrid",
+    "powertrainFeed": "hybrid",
+    "fuel": "Hybrid",
+    "series": "XLE 4dr SUV AWD (2.5L 4cyl gas/electric hybrid CVT)",
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "engine": "2.5L 4Cyl regular unleaded",
+    "year": 2021,
+    "mileage": 71317,
+    "price": 25000,
+    "priceBasis": "listing",
+    "dealer": "Atlanta Toyota",
+    "dealerId": "d_a79f69217fa4c5df",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Duluth",
+    "cpo": "unknown",
+    "cpoFeed": true,
+    "exteriorColor": "Blue",
+    "interiorColor": "Gray",
+    "vin": "2T3R6RFV9MW018981",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. CPO per source. Relisted; back in feed. Relisted; back in feed.",
+    "url": "https://www.autolist.com/toyota-rav4+hybrid#vin=2T3R6RFV9MW018981",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=2T3R6RFV9MW018981&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/2T3R6RFV9MW018981-1.jpg",
+    "photoCount": 34,
+    "baseMsrp": 30195,
+    "squishVin": "2T3R6RFVMW",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": false,
+    "gone": true,
+    "firstSeen": "2026-10-26",
+    "lastSeen": "2026-12-15",
+    "listedDays": 66,
+    "priceHistory": [
+      {
+        "date": "2026-10-26",
+        "price": 27980
+      },
+      {
+        "date": "2026-11-09",
+        "price": 27000
+      },
+      {
+        "date": "2026-11-30",
+        "price": 25800
+      },
+      {
+        "date": "2026-12-15",
+        "price": 25000
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "hybrid",
+    "powertrainConfidence": 0.984,
+    "powertrainVerifiedBy": "vin",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Canada",
+    "plantSource": "vin1",
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 27512,
+      "expected": 28062,
+      "adjustments": {
+        "cpo": 0.01,
+        "franchise": 0.01
+      },
+      "dealDelta": -3062,
+      "dealPct": -0.1091,
+      "rating": "great",
+      "dealScore": 0.952,
+      "basis": "cohort",
+      "cohortN": 42,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 66,
+        "cohortMedianDaysListed": 26,
+        "priceDrop": {
+          "total": 2980,
+          "pct": -0.1065,
+          "drops": 3
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-08",
+    "trimSearch": "XLE",
+    "powertrainSearch": "hybrid",
+    "verifyLog": [
+      {
+        "date": "2026-10-26",
+        "how": "search",
+        "tier": "search",
+        "host": "penskeautomotive.com",
+        "trim": "XLE",
+        "powertrain": "hybrid",
+        "strength": "snippet",
+        "mileage": null,
+        "price": 29074
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "XLE",
+        "powertrain": "hybrid",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
     "exitReason": "unseen"
   },
   {
@@ -3446,25 +3719,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32828,
-      "expected": 33107,
+      "marketValue": 31814,
+      "expected": 32083,
       "adjustments": {
         "oneOwner": 0.01,
         "distance": -49.050000000000004
       },
-      "dealDelta": -216,
-      "dealPct": -0.0065,
+      "dealDelta": 808,
+      "dealPct": 0.0252,
       "rating": "fair",
-      "dealScore": 0.722,
+      "dealScore": 0.357,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 13,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "negotiability": "low"
-      }
+      },
+      "trust": "verified"
     },
     "trimSite": "XLE",
     "powertrainSite": "hybrid",
@@ -3497,41 +3771,41 @@
     "trimFeed": "XLE",
     "powertrain": "hybrid",
     "powertrainFeed": "hybrid",
-    "fuel": null,
-    "series": null,
+    "fuel": "Gasoline",
+    "series": "XLE 4dr SUV AWD (2.5L 4cyl gas/electric hybrid CVT)",
     "transmission": "Automatic",
     "drivetrain": "AWD",
-    "engine": "2.5L 4-Cylinder Atkinson Cycle",
+    "engine": "2.5L 4Cyl regular unleaded",
     "year": 2021,
     "mileage": 118010,
     "price": 25000,
     "priceBasis": "listing",
-    "dealer": "1st choice automotive corp",
+    "dealer": "1st Choice Automotive Corp.",
     "dealerId": "d_d4863cdd75186cf4",
-    "distanceMi": 16,
+    "distanceMi": 12,
     "state": "GA",
     "city": "Smyrna",
     "cpo": "none",
     "cpoFeed": false,
     "exteriorColor": "Black",
-    "interiorColor": null,
+    "interiorColor": "Gray",
     "vin": "2T3RWRFV2MW128125",
     "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
     "url": "https://1stchoiceautosga.com/vdp/24311262/Used-2021-Toyota-RAV4-Hybrid-XLE-AWD-Natl-for-sale-in-Smyrna-GA-30080",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=2T3RWRFV2MW128125&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/2T3RWRFV2MW128125-1.jpg",
     "photoCount": 1,
-    "baseMsrp": null,
+    "baseMsrp": 30195,
     "squishVin": "2T3RWRFVMW",
-    "accidentCount": null,
-    "ownerCount": null,
-    "oneOwner": null,
-    "usageType": null,
+    "accidentCount": 1,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-19",
-    "lastSeen": "2026-10-19",
-    "listedDays": 16,
+    "lastSeen": "2026-11-02",
+    "listedDays": 30,
     "priceHistory": [
       {
         "date": "2026-10-19",
@@ -3556,7 +3830,8 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-10-19"
+    "searchedAt": "2026-11-02",
+    "exitReason": "unseen"
   },
   {
     "id": "api-2t3rwrfv4mw126747",
@@ -3625,27 +3900,28 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28855,
-      "expected": 27351,
+      "marketValue": 27991,
+      "expected": 26530,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "franchise": 0.01,
         "distance": -61.65
       },
-      "dealDelta": 1674,
-      "dealPct": 0.0612,
+      "dealDelta": 2495,
+      "dealPct": 0.0941,
       "rating": "high",
-      "dealScore": 0.333,
+      "dealScore": 0.19,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 16,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "negotiability": "medium"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-08-24",
     "trimSite": "XLE",
@@ -3689,18 +3965,18 @@
     "trimFeed": "XLE Premium",
     "powertrain": "hybrid",
     "powertrainFeed": "hybrid",
-    "fuel": "Gasoline",
+    "fuel": "Hybrid",
     "series": "XLE Premium 4dr SUV AWD (2.5L 4cyl gas/electric hybrid CVT)",
     "transmission": "Automatic",
     "drivetrain": "AWD",
     "engine": "2.5L 4Cyl Gasoline",
     "year": 2021,
     "mileage": 62803,
-    "price": 33899,
+    "price": 26705,
     "priceBasis": "listing",
     "dealer": "Group 1 Honda Stone Mountain",
     "dealerId": "d_acf550b298851e2f",
-    "distanceMi": 19,
+    "distanceMi": 21,
     "state": "GA",
     "city": "Snellville",
     "cpo": "none",
@@ -3712,7 +3988,7 @@
     "url": "https://www.group1hondastonemountain.com/inventory/used-2021-toyota-rav4-hybrid-xle-premium-awd-sport-utility-4t3b6rfv0mu020958/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=4T3B6RFV0MU020958&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/4T3B6RFV0MU020958-1.jpg",
-    "photoCount": 1,
+    "photoCount": 35,
     "baseMsrp": 32900,
     "squishVin": "4T3B6RFVMU",
     "accidentCount": 1,
@@ -3720,14 +3996,46 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-19",
-    "lastSeen": "2026-10-19",
-    "listedDays": 5,
+    "lastSeen": "2026-12-15",
+    "listedDays": 63,
     "priceHistory": [
       {
         "date": "2026-10-19",
         "price": 33899
+      },
+      {
+        "date": "2026-10-26",
+        "price": 32998
+      },
+      {
+        "date": "2026-11-02",
+        "price": 31789
+      },
+      {
+        "date": "2026-11-09",
+        "price": 31063
+      },
+      {
+        "date": "2026-11-16",
+        "price": 30609
+      },
+      {
+        "date": "2026-11-23",
+        "price": 29206
+      },
+      {
+        "date": "2026-11-30",
+        "price": 28558
+      },
+      {
+        "date": "2026-12-07",
+        "price": 27578
+      },
+      {
+        "date": "2026-12-15",
+        "price": 26705
       }
     ],
     "sellerType": "independent",
@@ -3746,25 +4054,31 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 31926,
-      "expected": 30011,
+      "marketValue": 30171,
+      "expected": 28361,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 3888,
-      "dealPct": 0.1296,
-      "rating": "overpriced",
-      "dealScore": 0.091,
+      "dealDelta": -1656,
+      "dealPct": -0.0584,
+      "rating": "good",
+      "dealScore": 0.917,
       "basis": "cohort",
-      "cohortN": 22,
+      "cohortN": 24,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 5,
+        "listedDays": 63,
         "cohortMedianDaysListed": 16,
-        "negotiability": "low"
-      }
+        "priceDrop": {
+          "total": 7194,
+          "pct": -0.2122,
+          "drops": 8
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-10-19",
     "trimSite": "XLE Premium",
@@ -3782,7 +4096,123 @@
         "price": null
       }
     ],
-    "stock": "MU020958"
+    "stock": "MU020958",
+    "exitReason": "unseen"
+  },
+  {
+    "id": "api-4t3b6rfv1mu017602",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "XLE Premium",
+    "trimFeed": "XLE Premium",
+    "powertrain": "hybrid",
+    "powertrainFeed": "hybrid",
+    "fuel": "Hybrid",
+    "series": "XLE Premium 4dr SUV AWD (2.5L 4cyl gas/electric hybrid CVT)",
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "engine": "2.5L 4Cyl regular unleaded",
+    "year": 2021,
+    "mileage": 78054,
+    "price": 28488,
+    "priceBasis": "listing",
+    "dealer": "Marietta Toyota",
+    "dealerId": "d_5fb33d85d7405219",
+    "distanceMi": 12,
+    "state": "GA",
+    "city": "Marietta",
+    "cpo": "manufacturer",
+    "cpoFeed": true,
+    "exteriorColor": "Ruby Flare Pearl",
+    "interiorColor": "Gray",
+    "vin": "4T3B6RFV1MU017602",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. CPO per source.",
+    "url": "https://www.mariettatoyota.com/vehicle/Used/2021/Toyota/RAV4-Hybrid/4T3B6RFV1MU017602/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=4T3B6RFV1MU017602&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/4T3B6RFV1MU017602-1.jpg",
+    "photoCount": 4,
+    "baseMsrp": 32900,
+    "squishVin": "4T3B6RFVMU",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": true,
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15",
+    "listedDays": 11,
+    "priceHistory": [
+      {
+        "date": "2026-12-15",
+        "price": 28488
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "hybrid",
+    "powertrainConfidence": 0.987,
+    "powertrainVerifiedBy": "site",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "United States",
+    "plantSource": "vin1",
+    "trimConfidence": 0.935,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 28533,
+      "expected": 29959,
+      "adjustments": {
+        "oneOwner": 0.01,
+        "cpo": 0.03,
+        "franchise": 0.01
+      },
+      "dealDelta": -1471,
+      "dealPct": -0.0491,
+      "rating": "fair",
+      "dealScore": 0.875,
+      "basis": "cohort",
+      "cohortN": 24,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 11,
+        "cohortMedianDaysListed": 16,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "trimSite": "XLE Premium",
+    "powertrainSite": "hybrid",
+    "cpoSite": "manufacturer",
+    "verifyLog": [
+      {
+        "date": "2026-12-15",
+        "how": "stored",
+        "tier": "site",
+        "host": "mariettatoyota.com",
+        "trim": "XLE Premium",
+        "powertrain": "hybrid",
+        "strength": "jsonld",
+        "mileage": 77407,
+        "price": 28488
+      }
+    ],
+    "urlOrigin": "stored",
+    "options": [
+      "Adaptive Cruise",
+      "Blind Spot Monitor",
+      "Heated Seats",
+      "Moonroof",
+      "Power Liftgate",
+      "Roof Rails"
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-4t3b6rfv2mu024672",
@@ -3825,7 +4255,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-09-28",
     "lastSeen": "2026-10-19",
     "listedDays": 28,
@@ -3859,18 +4289,18 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32947,
-      "expected": 33605,
+      "marketValue": 31227,
+      "expected": 31852,
       "adjustments": {
         "oneOwner": 0.01,
         "franchise": 0.01
       },
-      "dealDelta": 3769,
-      "dealPct": 0.1121,
+      "dealDelta": 5522,
+      "dealPct": 0.1734,
       "rating": "overpriced",
-      "dealScore": 0.182,
+      "dealScore": 0.042,
       "basis": "cohort",
-      "cohortN": 22,
+      "cohortN": 24,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
@@ -3882,7 +4312,8 @@
           "drops": 2
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-09-28",
     "trimSite": "XLE Premium",
@@ -3899,7 +4330,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "out-of-scope"
   },
   {
     "id": "api-4t3b6rfv2mu043027",
@@ -3964,25 +4396,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 35948,
-      "expected": 36271,
+      "marketValue": 34334,
+      "expected": 34641,
       "adjustments": {
         "franchise": 0.01,
         "distance": -36.45
       },
-      "dealDelta": -2892,
-      "dealPct": -0.0797,
-      "rating": "good",
-      "dealScore": 0.955,
+      "dealDelta": -1262,
+      "dealPct": -0.0364,
+      "rating": "fair",
+      "dealScore": 0.833,
       "basis": "cohort",
-      "cohortN": 22,
+      "cohortN": 24,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 27,
         "cohortMedianDaysListed": 16,
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "trimSite": "XLE Premium",
     "powertrainSite": "hybrid",
@@ -4072,7 +4505,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-09-28",
     "lastSeen": "2026-10-19",
     "listedDays": 25,
@@ -4106,31 +4539,32 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28605,
-      "expected": 26850,
+      "marketValue": 27750,
+      "expected": 26046,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "distance": -39.15
       },
-      "dealDelta": 3641,
-      "dealPct": 0.1356,
+      "dealDelta": 4445,
+      "dealPct": 0.1707,
       "rating": "overpriced",
-      "dealScore": 0.111,
+      "dealScore": 0.071,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 25,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
           "total": 1678,
           "pct": -0.0522,
           "drops": 2
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-09-28",
     "trimSite": "XLE",
@@ -4148,7 +4582,8 @@
         "price": null
       }
     ],
-    "stock": "VB006676A"
+    "stock": "VB006676A",
+    "exitReason": "out-of-scope"
   },
   {
     "id": "api-4t3b6rfv5mu064440",
@@ -4191,7 +4626,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-05",
     "lastSeen": "2026-10-19",
     "listedDays": 16,
@@ -4217,26 +4652,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29583,
-      "expected": 30125,
+      "marketValue": 27746,
+      "expected": 28251,
       "adjustments": {
         "oneOwner": 0.01,
         "franchise": 0.01,
         "distance": -50.4
       },
-      "dealDelta": 3773,
-      "dealPct": 0.1253,
+      "dealDelta": 5647,
+      "dealPct": 0.1999,
       "rating": "overpriced",
-      "dealScore": 0.136,
+      "dealScore": 0.042,
       "basis": "cohort",
-      "cohortN": 22,
+      "cohortN": 24,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 16,
         "cohortMedianDaysListed": 16,
         "negotiability": "medium"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-10-12",
     "trimSite": "XLE Premium",
@@ -4254,7 +4690,8 @@
         "price": null
       }
     ],
-    "stock": "value"
+    "stock": "value",
+    "exitReason": "out-of-scope"
   },
   {
     "id": "api-4t3b6rfv6mu030328",
@@ -4291,7 +4728,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-06-19",
     "lastSeen": "2026-10-19",
     "listedDays": 71,
@@ -4351,25 +4788,26 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32686,
-      "expected": 32976,
+      "marketValue": 30957,
+      "expected": 31230,
       "adjustments": {
         "oneOwner": 0.01,
         "distance": -36.45
       },
-      "dealDelta": -283,
-      "dealPct": -0.0086,
+      "dealDelta": 1463,
+      "dealPct": 0.0468,
       "rating": "fair",
-      "dealScore": 0.545,
+      "dealScore": 0.375,
       "basis": "cohort",
-      "cohortN": 22,
+      "cohortN": 24,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 71,
         "cohortMedianDaysListed": 16,
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSite": "XLE Premium",
@@ -4412,7 +4850,8 @@
     "plantCountry": "United States (Usa)",
     "plantCity": "Georgetown",
     "plantSource": "vpic",
-    "urlOrigin": "stored"
+    "urlOrigin": "stored",
+    "exitReason": "out-of-scope"
   },
   {
     "id": "api-4t3b6rfv6mu055732",
@@ -4489,19 +4928,19 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32849,
-      "expected": 34492,
+      "marketValue": 31126,
+      "expected": 32683,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.03,
         "franchise": 0.01
       },
-      "dealDelta": -1366,
-      "dealPct": -0.0396,
+      "dealDelta": 443,
+      "dealPct": 0.0136,
       "rating": "fair",
-      "dealScore": 0.773,
+      "dealScore": 0.5,
       "basis": "cohort",
-      "cohortN": 22,
+      "cohortN": 24,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
@@ -4513,7 +4952,8 @@
           "drops": 2
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "trimSite": "XLE Premium",
     "powertrainSite": "hybrid",
@@ -4612,29 +5052,30 @@
     "trimConflict": true,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24307,
-      "expected": 24550,
+      "marketValue": 23614,
+      "expected": 23850,
       "adjustments": {
         "franchise": 0.01
       },
-      "dealDelta": 1175,
-      "dealPct": 0.0479,
-      "rating": "fair",
-      "dealScore": 0.389,
+      "dealDelta": 1875,
+      "dealPct": 0.0786,
+      "rating": "high",
+      "dealScore": 0.286,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 0,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
           "total": 875,
           "pct": -0.0329,
           "drops": 3
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSearch": "XLE",
@@ -4717,7 +5158,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-19",
     "lastSeen": "2026-10-19",
     "listedDays": 1,
@@ -4743,26 +5184,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24135,
-      "expected": 24616,
+      "marketValue": 22106,
+      "expected": 22546,
       "adjustments": {
         "oneOwner": 0.01,
         "franchise": 0.01,
         "distance": -1.8
       },
-      "dealDelta": 1078,
-      "dealPct": 0.0438,
-      "rating": "fair",
-      "dealScore": 0.273,
+      "dealDelta": 3148,
+      "dealPct": 0.1396,
+      "rating": "overpriced",
+      "dealScore": 0.125,
       "basis": "cohort",
-      "cohortN": 22,
+      "cohortN": 24,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 1,
         "cohortMedianDaysListed": 16,
         "negotiability": "low"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-10-19",
     "trimSite": "XLE Premium",
@@ -4792,7 +5234,8 @@
       }
     ],
     "trimSearch": "XLE Premium",
-    "powertrainSearch": "hybrid"
+    "powertrainSearch": "hybrid",
+    "exitReason": "out-of-scope"
   },
   {
     "id": "api-4t3b6rfvxmu029053",
@@ -4861,19 +5304,19 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30937,
-      "expected": 31512,
+      "marketValue": 29147,
+      "expected": 29686,
       "adjustments": {
         "oneOwner": 0.01,
         "franchise": 0.01,
         "distance": -43.65
       },
-      "dealDelta": -1604,
-      "dealPct": -0.0509,
-      "rating": "good",
-      "dealScore": 0.818,
+      "dealDelta": 222,
+      "dealPct": 0.0075,
+      "rating": "fair",
+      "dealScore": 0.542,
       "basis": "cohort",
-      "cohortN": 22,
+      "cohortN": 24,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
@@ -4885,7 +5328,8 @@
           "drops": 1
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "sellerType": "franchise",
     "searchedAt": "2026-07-13",
@@ -4968,19 +5412,19 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32523,
-      "expected": 33168,
+      "marketValue": 30789,
+      "expected": 31399,
       "adjustments": {
         "oneOwner": 0.01,
         "franchise": 0.01,
         "distance": -4.95
       },
-      "dealDelta": -1178,
-      "dealPct": -0.0355,
+      "dealDelta": 591,
+      "dealPct": 0.0188,
       "rating": "fair",
-      "dealScore": 0.682,
+      "dealScore": 0.5,
       "basis": "cohort",
-      "cohortN": 22,
+      "cohortN": 24,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
@@ -4992,7 +5436,8 @@
           "drops": 1
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSite": "XLE Premium",
@@ -5047,6 +5492,147 @@
     "urlOrigin": "stored"
   },
   {
+    "id": "api-4t3b6rfvxmu035161",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "XLE Premium",
+    "trimFeed": "XLE Premium",
+    "powertrain": "hybrid",
+    "powertrainFeed": "hybrid",
+    "fuel": "Hybrid",
+    "series": "XLE Premium 4dr SUV AWD (2.5L 4cyl gas/electric hybrid CVT)",
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "engine": "2.5L 4Cyl regular unleaded",
+    "year": 2021,
+    "mileage": 100559,
+    "price": 24189,
+    "priceBasis": "listing",
+    "dealer": "Group 1 Toyota Stone Mountain",
+    "dealerId": "d_4c06ac788946f6e5",
+    "distanceMi": 19,
+    "state": "GA",
+    "city": "Lilburn",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Gray",
+    "interiorColor": "Black",
+    "vin": "4T3B6RFVXMU035161",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "http://www.group1auto.com/inventory/used-2021-toyota-rav4-hybrid-xle-premium-awd-sport-utility-4t3b6rfvxmu035161/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=4T3B6RFVXMU035161&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/4T3B6RFVXMU035161-1.jpg",
+    "photoCount": 37,
+    "baseMsrp": 32900,
+    "squishVin": "4T3B6RFVMU",
+    "accidentCount": 1,
+    "ownerCount": 3,
+    "oneOwner": false,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-09",
+    "lastSeen": "2026-12-28",
+    "listedDays": 61,
+    "priceHistory": [
+      {
+        "date": "2026-11-09",
+        "price": 28474
+      },
+      {
+        "date": "2026-11-16",
+        "price": 26315
+      },
+      {
+        "date": "2026-11-30",
+        "price": 25561
+      },
+      {
+        "date": "2026-12-07",
+        "price": 24830
+      },
+      {
+        "date": "2026-12-15",
+        "price": 24470
+      },
+      {
+        "date": "2026-12-28",
+        "price": 24189
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "hybrid",
+    "powertrainConfidence": 0.984,
+    "powertrainVerifiedBy": "vin",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "United States",
+    "plantSource": "vin1",
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 26115,
+      "expected": 23765,
+      "adjustments": {
+        "accidents": -0.07,
+        "owners": -0.03,
+        "franchise": 0.01
+      },
+      "dealDelta": 424,
+      "dealPct": 0.0179,
+      "rating": "fair",
+      "dealScore": 0.542,
+      "basis": "cohort",
+      "cohortN": 24,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 61,
+        "cohortMedianDaysListed": 16,
+        "priceDrop": {
+          "total": 4285,
+          "pct": -0.1505,
+          "drops": 5
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-09",
+    "trimSearch": "XLE Premium",
+    "powertrainSearch": "hybrid",
+    "verifyLog": [
+      {
+        "date": "2026-11-09",
+        "how": "search",
+        "tier": "search",
+        "host": "group1auto.com",
+        "trim": "XLE Premium",
+        "powertrain": "hybrid",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-09",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "XLE Premium",
+        "powertrain": "hybrid",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ]
+  },
+  {
     "id": "api-4t3b6rfvxmu057726",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -5087,7 +5673,7 @@
     "oneOwner": false,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-19",
     "lastSeen": "2026-10-19",
     "listedDays": 17,
@@ -5113,26 +5699,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23525,
-      "expected": 23360,
+      "marketValue": 21475,
+      "expected": 21320,
       "adjustments": {
         "owners": -0.015,
         "franchise": 0.01,
         "distance": -48.15
       },
-      "dealDelta": 158,
-      "dealPct": 0.0068,
-      "rating": "fair",
-      "dealScore": 0.5,
+      "dealDelta": 2198,
+      "dealPct": 0.1031,
+      "rating": "overpriced",
+      "dealScore": 0.208,
       "basis": "cohort",
-      "cohortN": 22,
+      "cohortN": 24,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 17,
         "cohortMedianDaysListed": 16,
         "negotiability": "medium"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-10-19",
     "trimSite": "XLE Premium",
@@ -5163,7 +5750,142 @@
     ],
     "stock": "Engine",
     "trimSearch": "XLE Premium",
-    "powertrainSearch": "hybrid"
+    "powertrainSearch": "hybrid",
+    "exitReason": "out-of-scope"
+  },
+  {
+    "id": "api-4t3d6rfv0mu061938",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Limited",
+    "trimFeed": "Limited",
+    "powertrain": "hybrid",
+    "powertrainFeed": "hybrid",
+    "fuel": "Hybrid",
+    "series": "Limited 4dr SUV AWD (2.5L 4cyl gas/electric hybrid CVT)",
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "engine": "2.5L 4Cyl regular unleaded",
+    "year": 2021,
+    "mileage": 72800,
+    "price": 30310,
+    "priceBasis": "listing",
+    "dealer": "Marietta Toyota",
+    "dealerId": "d_5fb33d85d7405219",
+    "distanceMi": 12,
+    "state": "GA",
+    "city": "Marietta",
+    "cpo": "manufacturer",
+    "cpoFeed": true,
+    "exteriorColor": "MAGNETIC GRAY MET.",
+    "interiorColor": "Black",
+    "vin": "4T3D6RFV0MU061938",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. CPO per source.",
+    "url": "https://mariettatoyota.com/vehicle/4T3D6RFV0MU061938/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=4T3D6RFV0MU061938&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/4T3D6RFV0MU061938-1.jpg",
+    "photoCount": 6,
+    "baseMsrp": 37430,
+    "squishVin": "4T3D6RFVMU",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": true,
+    "firstSeen": "2026-11-30",
+    "lastSeen": "2026-12-15",
+    "listedDays": 25,
+    "priceHistory": [
+      {
+        "date": "2026-11-30",
+        "price": 31208
+      },
+      {
+        "date": "2026-12-07",
+        "price": 30579
+      },
+      {
+        "date": "2026-12-15",
+        "price": 30310
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "hybrid",
+    "powertrainConfidence": 0.987,
+    "powertrainVerifiedBy": "site",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "United States",
+    "plantSource": "vin1",
+    "trimConfidence": 0.935,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 30326,
+      "expected": 31843,
+      "adjustments": {
+        "oneOwner": 0.01,
+        "cpo": 0.03,
+        "franchise": 0.01
+      },
+      "dealDelta": -1533,
+      "dealPct": -0.0481,
+      "rating": "fair",
+      "dealScore": 0.75,
+      "basis": "cohort",
+      "cohortN": 12,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 25,
+        "cohortMedianDaysListed": 17,
+        "priceDrop": {
+          "total": 898,
+          "pct": -0.0288,
+          "drops": 2
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
+    },
+    "trimSite": "Limited",
+    "powertrainSite": "hybrid",
+    "cpoSite": "manufacturer",
+    "verifyLog": [
+      {
+        "date": "2026-12-01",
+        "how": "constructed",
+        "tier": "site",
+        "host": "mariettatoyota.com",
+        "trim": "Limited",
+        "powertrain": "hybrid",
+        "strength": "jsonld",
+        "mileage": 72800,
+        "price": 31208
+      }
+    ],
+    "urlOrigin": "constructed",
+    "options": [
+      "360 Camera",
+      "Adaptive Cruise",
+      "Blind Spot Monitor",
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "JBL Premium Audio",
+      "Moonroof",
+      "Navigation",
+      "Power Liftgate",
+      "Technology Package",
+      "Towing Package",
+      "Weather Package"
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-4t3d6rfv1mu012313",
@@ -5232,16 +5954,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27578,
-      "expected": 27104,
+      "marketValue": 27068,
+      "expected": 26602,
       "adjustments": {
         "owners": -0.015,
         "distance": -59.4
       },
-      "dealDelta": 790,
-      "dealPct": 0.0291,
+      "dealDelta": 1292,
+      "dealPct": 0.0486,
       "rating": "fair",
-      "dealScore": 0.25,
+      "dealScore": 0.083,
       "basis": "cohort",
       "cohortN": 12,
       "confidence": 1.0,
@@ -5250,7 +5972,8 @@
         "listedDays": 8,
         "cohortMedianDaysListed": 17,
         "negotiability": "low"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-08-10",
     "trimSite": "Limited",
@@ -5351,18 +6074,18 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 34233,
-      "expected": 32461,
+      "marketValue": 33623,
+      "expected": 31882,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "franchise": 0.01,
         "distance": -59.85
       },
-      "dealDelta": 5096,
-      "dealPct": 0.157,
+      "dealDelta": 5675,
+      "dealPct": 0.178,
       "rating": "overpriced",
-      "dealScore": 0.083,
+      "dealScore": 0.0,
       "basis": "cohort",
       "cohortN": 12,
       "confidence": 1.0,
@@ -5371,7 +6094,8 @@
         "listedDays": 7,
         "cohortMedianDaysListed": 17,
         "negotiability": "low"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-07-27",
     "trimSite": "Limited",
@@ -5447,15 +6171,15 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 38144,
-      "expected": 38105,
+      "marketValue": 37476,
+      "expected": 37437,
       "adjustments": {
         "distance": -39.15
       },
-      "dealDelta": -2738,
-      "dealPct": -0.0719,
+      "dealDelta": -2070,
+      "dealPct": -0.0553,
       "rating": "good",
-      "dealScore": 0.917,
+      "dealScore": 0.833,
       "basis": "cohort",
       "cohortN": 12,
       "confidence": 1.0,
@@ -5464,7 +6188,8 @@
         "listedDays": 35,
         "cohortMedianDaysListed": 17,
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSite": "Limited",
@@ -5531,6 +6256,91 @@
     "urlOrigin": "stored"
   },
   {
+    "id": "api-4t3d6rfv5mu050482",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Limited",
+    "trimFeed": "Limited",
+    "powertrain": "hybrid",
+    "powertrainFeed": "hybrid",
+    "fuel": "Hybrid",
+    "series": "Limited 4dr SUV AWD (2.5L 4cyl gas/electric hybrid CVT)",
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "engine": "2.5L 4Cyl regular unleaded",
+    "year": 2021,
+    "mileage": 104855,
+    "price": 23728,
+    "priceBasis": "listing",
+    "dealer": "Jim Ellis Toyota of McDonough",
+    "dealerId": "d_894363dc1c44757f",
+    "distanceMi": 24,
+    "state": "GA",
+    "city": "McDonough",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Silver",
+    "interiorColor": "Black",
+    "vin": "4T3D6RFV5MU050482",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. Relisted; back in feed.",
+    "url": "https://jimellis.com/used/Toyota/2021-Toyota-RAV4-Hybrid-1d5a2b33ac1819a0b1e00841e40dfff0.htm",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=4T3D6RFV5MU050482&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/4T3D6RFV5MU050482-1.jpg",
+    "photoCount": 45,
+    "baseMsrp": 37430,
+    "squishVin": "4T3D6RFVMU",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": true,
+    "gone": true,
+    "firstSeen": "2026-11-02",
+    "lastSeen": "2026-12-07",
+    "listedDays": 60,
+    "priceHistory": [
+      {
+        "date": "2026-11-02",
+        "price": 29125
+      },
+      {
+        "date": "2026-11-09",
+        "price": 27325
+      },
+      {
+        "date": "2026-11-30",
+        "price": 24725
+      },
+      {
+        "date": "2026-12-07",
+        "price": 23728
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "hybrid",
+    "powertrainConfidence": 0.87,
+    "powertrainVerifiedBy": "vin",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "United States",
+    "plantSource": "vin1",
+    "trimConfidence": 0.35,
+    "trimVerifiedBy": "feed",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "trimVinPatternLast": "Limited",
+    "trimVinPatternSince": "2026-11-02",
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-01",
+    "exitReason": "unseen"
+  },
+  {
     "id": "api-4t3d6rfv5mu056735",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -5593,15 +6403,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32137,
-      "expected": 32095,
+      "marketValue": 31559,
+      "expected": 31517,
       "adjustments": {
         "distance": -42.300000000000004
       },
-      "dealDelta": 759,
-      "dealPct": 0.0237,
+      "dealDelta": 1337,
+      "dealPct": 0.0424,
       "rating": "fair",
-      "dealScore": 0.333,
+      "dealScore": 0.083,
       "basis": "cohort",
       "cohortN": 12,
       "confidence": 1.0,
@@ -5610,7 +6420,8 @@
         "listedDays": 18,
         "cohortMedianDaysListed": 17,
         "negotiability": "medium"
-      }
+      },
+      "trust": "verified"
     },
     "trimSite": "Limited",
     "powertrainSite": "hybrid",
@@ -5656,6 +6467,98 @@
     "plantCity": "Georgetown",
     "plantSource": "vpic",
     "urlOrigin": "stored"
+  },
+  {
+    "id": "api-4t3d6rfv8mu037998",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "Limited",
+    "trimFeed": "Limited",
+    "powertrain": "hybrid",
+    "powertrainFeed": "hybrid",
+    "fuel": "Hybrid",
+    "series": "Limited 4dr SUV AWD (2.5L 4cyl gas/electric hybrid CVT)",
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "engine": "2.5L 4Cyl regular unleaded",
+    "year": 2021,
+    "mileage": 71504,
+    "price": 29800,
+    "priceBasis": "listing",
+    "dealer": "Atlanta Toyota",
+    "dealerId": "d_a79f69217fa4c5df",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Duluth",
+    "cpo": "unknown",
+    "cpoFeed": true,
+    "exteriorColor": "White",
+    "interiorColor": "Gray",
+    "vin": "4T3D6RFV8MU037998",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. CPO per source. Relisted; back in feed.",
+    "url": "https://atlantatoyota.com/used/Toyota/2021-Toyota-RAV4-Hybrid-near-atlanta-ga-b38bc526ac180a2076b815d1c72d8282.htm",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=4T3D6RFV8MU037998&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/4T3D6RFV8MU037998-1.jpg",
+    "photoCount": 76,
+    "baseMsrp": 37430,
+    "squishVin": "4T3D6RFVMU",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": true,
+    "gone": true,
+    "firstSeen": "2026-11-09",
+    "lastSeen": "2026-12-15",
+    "listedDays": 39,
+    "priceHistory": [
+      {
+        "date": "2026-11-09",
+        "price": 31480
+      },
+      {
+        "date": "2026-12-15",
+        "price": 29800
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "hybrid",
+    "powertrainConfidence": 0.955,
+    "powertrainVerifiedBy": "vin",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "United States",
+    "plantSource": "vin1",
+    "trimConfidence": 0.772,
+    "trimVerifiedBy": "search",
+    "trimFlagged": true,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": false,
+    "trimVinPatternLast": "Limited",
+    "trimVinPatternSince": "2026-11-09",
+    "valuation": {
+      "basis": "not-ready"
+    },
+    "searchedAt": "2026-12-15",
+    "trimSearch": "Limited",
+    "powertrainSearch": "hybrid",
+    "verifyLog": [
+      {
+        "date": "2026-12-15",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "Limited",
+        "powertrain": "hybrid",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "exitReason": "unseen"
   },
   {
     "id": "api-4t3d6rfvxmu042622",
@@ -5735,7 +6638,9 @@
       "basis": "not-ready"
     },
     "searchedAt": "2026-07-20",
-    "exitReason": "unseen"
+    "exitReason": "unseen",
+    "trimVinPatternLast": "Limited",
+    "trimVinPatternSince": "2026-10-26"
   },
   {
     "id": "api-4t3d6rfvxmu062692",
@@ -5796,15 +6701,15 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 35317,
-      "expected": 35670,
+      "marketValue": 34691,
+      "expected": 35038,
       "adjustments": {
         "franchise": 0.01
       },
-      "dealDelta": -2942,
-      "dealPct": -0.0825,
+      "dealDelta": -2310,
+      "dealPct": -0.0659,
       "rating": "good",
-      "dealScore": 1.0,
+      "dealScore": 0.833,
       "basis": "cohort",
       "cohortN": 12,
       "confidence": 1.0,
@@ -5818,7 +6723,8 @@
           "drops": 1
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSearch": "Limited",
@@ -5946,31 +6852,32 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29592,
-      "expected": 29439,
+      "marketValue": 28415,
+      "expected": 28268,
       "adjustments": {
         "owners": -0.015,
         "franchise": 0.01,
         "distance": -4.95
       },
-      "dealDelta": 2050,
-      "dealPct": 0.0696,
-      "rating": "high",
-      "dealScore": 0.233,
+      "dealDelta": 3221,
+      "dealPct": 0.1139,
+      "rating": "overpriced",
+      "dealScore": 0.148,
       "basis": "cohort",
-      "cohortN": 30,
+      "cohortN": 27,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 12,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 27,
         "priceDrop": {
           "total": 501,
           "pct": -0.0157,
           "drops": 1
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-08-10",
     "trimSite": "XSE",
@@ -6095,30 +7002,31 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32194,
-      "expected": 29458,
+      "marketValue": 31039,
+      "expected": 28401,
       "adjustments": {
         "accidents": -0.07,
         "owners": -0.015
       },
-      "dealDelta": 940,
-      "dealPct": 0.0319,
-      "rating": "fair",
-      "dealScore": 0.467,
+      "dealDelta": 1997,
+      "dealPct": 0.0703,
+      "rating": "high",
+      "dealScore": 0.259,
       "basis": "cohort",
-      "cohortN": 30,
+      "cohortN": 27,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 33,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 27,
         "priceDrop": {
           "total": 100,
           "pct": -0.0033,
           "drops": 1
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-08-10",
     "trimSearch": "XSE",
@@ -6329,29 +7237,30 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29325,
-      "expected": 28885,
+      "marketValue": 28146,
+      "expected": 27724,
       "adjustments": {
         "owners": -0.015
       },
-      "dealDelta": -86,
-      "dealPct": -0.003,
+      "dealDelta": 1075,
+      "dealPct": 0.0388,
       "rating": "fair",
-      "dealScore": 0.6,
+      "dealScore": 0.481,
       "basis": "cohort",
-      "cohortN": 30,
+      "cohortN": 27,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 27,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 27,
         "priceDrop": {
           "total": 1000,
           "pct": -0.0336,
           "drops": 2
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSite": "XSE",
@@ -6468,30 +7377,31 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24089,
-      "expected": 23682,
+      "marketValue": 22866,
+      "expected": 22477,
       "adjustments": {
         "owners": -0.015,
         "distance": -45.9
       },
-      "dealDelta": -794,
-      "dealPct": -0.0335,
+      "dealDelta": 411,
+      "dealPct": 0.0183,
       "rating": "fair",
-      "dealScore": 0.867,
+      "dealScore": 0.556,
       "basis": "cohort",
-      "cohortN": 30,
+      "cohortN": 27,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 2,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 27,
         "priceDrop": {
           "total": 700,
           "pct": -0.0297,
           "drops": 2
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSearch": "XLE",
@@ -6611,25 +7521,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29575,
-      "expected": 29089,
+      "marketValue": 28399,
+      "expected": 27930,
       "adjustments": {
         "owners": -0.015,
         "distance": -42.75
       },
-      "dealDelta": -795,
-      "dealPct": -0.0273,
+      "dealDelta": 364,
+      "dealPct": 0.013,
       "rating": "fair",
-      "dealScore": 0.9,
+      "dealScore": 0.593,
       "basis": "cohort",
-      "cohortN": 30,
+      "cohortN": 27,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 7,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 27,
         "negotiability": "low"
-      }
+      },
+      "trust": "verified"
     },
     "sellerType": "independent",
     "searchedAt": "2026-07-13",
@@ -6743,25 +7654,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 34705,
-      "expected": 35028,
+      "marketValue": 33572,
+      "expected": 33883,
       "adjustments": {
         "franchise": 0.01,
         "distance": -24.3
       },
-      "dealDelta": 2862,
-      "dealPct": 0.0817,
-      "rating": "high",
-      "dealScore": 0.167,
+      "dealDelta": 4007,
+      "dealPct": 0.1183,
+      "rating": "overpriced",
+      "dealScore": 0.074,
       "basis": "cohort",
-      "cohortN": 30,
+      "cohortN": 27,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 3,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 27,
         "negotiability": "low"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-08-03",
     "trimSearch": "XSE",
@@ -6855,32 +7767,33 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24498,
-      "expected": 22610,
+      "marketValue": 23278,
+      "expected": 21482,
       "adjustments": {
         "accidents": -0.07,
         "owners": -0.015,
         "franchise": 0.01,
         "distance": -50.4
       },
-      "dealDelta": 1290,
-      "dealPct": 0.057,
-      "rating": "high",
-      "dealScore": 0.3,
+      "dealDelta": 2418,
+      "dealPct": 0.1126,
+      "rating": "overpriced",
+      "dealScore": 0.259,
       "basis": "cohort",
-      "cohortN": 30,
+      "cohortN": 27,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 32,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 27,
         "priceDrop": {
           "total": 2600,
           "pct": -0.0981,
           "drops": 1
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSite": "XSE",
@@ -6991,30 +7904,31 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30876,
-      "expected": 29900,
+      "marketValue": 29710,
+      "expected": 28769,
       "adjustments": {
         "owners": -0.03,
         "distance": -49.050000000000004
       },
-      "dealDelta": 1098,
-      "dealPct": 0.0367,
-      "rating": "fair",
-      "dealScore": 0.333,
+      "dealDelta": 2229,
+      "dealPct": 0.0775,
+      "rating": "high",
+      "dealScore": 0.259,
       "basis": "cohort",
-      "cohortN": 30,
+      "cohortN": 27,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 27,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 27,
         "priceDrop": {
           "total": 1000,
           "pct": -0.0313,
           "drops": 1
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "trimSearch": "XSE",
     "powertrainSearch": "hybrid",
@@ -7120,32 +8034,33 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27894,
-      "expected": 26498,
+      "marketValue": 26703,
+      "expected": 25366,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "franchise": 0.01,
         "distance": -1.8
       },
-      "dealDelta": 2199,
-      "dealPct": 0.083,
-      "rating": "high",
-      "dealScore": 0.2,
+      "dealDelta": 3331,
+      "dealPct": 0.1313,
+      "rating": "overpriced",
+      "dealScore": 0.148,
       "basis": "cohort",
-      "cohortN": 30,
+      "cohortN": 27,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 22,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 27,
         "priceDrop": {
           "total": 497,
           "pct": -0.017,
           "drops": 1
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-08-24",
     "trimSite": "XSE",
@@ -7220,7 +8135,7 @@
     "oneOwner": false,
     "usageType": "Lease",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-12",
     "lastSeen": "2026-10-19",
     "listedDays": 32,
@@ -7246,26 +8161,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30248,
-      "expected": 27979,
+      "marketValue": 29077,
+      "expected": 26896,
       "adjustments": {
         "accidents": -0.07,
         "owners": -0.015,
         "franchise": 0.01
       },
-      "dealDelta": 3153,
-      "dealPct": 0.1127,
+      "dealDelta": 4236,
+      "dealPct": 0.1575,
       "rating": "overpriced",
-      "dealScore": 0.1,
+      "dealScore": 0.037,
       "basis": "cohort",
-      "cohortN": 30,
+      "cohortN": 27,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 32,
-        "cohortMedianDaysListed": 20,
-        "negotiability": "high"
-      }
+        "cohortMedianDaysListed": 27,
+        "negotiability": "medium"
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-10-12",
     "trimSite": "XSE",
@@ -7307,7 +8223,8 @@
     ],
     "stock": "MU040453",
     "trimSearch": "XSE",
-    "powertrainSearch": "hybrid"
+    "powertrainSearch": "hybrid",
+    "exitReason": "out-of-scope"
   },
   {
     "id": "api-4t3e6rfv9mu032233",
@@ -7394,7 +8311,138 @@
         "price": null
       }
     ],
-    "exitReason": "unseen"
+    "exitReason": "unseen",
+    "trimVinPatternLast": "XSE",
+    "trimVinPatternSince": "2026-10-26"
+  },
+  {
+    "id": "api-4t3e6rfv9mu040347",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "XSE",
+    "trimFeed": "XSE",
+    "powertrain": "hybrid",
+    "powertrainFeed": "hybrid",
+    "fuel": "Hybrid",
+    "series": "XSE 4dr SUV AWD (2.5L 4cyl gas/electric hybrid CVT)",
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "engine": "2.5L 4Cyl Gasoline",
+    "year": 2021,
+    "mileage": 42240,
+    "price": 32300,
+    "priceBasis": "listing",
+    "dealer": "Grand Motorcars",
+    "dealerId": "d_bb8b4d76abfac3d7",
+    "distanceMi": 16,
+    "state": "GA",
+    "city": "Marietta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Black",
+    "interiorColor": "Black",
+    "vin": "4T3E6RFV9MU040347",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.grandmotorcars.com/inventory/used-2021-toyota-rav4-hybrid-xse-4t3e6rfv9mu040347-in-georgia",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=4T3E6RFV9MU040347&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/4T3E6RFV9MU040347-1.jpg",
+    "photoCount": 5,
+    "baseMsrp": 34850,
+    "squishVin": "4T3E6RFVMU",
+    "accidentCount": 1,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-28",
+    "listedDays": 14,
+    "priceHistory": [
+      {
+        "date": "2026-12-28",
+        "price": 32300
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "hybrid",
+    "powertrainConfidence": 0.998,
+    "powertrainVerifiedBy": "site",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "United States",
+    "plantSource": "vin1",
+    "trimConfidence": 0.992,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 32625,
+      "expected": 30668,
+      "adjustments": {
+        "accidents": -0.07,
+        "oneOwner": 0.01
+      },
+      "dealDelta": 1632,
+      "dealPct": 0.0532,
+      "rating": "high",
+      "dealScore": 0.296,
+      "basis": "cohort",
+      "cohortN": 27,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 14,
+        "cohortMedianDaysListed": 27,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-28",
+    "trimSite": "XSE",
+    "powertrainSite": "hybrid",
+    "verifyLog": [
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "site",
+        "host": "grandmotorcars.com",
+        "trim": "XSE",
+        "powertrain": "hybrid",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "carvilla.com",
+        "trim": "XSE",
+        "powertrain": "hybrid",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "XSE",
+        "powertrain": "hybrid",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "trimSearch": "XSE",
+    "powertrainSearch": "hybrid"
   },
   {
     "id": "api-4t3e6rfv9mu060954",
@@ -7471,30 +8519,31 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30794,
-      "expected": 30270,
+      "marketValue": 29628,
+      "expected": 29121,
       "adjustments": {
         "owners": -0.015,
         "distance": -62.1
       },
-      "dealDelta": 1075,
-      "dealPct": 0.0355,
-      "rating": "fair",
-      "dealScore": 0.4,
+      "dealDelta": 2224,
+      "dealPct": 0.0764,
+      "rating": "high",
+      "dealScore": 0.259,
       "basis": "cohort",
-      "cohortN": 30,
+      "cohortN": 27,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 41,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 27,
         "priceDrop": {
           "total": 1211,
           "pct": -0.0372,
           "drops": 4
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSite": "XSE",
@@ -7604,7 +8653,7 @@
     "oneOwner": false,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-19",
     "lastSeen": "2026-10-19",
     "listedDays": 2,
@@ -7630,26 +8679,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30537,
-      "expected": 27894,
+      "marketValue": 29368,
+      "expected": 26825,
       "adjustments": {
         "accidents": -0.07,
         "owners": -0.015,
         "distance": -46.800000000000004
       },
-      "dealDelta": 3104,
-      "dealPct": 0.1113,
+      "dealDelta": 4173,
+      "dealPct": 0.1556,
       "rating": "overpriced",
-      "dealScore": 0.133,
+      "dealScore": 0.074,
       "basis": "cohort",
-      "cohortN": 30,
+      "cohortN": 27,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 2,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 27,
         "negotiability": "low"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-10-19",
     "trimSite": "XSE",
@@ -7667,7 +8717,8 @@
         "price": null
       }
     ],
-    "stock": "P511738A"
+    "stock": "P511738A",
+    "exitReason": "out-of-scope"
   },
   {
     "id": "api-4t3l6rfv1mu022383",
@@ -7754,7 +8805,9 @@
         "price": null
       }
     ],
-    "exitReason": "unseen"
+    "exitReason": "unseen",
+    "trimVinPatternLast": "LE",
+    "trimVinPatternSince": "2026-10-26"
   },
   {
     "id": "api-4t3l6rfv7mu009931",
@@ -7819,32 +8872,33 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23167,
-      "expected": 21428,
+      "marketValue": 23880,
+      "expected": 22087,
       "adjustments": {
         "accidents": -0.07,
         "owners": -0.015,
         "franchise": 0.01,
         "distance": -1.8
       },
-      "dealDelta": 1570,
-      "dealPct": 0.0733,
-      "rating": "high",
-      "dealScore": 0.412,
+      "dealDelta": 911,
+      "dealPct": 0.0412,
+      "rating": "fair",
+      "dealScore": 0.5,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 16,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 18,
-        "cohortMedianDaysListed": 22,
+        "cohortMedianDaysListed": 25,
         "priceDrop": {
           "total": 1699,
           "pct": -0.0688,
           "drops": 2
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSite": "LE",
@@ -7954,24 +9008,25 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26137,
-      "expected": 26101,
+      "marketValue": 26038,
+      "expected": 26001,
       "adjustments": {
         "distance": -36.45
       },
-      "dealDelta": 1553,
-      "dealPct": 0.0595,
+      "dealDelta": 1653,
+      "dealPct": 0.0636,
       "rating": "high",
-      "dealScore": 0.471,
+      "dealScore": 0.375,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 16,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 21,
-        "cohortMedianDaysListed": 22,
+        "cohortMedianDaysListed": 25,
         "negotiability": "medium"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSearch": "LE",
@@ -8048,7 +9103,7 @@
     "oneOwner": true,
     "usageType": "Commercial Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-09-07",
     "lastSeen": "2026-10-19",
     "listedDays": 45,
@@ -8078,25 +9133,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21397,
-      "expected": 20113,
+      "marketValue": 22593,
+      "expected": 21238,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 4887,
-      "dealPct": 0.243,
+      "dealDelta": 3762,
+      "dealPct": 0.1772,
       "rating": "overpriced",
-      "dealScore": 0.235,
+      "dealScore": 0.312,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 16,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 45,
-        "cohortMedianDaysListed": 22,
+        "cohortMedianDaysListed": 25,
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-09-28",
     "trimSearch": "XLE",
@@ -8127,7 +9183,134 @@
     ],
     "trimSite": "LE",
     "powertrainSite": "hybrid",
-    "stock": "023774"
+    "stock": "023774",
+    "exitReason": "unseen"
+  },
+  {
+    "id": "api-4t3lwrfv1mu038325",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "LE",
+    "trimFeed": "LE",
+    "powertrain": "hybrid",
+    "powertrainFeed": "hybrid",
+    "fuel": "Gasoline",
+    "series": "LE 4dr SUV AWD (2.5L 4cyl gas/electric hybrid CVT)",
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "engine": "2.5L 4Cyl regular unleaded",
+    "year": 2021,
+    "mileage": 115520,
+    "price": 30000,
+    "priceBasis": "listing",
+    "dealer": "1st Choice Autos",
+    "dealerId": "d_d4863cdd75186cf4",
+    "distanceMi": 12,
+    "state": "GA",
+    "city": "Smyrna",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Black",
+    "interiorColor": "Gray",
+    "vin": "4T3LWRFV1MU038325",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.1stchoiceautosga.com/vdp/24435721/Used-2021-Toyota-RAV4-for-sale-in-Smyrna-GA",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=4T3LWRFV1MU038325&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/4T3LWRFV1MU038325-1.jpg",
+    "photoCount": 1,
+    "baseMsrp": 28900,
+    "squishVin": "4T3LWRFVMU",
+    "accidentCount": 1,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Corporate Use",
+    "flagged": false,
+    "gone": true,
+    "firstSeen": "2026-10-26",
+    "lastSeen": "2026-11-09",
+    "listedDays": 16,
+    "priceHistory": [
+      {
+        "date": "2026-10-26",
+        "price": 18999
+      },
+      {
+        "date": "2026-11-02",
+        "price": 30000
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "hybrid",
+    "powertrainConfidence": 0.995,
+    "powertrainVerifiedBy": "site",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "United States",
+    "plantSource": "vin1",
+    "trimConfidence": 0.977,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "trimVinPatternLast": "LE",
+    "trimVinPatternSince": "2026-10-26",
+    "valuation": {
+      "marketValue": 23148,
+      "expected": 21759,
+      "adjustments": {
+        "accidents": -0.07,
+        "oneOwner": 0.01
+      },
+      "dealDelta": 8241,
+      "dealPct": 0.3787,
+      "rating": "overpriced",
+      "dealScore": 0.125,
+      "basis": "cohort",
+      "cohortN": 16,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 16,
+        "cohortMedianDaysListed": 25,
+        "negotiability": "medium"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-02",
+    "trimSite": "LE",
+    "powertrainSite": "hybrid",
+    "verifyLog": [
+      {
+        "date": "2026-11-02",
+        "how": "search",
+        "tier": "site",
+        "host": "1stchoiceautosga.com",
+        "trim": "LE",
+        "powertrain": "hybrid",
+        "strength": "snippet",
+        "mileage": 115520,
+        "price": null
+      },
+      {
+        "date": "2026-11-02",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "LE",
+        "powertrain": "hybrid",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "038325",
+    "trimSearch": "LE",
+    "powertrainSearch": "hybrid",
+    "exitReason": "unseen"
   },
   {
     "id": "api-4t3lwrfv2mu020951",
@@ -8188,25 +9371,26 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24406,
-      "expected": 24588,
+      "marketValue": 24780,
+      "expected": 24966,
       "adjustments": {
         "oneOwner": 0.01,
         "distance": -62.1
       },
-      "dealDelta": 1387,
-      "dealPct": 0.0564,
-      "rating": "high",
-      "dealScore": 0.588,
+      "dealDelta": 1009,
+      "dealPct": 0.0404,
+      "rating": "fair",
+      "dealScore": 0.375,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 16,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 6,
-        "cohortMedianDaysListed": 22,
+        "cohortMedianDaysListed": 25,
         "negotiability": "low"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSite": "LE",
@@ -8271,25 +9455,25 @@
     "trim": "LE",
     "trimFeed": "LE",
     "powertrain": "hybrid",
-    "powertrainFeed": "gas",
+    "powertrainFeed": "hybrid",
     "year": 2021,
     "mileage": 90825,
-    "price": 21999,
+    "price": 30599,
     "priceBasis": "listing",
-    "dealer": "1st choice automotive corp",
+    "dealer": "1st Choice Automotive Corp.",
     "dealerId": "d_d4863cdd75186cf4",
-    "distanceMi": 16,
+    "distanceMi": 12,
     "state": "GA",
     "city": "Smyrna",
     "cpo": "none",
     "exteriorColor": "Gray",
     "interiorColor": "Gray",
     "vin": "4T3LWRFV2MU044330",
-    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. Relisted; back in feed.",
     "url": "#-7959051531305488755",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=4T3LWRFV2MU044330&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/4T3LWRFV2MU044330-1.jpg",
-    "photoCount": 1,
+    "photoCount": 19,
     "baseMsrp": 28900,
     "squishVin": "4T3LWRFVMU",
     "accidentCount": 1,
@@ -8299,8 +9483,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-06-19",
-    "lastSeen": "2026-10-19",
-    "listedDays": 71,
+    "lastSeen": "2026-12-28",
+    "listedDays": 211,
     "priceHistory": [
       {
         "date": "2026-06-19",
@@ -8313,42 +9497,54 @@
       {
         "date": "2026-09-07",
         "price": 21999
+      },
+      {
+        "date": "2026-11-23",
+        "price": 20999
+      },
+      {
+        "date": "2026-12-07",
+        "price": 18999
+      },
+      {
+        "date": "2026-12-21",
+        "price": 30000
+      },
+      {
+        "date": "2026-12-28",
+        "price": 30599
       }
     ],
-    "powertrainConfidence": 0.976,
+    "powertrainConfidence": 0.984,
     "powertrainVerifiedBy": "vin",
     "powertrainFlagged": false,
-    "powertrainConflict": true,
+    "powertrainConflict": false,
     "trimConfidence": 0.92,
     "trimVerifiedBy": "search",
     "trimFlagged": false,
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23977,
-      "expected": 21579,
+      "marketValue": 24468,
+      "expected": 22021,
       "adjustments": {
         "accidents": -0.07,
         "owners": -0.03
       },
-      "dealDelta": 420,
-      "dealPct": 0.0194,
-      "rating": "fair",
-      "dealScore": 0.882,
+      "dealDelta": 8578,
+      "dealPct": 0.3895,
+      "rating": "overpriced",
+      "dealScore": 0.062,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 16,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 71,
-        "cohortMedianDaysListed": 22,
-        "priceDrop": {
-          "total": 2000,
-          "pct": -0.0833,
-          "drops": 2
-        },
+        "listedDays": 211,
+        "cohortMedianDaysListed": 25,
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSearch": "LE",
@@ -8378,11 +9574,11 @@
       }
     ],
     "comboConflict": false,
-    "fuel": "Gasoline",
+    "fuel": "Hybrid",
     "series": "LE 4dr SUV AWD (2.5L 4cyl gas/electric hybrid CVT)",
     "transmission": "Automatic",
     "drivetrain": "AWD",
-    "engine": "2.5L 4-Cylinder Atkinson Cycle",
+    "engine": "2.5L 4Cyl Gasoline",
     "cpoFeed": false,
     "sellerType": "independent",
     "plantCountry": "United States (Usa)",
@@ -8399,25 +9595,25 @@
     "trim": "LE",
     "trimFeed": "LE",
     "powertrain": "hybrid",
-    "powertrainFeed": "gas",
+    "powertrainFeed": "hybrid",
     "year": 2021,
     "mileage": 66142,
-    "price": 24999,
+    "price": 23598,
     "priceBasis": "listing",
-    "dealer": "1st choice automotive corp",
+    "dealer": "1st Choice Automotive Corp.",
     "dealerId": "d_d4863cdd75186cf4",
-    "distanceMi": 16,
+    "distanceMi": 12,
     "state": "GA",
     "city": "Smyrna",
     "cpo": "none",
     "exteriorColor": "White",
     "interiorColor": "Gray",
     "vin": "4T3LWRFV3MU038424",
-    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. Relisted; back in feed. Relisted; back in feed.",
     "url": "https://www.1stchoiceautosga.com/vdp/23915895/Used-2021-Toyota-RAV4-for-sale-in-Smyrna-GA",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=4T3LWRFV3MU038424&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/4T3LWRFV3MU038424-1.jpg",
-    "photoCount": 1,
+    "photoCount": 20,
     "baseMsrp": 28900,
     "squishVin": "4T3LWRFVMU",
     "accidentCount": 1,
@@ -8427,8 +9623,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-06-19",
-    "lastSeen": "2026-10-19",
-    "listedDays": 71,
+    "lastSeen": "2026-12-28",
+    "listedDays": 218,
     "priceHistory": [
       {
         "date": "2026-06-19",
@@ -8441,42 +9637,63 @@
       {
         "date": "2026-09-07",
         "price": 24999
+      },
+      {
+        "date": "2026-11-23",
+        "price": 24598
+      },
+      {
+        "date": "2026-11-30",
+        "price": 23999
+      },
+      {
+        "date": "2026-12-07",
+        "price": 21999
+      },
+      {
+        "date": "2026-12-21",
+        "price": 22999
+      },
+      {
+        "date": "2026-12-28",
+        "price": 23598
       }
     ],
-    "powertrainConfidence": 0.993,
+    "powertrainConfidence": 0.995,
     "powertrainVerifiedBy": "site",
     "powertrainFlagged": false,
-    "powertrainConflict": true,
+    "powertrainConflict": false,
     "trimConfidence": 0.977,
     "trimVerifiedBy": "site",
     "trimFlagged": false,
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25793,
-      "expected": 24245,
+      "marketValue": 25788,
+      "expected": 24240,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 754,
-      "dealPct": 0.0311,
+      "dealDelta": -642,
+      "dealPct": -0.0265,
       "rating": "fair",
-      "dealScore": 0.765,
+      "dealScore": 0.875,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 16,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 71,
-        "cohortMedianDaysListed": 22,
+        "listedDays": 218,
+        "cohortMedianDaysListed": 25,
         "priceDrop": {
-          "total": 2000,
-          "pct": -0.0741,
-          "drops": 2
+          "total": 3401,
+          "pct": -0.126,
+          "drops": 5
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSearch": "LE",
@@ -8509,11 +9726,11 @@
     "trimSite": "LE",
     "powertrainSite": "hybrid",
     "stock": "038424",
-    "fuel": "Gasoline",
+    "fuel": "Hybrid",
     "series": "LE 4dr SUV AWD (2.5L 4cyl gas/electric hybrid CVT)",
     "transmission": "Automatic",
     "drivetrain": "AWD",
-    "engine": "2.5L 4-Cylinder Atkinson Cycle",
+    "engine": "2.5L 4Cyl Gasoline",
     "cpoFeed": false,
     "options": [
       "Adaptive Cruise"
@@ -8591,24 +9808,25 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26217,
-      "expected": 25824,
+      "marketValue": 26096,
+      "expected": 25704,
       "adjustments": {
         "owners": -0.015
       },
-      "dealDelta": 9176,
-      "dealPct": 0.3553,
+      "dealDelta": 9296,
+      "dealPct": 0.3616,
       "rating": "overpriced",
-      "dealScore": 0.059,
+      "dealScore": 0.0,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 16,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 22,
-        "cohortMedianDaysListed": 22,
+        "cohortMedianDaysListed": 25,
         "negotiability": "medium"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSite": "LE",
@@ -8702,7 +9920,7 @@
     "oneOwner": true,
     "usageType": "Corporate Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-06-19",
     "lastSeen": "2026-10-19",
     "listedDays": 71,
@@ -8794,29 +10012,30 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26924,
-      "expected": 27194,
+      "marketValue": 26610,
+      "expected": 26876,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1392,
-      "dealPct": -0.0512,
-      "rating": "good",
-      "dealScore": 1.0,
+      "dealDelta": -1074,
+      "dealPct": -0.04,
+      "rating": "fair",
+      "dealScore": 0.875,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 16,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 71,
-        "cohortMedianDaysListed": 22,
+        "cohortMedianDaysListed": 25,
         "priceDrop": {
           "total": 1827,
           "pct": -0.0661,
           "drops": 11
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSite": "LE",
@@ -8864,7 +10083,8 @@
     "plantCountry": "United States (Usa)",
     "plantCity": "Georgetown",
     "plantSource": "vpic",
-    "urlOrigin": "stored"
+    "urlOrigin": "stored",
+    "exitReason": "out-of-scope"
   },
   {
     "id": "api-4t3lwrfv6mu040457",
@@ -8921,25 +10141,26 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24000,
-      "expected": 24196,
+      "marketValue": 24485,
+      "expected": 24686,
       "adjustments": {
         "oneOwner": 0.01,
         "distance": -44.1
       },
-      "dealDelta": -196,
-      "dealPct": -0.0081,
+      "dealDelta": -686,
+      "dealPct": -0.0278,
       "rating": "fair",
-      "dealScore": 0.941,
+      "dealScore": 0.875,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 16,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 52,
-        "cohortMedianDaysListed": 22,
+        "cohortMedianDaysListed": 25,
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSite": "LE",
@@ -9034,31 +10255,32 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 22803,
-      "expected": 21391,
+      "marketValue": 23615,
+      "expected": 22154,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "distance": -44.1
       },
-      "dealDelta": 1404,
-      "dealPct": 0.0656,
-      "rating": "high",
-      "dealScore": 0.529,
+      "dealDelta": 641,
+      "dealPct": 0.0289,
+      "rating": "fair",
+      "dealScore": 0.5,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 16,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 39,
-        "cohortMedianDaysListed": 22,
+        "cohortMedianDaysListed": 25,
         "priceDrop": {
           "total": 855,
           "pct": -0.0362,
           "drops": 2
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSite": "LE",
@@ -9152,25 +10374,26 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24485,
-      "expected": 23016,
+      "marketValue": 24837,
+      "expected": 23347,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 6984,
-      "dealPct": 0.3035,
+      "dealDelta": 6653,
+      "dealPct": 0.285,
       "rating": "overpriced",
-      "dealScore": 0.176,
+      "dealScore": 0.25,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 16,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 22,
-        "cohortMedianDaysListed": 22,
+        "cohortMedianDaysListed": 25,
         "negotiability": "medium"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSite": "LE",
@@ -9282,7 +10505,7 @@
     "oneOwner": false,
     "usageType": "Commercial Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-08-24",
     "lastSeen": "2026-10-19",
     "listedDays": 32,
@@ -9324,31 +10547,32 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21524,
-      "expected": 19670,
+      "marketValue": 22686,
+      "expected": 20733,
       "adjustments": {
         "accidents": -0.07,
         "owners": -0.015,
         "distance": -24.3
       },
-      "dealDelta": 770,
-      "dealPct": 0.0391,
+      "dealDelta": -293,
+      "dealPct": -0.0141,
       "rating": "fair",
-      "dealScore": 0.706,
+      "dealScore": 0.688,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 16,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 32,
-        "cohortMedianDaysListed": 22,
+        "cohortMedianDaysListed": 25,
         "priceDrop": {
           "total": 3540,
           "pct": -0.1476,
           "drops": 4
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-08-24",
     "trimSite": "LE",
@@ -9366,7 +10590,8 @@
         "price": null
       }
     ],
-    "stock": "Condition"
+    "stock": "Condition",
+    "exitReason": "out-of-scope"
   },
   {
     "id": "api-4t3mwrfv8mu038603",
@@ -9439,25 +10664,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21148,
-      "expected": 19879,
+      "marketValue": 22412,
+      "expected": 21068,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 1121,
-      "dealPct": 0.0564,
-      "rating": "high",
-      "dealScore": 0.647,
+      "dealDelta": -68,
+      "dealPct": -0.0032,
+      "rating": "fair",
+      "dealScore": 0.688,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 16,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 18,
-        "cohortMedianDaysListed": 22,
+        "cohortMedianDaysListed": 25,
         "negotiability": "medium"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-09-28",
     "trimSite": "LE",
@@ -9501,18 +10727,18 @@
     "trimFeed": "XLE",
     "powertrain": "hybrid",
     "powertrainFeed": "hybrid",
-    "fuel": "Gasoline",
+    "fuel": "Hybrid",
     "series": "XLE 4dr SUV AWD (2.5L 4cyl gas/electric hybrid CVT)",
     "transmission": "Automatic",
     "drivetrain": "AWD",
-    "engine": "2.5L 4Cyl Gasoline",
+    "engine": "2.5L 4Cyl regular unleaded",
     "year": 2021,
     "mileage": 30245,
-    "price": 28991,
+    "price": 25587,
     "priceBasis": "listing",
     "dealer": "Ed Voyles Kia of Chamblee",
-    "dealerId": "d_f327cde73de71e6c",
-    "distanceMi": 13,
+    "dealerId": "d_1dd725d35f757e06",
+    "distanceMi": 12,
     "state": "GA",
     "city": "Atlanta",
     "cpo": "none",
@@ -9520,22 +10746,22 @@
     "exteriorColor": "White",
     "interiorColor": "Black",
     "vin": "4T3R6RFV3MU030608",
-    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. Relisted; back in feed.",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. Relisted; back in feed. Relisted; back in feed. Relisted; back in feed.",
     "url": "https://www.edvoylesacura.com/inventory/used-2021-toyota-rav4-hybrid-xle-awd-sport-utility-4t3r6rfv3mu030608/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=4T3R6RFV3MU030608&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/4T3R6RFV3MU030608-1.jpg",
-    "photoCount": 36,
+    "photoCount": 39,
     "baseMsrp": 30195,
     "squishVin": "4T3R6RFVMU",
-    "accidentCount": 1,
+    "accidentCount": 2,
     "ownerCount": 1,
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-09-14",
-    "lastSeen": "2026-10-19",
-    "listedDays": 40,
+    "lastSeen": "2026-12-15",
+    "listedDays": 98,
     "priceHistory": [
       {
         "date": "2026-09-14",
@@ -9552,6 +10778,26 @@
       {
         "date": "2026-10-19",
         "price": 28991
+      },
+      {
+        "date": "2026-11-02",
+        "price": 30088
+      },
+      {
+        "date": "2026-11-09",
+        "price": 30087
+      },
+      {
+        "date": "2026-11-30",
+        "price": 28587
+      },
+      {
+        "date": "2026-12-07",
+        "price": 27087
+      },
+      {
+        "date": "2026-12-15",
+        "price": 25587
       }
     ],
     "sellerType": "independent",
@@ -9570,30 +10816,31 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32802,
-      "expected": 30834,
+      "marketValue": 31789,
+      "expected": 28928,
       "adjustments": {
-        "accidents": -0.07,
+        "accidents": -0.1,
         "oneOwner": 0.01
       },
-      "dealDelta": -1843,
-      "dealPct": -0.0598,
-      "rating": "good",
-      "dealScore": 0.972,
+      "dealDelta": -3341,
+      "dealPct": -0.1155,
+      "rating": "great",
+      "dealScore": 1.0,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 40,
-        "cohortMedianDaysListed": 30,
+        "listedDays": 98,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
-          "total": 3000,
-          "pct": -0.0938,
-          "drops": 3
+          "total": 6404,
+          "pct": -0.2002,
+          "drops": 7
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-09-14",
     "trimSite": "XLE",
@@ -9635,7 +10882,8 @@
     ],
     "stock": "616833B",
     "trimSearch": "XLE",
-    "powertrainSearch": "hybrid"
+    "powertrainSearch": "hybrid",
+    "exitReason": "unseen"
   },
   {
     "id": "api-4t3r6rfv5mu031064",
@@ -9704,27 +10952,28 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27563,
-      "expected": 26121,
+      "marketValue": 26747,
+      "expected": 25346,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "franchise": 0.01,
         "distance": -63.45
       },
-      "dealDelta": 1379,
-      "dealPct": 0.0528,
+      "dealDelta": 2154,
+      "dealPct": 0.085,
       "rating": "high",
-      "dealScore": 0.361,
+      "dealScore": 0.286,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 8,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "negotiability": "low"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-08-10",
     "trimSite": "XLE",
@@ -9848,26 +11097,27 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32115,
-      "expected": 32711,
+      "marketValue": 31127,
+      "expected": 31704,
       "adjustments": {
         "oneOwner": 0.01,
         "franchise": 0.01,
         "distance": -45.9
       },
-      "dealDelta": 2186,
-      "dealPct": 0.0668,
-      "rating": "high",
-      "dealScore": 0.25,
+      "dealDelta": 3193,
+      "dealPct": 0.1007,
+      "rating": "overpriced",
+      "dealScore": 0.143,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 20,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "negotiability": "medium"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSite": "XLE",
@@ -9925,6 +11175,252 @@
     "plantCity": "Georgetown",
     "plantSource": "vpic",
     "urlOrigin": "stored",
+    "exitReason": "unseen"
+  },
+  {
+    "id": "api-4t3r6rfv9mu019399",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "XLE",
+    "trimFeed": "XLE",
+    "powertrain": "hybrid",
+    "powertrainFeed": "hybrid",
+    "fuel": "Hybrid",
+    "series": "XLE 4dr SUV AWD (2.5L 4cyl gas/electric hybrid CVT)",
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "engine": "2.5L 4Cyl Gasoline",
+    "year": 2021,
+    "mileage": 105500,
+    "price": 22500,
+    "priceBasis": "listing",
+    "dealer": "Jim Ellis Mazda Marietta",
+    "dealerId": "d_a054b0fbdc9a092a",
+    "distanceMi": 13,
+    "state": "GA",
+    "city": "Marietta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Red",
+    "interiorColor": "Black",
+    "vin": "4T3R6RFV9MU019399",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.jimellis.com/used/Toyota/2021-Toyota-RAV4-Hybrid-a754f847ac1805cabd78b9e71c57fcce.htm",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=4T3R6RFV9MU019399&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/4T3R6RFV9MU019399-1.jpg",
+    "photoCount": 4,
+    "baseMsrp": 30195,
+    "squishVin": "4T3R6RFVMU",
+    "accidentCount": 1,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-28",
+    "listedDays": 4,
+    "priceHistory": [
+      {
+        "date": "2026-12-28",
+        "price": 22500
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "hybrid",
+    "powertrainConfidence": 0.995,
+    "powertrainVerifiedBy": "site",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "United States",
+    "plantSource": "vin1",
+    "trimConfidence": 0.977,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 23953,
+      "expected": 22516,
+      "adjustments": {
+        "accidents": -0.07,
+        "oneOwner": 0.01
+      },
+      "dealDelta": -16,
+      "dealPct": -0.0007,
+      "rating": "fair",
+      "dealScore": 0.619,
+      "basis": "cohort",
+      "cohortN": 42,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 4,
+        "cohortMedianDaysListed": 26,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-28",
+    "trimSite": "XLE",
+    "powertrainSite": "hybrid",
+    "verifyLog": [
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "site",
+        "host": "jimellis.com",
+        "trim": "XLE",
+        "powertrain": "hybrid",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "XLE",
+        "powertrain": "hybrid",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "trimSearch": "XLE",
+    "powertrainSearch": "hybrid"
+  },
+  {
+    "id": "api-4t3r6rfvxmu025454",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "XLE",
+    "trimFeed": "XLE",
+    "powertrain": "hybrid",
+    "powertrainFeed": "hybrid",
+    "fuel": "Hybrid",
+    "series": "XLE 4dr SUV AWD (2.5L 4cyl gas/electric hybrid CVT)",
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "engine": "2.5L 4Cyl regular unleaded",
+    "year": 2021,
+    "mileage": 118681,
+    "price": 26915,
+    "priceBasis": "listing",
+    "dealer": "World Toyota",
+    "dealerId": "d_33da7bd3e2de089f",
+    "distanceMi": 12,
+    "state": "GA",
+    "city": "Atlanta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Gray",
+    "interiorColor": "Gray",
+    "vin": "4T3R6RFVXMU025454",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.group1fordofrivertown.com/inventory/used-2021-toyota-rav4-hybrid-xle-awd-awd-4t3r6rfvxmu025454/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=4T3R6RFVXMU025454&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/4T3R6RFVXMU025454-1.jpg",
+    "photoCount": 1,
+    "baseMsrp": 30195,
+    "squishVin": "4T3R6RFVMU",
+    "accidentCount": 1,
+    "ownerCount": 4,
+    "oneOwner": false,
+    "usageType": "Multiple Use",
+    "flagged": false,
+    "gone": true,
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15",
+    "listedDays": 12,
+    "priceHistory": [
+      {
+        "date": "2026-12-15",
+        "price": 26915
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "hybrid",
+    "powertrainConfidence": 0.984,
+    "powertrainVerifiedBy": "vin",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "United States",
+    "plantSource": "vin1",
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 22581,
+      "expected": 20323,
+      "adjustments": {
+        "accidents": -0.07,
+        "owners": -0.04,
+        "franchise": 0.01
+      },
+      "dealDelta": 6592,
+      "dealPct": 0.3244,
+      "rating": "overpriced",
+      "dealScore": 0.024,
+      "basis": "cohort",
+      "cohortN": 42,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 12,
+        "cohortMedianDaysListed": 26,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-15",
+    "trimSearch": "XLE",
+    "powertrainSearch": "hybrid",
+    "verifyLog": [
+      {
+        "date": "2026-12-15",
+        "how": "search",
+        "tier": "search",
+        "host": "group1toyotarivertown.com",
+        "trim": "XLE",
+        "powertrain": "hybrid",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-15",
+        "how": "search",
+        "tier": "search",
+        "host": "group1fordofkennesaw.com",
+        "trim": "XLE",
+        "powertrain": "hybrid",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-15",
+        "how": "search",
+        "tier": "search",
+        "host": "group1fordofrivertown.com",
+        "trim": "XLE",
+        "powertrain": "hybrid",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
     "exitReason": "unseen"
   },
   {
@@ -10006,29 +11502,30 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21093,
-      "expected": 21044,
+      "marketValue": 20521,
+      "expected": 20471,
       "adjustments": {
         "distance": -49.050000000000004
       },
-      "dealDelta": -1051,
-      "dealPct": -0.0499,
+      "dealDelta": -478,
+      "dealPct": -0.0234,
       "rating": "fair",
-      "dealScore": 0.889,
+      "dealScore": 0.762,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 30,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
           "total": 4002,
           "pct": -0.1668,
           "drops": 3
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "trimSearch": "XLE",
     "powertrainSearch": "hybrid",
@@ -10130,30 +11627,31 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28015,
-      "expected": 28250,
+      "marketValue": 27182,
+      "expected": 27409,
       "adjustments": {
         "oneOwner": 0.01,
         "distance": -45.45
       },
-      "dealDelta": 445,
-      "dealPct": 0.0158,
+      "dealDelta": 1286,
+      "dealPct": 0.0469,
       "rating": "fair",
-      "dealScore": 0.472,
+      "dealScore": 0.333,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 18,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
           "total": 110,
           "pct": -0.0038,
           "drops": 1
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "sellerType": "independent",
     "searchedAt": "2026-07-13",
@@ -10242,7 +11740,7 @@
     "oneOwner": false,
     "usageType": "Multiple Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-05",
     "lastSeen": "2026-10-19",
     "listedDays": 23,
@@ -10268,26 +11766,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24906,
-      "expected": 22750,
+      "marketValue": 24190,
+      "expected": 22095,
       "adjustments": {
         "accidents": -0.07,
         "owners": -0.015,
         "distance": -38.7
       },
-      "dealDelta": 4240,
-      "dealPct": 0.1864,
+      "dealDelta": 4895,
+      "dealPct": 0.2215,
       "rating": "overpriced",
-      "dealScore": 0.056,
+      "dealScore": 0.048,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 23,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "negotiability": "medium"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-10-19",
     "trimSite": "XLE",
@@ -10305,7 +11804,8 @@
         "price": 30558
       }
     ],
-    "stock": "MU020966"
+    "stock": "MU020966",
+    "exitReason": "out-of-scope"
   },
   {
     "id": "api-4t3rwrfv1mu040876",
@@ -10374,25 +11874,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26334,
-      "expected": 26552,
+      "marketValue": 25565,
+      "expected": 25774,
       "adjustments": {
         "oneOwner": 0.01,
         "distance": -45.9
       },
-      "dealDelta": 442,
-      "dealPct": 0.0167,
+      "dealDelta": 1220,
+      "dealPct": 0.0473,
       "rating": "fair",
-      "dealScore": 0.5,
+      "dealScore": 0.333,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 8,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "negotiability": "low"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-08-03",
     "trimSite": "XLE",
@@ -10509,25 +12010,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28038,
-      "expected": 28282,
+      "marketValue": 27204,
+      "expected": 27439,
       "adjustments": {
         "franchise": 0.01,
         "distance": -36.45
       },
-      "dealDelta": 97,
-      "dealPct": 0.0034,
+      "dealDelta": 940,
+      "dealPct": 0.0342,
       "rating": "fair",
-      "dealScore": 0.611,
+      "dealScore": 0.357,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 9,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "negotiability": "low"
-      }
+      },
+      "trust": "verified"
     },
     "trimSite": "XLE",
     "powertrainSite": "hybrid",
@@ -10623,31 +12125,32 @@
     "trimConflict": true,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27876,
-      "expected": 25445,
+      "marketValue": 27048,
+      "expected": 24688,
       "adjustments": {
         "accidents": -0.07,
         "owners": -0.015,
         "distance": -61.2
       },
-      "dealDelta": 2254,
-      "dealPct": 0.0886,
-      "rating": "high",
-      "dealScore": 0.222,
+      "dealDelta": 3011,
+      "dealPct": 0.122,
+      "rating": "overpriced",
+      "dealScore": 0.167,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 43,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
           "total": 851,
           "pct": -0.0298,
           "drops": 2
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSearch": "XLE",
@@ -10689,6 +12192,115 @@
     "plantSource": "vpic",
     "urlOrigin": "stored",
     "exitReason": "unseen"
+  },
+  {
+    "id": "api-4t3rwrfv2mu031071",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "XLE",
+    "trimFeed": "XLE Premium",
+    "powertrain": "hybrid",
+    "powertrainFeed": "hybrid",
+    "fuel": "Hybrid",
+    "series": "XLE Premium 4dr SUV AWD (2.5L 4cyl gas/electric hybrid CVT)",
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "engine": "2.5L 4Cyl Gasoline",
+    "year": 2021,
+    "mileage": 77349,
+    "price": 26598,
+    "priceBasis": "listing",
+    "dealer": "1st Choice Automotive Corp.",
+    "dealerId": "d_d4863cdd75186cf4",
+    "distanceMi": 12,
+    "state": "GA",
+    "city": "Smyrna",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Black",
+    "interiorColor": "Gray",
+    "vin": "4T3RWRFV2MU031071",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. Relisted; back in feed.",
+    "url": "https://1stchoiceautosga.com/vdp/24454344/Used-2021-Toyota-RAV4-for-sale-in-Smyrna-GA",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=4T3RWRFV2MU031071&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/4T3RWRFV2MU031071-1.jpg",
+    "photoCount": 20,
+    "baseMsrp": 32900,
+    "squishVin": "4T3RWRFVMU",
+    "accidentCount": 0,
+    "ownerCount": 3,
+    "oneOwner": false,
+    "usageType": "Multiple Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-11-02",
+    "lastSeen": "2026-12-28",
+    "listedDays": 58,
+    "priceHistory": [
+      {
+        "date": "2026-11-02",
+        "price": 25999
+      },
+      {
+        "date": "2026-12-28",
+        "price": 26598
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "hybrid",
+    "powertrainConfidence": 0.987,
+    "powertrainVerifiedBy": "site",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "United States",
+    "plantSource": "vin1",
+    "trimConfidence": 0.9,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": true,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 26884,
+      "expected": 26078,
+      "adjustments": {
+        "owners": -0.03
+      },
+      "dealDelta": 520,
+      "dealPct": 0.02,
+      "rating": "fair",
+      "dealScore": 0.429,
+      "basis": "cohort",
+      "cohortN": 42,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 58,
+        "cohortMedianDaysListed": 26,
+        "negotiability": "high"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-02",
+    "trimSite": "XLE",
+    "powertrainSite": "hybrid",
+    "verifyLog": [
+      {
+        "date": "2026-11-02",
+        "how": "search",
+        "tier": "site",
+        "host": "1stchoiceautosga.com",
+        "trim": "XLE",
+        "powertrain": "hybrid",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "031071"
   },
   {
     "id": "api-4t3rwrfv3mu021116",
@@ -10785,29 +12397,30 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 31945,
-      "expected": 31465,
+      "marketValue": 30963,
+      "expected": 30499,
       "adjustments": {
         "owners": -0.015
       },
-      "dealDelta": -1786,
-      "dealPct": -0.0568,
-      "rating": "good",
-      "dealScore": 0.944,
+      "dealDelta": -820,
+      "dealPct": -0.0269,
+      "rating": "fair",
+      "dealScore": 0.81,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 57,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
           "total": 5200,
           "pct": -0.1491,
           "drops": 6
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-08-24",
     "trimSearch": "XLE",
@@ -10924,25 +12537,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 22197,
-      "expected": 20310,
+      "marketValue": 21583,
+      "expected": 19749,
       "adjustments": {
         "accidents": -0.07,
         "owners": -0.015
       },
-      "dealDelta": 3690,
-      "dealPct": 0.1817,
+      "dealDelta": 4251,
+      "dealPct": 0.2153,
       "rating": "overpriced",
-      "dealScore": 0.083,
+      "dealScore": 0.071,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 61,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-08-17",
     "trimSearch": "XLE",
@@ -11014,7 +12628,7 @@
     "oneOwner": true,
     "usageType": "Commercial Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-09-21",
     "lastSeen": "2026-10-19",
     "listedDays": 32,
@@ -11040,26 +12654,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25426,
-      "expected": 23856,
+      "marketValue": 24690,
+      "expected": 23165,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "distance": -44.1
       },
-      "dealDelta": 434,
-      "dealPct": 0.0182,
+      "dealDelta": 1125,
+      "dealPct": 0.0486,
       "rating": "fair",
-      "dealScore": 0.528,
+      "dealScore": 0.333,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 32,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "negotiability": "medium"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-09-21",
     "trimSite": "XLE",
@@ -11076,7 +12691,128 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "out-of-scope"
+  },
+  {
+    "id": "api-4t3rwrfv3mu043052",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "XLE",
+    "trimFeed": "XLE Premium",
+    "powertrain": "hybrid",
+    "powertrainFeed": "hybrid",
+    "fuel": "Gasoline",
+    "series": "XLE Premium 4dr SUV AWD (2.5L 4cyl gas/electric hybrid CVT)",
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "engine": "2.5L 4Cyl regular unleaded",
+    "year": 2021,
+    "mileage": 35516,
+    "price": 30766,
+    "priceBasis": "listing",
+    "dealer": "Nalley Toyota Roswell",
+    "dealerId": "d_3136e50c4a760125",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Roswell",
+    "cpo": "unknown",
+    "cpoFeed": true,
+    "exteriorColor": "Super White",
+    "interiorColor": "Black",
+    "vin": "4T3RWRFV3MU043052",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. CPO per source.",
+    "url": "https://www.nalleycars.com/car/4T3RWRFV3MU043052",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=4T3RWRFV3MU043052&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/4T3RWRFV3MU043052-1.jpg",
+    "photoCount": 35,
+    "baseMsrp": 32900,
+    "squishVin": "4T3RWRFVMU",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": true,
+    "firstSeen": "2026-11-02",
+    "lastSeen": "2026-11-02",
+    "listedDays": 3,
+    "priceHistory": [
+      {
+        "date": "2026-11-02",
+        "price": 30766
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "hybrid",
+    "powertrainConfidence": 0.995,
+    "powertrainVerifiedBy": "site",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "United States",
+    "plantSource": "vin1",
+    "trimConfidence": 0.9,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": true,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 31240,
+      "expected": 32177,
+      "adjustments": {
+        "oneOwner": 0.01,
+        "cpo": 0.01,
+        "franchise": 0.01
+      },
+      "dealDelta": -1411,
+      "dealPct": -0.0438,
+      "rating": "fair",
+      "dealScore": 0.857,
+      "basis": "cohort",
+      "cohortN": 42,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 3,
+        "cohortMedianDaysListed": 26,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-02",
+    "trimSite": "XLE",
+    "powertrainSite": "hybrid",
+    "verifyLog": [
+      {
+        "date": "2026-11-02",
+        "how": "search",
+        "tier": "site",
+        "host": "nalleycars.com",
+        "trim": "XLE",
+        "powertrain": "hybrid",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-11-02",
+        "how": "search",
+        "tier": "search",
+        "host": "edmunds.com",
+        "trim": "XLE Premium",
+        "powertrain": "hybrid",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "trimSearch": "XLE Premium",
+    "powertrainSearch": "hybrid",
+    "exitReason": "unseen"
   },
   {
     "id": "api-4t3rwrfv3mu045724",
@@ -11169,29 +12905,30 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27227,
-      "expected": 26819,
+      "marketValue": 26424,
+      "expected": 26028,
       "adjustments": {
         "owners": -0.015
       },
-      "dealDelta": -830,
-      "dealPct": -0.0309,
+      "dealDelta": -39,
+      "dealPct": -0.0015,
       "rating": "fair",
-      "dealScore": 0.833,
+      "dealScore": 0.643,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 44,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
           "total": 2709,
           "pct": -0.0944,
           "drops": 4
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-08-24",
     "trimSearch": "XLE",
@@ -11247,14 +12984,14 @@
     "series": "XLE Premium 4dr SUV AWD (2.5L 4cyl gas/electric hybrid CVT)",
     "transmission": "Automatic",
     "drivetrain": "AWD",
-    "engine": "2.5L 4Cyl Gasoline",
+    "engine": "2.5L 4Cyl regular unleaded",
     "year": 2021,
     "mileage": 73812,
-    "price": 29110,
+    "price": 26399,
     "priceBasis": "listing",
     "dealer": "World Toyota",
     "dealerId": "d_33da7bd3e2de089f",
-    "distanceMi": 13,
+    "distanceMi": 12,
     "state": "GA",
     "city": "Atlanta",
     "cpo": "none",
@@ -11266,7 +13003,7 @@
     "url": "https://www.worldtoyota.com/inventory/used-2021-toyota-rav4-hybrid-xle-awd-awd-4t3rwrfv4mu027569/",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=4T3RWRFV4MU027569&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/4T3RWRFV4MU027569-1.jpg",
-    "photoCount": 34,
+    "photoCount": 33,
     "baseMsrp": 32900,
     "squishVin": "4T3RWRFVMU",
     "accidentCount": 1,
@@ -11274,10 +13011,10 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-09-14",
-    "lastSeen": "2026-10-19",
-    "listedDays": 39,
+    "lastSeen": "2026-11-02",
+    "listedDays": 53,
     "priceHistory": [
       {
         "date": "2026-09-14",
@@ -11298,6 +13035,14 @@
       {
         "date": "2026-10-19",
         "price": 29110
+      },
+      {
+        "date": "2026-10-26",
+        "price": 26809
+      },
+      {
+        "date": "2026-11-02",
+        "price": 26399
       }
     ],
     "sellerType": "franchise",
@@ -11316,31 +13061,32 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28088,
-      "expected": 26684,
+      "marketValue": 27252,
+      "expected": 25890,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "franchise": 0.01
       },
-      "dealDelta": 2426,
-      "dealPct": 0.0909,
-      "rating": "high",
-      "dealScore": 0.167,
+      "dealDelta": 509,
+      "dealPct": 0.0197,
+      "rating": "fair",
+      "dealScore": 0.429,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 39,
-        "cohortMedianDaysListed": 30,
+        "listedDays": 53,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
-          "total": 1633,
-          "pct": -0.0531,
-          "drops": 3
+          "total": 4344,
+          "pct": -0.1413,
+          "drops": 5
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-09-14",
     "trimSite": "XLE",
@@ -11381,7 +13127,8 @@
       }
     ],
     "trimSearch": "XLE",
-    "powertrainSearch": "hybrid"
+    "powertrainSearch": "hybrid",
+    "exitReason": "unseen"
   },
   {
     "id": "api-4t3rwrfv5mu042470",
@@ -11470,6 +13217,137 @@
     ]
   },
   {
+    "id": "api-4t3rwrfv6mu047208",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "XLE",
+    "trimFeed": "XLE Premium",
+    "powertrain": "hybrid",
+    "powertrainFeed": "hybrid",
+    "fuel": "Hybrid",
+    "series": "XLE Premium 4dr SUV AWD (2.5L 4cyl gas/electric hybrid CVT)",
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "engine": "2.5L 4Cyl Gasoline",
+    "year": 2021,
+    "mileage": 19899,
+    "price": 33081,
+    "priceBasis": "listing",
+    "dealer": "Ocean Mazda Roswell",
+    "dealerId": "d_fec5956f85e7458a",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Roswell",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Silver",
+    "interiorColor": "Black",
+    "vin": "4T3RWRFV6MU047208",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN. Relisted; back in feed.",
+    "url": "https://www.oceanautomotivegroup.com/inventory/used-2021-toyota-rav4-hybrid-xle-awd-4d-sport-utility-4t3rwrfv6mu047208/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=4T3RWRFV6MU047208&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/4T3RWRFV6MU047208-1.jpg",
+    "photoCount": 48,
+    "baseMsrp": 32900,
+    "squishVin": "4T3RWRFVMU",
+    "accidentCount": 0,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-28",
+    "listedDays": 26,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 34991
+      },
+      {
+        "date": "2026-12-15",
+        "price": 34491
+      },
+      {
+        "date": "2026-12-28",
+        "price": 33081
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "hybrid",
+    "powertrainConfidence": 0.995,
+    "powertrainVerifiedBy": "site",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "United States",
+    "plantSource": "vin1",
+    "trimConfidence": 0.965,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": true,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 32866,
+      "expected": 33194,
+      "adjustments": {
+        "oneOwner": 0.01
+      },
+      "dealDelta": -113,
+      "dealPct": -0.0034,
+      "rating": "fair",
+      "dealScore": 0.69,
+      "basis": "cohort",
+      "cohortN": 42,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 26,
+        "cohortMedianDaysListed": 26,
+        "priceDrop": {
+          "total": 1910,
+          "pct": -0.0546,
+          "drops": 2
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-08",
+    "trimSite": "XLE",
+    "powertrainSite": "hybrid",
+    "verifyLog": [
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "site",
+        "host": "oceanautomotivegroup.com",
+        "trim": "XLE",
+        "powertrain": "hybrid",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-08",
+        "how": "search",
+        "tier": "search",
+        "host": "lexusofwesleychapel.com",
+        "trim": "XLE",
+        "powertrain": "hybrid",
+        "strength": "snippet",
+        "mileage": 19821,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "Engine",
+    "trimSearch": "XLE",
+    "powertrainSearch": "hybrid"
+  },
+  {
     "id": "api-4t3rwrfv6mu048200",
     "discoveredBy": "auto.dev",
     "seenBy": [
@@ -11510,7 +13388,7 @@
     "oneOwner": false,
     "usageType": "Multiple Use",
     "flagged": true,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-10-19",
     "lastSeen": "2026-10-19",
     "listedDays": 4,
@@ -11537,7 +13415,8 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "exitReason": "out-of-scope"
   },
   {
     "id": "api-4t3rwrfv7mu027470",
@@ -11685,30 +13564,31 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28576,
-      "expected": 28433,
+      "marketValue": 27721,
+      "expected": 27583,
       "adjustments": {
         "owners": -0.015,
         "franchise": 0.01
       },
-      "dealDelta": 5941,
-      "dealPct": 0.209,
+      "dealDelta": 6791,
+      "dealPct": 0.2462,
       "rating": "overpriced",
-      "dealScore": 0.028,
+      "dealScore": 0.0,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 34,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
           "total": 1500,
           "pct": -0.0418,
           "drops": 2
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-09-07",
     "trimSite": "XLE",
@@ -11841,21 +13721,21 @@
       "auto.dev"
     ],
     "trim": "XLE",
-    "trimFeed": "XLE",
+    "trimFeed": "XLE Premium",
     "powertrain": "hybrid",
-    "powertrainFeed": "gas",
-    "fuel": "Gasoline",
+    "powertrainFeed": "hybrid",
+    "fuel": "Hybrid",
     "series": "XLE Premium 4dr SUV AWD (2.5L 4cyl gas/electric hybrid CVT)",
     "transmission": "Automatic",
     "drivetrain": "AWD",
-    "engine": "2.5L 4-Cylinder Atkinson Cycle",
+    "engine": "2.5L 4Cyl Gasoline",
     "year": 2021,
     "mileage": 141935,
-    "price": 18999,
+    "price": 16099,
     "priceBasis": "listing",
-    "dealer": "1st choice automotive corp",
+    "dealer": "1st Choice Automotive Corp.",
     "dealerId": "d_d4863cdd75186cf4",
-    "distanceMi": 16,
+    "distanceMi": 12,
     "state": "GA",
     "city": "Smyrna",
     "cpo": "none",
@@ -11867,7 +13747,7 @@
     "url": "#-3656266384806253095",
     "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=4T3RWRFV9MU012937&partner=FRD_2",
     "primaryImage": "https://retail.photos.vin/4T3RWRFV9MU012937-1.jpg",
-    "photoCount": 1,
+    "photoCount": 25,
     "baseMsrp": 32900,
     "squishVin": "4T3RWRFVMU",
     "accidentCount": 0,
@@ -11877,8 +13757,8 @@
     "flagged": false,
     "gone": false,
     "firstSeen": "2026-07-20",
-    "lastSeen": "2026-10-19",
-    "listedDays": 71,
+    "lastSeen": "2026-12-28",
+    "listedDays": 170,
     "priceHistory": [
       {
         "date": "2026-07-20",
@@ -11891,42 +13771,60 @@
       {
         "date": "2026-10-19",
         "price": 18999
+      },
+      {
+        "date": "2026-11-16",
+        "price": 16500
+      },
+      {
+        "date": "2026-12-07",
+        "price": 15500
+      },
+      {
+        "date": "2026-12-28",
+        "price": 16099
       }
     ],
     "sellerType": "independent",
     "urlOrigin": "stored",
     "powertrainVin": "hybrid",
-    "powertrainConfidence": 0.976,
+    "powertrainConfidence": 0.984,
     "powertrainVerifiedBy": "vin",
     "powertrainFlagged": false,
-    "powertrainConflict": true,
+    "powertrainConflict": false,
     "plantCountry": "United States",
     "plantSource": "vin1",
-    "trimConfidence": 0.92,
+    "trimConfidence": 0.878,
     "trimVerifiedBy": "search",
     "trimFlagged": false,
-    "trimConflict": false,
+    "trimConflict": true,
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20717,
-      "expected": 19889,
+      "marketValue": 20159,
+      "expected": 19353,
       "adjustments": {
         "owners": -0.04
       },
-      "dealDelta": -890,
-      "dealPct": -0.0447,
-      "rating": "fair",
-      "dealScore": 0.861,
+      "dealDelta": -3254,
+      "dealPct": -0.1681,
+      "rating": "great",
+      "dealScore": 0.976,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
-        "listedDays": 71,
-        "cohortMedianDaysListed": 30,
+        "listedDays": 170,
+        "cohortMedianDaysListed": 26,
+        "priceDrop": {
+          "total": 2401,
+          "pct": -0.1298,
+          "drops": 3
+        },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-08-10",
     "trimSearch": "XLE",
@@ -11997,7 +13895,7 @@
     "oneOwner": false,
     "usageType": "Multiple Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-09-07",
     "lastSeen": "2026-10-19",
     "listedDays": 46,
@@ -12043,30 +13941,31 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30178,
-      "expected": 30027,
+      "marketValue": 29264,
+      "expected": 29117,
       "adjustments": {
         "owners": -0.015,
         "franchise": 0.01
       },
-      "dealDelta": 1789,
-      "dealPct": 0.0596,
+      "dealDelta": 2699,
+      "dealPct": 0.0927,
       "rating": "high",
-      "dealScore": 0.306,
+      "dealScore": 0.167,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 46,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
           "total": 727,
           "pct": -0.0223,
           "drops": 4
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-09-07",
     "trimSite": "XLE",
@@ -12096,7 +13995,8 @@
       }
     ],
     "trimSearch": "XLE",
-    "powertrainSearch": "hybrid"
+    "powertrainSearch": "hybrid",
+    "exitReason": "unseen"
   },
   {
     "id": "api-4t3rwrfv9mu045436",
@@ -12169,30 +14069,31 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29851,
-      "expected": 30448,
+      "marketValue": 28949,
+      "expected": 29528,
       "adjustments": {
         "cpo": 0.01,
         "franchise": 0.01
       },
-      "dealDelta": -1766,
-      "dealPct": -0.058,
-      "rating": "good",
-      "dealScore": 0.917,
+      "dealDelta": -846,
+      "dealPct": -0.0286,
+      "rating": "fair",
+      "dealScore": 0.81,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 27,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
           "total": 1072,
           "pct": -0.036,
           "drops": 2
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "trimSearch": "XLE",
     "powertrainSearch": "hybrid",
@@ -12272,7 +14173,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-06-19",
     "lastSeen": "2026-10-19",
     "listedDays": 169,
@@ -12320,26 +14221,27 @@
     "trimConflict": true,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28194,
-      "expected": 28728,
+      "marketValue": 27354,
+      "expected": 27872,
       "adjustments": {
         "oneOwner": 0.01,
         "franchise": 0.01,
         "distance": -29.7
       },
-      "dealDelta": 1871,
-      "dealPct": 0.0651,
+      "dealDelta": 2727,
+      "dealPct": 0.0978,
       "rating": "high",
-      "dealScore": 0.278,
+      "dealScore": 0.167,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 169,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSite": "XLE",
@@ -12368,7 +14270,8 @@
     "plantCountry": "United States (Usa)",
     "plantCity": "Georgetown",
     "plantSource": "vpic",
-    "urlOrigin": "stored"
+    "urlOrigin": "stored",
+    "exitReason": "out-of-scope"
   },
   {
     "id": "api-4t3rwrfvxmu028273",
@@ -12437,26 +14340,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27688,
-      "expected": 27504,
+      "marketValue": 26867,
+      "expected": 26687,
       "adjustments": {
         "owners": -0.015,
         "franchise": 0.01,
         "distance": -45.9
       },
-      "dealDelta": 293,
-      "dealPct": 0.0107,
+      "dealDelta": 1110,
+      "dealPct": 0.0416,
       "rating": "fair",
-      "dealScore": 0.556,
+      "dealScore": 0.333,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 5,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "negotiability": "low"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-09-28",
     "trimSearch": "XLE",
@@ -12577,30 +14481,31 @@
     "trimConflict": true,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26744,
-      "expected": 25896,
+      "marketValue": 25959,
+      "expected": 25135,
       "adjustments": {
         "owners": -0.03,
         "distance": -45.45
       },
-      "dealDelta": -302,
-      "dealPct": -0.0117,
+      "dealDelta": 459,
+      "dealPct": 0.0183,
       "rating": "fair",
-      "dealScore": 0.75,
+      "dealScore": 0.452,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 30,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
           "total": 1136,
           "pct": -0.0425,
           "drops": 4
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSite": "XLE",
@@ -12725,31 +14630,32 @@
     "trimConflict": true,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29056,
-      "expected": 27263,
+      "marketValue": 28184,
+      "expected": 26443,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "distance": -49.95
       },
-      "dealDelta": -165,
-      "dealPct": -0.006,
+      "dealDelta": 655,
+      "dealPct": 0.0248,
       "rating": "fair",
-      "dealScore": 0.694,
+      "dealScore": 0.381,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 46,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
           "total": 2993,
           "pct": -0.0995,
           "drops": 7
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSearch": "XLE",
@@ -12791,6 +14697,113 @@
     "plantSource": "vpic",
     "urlOrigin": "stored",
     "exitReason": "unseen"
+  },
+  {
+    "id": "api-4t3rwrfvxmu048930",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "XLE",
+    "trimFeed": "XLE Premium",
+    "powertrain": "hybrid",
+    "powertrainFeed": "hybrid",
+    "fuel": "Hybrid",
+    "series": "XLE Premium 4dr SUV AWD (2.5L 4cyl gas/electric hybrid CVT)",
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "engine": "2.5L 4Cyl Gasoline",
+    "year": 2021,
+    "mileage": 64044,
+    "price": 29220,
+    "priceBasis": "listing",
+    "dealer": "Marietta Toyota",
+    "dealerId": "d_5fb33d85d7405219",
+    "distanceMi": 15,
+    "state": "GA",
+    "city": "Marietta",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "White",
+    "interiorColor": "Gray",
+    "vin": "4T3RWRFVXMU048930",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.mariettatoyota.com/vehicle/Used/2021/Toyota/RAV4-Hybrid/4T3RWRFVXMU048930/",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=4T3RWRFVXMU048930&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/4T3RWRFVXMU048930-1.jpg",
+    "photoCount": 3,
+    "baseMsrp": 32900,
+    "squishVin": "4T3RWRFVMU",
+    "accidentCount": 1,
+    "ownerCount": 2,
+    "oneOwner": false,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-28",
+    "listedDays": 6,
+    "priceHistory": [
+      {
+        "date": "2026-12-28",
+        "price": 29220
+      }
+    ],
+    "sellerType": "franchise",
+    "powertrainVin": "hybrid",
+    "powertrainConfidence": 0.987,
+    "powertrainVerifiedBy": "site",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "United States",
+    "plantSource": "vin1",
+    "trimConfidence": 0.9,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": true,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 28269,
+      "expected": 26149,
+      "adjustments": {
+        "accidents": -0.07,
+        "owners": -0.015,
+        "franchise": 0.01
+      },
+      "dealDelta": 3071,
+      "dealPct": 0.1174,
+      "rating": "overpriced",
+      "dealScore": 0.167,
+      "basis": "cohort",
+      "cohortN": 42,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 6,
+        "cohortMedianDaysListed": 26,
+        "negotiability": "low"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-28",
+    "trimSite": "XLE",
+    "powertrainSite": "hybrid",
+    "verifyLog": [
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "site",
+        "host": "mariettatoyota.com",
+        "trim": "XLE",
+        "powertrain": "hybrid",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "MU048930"
   },
   {
     "id": "api-jtmb6rfv2mj012634",
@@ -12867,19 +14880,19 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 34691,
-      "expected": 35323,
+      "marketValue": 33033,
+      "expected": 33632,
       "adjustments": {
         "oneOwner": 0.01,
         "franchise": 0.01,
         "distance": -61.65
       },
-      "dealDelta": -399,
-      "dealPct": -0.0113,
+      "dealDelta": 1292,
+      "dealPct": 0.0384,
       "rating": "fair",
-      "dealScore": 0.591,
+      "dealScore": 0.375,
       "basis": "cohort",
-      "cohortN": 22,
+      "cohortN": 24,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
@@ -12891,7 +14904,8 @@
           "drops": 2
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-07-20",
     "trimSite": "XLE Premium",
@@ -12994,19 +15008,19 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 31621,
-      "expected": 29676,
+      "marketValue": 29855,
+      "expected": 28016,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "distance": -48.15
       },
-      "dealDelta": 813,
-      "dealPct": 0.0274,
-      "rating": "fair",
-      "dealScore": 0.364,
+      "dealDelta": 2473,
+      "dealPct": 0.0883,
+      "rating": "high",
+      "dealScore": 0.208,
       "basis": "cohort",
-      "cohortN": 22,
+      "cohortN": 24,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
@@ -13018,7 +15032,8 @@
           "drops": 1
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-08-10",
     "trimSearch": "XLE Premium",
@@ -13119,26 +15134,27 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29109,
-      "expected": 26586,
+      "marketValue": 27255,
+      "expected": 24889,
       "adjustments": {
         "accidents": -0.07,
         "owners": -0.015,
         "distance": -49.050000000000004
       },
-      "dealDelta": 791,
-      "dealPct": 0.0298,
-      "rating": "fair",
-      "dealScore": 0.409,
+      "dealDelta": 2488,
+      "dealPct": 0.1,
+      "rating": "high",
+      "dealScore": 0.208,
       "basis": "cohort",
-      "cohortN": 22,
+      "cohortN": 24,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 11,
         "cohortMedianDaysListed": 16,
         "negotiability": "low"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSite": "XLE Premium",
@@ -13279,17 +15295,17 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33190,
-      "expected": 33149,
+      "marketValue": 31480,
+      "expected": 31438,
       "adjustments": {
         "distance": -41.85
       },
-      "dealDelta": -4170,
-      "dealPct": -0.1258,
-      "rating": "great",
-      "dealScore": 1.0,
+      "dealDelta": -2459,
+      "dealPct": -0.0782,
+      "rating": "good",
+      "dealScore": 0.917,
       "basis": "cohort",
-      "cohortN": 22,
+      "cohortN": 24,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
@@ -13301,7 +15317,8 @@
           "drops": 4
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSite": "XLE Premium",
@@ -13387,7 +15404,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-07-20",
     "lastSeen": "2026-10-19",
     "listedDays": 8,
@@ -13441,24 +15458,25 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33767,
-      "expected": 34104,
+      "marketValue": 32076,
+      "expected": 32397,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 894,
-      "dealPct": 0.0262,
-      "rating": "fair",
-      "dealScore": 0.318,
+      "dealDelta": 2601,
+      "dealPct": 0.0803,
+      "rating": "high",
+      "dealScore": 0.167,
       "basis": "cohort",
-      "cohortN": 22,
+      "cohortN": 24,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 8,
         "cohortMedianDaysListed": 16,
         "negotiability": "low"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-08-10",
     "trimSite": "XLE Premium",
@@ -13510,7 +15528,8 @@
       }
     ],
     "trimSearch": "XLE Premium",
-    "powertrainSearch": "hybrid"
+    "powertrainSearch": "hybrid",
+    "exitReason": "unseen"
   },
   {
     "id": "api-jtmb6rfv6md044937",
@@ -13579,25 +15598,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30374,
-      "expected": 30633,
+      "marketValue": 28564,
+      "expected": 28805,
       "adjustments": {
         "franchise": 0.01,
         "distance": -45.0
       },
-      "dealDelta": -1292,
-      "dealPct": -0.0422,
+      "dealDelta": 536,
+      "dealPct": 0.0186,
       "rating": "fair",
-      "dealScore": 0.727,
+      "dealScore": 0.5,
       "basis": "cohort",
-      "cohortN": 22,
+      "cohortN": 24,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 1,
         "cohortMedianDaysListed": 16,
         "negotiability": "low"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-08-03",
     "trimSite": "XLE Premium",
@@ -13659,7 +15679,7 @@
     "oneOwner": false,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-08-17",
     "lastSeen": "2026-10-19",
     "listedDays": 68,
@@ -13705,18 +15725,18 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32697,
-      "expected": 32043,
+      "marketValue": 30969,
+      "expected": 30349,
       "adjustments": {
         "owners": -0.03,
         "franchise": 0.01
       },
-      "dealDelta": 6331,
-      "dealPct": 0.1976,
+      "dealDelta": 8025,
+      "dealPct": 0.2644,
       "rating": "overpriced",
-      "dealScore": 0.045,
+      "dealScore": 0.0,
       "basis": "cohort",
-      "cohortN": 22,
+      "cohortN": 24,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
@@ -13728,7 +15748,8 @@
           "drops": 5
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-08-17",
     "trimSite": "XLE Premium",
@@ -13745,7 +15766,8 @@
         "mileage": 55378,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "out-of-scope"
   },
   {
     "id": "api-jtmb6rfvxmd040793",
@@ -13822,19 +15844,19 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30448,
-      "expected": 28926,
+      "marketValue": 28641,
+      "expected": 27209,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "franchise": 0.01
       },
-      "dealDelta": 1755,
-      "dealPct": 0.0607,
-      "rating": "high",
-      "dealScore": 0.227,
+      "dealDelta": 3472,
+      "dealPct": 0.1276,
+      "rating": "overpriced",
+      "dealScore": 0.125,
       "basis": "cohort",
-      "cohortN": 22,
+      "cohortN": 24,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
@@ -13846,7 +15868,8 @@
           "drops": 2
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-08-17",
     "trimSite": "XLE Premium",
@@ -13973,20 +15996,20 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32685,
-      "expected": 34280,
+      "marketValue": 30956,
+      "expected": 32465,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.03,
         "franchise": 0.01,
         "distance": -39.15
       },
-      "dealDelta": -1090,
-      "dealPct": -0.0318,
+      "dealDelta": 725,
+      "dealPct": 0.0223,
       "rating": "fair",
-      "dealScore": 0.636,
+      "dealScore": 0.5,
       "basis": "cohort",
-      "cohortN": 22,
+      "cohortN": 24,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
@@ -13998,7 +16021,8 @@
           "drops": 1
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "trimSite": "XLE Premium",
     "powertrainSite": "hybrid",
@@ -14096,17 +16120,17 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25754,
-      "expected": 23520,
+      "marketValue": 25272,
+      "expected": 23079,
       "adjustments": {
         "accidents": -0.07,
         "owners": -0.015,
         "distance": -45.0
       },
-      "dealDelta": -1689,
-      "dealPct": -0.0718,
+      "dealDelta": -1248,
+      "dealPct": -0.0541,
       "rating": "good",
-      "dealScore": 0.75,
+      "dealScore": 0.583,
       "basis": "cohort",
       "cohortN": 12,
       "confidence": 1.0,
@@ -14120,7 +16144,8 @@
           "drops": 3
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSite": "Limited",
@@ -14216,7 +16241,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-09-07",
     "lastSeen": "2026-10-19",
     "listedDays": 51,
@@ -14262,16 +16287,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29449,
-      "expected": 29720,
+      "marketValue": 28912,
+      "expected": 29177,
       "adjustments": {
         "oneOwner": 0.01,
         "distance": -23.400000000000002
       },
-      "dealDelta": -271,
-      "dealPct": -0.0091,
+      "dealDelta": 272,
+      "dealPct": 0.0093,
       "rating": "fair",
-      "dealScore": 0.583,
+      "dealScore": 0.333,
       "basis": "cohort",
       "cohortN": 12,
       "confidence": 1.0,
@@ -14285,7 +16310,8 @@
           "drops": 5
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-09-28",
     "trimSearch": "Limited",
@@ -14313,7 +16339,8 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "out-of-scope"
   },
   {
     "id": "api-jtmd6rfv4md516626",
@@ -14390,15 +16417,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 36132,
-      "expected": 36493,
+      "marketValue": 35494,
+      "expected": 35849,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 874,
-      "dealPct": 0.0239,
+      "dealDelta": 1518,
+      "dealPct": 0.0424,
       "rating": "fair",
-      "dealScore": 0.167,
+      "dealScore": 0.083,
       "basis": "cohort",
       "cohortN": 12,
       "confidence": 1.0,
@@ -14412,7 +16439,8 @@
           "drops": 1
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-08-03",
     "trimSearch": "Limited",
@@ -14506,16 +16534,16 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30357,
-      "expected": 29855,
+      "marketValue": 29805,
+      "expected": 29312,
       "adjustments": {
         "owners": -0.015,
         "distance": -45.9
       },
-      "dealDelta": 645,
-      "dealPct": 0.0216,
+      "dealDelta": 1188,
+      "dealPct": 0.0405,
       "rating": "fair",
-      "dealScore": 0.417,
+      "dealScore": 0.083,
       "basis": "cohort",
       "cohortN": 12,
       "confidence": 1.0,
@@ -14529,7 +16557,8 @@
           "drops": 2
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSite": "Limited",
@@ -14626,7 +16655,7 @@
     "oneOwner": true,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-08-10",
     "lastSeen": "2026-10-19",
     "listedDays": 71,
@@ -14664,30 +16693,31 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26671,
-      "expected": 26896,
+      "marketValue": 25470,
+      "expected": 25683,
       "adjustments": {
         "oneOwner": 0.01,
         "distance": -41.85
       },
-      "dealDelta": -347,
-      "dealPct": -0.0129,
+      "dealDelta": 866,
+      "dealPct": 0.0337,
       "rating": "fair",
-      "dealScore": 0.7,
+      "dealScore": 0.481,
       "basis": "cohort",
-      "cohortN": 30,
+      "cohortN": 27,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 71,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 27,
         "priceDrop": {
           "total": 750,
           "pct": -0.0275,
           "drops": 3
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-08-10",
     "trimSite": "XSE",
@@ -14739,7 +16769,8 @@
       }
     ],
     "trimSearch": "XLE Premium",
-    "powertrainSearch": "hybrid"
+    "powertrainSearch": "hybrid",
+    "exitReason": "out-of-scope"
   },
   {
     "id": "api-jtme6rfv1mj012105",
@@ -14816,30 +16847,31 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29618,
-      "expected": 27841,
+      "marketValue": 28442,
+      "expected": 26735,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": -1644,
-      "dealPct": -0.0591,
-      "rating": "good",
-      "dealScore": 0.967,
+      "dealDelta": -538,
+      "dealPct": -0.0201,
+      "rating": "fair",
+      "dealScore": 0.889,
       "basis": "cohort",
-      "cohortN": 30,
+      "cohortN": 27,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 64,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 27,
         "priceDrop": {
           "total": 593,
           "pct": -0.0221,
           "drops": 3
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSearch": "XSE",
@@ -14964,26 +16996,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24780,
-      "expected": 23257,
+      "marketValue": 23563,
+      "expected": 22113,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "distance": -36.45
       },
-      "dealDelta": 3835,
-      "dealPct": 0.1649,
+      "dealDelta": 4979,
+      "dealPct": 0.2252,
       "rating": "overpriced",
-      "dealScore": 0.067,
+      "dealScore": 0.037,
       "basis": "cohort",
-      "cohortN": 30,
+      "cohortN": 27,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 8,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 27,
         "negotiability": "low"
-      }
+      },
+      "trust": "verified"
     },
     "sellerType": "independent",
     "searchedAt": "2026-07-13",
@@ -15075,25 +17108,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 31722,
-      "expected": 32357,
+      "marketValue": 30563,
+      "expected": 31175,
       "adjustments": {
         "oneOwner": 0.01,
         "franchise": 0.01
       },
-      "dealDelta": 7517,
-      "dealPct": 0.2323,
+      "dealDelta": 8699,
+      "dealPct": 0.2791,
       "rating": "overpriced",
-      "dealScore": 0.033,
+      "dealScore": 0.0,
       "basis": "cohort",
-      "cohortN": 30,
+      "cohortN": 27,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 18,
-        "cohortMedianDaysListed": 20,
+        "cohortMedianDaysListed": 27,
         "negotiability": "medium"
-      }
+      },
+      "trust": "verified"
     },
     "sellerType": "franchise",
     "searchedAt": "2026-07-13",
@@ -15434,30 +17468,31 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24035,
-      "expected": 21992,
+      "marketValue": 24510,
+      "expected": 22427,
       "adjustments": {
         "accidents": -0.07,
         "owners": -0.015
       },
-      "dealDelta": 704,
-      "dealPct": 0.032,
+      "dealDelta": 269,
+      "dealPct": 0.012,
       "rating": "fair",
-      "dealScore": 0.824,
+      "dealScore": 0.5,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 16,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 19,
-        "cohortMedianDaysListed": 22,
+        "cohortMedianDaysListed": 25,
         "priceDrop": {
           "total": 200,
           "pct": -0.0087,
           "drops": 1
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-09-21",
     "trimSite": "LE",
@@ -15488,6 +17523,132 @@
     ],
     "trimSearch": "LE",
     "powertrainSearch": "hybrid",
+    "exitReason": "unseen"
+  },
+  {
+    "id": "api-jtmlwrfv3md119632",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "LE",
+    "trimFeed": "LE",
+    "powertrain": "hybrid",
+    "powertrainFeed": "hybrid",
+    "fuel": "Hybrid",
+    "series": "LE 4dr SUV AWD (2.5L 4cyl gas/electric hybrid CVT)",
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "engine": "2.5L 4Cyl regular unleaded",
+    "year": 2021,
+    "mileage": 99990,
+    "price": 20919,
+    "priceBasis": "listing",
+    "dealer": "Used Imports Auto",
+    "dealerId": "d_804b3b7a0ea8ed53",
+    "distanceMi": 23,
+    "state": "GA",
+    "city": "Lawrenceville",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "White",
+    "interiorColor": "Black",
+    "vin": "JTMLWRFV3MD119632",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://www.autolist.com/toyota-rav4+hybrid#vin=JTMLWRFV3MD119632",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JTMLWRFV3MD119632&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/JTMLWRFV3MD119632-1.jpg",
+    "photoCount": 33,
+    "baseMsrp": 28900,
+    "squishVin": "JTMLWRFVMD",
+    "accidentCount": null,
+    "ownerCount": null,
+    "oneOwner": null,
+    "usageType": null,
+    "flagged": false,
+    "gone": true,
+    "firstSeen": "2026-10-26",
+    "lastSeen": "2026-12-07",
+    "listedDays": 110,
+    "priceHistory": [
+      {
+        "date": "2026-10-26",
+        "price": 22419
+      },
+      {
+        "date": "2026-11-16",
+        "price": 23920
+      },
+      {
+        "date": "2026-11-30",
+        "price": 20919
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "hybrid",
+    "powertrainConfidence": 0.984,
+    "powertrainVerifiedBy": "vin",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Japan",
+    "plantSource": "vin1",
+    "trimConfidence": 0.92,
+    "trimVerifiedBy": "search",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 23978,
+      "expected": 23978,
+      "adjustments": {},
+      "dealDelta": -3059,
+      "dealPct": -0.1276,
+      "rating": "great",
+      "dealScore": 1.0,
+      "basis": "cohort",
+      "cohortN": 16,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 110,
+        "cohortMedianDaysListed": 25,
+        "priceDrop": {
+          "total": 1500,
+          "pct": -0.0669,
+          "drops": 1
+        },
+        "negotiability": "high"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-11-09",
+    "trimSearch": "LE",
+    "powertrainSearch": "hybrid",
+    "verifyLog": [
+      {
+        "date": "2026-11-09",
+        "how": "search",
+        "tier": "search",
+        "host": "cargurus.com",
+        "trim": "LE",
+        "powertrain": "hybrid",
+        "strength": "snippet",
+        "mileage": 99990,
+        "price": null
+      },
+      {
+        "date": "2026-11-09",
+        "how": "search",
+        "tier": "search",
+        "host": "cars.com",
+        "trim": "LE",
+        "powertrain": "hybrid",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
     "exitReason": "unseen"
   },
   {
@@ -15553,24 +17714,25 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26088,
-      "expected": 26349,
+      "marketValue": 26002,
+      "expected": 26262,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 1651,
-      "dealPct": 0.0627,
+      "dealDelta": 1738,
+      "dealPct": 0.0662,
       "rating": "high",
-      "dealScore": 0.353,
+      "dealScore": 0.375,
       "basis": "cohort",
-      "cohortN": 17,
+      "cohortN": 16,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 8,
-        "cohortMedianDaysListed": 22,
+        "cohortMedianDaysListed": 25,
         "negotiability": "low"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSite": "LE",
@@ -15696,24 +17858,25 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27555,
-      "expected": 27830,
+      "marketValue": 26739,
+      "expected": 27007,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 161,
-      "dealPct": 0.0058,
+      "dealDelta": 984,
+      "dealPct": 0.0365,
       "rating": "fair",
-      "dealScore": 0.583,
+      "dealScore": 0.333,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 6,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "negotiability": "low"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSite": "XLE",
@@ -15803,30 +17966,31 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29873,
-      "expected": 28937,
+      "marketValue": 28970,
+      "expected": 28061,
       "adjustments": {
         "owners": -0.03,
         "distance": -39.15
       },
-      "dealDelta": 562,
-      "dealPct": 0.0194,
-      "rating": "fair",
-      "dealScore": 0.417,
+      "dealDelta": 1438,
+      "dealPct": 0.0512,
+      "rating": "high",
+      "dealScore": 0.31,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 30,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
           "total": 500,
           "pct": -0.0167,
           "drops": 1
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "comboConflict": false,
@@ -15868,6 +18032,125 @@
     "plantSource": "vpic",
     "urlOrigin": "stored",
     "exitReason": "unseen"
+  },
+  {
+    "id": "api-jtmrwrfv1md129991",
+    "discoveredBy": "auto.dev",
+    "seenBy": [
+      "auto.dev"
+    ],
+    "trim": "XLE",
+    "trimFeed": "XLE",
+    "powertrain": "hybrid",
+    "powertrainFeed": "hybrid",
+    "fuel": "Hybrid",
+    "series": "XLE 4dr SUV AWD (2.5L 4cyl gas/electric hybrid CVT)",
+    "transmission": "Automatic",
+    "drivetrain": "AWD",
+    "engine": "2.5L 4Cyl Gasoline",
+    "year": 2021,
+    "mileage": 131363,
+    "price": 23474,
+    "priceBasis": "listing",
+    "dealer": "Rick Case Kia-Duluth",
+    "dealerId": "d_a851630483d246fd",
+    "distanceMi": 21,
+    "state": "GA",
+    "city": "Duluth",
+    "cpo": "none",
+    "cpoFeed": false,
+    "exteriorColor": "Red",
+    "interiorColor": "Black",
+    "vin": "JTMRWRFV1MD129991",
+    "notes": "Auto-found (Auto.dev). VERIFY TRIM + POWERTRAIN.",
+    "url": "https://express.rickcasehyundaiatlanta.com/express/used/JTMRWRFV1MD129991",
+    "carfaxUrl": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=JTMRWRFV1MD129991&partner=FRD_2",
+    "primaryImage": "https://retail.photos.vin/JTMRWRFV1MD129991-1.jpg",
+    "photoCount": 37,
+    "baseMsrp": 30195,
+    "squishVin": "JTMRWRFVMD",
+    "accidentCount": 1,
+    "ownerCount": 1,
+    "oneOwner": true,
+    "usageType": "Personal Use",
+    "flagged": false,
+    "gone": false,
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-28",
+    "listedDays": 16,
+    "priceHistory": [
+      {
+        "date": "2026-12-28",
+        "price": 23474
+      }
+    ],
+    "sellerType": "independent",
+    "powertrainVin": "hybrid",
+    "powertrainConfidence": 0.995,
+    "powertrainVerifiedBy": "site",
+    "powertrainFlagged": false,
+    "powertrainConflict": false,
+    "plantCountry": "Japan",
+    "plantSource": "vin1",
+    "trimConfidence": 0.977,
+    "trimVerifiedBy": "site",
+    "trimFlagged": false,
+    "trimConflict": false,
+    "comboConflict": false,
+    "cohortReady": true,
+    "valuation": {
+      "marketValue": 21260,
+      "expected": 19985,
+      "adjustments": {
+        "accidents": -0.07,
+        "oneOwner": 0.01
+      },
+      "dealDelta": 3489,
+      "dealPct": 0.1746,
+      "rating": "overpriced",
+      "dealScore": 0.143,
+      "basis": "cohort",
+      "cohortN": 42,
+      "confidence": 1.0,
+      "ratingConfident": true,
+      "signals": {
+        "listedDays": 16,
+        "cohortMedianDaysListed": 26,
+        "negotiability": "medium"
+      },
+      "trust": "verified"
+    },
+    "searchedAt": "2026-12-28",
+    "trimSite": "XLE",
+    "powertrainSite": "hybrid",
+    "verifyLog": [
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "site",
+        "host": "express.rickcasehyundaiatlanta.com",
+        "trim": "XLE",
+        "powertrain": "hybrid",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      },
+      {
+        "date": "2026-12-28",
+        "how": "search",
+        "tier": "search",
+        "host": "capitalone.com",
+        "trim": "XLE",
+        "powertrain": "hybrid",
+        "strength": "snippet",
+        "mileage": null,
+        "price": null
+      }
+    ],
+    "urlOrigin": "search",
+    "stock": "KVG055535A",
+    "trimSearch": "XLE",
+    "powertrainSearch": "hybrid"
   },
   {
     "id": "api-jtmrwrfv3md115817",
@@ -15936,25 +18219,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32821,
-      "expected": 32263,
+      "marketValue": 31807,
+      "expected": 31264,
       "adjustments": {
         "owners": -0.015,
         "distance": -65.7
       },
-      "dealDelta": -151,
-      "dealPct": -0.0047,
+      "dealDelta": 848,
+      "dealPct": 0.0271,
       "rating": "fair",
-      "dealScore": 0.667,
+      "dealScore": 0.357,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 37,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "negotiability": "medium"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-09-14",
     "trimSite": "XLE",
@@ -16073,30 +18357,31 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26801,
-      "expected": 26339,
+      "marketValue": 26014,
+      "expected": 25564,
       "adjustments": {
         "owners": -0.015,
         "distance": -59.4
       },
-      "dealDelta": -2753,
-      "dealPct": -0.1045,
-      "rating": "great",
-      "dealScore": 1.0,
+      "dealDelta": -1978,
+      "dealPct": -0.0774,
+      "rating": "good",
+      "dealScore": 0.905,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 20,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
           "total": 3547,
           "pct": -0.1307,
           "drops": 2
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "comboConflict": false,
@@ -16195,25 +18480,26 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32677,
-      "expected": 32958,
+      "marketValue": 31668,
+      "expected": 31940,
       "adjustments": {
         "franchise": 0.01,
         "distance": -45.0
       },
-      "dealDelta": -702,
-      "dealPct": -0.0213,
+      "dealDelta": 316,
+      "dealPct": 0.0099,
       "rating": "fair",
-      "dealScore": 0.806,
+      "dealScore": 0.5,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 9,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "negotiability": "low"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSite": "XLE",
@@ -16312,32 +18598,33 @@
     "trimConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24857,
-      "expected": 23569,
+      "marketValue": 24143,
+      "expected": 22891,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "franchise": 0.01,
         "distance": -45.45
       },
-      "dealDelta": 466,
-      "dealPct": 0.0198,
+      "dealDelta": 1144,
+      "dealPct": 0.05,
       "rating": "fair",
-      "dealScore": 0.444,
+      "dealScore": 0.333,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 20,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
           "total": 5162,
           "pct": -0.1768,
           "drops": 2
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "powertrainVin": "hybrid",
     "trimSearch": "XLE",
@@ -16431,7 +18718,7 @@
     "oneOwner": false,
     "usageType": "Personal Use",
     "flagged": false,
-    "gone": false,
+    "gone": true,
     "firstSeen": "2026-09-14",
     "lastSeen": "2026-10-19",
     "listedDays": 39,
@@ -16469,30 +18756,31 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25663,
-      "expected": 25255,
+      "marketValue": 24919,
+      "expected": 24522,
       "adjustments": {
         "owners": -0.015,
         "distance": -23.400000000000002
       },
-      "dealDelta": -56,
-      "dealPct": -0.0022,
+      "dealDelta": 677,
+      "dealPct": 0.0276,
       "rating": "fair",
-      "dealScore": 0.639,
+      "dealScore": 0.381,
       "basis": "cohort",
-      "cohortN": 36,
+      "cohortN": 42,
       "confidence": 1.0,
       "ratingConfident": true,
       "signals": {
         "listedDays": 39,
-        "cohortMedianDaysListed": 30,
+        "cohortMedianDaysListed": 26,
         "priceDrop": {
           "total": 1170,
           "pct": -0.0444,
           "drops": 2
         },
         "negotiability": "high"
-      }
+      },
+      "trust": "verified"
     },
     "searchedAt": "2026-10-12",
     "trimSearch": "XLE",
@@ -16520,6 +18808,7 @@
         "mileage": 96225,
         "price": null
       }
-    ]
+    ],
+    "exitReason": "out-of-scope"
   }
 ]
