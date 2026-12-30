@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-30",
   "models": [
     {
       "id": "rav4",
@@ -31,6 +31,149 @@
       "make": "Ford",
       "model": "Explorer",
       "label": "Ford Explorer",
+      "powertrains": [
+        {
+          "id": "gas",
+          "label": "Gas"
+        },
+        {
+          "id": "hybrid",
+          "label": "Hybrid"
+        }
+      ],
+      "years": [
+        2020,
+        2024
+      ],
+      "targetPowertrain": null
+    },
+    {
+      "id": "camry",
+      "make": "Toyota",
+      "model": "Camry",
+      "label": "Toyota Camry",
+      "powertrains": [
+        {
+          "id": "gas",
+          "label": "Gas"
+        },
+        {
+          "id": "hybrid",
+          "label": "Hybrid"
+        }
+      ],
+      "years": [
+        2019,
+        2026
+      ],
+      "targetPowertrain": "hybrid"
+    },
+    {
+      "id": "f150",
+      "make": "Ford",
+      "model": "F-150",
+      "label": "Ford F-150",
+      "powertrains": [
+        {
+          "id": "gas",
+          "label": "Gas"
+        },
+        {
+          "id": "hybrid",
+          "label": "Hybrid"
+        },
+        {
+          "id": "diesel",
+          "label": "Diesel"
+        }
+      ],
+      "years": [
+        2020,
+        2024
+      ],
+      "targetPowertrain": null
+    },
+    {
+      "id": "silverado_1500",
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "label": "Chevrolet Silverado 1500",
+      "powertrains": [
+        {
+          "id": "gas",
+          "label": "Gas"
+        },
+        {
+          "id": "diesel",
+          "label": "Diesel"
+        }
+      ],
+      "years": [
+        2020,
+        2024
+      ],
+      "targetPowertrain": null
+    },
+    {
+      "id": "ram_1500",
+      "make": "Ram",
+      "model": "1500",
+      "label": "Ram 1500",
+      "powertrains": [
+        {
+          "id": "gas",
+          "label": "Gas"
+        },
+        {
+          "id": "diesel",
+          "label": "Diesel"
+        }
+      ],
+      "years": [
+        2020,
+        2024
+      ],
+      "targetPowertrain": null
+    },
+    {
+      "id": "equinox",
+      "make": "Chevrolet",
+      "model": "Equinox",
+      "label": "Chevrolet Equinox",
+      "powertrains": [
+        {
+          "id": "gas",
+          "label": "Gas"
+        }
+      ],
+      "years": [
+        2020,
+        2024
+      ],
+      "targetPowertrain": null
+    },
+    {
+      "id": "rogue",
+      "make": "Nissan",
+      "model": "Rogue",
+      "label": "Nissan Rogue",
+      "powertrains": [
+        {
+          "id": "gas",
+          "label": "Gas"
+        }
+      ],
+      "years": [
+        2021,
+        2024
+      ],
+      "targetPowertrain": null
+    },
+    {
+      "id": "cr_v",
+      "make": "Honda",
+      "model": "CR-V",
+      "label": "Honda CR-V",
       "powertrains": [
         {
           "id": "gas",

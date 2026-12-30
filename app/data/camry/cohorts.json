@@ -1,0 +1,1663 @@
+{
+  "generatedAt": "2026-12-28",
+  "bands": {
+    "great": -0.1,
+    "good": -0.05,
+    "fair": 0.05,
+    "high": 0.1
+  },
+  "cohorts": {
+    "2019|SE|gas": {
+      "year": 2019,
+      "trim": "SE",
+      "powertrain": "gas",
+      "n": 43,
+      "mileageRange": [
+        31587,
+        180848
+      ],
+      "theilSen": {
+        "slope": -0.0737,
+        "intercept": 25152.36
+      },
+      "ols": {
+        "slope": -0.0724,
+        "intercept": 25545.29
+      },
+      "parentKey": "SE|gas",
+      "msrp": 25800
+    },
+    "2019|LE|gas": {
+      "year": 2019,
+      "trim": "LE",
+      "powertrain": "gas",
+      "n": 28,
+      "mileageRange": [
+        20585,
+        214340
+      ],
+      "theilSen": {
+        "slope": -0.0668,
+        "intercept": 23961.48
+      },
+      "ols": {
+        "slope": -0.0703,
+        "intercept": 24390.46
+      },
+      "parentKey": "LE|gas",
+      "msrp": 24600
+    },
+    "2019|XLE|gas": {
+      "year": 2019,
+      "trim": "XLE",
+      "powertrain": "gas",
+      "n": 6,
+      "mileageRange": [
+        53599,
+        174017
+      ],
+      "theilSen": {
+        "slope": -0.0365,
+        "intercept": 23365.63
+      },
+      "ols": {
+        "slope": -0.0418,
+        "intercept": 24140.18
+      },
+      "parentKey": "XLE|gas",
+      "msrp": 24600
+    },
+    "2019|L|gas": {
+      "year": 2019,
+      "trim": "L",
+      "powertrain": "gas",
+      "n": 5,
+      "mileageRange": [
+        56471,
+        202429
+      ],
+      "theilSen": {
+        "slope": -0.0838,
+        "intercept": 25479.78
+      },
+      "ols": {
+        "slope": -0.0838,
+        "intercept": 25904.23
+      },
+      "parentKey": "L|gas",
+      "msrp": null
+    },
+    "2019|XSE|gas": {
+      "year": 2019,
+      "trim": "XSE",
+      "powertrain": "gas",
+      "n": 15,
+      "mileageRange": [
+        53251,
+        149960
+      ],
+      "theilSen": {
+        "slope": -0.0766,
+        "intercept": 30028.24
+      },
+      "ols": {
+        "slope": -0.0774,
+        "intercept": 30242.12
+      },
+      "parentKey": "XSE|gas",
+      "msrp": 29725
+    },
+    "2019|XLE|hybrid": {
+      "year": 2019,
+      "trim": "XLE",
+      "powertrain": "hybrid",
+      "n": 1,
+      "mileageRange": [
+        26817,
+        26817
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "XLE|hybrid",
+      "msrp": null
+    },
+    "2019|LE|hybrid": {
+      "year": 2019,
+      "trim": "LE",
+      "powertrain": "hybrid",
+      "n": 1,
+      "mileageRange": [
+        84510,
+        84510
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "LE|hybrid",
+      "msrp": 28400
+    },
+    "2020|L|gas": {
+      "year": 2020,
+      "trim": "L",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        36342,
+        36342
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "L|gas",
+      "msrp": 24425
+    },
+    "2020|LE|gas": {
+      "year": 2020,
+      "trim": "LE",
+      "powertrain": "gas",
+      "n": 10,
+      "mileageRange": [
+        30688,
+        108636
+      ],
+      "theilSen": {
+        "slope": -0.0687,
+        "intercept": 24447.71
+      },
+      "ols": {
+        "slope": -0.0526,
+        "intercept": 24016.81
+      },
+      "parentKey": "LE|gas",
+      "msrp": 24970
+    },
+    "2020|XLE|gas": {
+      "year": 2020,
+      "trim": "XLE",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        83683,
+        83683
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "XLE|gas",
+      "msrp": 29455
+    },
+    "2020|Nightshade|gas": {
+      "year": 2020,
+      "trim": "Nightshade",
+      "powertrain": "gas",
+      "n": 4,
+      "mileageRange": [
+        76886,
+        145971
+      ],
+      "theilSen": {
+        "slope": -0.1226,
+        "intercept": 30818.58
+      },
+      "ols": {
+        "slope": -0.1317,
+        "intercept": 31833.63
+      },
+      "parentKey": "Nightshade|gas",
+      "msrp": 26870
+    },
+    "2020|SE|gas": {
+      "year": 2020,
+      "trim": "SE",
+      "powertrain": "gas",
+      "n": 31,
+      "mileageRange": [
+        10292,
+        168585
+      ],
+      "theilSen": {
+        "slope": -0.0918,
+        "intercept": 27009.07
+      },
+      "ols": {
+        "slope": -0.0961,
+        "intercept": 27923.27
+      },
+      "parentKey": "SE|gas",
+      "msrp": 26170
+    },
+    "2020|XSE|gas": {
+      "year": 2020,
+      "trim": "XSE",
+      "powertrain": "gas",
+      "n": 12,
+      "mileageRange": [
+        36445,
+        185194
+      ],
+      "theilSen": {
+        "slope": -0.055,
+        "intercept": 27245.81
+      },
+      "ols": {
+        "slope": -0.0022,
+        "intercept": 23168.79
+      },
+      "parentKey": "XSE|gas",
+      "msrp": 30005
+    },
+    "2020|TRD|gas": {
+      "year": 2020,
+      "trim": "TRD",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        48225,
+        88139
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "TRD|gas",
+      "msrp": 31170
+    },
+    "2020|LE|hybrid": {
+      "year": 2020,
+      "trim": "LE",
+      "powertrain": "hybrid",
+      "n": 3,
+      "mileageRange": [
+        50112,
+        124914
+      ],
+      "theilSen": {
+        "slope": 0.1147,
+        "intercept": 15675.1
+      },
+      "ols": {
+        "slope": 0.1176,
+        "intercept": 15295.51
+      },
+      "parentKey": "LE|hybrid",
+      "msrp": 28430
+    },
+    "2020|XLE|hybrid": {
+      "year": 2020,
+      "trim": "XLE",
+      "powertrain": "hybrid",
+      "n": 2,
+      "mileageRange": [
+        34748,
+        171631
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "XLE|hybrid",
+      "msrp": 32730
+    },
+    "2021|LE|gas": {
+      "year": 2021,
+      "trim": "LE",
+      "powertrain": "gas",
+      "n": 10,
+      "mileageRange": [
+        51272,
+        150145
+      ],
+      "theilSen": {
+        "slope": -0.0939,
+        "intercept": 27029.21
+      },
+      "ols": {
+        "slope": -0.1022,
+        "intercept": 28049.34
+      },
+      "parentKey": "LE|gas",
+      "msrp": 25045
+    },
+    "2021|XLE|gas": {
+      "year": 2021,
+      "trim": "XLE",
+      "powertrain": "gas",
+      "n": 4,
+      "mileageRange": [
+        13179,
+        143101
+      ],
+      "theilSen": {
+        "slope": -0.0663,
+        "intercept": 27932.72
+      },
+      "ols": {
+        "slope": -0.0697,
+        "intercept": 27938.9
+      },
+      "parentKey": "XLE|gas",
+      "msrp": 30645
+    },
+    "2021|SE|gas": {
+      "year": 2021,
+      "trim": "SE",
+      "powertrain": "gas",
+      "n": 24,
+      "mileageRange": [
+        16766,
+        306523
+      ],
+      "theilSen": {
+        "slope": -0.0678,
+        "intercept": 25750.76
+      },
+      "ols": {
+        "slope": -0.0633,
+        "intercept": 25014.54
+      },
+      "parentKey": "SE|gas",
+      "msrp": 26560
+    },
+    "2021|XSE|gas": {
+      "year": 2021,
+      "trim": "XSE",
+      "powertrain": "gas",
+      "n": 13,
+      "mileageRange": [
+        40573,
+        134826
+      ],
+      "theilSen": {
+        "slope": -0.0713,
+        "intercept": 30156.0
+      },
+      "ols": {
+        "slope": -0.0698,
+        "intercept": 31301.24
+      },
+      "parentKey": "XSE|gas",
+      "msrp": 30495
+    },
+    "2021|TRD|gas": {
+      "year": 2021,
+      "trim": "TRD",
+      "powertrain": "gas",
+      "n": 5,
+      "mileageRange": [
+        52510,
+        152373
+      ],
+      "theilSen": {
+        "slope": -0.0929,
+        "intercept": 34308.76
+      },
+      "ols": {
+        "slope": -0.0954,
+        "intercept": 34330.54
+      },
+      "parentKey": "TRD|gas",
+      "msrp": 32260
+    },
+    "2021|Nightshade|gas": {
+      "year": 2021,
+      "trim": "Nightshade",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        96250,
+        96250
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Nightshade|gas",
+      "msrp": null
+    },
+    "2021|LE|hybrid": {
+      "year": 2021,
+      "trim": "LE",
+      "powertrain": "hybrid",
+      "n": 3,
+      "mileageRange": [
+        124177,
+        151984
+      ],
+      "theilSen": {
+        "slope": -0.0862,
+        "intercept": 26699.22
+      },
+      "ols": {
+        "slope": -0.0808,
+        "intercept": 25793.12
+      },
+      "parentKey": "LE|hybrid",
+      "msrp": 27270
+    },
+    "2021|XLE|hybrid": {
+      "year": 2021,
+      "trim": "XLE",
+      "powertrain": "hybrid",
+      "n": 1,
+      "mileageRange": [
+        62585,
+        62585
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "XLE|hybrid",
+      "msrp": 32170
+    },
+    "2021|SE|hybrid": {
+      "year": 2021,
+      "trim": "SE",
+      "powertrain": "hybrid",
+      "n": 3,
+      "mileageRange": [
+        90208,
+        187863
+      ],
+      "theilSen": {
+        "slope": -0.0368,
+        "intercept": 22678.0
+      },
+      "ols": {
+        "slope": -0.0389,
+        "intercept": 23101.27
+      },
+      "parentKey": "SE|hybrid",
+      "msrp": 28785
+    },
+    "2021|XSE|hybrid": {
+      "year": 2021,
+      "trim": "XSE",
+      "powertrain": "hybrid",
+      "n": 2,
+      "mileageRange": [
+        34335,
+        36401
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "XSE|hybrid",
+      "msrp": 32720
+    },
+    "2022|LE|gas": {
+      "year": 2022,
+      "trim": "LE",
+      "powertrain": "gas",
+      "n": 20,
+      "mileageRange": [
+        3346,
+        159097
+      ],
+      "theilSen": {
+        "slope": -0.0894,
+        "intercept": 27044.39
+      },
+      "ols": {
+        "slope": -0.0874,
+        "intercept": 27496.41
+      },
+      "parentKey": "LE|gas",
+      "msrp": 25845
+    },
+    "2022|XLE|gas": {
+      "year": 2022,
+      "trim": "XLE",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        87940,
+        87940
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "XLE|gas",
+      "msrp": 31995
+    },
+    "2022|SE|gas": {
+      "year": 2022,
+      "trim": "SE",
+      "powertrain": "gas",
+      "n": 48,
+      "mileageRange": [
+        16309,
+        188666
+      ],
+      "theilSen": {
+        "slope": -0.082,
+        "intercept": 27637.99
+      },
+      "ols": {
+        "slope": -0.0782,
+        "intercept": 27554.03
+      },
+      "parentKey": "SE|gas",
+      "msrp": 27385
+    },
+    "2022|Nightshade|gas": {
+      "year": 2022,
+      "trim": "Nightshade",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        98139,
+        108499
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Nightshade|gas",
+      "msrp": 28085
+    },
+    "2022|XSE|gas": {
+      "year": 2022,
+      "trim": "XSE",
+      "powertrain": "gas",
+      "n": 14,
+      "mileageRange": [
+        15619,
+        132961
+      ],
+      "theilSen": {
+        "slope": -0.1492,
+        "intercept": 35731.36
+      },
+      "ols": {
+        "slope": -0.1235,
+        "intercept": 33267.04
+      },
+      "parentKey": "XSE|gas",
+      "msrp": 31145
+    },
+    "2022|TRD|gas": {
+      "year": 2022,
+      "trim": "TRD",
+      "powertrain": "gas",
+      "n": 3,
+      "mileageRange": [
+        80578,
+        112319
+      ],
+      "theilSen": {
+        "slope": 0.0178,
+        "intercept": 26004.18
+      },
+      "ols": {
+        "slope": 0.1093,
+        "intercept": 19119.91
+      },
+      "parentKey": "TRD|gas",
+      "msrp": null
+    },
+    "2022|LE|hybrid": {
+      "year": 2022,
+      "trim": "LE",
+      "powertrain": "hybrid",
+      "n": 7,
+      "mileageRange": [
+        86725,
+        125085
+      ],
+      "theilSen": {
+        "slope": -0.148,
+        "intercept": 34391.82
+      },
+      "ols": {
+        "slope": -0.1316,
+        "intercept": 36119.7
+      },
+      "parentKey": "LE|hybrid",
+      "msrp": 27980
+    },
+    "2022|XLE|hybrid": {
+      "year": 2022,
+      "trim": "XLE",
+      "powertrain": "hybrid",
+      "n": 4,
+      "mileageRange": [
+        41807,
+        66453
+      ],
+      "theilSen": {
+        "slope": -0.122,
+        "intercept": 32491.15
+      },
+      "ols": {
+        "slope": -0.1199,
+        "intercept": 32453.78
+      },
+      "parentKey": "XLE|hybrid",
+      "msrp": 32870
+    },
+    "2022|XSE|hybrid": {
+      "year": 2022,
+      "trim": "XSE",
+      "powertrain": "hybrid",
+      "n": 2,
+      "mileageRange": [
+        27494,
+        53012
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "XSE|hybrid",
+      "msrp": 33420
+    },
+    "2022|SE|hybrid": {
+      "year": 2022,
+      "trim": "SE",
+      "powertrain": "hybrid",
+      "n": 5,
+      "mileageRange": [
+        57812,
+        160709
+      ],
+      "theilSen": {
+        "slope": -0.079,
+        "intercept": 29070.19
+      },
+      "ols": {
+        "slope": -0.0837,
+        "intercept": 29917.02
+      },
+      "parentKey": "SE|hybrid",
+      "msrp": 29515
+    },
+    "2022|Nightshade|hybrid": {
+      "year": 2022,
+      "trim": "Nightshade",
+      "powertrain": "hybrid",
+      "n": 1,
+      "mileageRange": [
+        41992,
+        41992
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Nightshade|hybrid",
+      "msrp": 30215
+    },
+    "2023|LE|gas": {
+      "year": 2023,
+      "trim": "LE",
+      "powertrain": "gas",
+      "n": 27,
+      "mileageRange": [
+        16995,
+        206365
+      ],
+      "theilSen": {
+        "slope": -0.0859,
+        "intercept": 27184.24
+      },
+      "ols": {
+        "slope": -0.0742,
+        "intercept": 26973.0
+      },
+      "parentKey": "LE|gas",
+      "msrp": 26320
+    },
+    "2023|XLE|gas": {
+      "year": 2023,
+      "trim": "XLE",
+      "powertrain": "gas",
+      "n": 11,
+      "mileageRange": [
+        24245,
+        143091
+      ],
+      "theilSen": {
+        "slope": -0.0811,
+        "intercept": 30243.58
+      },
+      "ols": {
+        "slope": -0.0877,
+        "intercept": 31305.77
+      },
+      "parentKey": "XLE|gas",
+      "msrp": 31070
+    },
+    "2023|SE|gas": {
+      "year": 2023,
+      "trim": "SE",
+      "powertrain": "gas",
+      "n": 52,
+      "mileageRange": [
+        6060,
+        168136
+      ],
+      "theilSen": {
+        "slope": -0.0849,
+        "intercept": 29298.4
+      },
+      "ols": {
+        "slope": -0.0757,
+        "intercept": 28724.25
+      },
+      "parentKey": "SE|gas",
+      "msrp": 27860
+    },
+    "2023|XSE|gas": {
+      "year": 2023,
+      "trim": "XSE",
+      "powertrain": "gas",
+      "n": 26,
+      "mileageRange": [
+        14036,
+        157891
+      ],
+      "theilSen": {
+        "slope": -0.1405,
+        "intercept": 36442.63
+      },
+      "ols": {
+        "slope": -0.1266,
+        "intercept": 35887.27
+      },
+      "parentKey": "XSE|gas",
+      "msrp": 31620
+    },
+    "2023|TRD|gas": {
+      "year": 2023,
+      "trim": "TRD",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        79907,
+        79907
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "TRD|gas",
+      "msrp": 33385
+    },
+    "2023|Nightshade|gas": {
+      "year": 2023,
+      "trim": "Nightshade",
+      "powertrain": "gas",
+      "n": 4,
+      "mileageRange": [
+        14360,
+        103771
+      ],
+      "theilSen": {
+        "slope": -0.062,
+        "intercept": 28249.23
+      },
+      "ols": {
+        "slope": -0.0581,
+        "intercept": 29178.44
+      },
+      "parentKey": "Nightshade|gas",
+      "msrp": null
+    },
+    "2023|LE|hybrid": {
+      "year": 2023,
+      "trim": "LE",
+      "powertrain": "hybrid",
+      "n": 4,
+      "mileageRange": [
+        45516,
+        125957
+      ],
+      "theilSen": {
+        "slope": -0.053,
+        "intercept": 26576.85
+      },
+      "ols": {
+        "slope": -0.0317,
+        "intercept": 28272.96
+      },
+      "parentKey": "LE|hybrid",
+      "msrp": 28655
+    },
+    "2023|XLE|hybrid": {
+      "year": 2023,
+      "trim": "XLE",
+      "powertrain": "hybrid",
+      "n": 2,
+      "mileageRange": [
+        30058,
+        39874
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "XLE|hybrid",
+      "msrp": 33545
+    },
+    "2023|SE|hybrid": {
+      "year": 2023,
+      "trim": "SE",
+      "powertrain": "hybrid",
+      "n": 2,
+      "mileageRange": [
+        77262,
+        153042
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "SE|hybrid",
+      "msrp": 30190
+    },
+    "2023|XSE|hybrid": {
+      "year": 2023,
+      "trim": "XSE",
+      "powertrain": "hybrid",
+      "n": 3,
+      "mileageRange": [
+        3483,
+        92759
+      ],
+      "theilSen": {
+        "slope": -0.1283,
+        "intercept": 36641.81
+      },
+      "ols": {
+        "slope": -0.1171,
+        "intercept": 35246.4
+      },
+      "parentKey": "XSE|hybrid",
+      "msrp": 34095
+    },
+    "2024|LE|gas": {
+      "year": 2024,
+      "trim": "LE",
+      "powertrain": "gas",
+      "n": 40,
+      "mileageRange": [
+        6919,
+        160809
+      ],
+      "theilSen": {
+        "slope": -0.0713,
+        "intercept": 27230.36
+      },
+      "ols": {
+        "slope": -0.0758,
+        "intercept": 27399.91
+      },
+      "parentKey": "LE|gas",
+      "msrp": 26420
+    },
+    "2024|XLE|gas": {
+      "year": 2024,
+      "trim": "XLE",
+      "powertrain": "gas",
+      "n": 4,
+      "mileageRange": [
+        11254,
+        61289
+      ],
+      "theilSen": {
+        "slope": -0.1431,
+        "intercept": 32742.69
+      },
+      "ols": {
+        "slope": -0.1802,
+        "intercept": 34657.85
+      },
+      "parentKey": "XLE|gas",
+      "msrp": 31870
+    },
+    "2024|SE|gas": {
+      "year": 2024,
+      "trim": "SE",
+      "powertrain": "gas",
+      "n": 43,
+      "mileageRange": [
+        11119,
+        127452
+      ],
+      "theilSen": {
+        "slope": -0.0804,
+        "intercept": 29385.72
+      },
+      "ols": {
+        "slope": -0.0801,
+        "intercept": 30142.31
+      },
+      "parentKey": "SE|gas",
+      "msrp": 27960
+    },
+    "2024|XSE|gas": {
+      "year": 2024,
+      "trim": "XSE",
+      "powertrain": "gas",
+      "n": 19,
+      "mileageRange": [
+        21903,
+        119472
+      ],
+      "theilSen": {
+        "slope": -0.11,
+        "intercept": 34944.97
+      },
+      "ols": {
+        "slope": -0.0994,
+        "intercept": 35175.67
+      },
+      "parentKey": "XSE|gas",
+      "msrp": 31720
+    },
+    "2024|TRD|gas": {
+      "year": 2024,
+      "trim": "TRD",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        17217,
+        76705
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "TRD|gas",
+      "msrp": 33485
+    },
+    "2024|Nightshade|gas": {
+      "year": 2024,
+      "trim": "Nightshade",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        9902,
+        9902
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Nightshade|gas",
+      "msrp": null
+    },
+    "2024|LE|hybrid": {
+      "year": 2024,
+      "trim": "LE",
+      "powertrain": "hybrid",
+      "n": 1,
+      "mileageRange": [
+        60591,
+        60591
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "LE|hybrid",
+      "msrp": 28855
+    },
+    "2024|XLE|hybrid": {
+      "year": 2024,
+      "trim": "XLE",
+      "powertrain": "hybrid",
+      "n": 2,
+      "mileageRange": [
+        19655,
+        39538
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "XLE|hybrid",
+      "msrp": 33745
+    },
+    "2024|SE|hybrid": {
+      "year": 2024,
+      "trim": "SE",
+      "powertrain": "hybrid",
+      "n": 4,
+      "mileageRange": [
+        42438,
+        81034
+      ],
+      "theilSen": {
+        "slope": -0.0286,
+        "intercept": 29172.24
+      },
+      "ols": {
+        "slope": -0.1196,
+        "intercept": 34684.49
+      },
+      "parentKey": "SE|hybrid",
+      "msrp": 30390
+    },
+    "2024|Nightshade|hybrid": {
+      "year": 2024,
+      "trim": "Nightshade",
+      "powertrain": "hybrid",
+      "n": 1,
+      "mileageRange": [
+        49711,
+        49711
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Nightshade|hybrid",
+      "msrp": 31390
+    },
+    "2024|XSE|hybrid": {
+      "year": 2024,
+      "trim": "XSE",
+      "powertrain": "hybrid",
+      "n": 2,
+      "mileageRange": [
+        66570,
+        74775
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "XSE|hybrid",
+      "msrp": 34295
+    },
+    "2025|LE|hybrid": {
+      "year": 2025,
+      "trim": "LE",
+      "powertrain": "hybrid",
+      "n": 21,
+      "mileageRange": [
+        3930,
+        70342
+      ],
+      "theilSen": {
+        "slope": -0.0731,
+        "intercept": 28630.68
+      },
+      "ols": {
+        "slope": -0.0835,
+        "intercept": 29505.5
+      },
+      "parentKey": "LE|hybrid",
+      "msrp": 31800
+    },
+    "2025|SE|hybrid": {
+      "year": 2025,
+      "trim": "SE",
+      "powertrain": "hybrid",
+      "n": 27,
+      "mileageRange": [
+        10607,
+        102818
+      ],
+      "theilSen": {
+        "slope": -0.0692,
+        "intercept": 31309.21
+      },
+      "ols": {
+        "slope": -0.0766,
+        "intercept": 32484.96
+      },
+      "parentKey": "SE|hybrid",
+      "msrp": 31000
+    },
+    "2025|XSE|hybrid": {
+      "year": 2025,
+      "trim": "XSE",
+      "powertrain": "hybrid",
+      "n": 7,
+      "mileageRange": [
+        13552,
+        83592
+      ],
+      "theilSen": {
+        "slope": -0.0958,
+        "intercept": 37377.63
+      },
+      "ols": {
+        "slope": -0.0915,
+        "intercept": 38151.47
+      },
+      "parentKey": "XSE|hybrid",
+      "msrp": 34900
+    },
+    "2025|XLE|hybrid": {
+      "year": 2025,
+      "trim": "XLE",
+      "powertrain": "hybrid",
+      "n": 4,
+      "mileageRange": [
+        15506,
+        76544
+      ],
+      "theilSen": {
+        "slope": -0.1423,
+        "intercept": 35846.92
+      },
+      "ols": {
+        "slope": -0.1736,
+        "intercept": 37637.74
+      },
+      "parentKey": "XLE|hybrid",
+      "msrp": 33700
+    }
+  },
+  "parents": {
+    "SE|gas": {
+      "slope": -0.1003,
+      "intercept": 29395.79
+    },
+    "LE|gas": {
+      "slope": -0.0877,
+      "intercept": 27012.73
+    },
+    "XLE|gas": {
+      "slope": -0.0861,
+      "intercept": 29913.25
+    },
+    "L|gas": {
+      "slope": -0.0589,
+      "intercept": 22175.35
+    },
+    "XSE|gas": {
+      "slope": -0.122,
+      "intercept": 34533.13
+    },
+    "XLE|hybrid": {
+      "slope": -0.1241,
+      "intercept": 32776.59
+    },
+    "LE|hybrid": {
+      "slope": -0.0958,
+      "intercept": 29258.03
+    },
+    "Nightshade|gas": {
+      "slope": -0.1095,
+      "intercept": 29910.93
+    },
+    "TRD|gas": {
+      "slope": -0.1108,
+      "intercept": 36501.61
+    },
+    "SE|hybrid": {
+      "slope": -0.0992,
+      "intercept": 32324.43
+    },
+    "XSE|hybrid": {
+      "slope": -0.1282,
+      "intercept": 37103.79
+    }
+  },
+  "depreciation": {
+    "SE|gas": [
+      {
+        "year": 2019,
+        "age": 7,
+        "medianMileage": 97626,
+        "marketValue": 17954,
+        "msrp": 25800,
+        "retained": 0.696
+      },
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 103608,
+        "marketValue": 17499,
+        "msrp": 26170,
+        "retained": 0.669
+      },
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 104798,
+        "marketValue": 18646,
+        "msrp": 26560,
+        "retained": 0.702
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 65559,
+        "marketValue": 22261,
+        "msrp": 27385,
+        "retained": 0.813
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 63213,
+        "marketValue": 23933,
+        "msrp": 27860,
+        "retained": 0.859
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 38432,
+        "marketValue": 26296,
+        "msrp": 27960,
+        "retained": 0.94
+      }
+    ],
+    "LE|gas": [
+      {
+        "year": 2019,
+        "age": 7,
+        "medianMileage": 76520,
+        "marketValue": 18848,
+        "msrp": 24600,
+        "retained": 0.766
+      },
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 78603,
+        "marketValue": 19050,
+        "msrp": 24970,
+        "retained": 0.763
+      },
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 102305,
+        "marketValue": 17423,
+        "msrp": 25045,
+        "retained": 0.696
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 76971,
+        "marketValue": 20165,
+        "msrp": 25845,
+        "retained": 0.78
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 70114,
+        "marketValue": 21165,
+        "msrp": 26320,
+        "retained": 0.804
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 48168,
+        "marketValue": 23797,
+        "msrp": 26420,
+        "retained": 0.901
+      }
+    ],
+    "XLE|gas": [
+      {
+        "year": 2019,
+        "age": 7,
+        "medianMileage": 121093,
+        "marketValue": 18948,
+        "msrp": 24600,
+        "retained": 0.77
+      },
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 83683,
+        "marketValue": 22592,
+        "msrp": 29455,
+        "retained": 0.767
+      },
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 77369,
+        "marketValue": 22288,
+        "msrp": 30645,
+        "retained": 0.727
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 87940,
+        "marketValue": 24796,
+        "msrp": 31995,
+        "retained": 0.775
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 59534,
+        "marketValue": 25416,
+        "msrp": 31070,
+        "retained": 0.818
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 33740,
+        "marketValue": 27770,
+        "msrp": 31870,
+        "retained": 0.871
+      }
+    ],
+    "L|gas": [
+      {
+        "year": 2019,
+        "age": 7,
+        "medianMileage": 101547,
+        "marketValue": 16958,
+        "msrp": null,
+        "retained": null
+      },
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 36342,
+        "marketValue": 21934,
+        "msrp": 24425,
+        "retained": 0.898
+      }
+    ],
+    "XSE|gas": [
+      {
+        "year": 2019,
+        "age": 7,
+        "medianMileage": 87664,
+        "marketValue": 23314,
+        "msrp": 29725,
+        "retained": 0.784
+      },
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 79758,
+        "marketValue": 22862,
+        "msrp": 30005,
+        "retained": 0.762
+      },
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 59123,
+        "marketValue": 25943,
+        "msrp": 30495,
+        "retained": 0.851
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 69598,
+        "marketValue": 25350,
+        "msrp": 31145,
+        "retained": 0.814
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 48145,
+        "marketValue": 29680,
+        "msrp": 31620,
+        "retained": 0.939
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 48846,
+        "marketValue": 29573,
+        "msrp": 31720,
+        "retained": 0.932
+      }
+    ],
+    "LE|hybrid": [
+      {
+        "year": 2019,
+        "age": 7,
+        "medianMileage": 84510,
+        "marketValue": 21437,
+        "msrp": 28400,
+        "retained": 0.755
+      },
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 54878,
+        "marketValue": 21499,
+        "msrp": 28430,
+        "retained": 0.756
+      },
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 131221,
+        "marketValue": 15320,
+        "msrp": 27270,
+        "retained": 0.562
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 108026,
+        "marketValue": 18407,
+        "msrp": 27980,
+        "retained": 0.658
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 92680,
+        "marketValue": 21366,
+        "msrp": 28655,
+        "retained": 0.746
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 60591,
+        "marketValue": 25117,
+        "msrp": 28855,
+        "retained": 0.87
+      },
+      {
+        "year": 2025,
+        "age": 1,
+        "medianMileage": 42534,
+        "marketValue": 25521,
+        "msrp": 31800,
+        "retained": 0.803
+      }
+    ],
+    "Nightshade|gas": [
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 120928,
+        "marketValue": 16336,
+        "msrp": 26870,
+        "retained": 0.608
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 103319,
+        "marketValue": 18812,
+        "msrp": 28085,
+        "retained": 0.67
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 69972,
+        "marketValue": 23988,
+        "msrp": null,
+        "retained": null
+      }
+    ],
+    "TRD|gas": [
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 68182,
+        "marketValue": 28077,
+        "msrp": 31170,
+        "retained": 0.901
+      },
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 76825,
+        "marketValue": 27605,
+        "msrp": 32260,
+        "retained": 0.856
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 108317,
+        "marketValue": 28441,
+        "msrp": null,
+        "retained": null
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 79907,
+        "marketValue": 26946,
+        "msrp": 33385,
+        "retained": 0.807
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 46961,
+        "marketValue": 40873,
+        "msrp": 33485,
+        "retained": 1.221
+      }
+    ],
+    "XLE|hybrid": [
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 103189,
+        "marketValue": 21205,
+        "msrp": 32730,
+        "retained": 0.648
+      },
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 62585,
+        "marketValue": 26871,
+        "msrp": 32170,
+        "retained": 0.835
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 58598,
+        "marketValue": 25323,
+        "msrp": 32870,
+        "retained": 0.77
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 34966,
+        "marketValue": 27261,
+        "msrp": 33545,
+        "retained": 0.813
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 29596,
+        "marketValue": 29504,
+        "msrp": 33745,
+        "retained": 0.874
+      },
+      {
+        "year": 2025,
+        "age": 1,
+        "medianMileage": 44140,
+        "marketValue": 29875,
+        "msrp": 33700,
+        "retained": 0.886
+      }
+    ],
+    "SE|hybrid": [
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 99206,
+        "marketValue": 19495,
+        "msrp": 28785,
+        "retained": 0.677
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 85663,
+        "marketValue": 23079,
+        "msrp": 29515,
+        "retained": 0.782
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 115152,
+        "marketValue": 20748,
+        "msrp": 30190,
+        "retained": 0.687
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 51363,
+        "marketValue": 27117,
+        "msrp": 30390,
+        "retained": 0.892
+      },
+      {
+        "year": 2025,
+        "age": 1,
+        "medianMileage": 32314,
+        "marketValue": 29072,
+        "msrp": 31000,
+        "retained": 0.938
+      }
+    ],
+    "XSE|hybrid": [
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 35368,
+        "marketValue": 26324,
+        "msrp": 32720,
+        "retained": 0.805
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 40253,
+        "marketValue": 28688,
+        "msrp": 33420,
+        "retained": 0.858
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 21894,
+        "marketValue": 33824,
+        "msrp": 34095,
+        "retained": 0.992
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 70672,
+        "marketValue": 32854,
+        "msrp": 34295,
+        "retained": 0.958
+      },
+      {
+        "year": 2025,
+        "age": 1,
+        "medianMileage": 16666,
+        "marketValue": 35781,
+        "msrp": 34900,
+        "retained": 1.025
+      }
+    ],
+    "Nightshade|hybrid": [
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 41992,
+        "marketValue": 27258,
+        "msrp": 30215,
+        "retained": 0.902
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 49711,
+        "marketValue": 28269,
+        "msrp": 31390,
+        "retained": 0.901
+      }
+    ]
+  }
+}

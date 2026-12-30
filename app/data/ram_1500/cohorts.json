@@ -1,0 +1,1095 @@
+{
+  "generatedAt": "2026-12-29",
+  "bands": {
+    "great": -0.1,
+    "good": -0.05,
+    "fair": 0.05,
+    "high": 0.1
+  },
+  "cohorts": {
+    "2020|Big Horn|diesel": {
+      "year": 2020,
+      "trim": "Big Horn",
+      "powertrain": "diesel",
+      "n": 1,
+      "mileageRange": [
+        151250,
+        151250
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Big Horn|diesel",
+      "msrp": 42890
+    },
+    "2020|Limited|diesel": {
+      "year": 2020,
+      "trim": "Limited",
+      "powertrain": "diesel",
+      "n": 2,
+      "mileageRange": [
+        59043,
+        129917
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Limited|diesel",
+      "msrp": 57215
+    },
+    "2020|Rebel|diesel": {
+      "year": 2020,
+      "trim": "Rebel",
+      "powertrain": "diesel",
+      "n": 1,
+      "mileageRange": [
+        113050,
+        113050
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Rebel|diesel",
+      "msrp": 48240
+    },
+    "2020|Big Horn|gas": {
+      "year": 2020,
+      "trim": "Big Horn",
+      "powertrain": "gas",
+      "n": 13,
+      "mileageRange": [
+        5010,
+        168755
+      ],
+      "theilSen": {
+        "slope": -0.0973,
+        "intercept": 32994.74
+      },
+      "ols": {
+        "slope": -0.1007,
+        "intercept": 33318.79
+      },
+      "parentKey": "Big Horn|gas",
+      "msrp": 42890
+    },
+    "2020|Limited|gas": {
+      "year": 2020,
+      "trim": "Limited",
+      "powertrain": "gas",
+      "n": 11,
+      "mileageRange": [
+        38100,
+        137902
+      ],
+      "theilSen": {
+        "slope": -0.1226,
+        "intercept": 43606.29
+      },
+      "ols": {
+        "slope": -0.1381,
+        "intercept": 45047.82
+      },
+      "parentKey": "Limited|gas",
+      "msrp": 57215
+    },
+    "2020|Laramie|gas": {
+      "year": 2020,
+      "trim": "Laramie",
+      "powertrain": "gas",
+      "n": 6,
+      "mileageRange": [
+        72271,
+        138420
+      ],
+      "theilSen": {
+        "slope": -0.0895,
+        "intercept": 34995.53
+      },
+      "ols": {
+        "slope": -0.0833,
+        "intercept": 34329.66
+      },
+      "parentKey": "Laramie|gas",
+      "msrp": 43490
+    },
+    "2020|Longhorn|gas": {
+      "year": 2020,
+      "trim": "Longhorn",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        50625,
+        84333
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Longhorn|gas",
+      "msrp": 54790
+    },
+    "2020|Rebel|gas": {
+      "year": 2020,
+      "trim": "Rebel",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        64274,
+        96597
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Rebel|gas",
+      "msrp": 48240
+    },
+    "2021|Big Horn|diesel": {
+      "year": 2021,
+      "trim": "Big Horn",
+      "powertrain": "diesel",
+      "n": 1,
+      "mileageRange": [
+        122710,
+        122710
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Big Horn|diesel",
+      "msrp": 39965
+    },
+    "2021|Limited|diesel": {
+      "year": 2021,
+      "trim": "Limited",
+      "powertrain": "diesel",
+      "n": 2,
+      "mileageRange": [
+        47137,
+        111761
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Limited|diesel",
+      "msrp": 60650
+    },
+    "2021|Longhorn|diesel": {
+      "year": 2021,
+      "trim": "Longhorn",
+      "powertrain": "diesel",
+      "n": 1,
+      "mileageRange": [
+        96297,
+        96297
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Longhorn|diesel",
+      "msrp": 55780
+    },
+    "2021|Big Horn|gas": {
+      "year": 2021,
+      "trim": "Big Horn",
+      "powertrain": "gas",
+      "n": 17,
+      "mileageRange": [
+        37150,
+        142825
+      ],
+      "theilSen": {
+        "slope": -0.1289,
+        "intercept": 35791.07
+      },
+      "ols": {
+        "slope": -0.1191,
+        "intercept": 35228.22
+      },
+      "parentKey": "Big Horn|gas",
+      "msrp": 39965
+    },
+    "2021|Tradesman|gas": {
+      "year": 2021,
+      "trim": "Tradesman",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        125048,
+        125048
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Tradesman|gas",
+      "msrp": 32795
+    },
+    "2021|Limited|gas": {
+      "year": 2021,
+      "trim": "Limited",
+      "powertrain": "gas",
+      "n": 8,
+      "mileageRange": [
+        32716,
+        148264
+      ],
+      "theilSen": {
+        "slope": -0.1451,
+        "intercept": 45519.32
+      },
+      "ols": {
+        "slope": -0.1832,
+        "intercept": 51217.11
+      },
+      "parentKey": "Limited|gas",
+      "msrp": 58900
+    },
+    "2021|Laramie|gas": {
+      "year": 2021,
+      "trim": "Laramie",
+      "powertrain": "gas",
+      "n": 7,
+      "mileageRange": [
+        58239,
+        104961
+      ],
+      "theilSen": {
+        "slope": -0.0777,
+        "intercept": 35925.34
+      },
+      "ols": {
+        "slope": -0.0752,
+        "intercept": 35098.15
+      },
+      "parentKey": "Laramie|gas",
+      "msrp": 45005
+    },
+    "2021|Longhorn|gas": {
+      "year": 2021,
+      "trim": "Longhorn",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        45774,
+        82971
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Longhorn|gas",
+      "msrp": 55780
+    },
+    "2021|Rebel|gas": {
+      "year": 2021,
+      "trim": "Rebel",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        60682,
+        89082
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Rebel|gas",
+      "msrp": 49620
+    },
+    "2021|TRX|gas": {
+      "year": 2021,
+      "trim": "TRX",
+      "powertrain": "gas",
+      "n": 5,
+      "mileageRange": [
+        22290,
+        99915
+      ],
+      "theilSen": {
+        "slope": -0.1702,
+        "intercept": 74718.4
+      },
+      "ols": {
+        "slope": -0.1874,
+        "intercept": 74163.79
+      },
+      "parentKey": "TRX|gas",
+      "msrp": 70325
+    },
+    "2022|Big Horn|diesel": {
+      "year": 2022,
+      "trim": "Big Horn",
+      "powertrain": "diesel",
+      "n": 2,
+      "mileageRange": [
+        86739,
+        128865
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Big Horn|diesel",
+      "msrp": 46165
+    },
+    "2022|Limited|diesel": {
+      "year": 2022,
+      "trim": "Limited",
+      "powertrain": "diesel",
+      "n": 2,
+      "mileageRange": [
+        61411,
+        117376
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Limited|diesel",
+      "msrp": 64235
+    },
+    "2022|Laramie|diesel": {
+      "year": 2022,
+      "trim": "Laramie",
+      "powertrain": "diesel",
+      "n": 1,
+      "mileageRange": [
+        11646,
+        11646
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Laramie|diesel",
+      "msrp": 50040
+    },
+    "2022|Rebel|diesel": {
+      "year": 2022,
+      "trim": "Rebel",
+      "powertrain": "diesel",
+      "n": 3,
+      "mileageRange": [
+        39771,
+        72459
+      ],
+      "theilSen": {
+        "slope": -0.2325,
+        "intercept": 49313.02
+      },
+      "ols": {
+        "slope": -0.221,
+        "intercept": 47931.16
+      },
+      "parentKey": "Rebel|diesel",
+      "msrp": 54885
+    },
+    "2022|Big Horn|gas": {
+      "year": 2022,
+      "trim": "Big Horn",
+      "powertrain": "gas",
+      "n": 31,
+      "mileageRange": [
+        27760,
+        161456
+      ],
+      "theilSen": {
+        "slope": -0.1051,
+        "intercept": 35525.08
+      },
+      "ols": {
+        "slope": -0.1198,
+        "intercept": 37556.55
+      },
+      "parentKey": "Big Horn|gas",
+      "msrp": 45215
+    },
+    "2022|Limited|gas": {
+      "year": 2022,
+      "trim": "Limited",
+      "powertrain": "gas",
+      "n": 5,
+      "mileageRange": [
+        26594,
+        94066
+      ],
+      "theilSen": {
+        "slope": -0.2058,
+        "intercept": 49205.65
+      },
+      "ols": {
+        "slope": -0.2037,
+        "intercept": 48870.14
+      },
+      "parentKey": "Limited|gas",
+      "msrp": 65985
+    },
+    "2022|Laramie|gas": {
+      "year": 2022,
+      "trim": "Laramie",
+      "powertrain": "gas",
+      "n": 11,
+      "mileageRange": [
+        12977,
+        161913
+      ],
+      "theilSen": {
+        "slope": -0.1221,
+        "intercept": 41823.29
+      },
+      "ols": {
+        "slope": -0.1447,
+        "intercept": 43864.14
+      },
+      "parentKey": "Laramie|gas",
+      "msrp": 53540
+    },
+    "2022|Tradesman|gas": {
+      "year": 2022,
+      "trim": "Tradesman",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        112519,
+        112519
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Tradesman|gas",
+      "msrp": 42700
+    },
+    "2022|Longhorn|gas": {
+      "year": 2022,
+      "trim": "Longhorn",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        86670,
+        86670
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Longhorn|gas",
+      "msrp": 60970
+    },
+    "2022|Rebel|gas": {
+      "year": 2022,
+      "trim": "Rebel",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        61328,
+        65283
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Rebel|gas",
+      "msrp": 54885
+    },
+    "2022|TRX|gas": {
+      "year": 2022,
+      "trim": "TRX",
+      "powertrain": "gas",
+      "n": 13,
+      "mileageRange": [
+        14230,
+        84275
+      ],
+      "theilSen": {
+        "slope": -0.2833,
+        "intercept": 83376.74
+      },
+      "ols": {
+        "slope": -0.2713,
+        "intercept": 83342.79
+      },
+      "parentKey": "TRX|gas",
+      "msrp": 78790
+    },
+    "2023|Laramie|diesel": {
+      "year": 2023,
+      "trim": "Laramie",
+      "powertrain": "diesel",
+      "n": 1,
+      "mileageRange": [
+        99275,
+        99275
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Laramie|diesel",
+      "msrp": 56475
+    },
+    "2023|Big Horn|gas": {
+      "year": 2023,
+      "trim": "Big Horn",
+      "powertrain": "gas",
+      "n": 13,
+      "mileageRange": [
+        16142,
+        70084
+      ],
+      "theilSen": {
+        "slope": -0.0774,
+        "intercept": 34830.71
+      },
+      "ols": {
+        "slope": -0.1411,
+        "intercept": 39134.87
+      },
+      "parentKey": "Big Horn|gas",
+      "msrp": 49225
+    },
+    "2023|Laramie|gas": {
+      "year": 2023,
+      "trim": "Laramie",
+      "powertrain": "gas",
+      "n": 9,
+      "mileageRange": [
+        25695,
+        60251
+      ],
+      "theilSen": {
+        "slope": 0.0026,
+        "intercept": 39226.2
+      },
+      "ols": {
+        "slope": 0.0264,
+        "intercept": 36995.38
+      },
+      "parentKey": "Laramie|gas",
+      "msrp": 56475
+    },
+    "2023|Tradesman|gas": {
+      "year": 2023,
+      "trim": "Tradesman",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        60237,
+        60237
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Tradesman|gas",
+      "msrp": 44010
+    },
+    "2023|Limited|gas": {
+      "year": 2023,
+      "trim": "Limited",
+      "powertrain": "gas",
+      "n": 6,
+      "mileageRange": [
+        35450,
+        83723
+      ],
+      "theilSen": {
+        "slope": -0.0438,
+        "intercept": 42161.56
+      },
+      "ols": {
+        "slope": -0.039,
+        "intercept": 41817.6
+      },
+      "parentKey": "Limited|gas",
+      "msrp": 67650
+    },
+    "2023|Longhorn|gas": {
+      "year": 2023,
+      "trim": "Longhorn",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        59152,
+        59152
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Longhorn|gas",
+      "msrp": 63235
+    },
+    "2023|Rebel|gas": {
+      "year": 2023,
+      "trim": "Rebel",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        55027,
+        55027
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Rebel|gas",
+      "msrp": 57290
+    },
+    "2023|TRX|gas": {
+      "year": 2023,
+      "trim": "TRX",
+      "powertrain": "gas",
+      "n": 14,
+      "mileageRange": [
+        12280,
+        68910
+      ],
+      "theilSen": {
+        "slope": -0.1646,
+        "intercept": 85293.32
+      },
+      "ols": {
+        "slope": -0.18,
+        "intercept": 86490.82
+      },
+      "parentKey": "TRX|gas",
+      "msrp": 84355
+    },
+    "2024|Big Horn|gas": {
+      "year": 2024,
+      "trim": "Big Horn",
+      "powertrain": "gas",
+      "n": 9,
+      "mileageRange": [
+        16790,
+        104860
+      ],
+      "theilSen": {
+        "slope": -0.1011,
+        "intercept": 37204.89
+      },
+      "ols": {
+        "slope": -0.1082,
+        "intercept": 38067.22
+      },
+      "parentKey": "Big Horn|gas",
+      "msrp": 48435
+    },
+    "2024|Limited|gas": {
+      "year": 2024,
+      "trim": "Limited",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        22033,
+        27620
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Limited|gas",
+      "msrp": 69660
+    },
+    "2024|Laramie|gas": {
+      "year": 2024,
+      "trim": "Laramie",
+      "powertrain": "gas",
+      "n": 3,
+      "mileageRange": [
+        22595,
+        119379
+      ],
+      "theilSen": {
+        "slope": -0.12,
+        "intercept": 42407.24
+      },
+      "ols": {
+        "slope": -0.1164,
+        "intercept": 41867.87
+      },
+      "parentKey": "Laramie|gas",
+      "msrp": 58485
+    },
+    "2024|TRX|gas": {
+      "year": 2024,
+      "trim": "TRX",
+      "powertrain": "gas",
+      "n": 7,
+      "mileageRange": [
+        12441,
+        54460
+      ],
+      "theilSen": {
+        "slope": -0.3294,
+        "intercept": 95356.42
+      },
+      "ols": {
+        "slope": -0.3081,
+        "intercept": 94184.65
+      },
+      "parentKey": "TRX|gas",
+      "msrp": 96340
+    }
+  },
+  "parents": {
+    "Big Horn|diesel": {
+      "slope": -0.1653,
+      "intercept": 42217.19
+    },
+    "Limited|diesel": {
+      "slope": -0.1009,
+      "intercept": 39853.22
+    },
+    "Rebel|diesel": {
+      "slope": -0.1576,
+      "intercept": 44322.63
+    },
+    "Big Horn|gas": {
+      "slope": -0.1217,
+      "intercept": 36569.68
+    },
+    "Limited|gas": {
+      "slope": -0.1571,
+      "intercept": 46913.78
+    },
+    "Laramie|gas": {
+      "slope": -0.1463,
+      "intercept": 43008.99
+    },
+    "Longhorn|gas": {
+      "slope": -0.3561,
+      "intercept": 65906.26
+    },
+    "Rebel|gas": {
+      "slope": -0.3127,
+      "intercept": 58528.81
+    },
+    "Tradesman|gas": {
+      "slope": -0.1783,
+      "intercept": 40044.51
+    },
+    "TRX|gas": {
+      "slope": -0.3275,
+      "intercept": 89160.54
+    }
+  },
+  "depreciation": {
+    "Big Horn|diesel": [
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 151250,
+        "marketValue": 17825,
+        "msrp": 42890,
+        "retained": 0.416
+      },
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 122710,
+        "marketValue": 20088,
+        "msrp": 39965,
+        "retained": 0.503
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 107802,
+        "marketValue": 24406,
+        "msrp": 46165,
+        "retained": 0.529
+      }
+    ],
+    "Limited|diesel": [
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 94480,
+        "marketValue": 30088,
+        "msrp": 57215,
+        "retained": 0.526
+      },
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 79449,
+        "marketValue": 31673,
+        "msrp": 60650,
+        "retained": 0.522
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 89393,
+        "marketValue": 34514,
+        "msrp": 64235,
+        "retained": 0.537
+      }
+    ],
+    "Rebel|diesel": [
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 113050,
+        "marketValue": 25893,
+        "msrp": 48240,
+        "retained": 0.537
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 51909,
+        "marketValue": 35703,
+        "msrp": 54885,
+        "retained": 0.651
+      }
+    ],
+    "Big Horn|gas": [
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 92482,
+        "marketValue": 24000,
+        "msrp": 42890,
+        "retained": 0.56
+      },
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 91040,
+        "marketValue": 24057,
+        "msrp": 39965,
+        "retained": 0.602
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 65590,
+        "marketValue": 28635,
+        "msrp": 45215,
+        "retained": 0.633
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 36955,
+        "marketValue": 31971,
+        "msrp": 49225,
+        "retained": 0.649
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 41251,
+        "marketValue": 33034,
+        "msrp": 48435,
+        "retained": 0.682
+      }
+    ],
+    "Limited|gas": [
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 94752,
+        "marketValue": 31989,
+        "msrp": 57215,
+        "retained": 0.559
+      },
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 85164,
+        "marketValue": 33160,
+        "msrp": 58900,
+        "retained": 0.563
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 65335,
+        "marketValue": 35762,
+        "msrp": 65985,
+        "retained": 0.542
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 55696,
+        "marketValue": 39720,
+        "msrp": 67650,
+        "retained": 0.587
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 24826,
+        "marketValue": 45591,
+        "msrp": 69660,
+        "retained": 0.654
+      }
+    ],
+    "Laramie|gas": [
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 127725,
+        "marketValue": 23565,
+        "msrp": 43490,
+        "retained": 0.542
+      },
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 85552,
+        "marketValue": 29275,
+        "msrp": 45005,
+        "retained": 0.65
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 50890,
+        "marketValue": 35609,
+        "msrp": 53540,
+        "retained": 0.665
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 48503,
+        "marketValue": 39353,
+        "msrp": 56475,
+        "retained": 0.697
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 41436,
+        "marketValue": 36939,
+        "msrp": 58485,
+        "retained": 0.632
+      }
+    ],
+    "Longhorn|gas": [
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 67479,
+        "marketValue": 36030,
+        "msrp": 54790,
+        "retained": 0.658
+      },
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 64372,
+        "marketValue": 43446,
+        "msrp": 55780,
+        "retained": 0.779
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 86670,
+        "marketValue": 37404,
+        "msrp": 60970,
+        "retained": 0.613
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 59152,
+        "marketValue": 44093,
+        "msrp": 63235,
+        "retained": 0.697
+      }
+    ],
+    "Rebel|gas": [
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 80435,
+        "marketValue": 34832,
+        "msrp": 48240,
+        "retained": 0.722
+      },
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 74882,
+        "marketValue": 35776,
+        "msrp": 49620,
+        "retained": 0.721
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 63305,
+        "marketValue": 34004,
+        "msrp": 54885,
+        "retained": 0.62
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 55027,
+        "marketValue": 40697,
+        "msrp": 57290,
+        "retained": 0.71
+      }
+    ],
+    "Longhorn|diesel": [
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 96297,
+        "marketValue": 32711,
+        "msrp": 55780,
+        "retained": 0.586
+      }
+    ],
+    "Tradesman|gas": [
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 125048,
+        "marketValue": 16241,
+        "msrp": 32795,
+        "retained": 0.495
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 112519,
+        "marketValue": 22694,
+        "msrp": 42700,
+        "retained": 0.531
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 60237,
+        "marketValue": 30536,
+        "msrp": 44010,
+        "retained": 0.694
+      }
+    ],
+    "TRX|gas": [
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 59008,
+        "marketValue": 65412,
+        "msrp": 70325,
+        "retained": 0.93
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 56593,
+        "marketValue": 67347,
+        "msrp": 78790,
+        "retained": 0.855
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 42201,
+        "marketValue": 78345,
+        "msrp": 84355,
+        "retained": 0.929
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 24394,
+        "marketValue": 87322,
+        "msrp": 96340,
+        "retained": 0.906
+      }
+    ],
+    "Laramie|diesel": [
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 11646,
+        "marketValue": 42607,
+        "msrp": 50040,
+        "retained": 0.851
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 99275,
+        "marketValue": 32192,
+        "msrp": 56475,
+        "retained": 0.57
+      }
+    ]
+  }
+}

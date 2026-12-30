@@ -134,7 +134,7 @@ function carfaxLink(r) {
 }
 // `expected` is condition-adjusted off `marketValue` (accidents/owners/CPO/distance, see
 // valuation.py layer 2); this renders that breakdown so the adjustment is visible, not baked in.
-const ADJ_LABEL = { accidents: "Accidents", owners: "Owners", oneOwner: "1-owner", cpo: "CPO", distance: "Distance", optionLift: "Options" };
+const ADJ_LABEL = { accidents: "Accidents", owners: "Owners", oneOwner: "1-owner", cpo: "CPO", distance: "Distance", optionLift: "Options", config: "Drive, cab & engine" };
 const ADJ_DOLLARS = { distance: true, optionLift: true };   // dollar deltas, not pct
 function adjustmentTitle(v) {
   const adj = v.adjustments;

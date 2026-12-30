@@ -1,0 +1,1731 @@
+{
+  "generatedAt": "2026-12-29",
+  "bands": {
+    "great": -0.1,
+    "good": -0.05,
+    "fair": 0.05,
+    "high": 0.1
+  },
+  "cohorts": {
+    "2020|RST|diesel": {
+      "year": 2020,
+      "trim": "RST",
+      "powertrain": "diesel",
+      "n": 4,
+      "mileageRange": [
+        73718,
+        143608
+      ],
+      "theilSen": {
+        "slope": -0.0811,
+        "intercept": 32121.18
+      },
+      "ols": {
+        "slope": -0.08,
+        "intercept": 32327.91
+      },
+      "parentKey": "RST|diesel",
+      "msrp": 43150
+    },
+    "2020|LTZ|diesel": {
+      "year": 2020,
+      "trim": "LTZ",
+      "powertrain": "diesel",
+      "n": 1,
+      "mileageRange": [
+        91737,
+        91737
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "LTZ|diesel",
+      "msrp": 49000
+    },
+    "2020|High Country|diesel": {
+      "year": 2020,
+      "trim": "High Country",
+      "powertrain": "diesel",
+      "n": 1,
+      "mileageRange": [
+        143341,
+        143341
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "High Country|diesel",
+      "msrp": 56500
+    },
+    "2020|Custom|gas": {
+      "year": 2020,
+      "trim": "Custom",
+      "powertrain": "gas",
+      "n": 9,
+      "mileageRange": [
+        39928,
+        196000
+      ],
+      "theilSen": {
+        "slope": -0.0566,
+        "intercept": 29029.82
+      },
+      "ols": {
+        "slope": -0.0373,
+        "intercept": 26481.72
+      },
+      "parentKey": "Custom|gas",
+      "msrp": 37300
+    },
+    "2020|LT|gas": {
+      "year": 2020,
+      "trim": "LT",
+      "powertrain": "gas",
+      "n": 20,
+      "mileageRange": [
+        42032,
+        179038
+      ],
+      "theilSen": {
+        "slope": -0.0981,
+        "intercept": 33394.53
+      },
+      "ols": {
+        "slope": -0.0968,
+        "intercept": 33246.48
+      },
+      "parentKey": "LT|gas",
+      "msrp": 39900
+    },
+    "2020|RST|gas": {
+      "year": 2020,
+      "trim": "RST",
+      "powertrain": "gas",
+      "n": 19,
+      "mileageRange": [
+        63773,
+        133648
+      ],
+      "theilSen": {
+        "slope": -0.1046,
+        "intercept": 40619.07
+      },
+      "ols": {
+        "slope": -0.096,
+        "intercept": 39269.63
+      },
+      "parentKey": "RST|gas",
+      "msrp": 44800
+    },
+    "2020|LTZ|gas": {
+      "year": 2020,
+      "trim": "LTZ",
+      "powertrain": "gas",
+      "n": 3,
+      "mileageRange": [
+        89900,
+        192010
+      ],
+      "theilSen": {
+        "slope": -0.1286,
+        "intercept": 44852.64
+      },
+      "ols": {
+        "slope": -0.1534,
+        "intercept": 49656.65
+      },
+      "parentKey": "LTZ|gas",
+      "msrp": 49000
+    },
+    "2020|Custom Trail Boss|gas": {
+      "year": 2020,
+      "trim": "Custom Trail Boss",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        59281,
+        101871
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Custom Trail Boss|gas",
+      "msrp": 42200
+    },
+    "2020|Work Truck|gas": {
+      "year": 2020,
+      "trim": "Work Truck",
+      "powertrain": "gas",
+      "n": 5,
+      "mileageRange": [
+        84605,
+        145600
+      ],
+      "theilSen": {
+        "slope": -0.1259,
+        "intercept": 28983.52
+      },
+      "ols": {
+        "slope": -0.1136,
+        "intercept": 28731.61
+      },
+      "parentKey": "Work Truck|gas",
+      "msrp": 34600
+    },
+    "2020|LT Trail Boss|gas": {
+      "year": 2020,
+      "trim": "LT Trail Boss",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        88774,
+        122736
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "LT Trail Boss|gas",
+      "msrp": 48800
+    },
+    "2020|High Country|gas": {
+      "year": 2020,
+      "trim": "High Country",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        110884,
+        110884
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "High Country|gas",
+      "msrp": 56500
+    },
+    "2021|LT|diesel": {
+      "year": 2021,
+      "trim": "LT",
+      "powertrain": "diesel",
+      "n": 1,
+      "mileageRange": [
+        63894,
+        63894
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "LT|diesel",
+      "msrp": 46300
+    },
+    "2021|RST|diesel": {
+      "year": 2021,
+      "trim": "RST",
+      "powertrain": "diesel",
+      "n": 2,
+      "mileageRange": [
+        72832,
+        77663
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "RST|diesel",
+      "msrp": 45700
+    },
+    "2021|LTZ|diesel": {
+      "year": 2021,
+      "trim": "LTZ",
+      "powertrain": "diesel",
+      "n": 3,
+      "mileageRange": [
+        46600,
+        116346
+      ],
+      "theilSen": {
+        "slope": -0.1189,
+        "intercept": 40431.58
+      },
+      "ols": {
+        "slope": -0.1159,
+        "intercept": 40301.49
+      },
+      "parentKey": "LTZ|diesel",
+      "msrp": 53000
+    },
+    "2021|High Country|diesel": {
+      "year": 2021,
+      "trim": "High Country",
+      "powertrain": "diesel",
+      "n": 1,
+      "mileageRange": [
+        152533,
+        152533
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "High Country|diesel",
+      "msrp": 57700
+    },
+    "2021|Custom|gas": {
+      "year": 2021,
+      "trim": "Custom",
+      "powertrain": "gas",
+      "n": 12,
+      "mileageRange": [
+        36698,
+        185951
+      ],
+      "theilSen": {
+        "slope": -0.1217,
+        "intercept": 34625.76
+      },
+      "ols": {
+        "slope": -0.1057,
+        "intercept": 33977.12
+      },
+      "parentKey": "Custom|gas",
+      "msrp": 38900
+    },
+    "2021|LT|gas": {
+      "year": 2021,
+      "trim": "LT",
+      "powertrain": "gas",
+      "n": 12,
+      "mileageRange": [
+        49864,
+        107569
+      ],
+      "theilSen": {
+        "slope": -0.0708,
+        "intercept": 31426.12
+      },
+      "ols": {
+        "slope": -0.0878,
+        "intercept": 33292.02
+      },
+      "parentKey": "LT|gas",
+      "msrp": 44500
+    },
+    "2021|RST|gas": {
+      "year": 2021,
+      "trim": "RST",
+      "powertrain": "gas",
+      "n": 18,
+      "mileageRange": [
+        31399,
+        167470
+      ],
+      "theilSen": {
+        "slope": -0.1049,
+        "intercept": 40119.38
+      },
+      "ols": {
+        "slope": -0.1266,
+        "intercept": 42774.89
+      },
+      "parentKey": "RST|gas",
+      "msrp": 47500
+    },
+    "2021|High Country|gas": {
+      "year": 2021,
+      "trim": "High Country",
+      "powertrain": "gas",
+      "n": 5,
+      "mileageRange": [
+        46323,
+        79130
+      ],
+      "theilSen": {
+        "slope": 0.2076,
+        "intercept": 22567.21
+      },
+      "ols": {
+        "slope": 0.0503,
+        "intercept": 33968.54
+      },
+      "parentKey": "High Country|gas",
+      "msrp": 57700
+    },
+    "2021|Custom Trail Boss|gas": {
+      "year": 2021,
+      "trim": "Custom Trail Boss",
+      "powertrain": "gas",
+      "n": 7,
+      "mileageRange": [
+        31150,
+        152007
+      ],
+      "theilSen": {
+        "slope": -0.102,
+        "intercept": 38664.95
+      },
+      "ols": {
+        "slope": -0.1182,
+        "intercept": 39855.61
+      },
+      "parentKey": "Custom Trail Boss|gas",
+      "msrp": 44100
+    },
+    "2021|LT Trail Boss|gas": {
+      "year": 2021,
+      "trim": "LT Trail Boss",
+      "powertrain": "gas",
+      "n": 6,
+      "mileageRange": [
+        53023,
+        213868
+      ],
+      "theilSen": {
+        "slope": -0.1316,
+        "intercept": 45419.55
+      },
+      "ols": {
+        "slope": -0.1163,
+        "intercept": 43869.75
+      },
+      "parentKey": "LT Trail Boss|gas",
+      "msrp": 51500
+    },
+    "2021|Work Truck|gas": {
+      "year": 2021,
+      "trim": "Work Truck",
+      "powertrain": "gas",
+      "n": 4,
+      "mileageRange": [
+        18000,
+        158598
+      ],
+      "theilSen": {
+        "slope": -0.1074,
+        "intercept": 31028.67
+      },
+      "ols": {
+        "slope": -0.1073,
+        "intercept": 31025.5
+      },
+      "parentKey": "Work Truck|gas",
+      "msrp": 34850
+    },
+    "2021|LTZ|gas": {
+      "year": 2021,
+      "trim": "LTZ",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        65276,
+        109860
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "LTZ|gas",
+      "msrp": 53000
+    },
+    "2022|RST|diesel": {
+      "year": 2022,
+      "trim": "RST",
+      "powertrain": "diesel",
+      "n": 4,
+      "mileageRange": [
+        58872,
+        84405
+      ],
+      "theilSen": {
+        "slope": 0.1288,
+        "intercept": 22476.87
+      },
+      "ols": {
+        "slope": 0.1364,
+        "intercept": 22350.3
+      },
+      "parentKey": "RST|diesel",
+      "msrp": 53900
+    },
+    "2022|LTZ|diesel": {
+      "year": 2022,
+      "trim": "LTZ",
+      "powertrain": "diesel",
+      "n": 3,
+      "mileageRange": [
+        44014,
+        94317
+      ],
+      "theilSen": {
+        "slope": -0.142,
+        "intercept": 45227.16
+      },
+      "ols": {
+        "slope": -0.1415,
+        "intercept": 45426.84
+      },
+      "parentKey": "LTZ|diesel",
+      "msrp": 58300
+    },
+    "2022|High Country|diesel": {
+      "year": 2022,
+      "trim": "High Country",
+      "powertrain": "diesel",
+      "n": 1,
+      "mileageRange": [
+        63171,
+        63171
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "High Country|diesel",
+      "msrp": 63300
+    },
+    "2022|LT|diesel": {
+      "year": 2022,
+      "trim": "LT",
+      "powertrain": "diesel",
+      "n": 2,
+      "mileageRange": [
+        22499,
+        73679
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "LT|diesel",
+      "msrp": 47550
+    },
+    "2022|LT Trail Boss|diesel": {
+      "year": 2022,
+      "trim": "LT Trail Boss",
+      "powertrain": "diesel",
+      "n": 1,
+      "mileageRange": [
+        41000,
+        41000
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "LT Trail Boss|diesel",
+      "msrp": 55600
+    },
+    "2022|Custom|gas": {
+      "year": 2022,
+      "trim": "Custom",
+      "powertrain": "gas",
+      "n": 12,
+      "mileageRange": [
+        42337,
+        116820
+      ],
+      "theilSen": {
+        "slope": -0.0866,
+        "intercept": 33344.31
+      },
+      "ols": {
+        "slope": -0.0983,
+        "intercept": 33658.6
+      },
+      "parentKey": "Custom|gas",
+      "msrp": 43900
+    },
+    "2022|LT|gas": {
+      "year": 2022,
+      "trim": "LT",
+      "powertrain": "gas",
+      "n": 9,
+      "mileageRange": [
+        59090,
+        95657
+      ],
+      "theilSen": {
+        "slope": -0.0218,
+        "intercept": 29511.53
+      },
+      "ols": {
+        "slope": -0.0133,
+        "intercept": 28985.89
+      },
+      "parentKey": "LT|gas",
+      "msrp": 47000
+    },
+    "2022|LTZ|gas": {
+      "year": 2022,
+      "trim": "LTZ",
+      "powertrain": "gas",
+      "n": 3,
+      "mileageRange": [
+        19570,
+        93787
+      ],
+      "theilSen": {
+        "slope": -0.0929,
+        "intercept": 44176.87
+      },
+      "ols": {
+        "slope": -0.0955,
+        "intercept": 44218.27
+      },
+      "parentKey": "LTZ|gas",
+      "msrp": 58300
+    },
+    "2022|LT Trail Boss|gas": {
+      "year": 2022,
+      "trim": "LT Trail Boss",
+      "powertrain": "gas",
+      "n": 3,
+      "mileageRange": [
+        75071,
+        111033
+      ],
+      "theilSen": {
+        "slope": 0.0354,
+        "intercept": 29323.37
+      },
+      "ols": {
+        "slope": -0.0292,
+        "intercept": 33913.19
+      },
+      "parentKey": "LT Trail Boss|gas",
+      "msrp": 52800
+    },
+    "2022|RST|gas": {
+      "year": 2022,
+      "trim": "RST",
+      "powertrain": "gas",
+      "n": 14,
+      "mileageRange": [
+        32249,
+        120546
+      ],
+      "theilSen": {
+        "slope": -0.1081,
+        "intercept": 42171.68
+      },
+      "ols": {
+        "slope": -0.119,
+        "intercept": 43826.93
+      },
+      "parentKey": "RST|gas",
+      "msrp": 49600
+    },
+    "2022|High Country|gas": {
+      "year": 2022,
+      "trim": "High Country",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        91192,
+        105337
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "High Country|gas",
+      "msrp": 60750
+    },
+    "2022|Work Truck|gas": {
+      "year": 2022,
+      "trim": "Work Truck",
+      "powertrain": "gas",
+      "n": 5,
+      "mileageRange": [
+        37174,
+        67026
+      ],
+      "theilSen": {
+        "slope": 0.8623,
+        "intercept": -31294.78
+      },
+      "ols": {
+        "slope": -0.0711,
+        "intercept": 28733.14
+      },
+      "parentKey": "Work Truck|gas",
+      "msrp": 34800
+    },
+    "2022|ZR2|gas": {
+      "year": 2022,
+      "trim": "ZR2",
+      "powertrain": "gas",
+      "n": 3,
+      "mileageRange": [
+        43300,
+        77175
+      ],
+      "theilSen": {
+        "slope": -0.0724,
+        "intercept": 46086.5
+      },
+      "ols": {
+        "slope": -0.1057,
+        "intercept": 48722.07
+      },
+      "parentKey": "ZR2|gas",
+      "msrp": 68400
+    },
+    "2023|LT|diesel": {
+      "year": 2023,
+      "trim": "LT",
+      "powertrain": "diesel",
+      "n": 3,
+      "mileageRange": [
+        53994,
+        80651
+      ],
+      "theilSen": {
+        "slope": -0.3709,
+        "intercept": 54425.05
+      },
+      "ols": {
+        "slope": -0.3443,
+        "intercept": 51332.41
+      },
+      "parentKey": "LT|diesel",
+      "msrp": 50700
+    },
+    "2023|RST|diesel": {
+      "year": 2023,
+      "trim": "RST",
+      "powertrain": "diesel",
+      "n": 4,
+      "mileageRange": [
+        22723,
+        83820
+      ],
+      "theilSen": {
+        "slope": -0.0824,
+        "intercept": 43481.52
+      },
+      "ols": {
+        "slope": -0.1083,
+        "intercept": 45325.34
+      },
+      "parentKey": "RST|diesel",
+      "msrp": 56600
+    },
+    "2023|LTZ|diesel": {
+      "year": 2023,
+      "trim": "LTZ",
+      "powertrain": "diesel",
+      "n": 4,
+      "mileageRange": [
+        20504,
+        91415
+      ],
+      "theilSen": {
+        "slope": -0.1346,
+        "intercept": 47229.11
+      },
+      "ols": {
+        "slope": -0.1212,
+        "intercept": 46131.33
+      },
+      "parentKey": "LTZ|diesel",
+      "msrp": 60800
+    },
+    "2023|High Country|diesel": {
+      "year": 2023,
+      "trim": "High Country",
+      "powertrain": "diesel",
+      "n": 1,
+      "mileageRange": [
+        73399,
+        73399
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "High Country|diesel",
+      "msrp": 65600
+    },
+    "2023|LT Trail Boss|diesel": {
+      "year": 2023,
+      "trim": "LT Trail Boss",
+      "powertrain": "diesel",
+      "n": 1,
+      "mileageRange": [
+        54487,
+        54487
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "LT Trail Boss|diesel",
+      "msrp": 58300
+    },
+    "2023|Custom|gas": {
+      "year": 2023,
+      "trim": "Custom",
+      "powertrain": "gas",
+      "n": 11,
+      "mileageRange": [
+        37661,
+        117039
+      ],
+      "theilSen": {
+        "slope": -0.0668,
+        "intercept": 32470.64
+      },
+      "ols": {
+        "slope": -0.072,
+        "intercept": 32795.5
+      },
+      "parentKey": "Custom|gas",
+      "msrp": 45900
+    },
+    "2023|LT|gas": {
+      "year": 2023,
+      "trim": "LT",
+      "powertrain": "gas",
+      "n": 14,
+      "mileageRange": [
+        16128,
+        119765
+      ],
+      "theilSen": {
+        "slope": -0.0662,
+        "intercept": 37434.45
+      },
+      "ols": {
+        "slope": -0.0332,
+        "intercept": 36181.88
+      },
+      "parentKey": "LT|gas",
+      "msrp": 52500
+    },
+    "2023|RST|gas": {
+      "year": 2023,
+      "trim": "RST",
+      "powertrain": "gas",
+      "n": 13,
+      "mileageRange": [
+        35857,
+        132863
+      ],
+      "theilSen": {
+        "slope": -0.132,
+        "intercept": 46533.0
+      },
+      "ols": {
+        "slope": -0.1145,
+        "intercept": 47413.02
+      },
+      "parentKey": "RST|gas",
+      "msrp": 56600
+    },
+    "2023|LTZ|gas": {
+      "year": 2023,
+      "trim": "LTZ",
+      "powertrain": "gas",
+      "n": 4,
+      "mileageRange": [
+        19302,
+        87813
+      ],
+      "theilSen": {
+        "slope": -0.0328,
+        "intercept": 41052.66
+      },
+      "ols": {
+        "slope": -0.0378,
+        "intercept": 41594.54
+      },
+      "parentKey": "LTZ|gas",
+      "msrp": 60800
+    },
+    "2023|High Country|gas": {
+      "year": 2023,
+      "trim": "High Country",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        27616,
+        27616
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "High Country|gas",
+      "msrp": 65600
+    },
+    "2023|Work Truck|gas": {
+      "year": 2023,
+      "trim": "Work Truck",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        75550,
+        75550
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Work Truck|gas",
+      "msrp": 36300
+    },
+    "2023|Custom Trail Boss|gas": {
+      "year": 2023,
+      "trim": "Custom Trail Boss",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        54105,
+        54105
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Custom Trail Boss|gas",
+      "msrp": 52100
+    },
+    "2023|LT Trail Boss|gas": {
+      "year": 2023,
+      "trim": "LT Trail Boss",
+      "powertrain": "gas",
+      "n": 5,
+      "mileageRange": [
+        32040,
+        104045
+      ],
+      "theilSen": {
+        "slope": -0.2109,
+        "intercept": 54638.08
+      },
+      "ols": {
+        "slope": -0.2101,
+        "intercept": 55530.77
+      },
+      "parentKey": "LT Trail Boss|gas",
+      "msrp": 58300
+    },
+    "2023|ZR2|gas": {
+      "year": 2023,
+      "trim": "ZR2",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        19084,
+        42410
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "ZR2|gas",
+      "msrp": 71500
+    },
+    "2024|LT|diesel": {
+      "year": 2024,
+      "trim": "LT",
+      "powertrain": "diesel",
+      "n": 2,
+      "mileageRange": [
+        31218,
+        112550
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "LT|diesel",
+      "msrp": 50400
+    },
+    "2024|RST|diesel": {
+      "year": 2024,
+      "trim": "RST",
+      "powertrain": "diesel",
+      "n": 5,
+      "mileageRange": [
+        19609,
+        56210
+      ],
+      "theilSen": {
+        "slope": -0.1032,
+        "intercept": 42301.33
+      },
+      "ols": {
+        "slope": -0.0961,
+        "intercept": 42401.87
+      },
+      "parentKey": "RST|diesel",
+      "msrp": 54700
+    },
+    "2024|LTZ|diesel": {
+      "year": 2024,
+      "trim": "LTZ",
+      "powertrain": "diesel",
+      "n": 2,
+      "mileageRange": [
+        26000,
+        89711
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "LTZ|diesel",
+      "msrp": 60800
+    },
+    "2024|High Country|diesel": {
+      "year": 2024,
+      "trim": "High Country",
+      "powertrain": "diesel",
+      "n": 2,
+      "mileageRange": [
+        46850,
+        86635
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "High Country|diesel",
+      "msrp": 66200
+    },
+    "2024|LT Trail Boss|diesel": {
+      "year": 2024,
+      "trim": "LT Trail Boss",
+      "powertrain": "diesel",
+      "n": 1,
+      "mileageRange": [
+        37998,
+        37998
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "LT Trail Boss|diesel",
+      "msrp": 58000
+    },
+    "2024|ZR2|diesel": {
+      "year": 2024,
+      "trim": "ZR2",
+      "powertrain": "diesel",
+      "n": 3,
+      "mileageRange": [
+        28066,
+        68200
+      ],
+      "theilSen": {
+        "slope": -0.1626,
+        "intercept": 54251.98
+      },
+      "ols": {
+        "slope": -0.1595,
+        "intercept": 56582.36
+      },
+      "parentKey": "ZR2|diesel",
+      "msrp": 69900
+    },
+    "2024|Custom|gas": {
+      "year": 2024,
+      "trim": "Custom",
+      "powertrain": "gas",
+      "n": 8,
+      "mileageRange": [
+        11710,
+        116920
+      ],
+      "theilSen": {
+        "slope": -0.0614,
+        "intercept": 35218.24
+      },
+      "ols": {
+        "slope": -0.0745,
+        "intercept": 35925.25
+      },
+      "parentKey": "Custom|gas",
+      "msrp": 45900
+    },
+    "2024|LT|gas": {
+      "year": 2024,
+      "trim": "LT",
+      "powertrain": "gas",
+      "n": 14,
+      "mileageRange": [
+        18229,
+        126062
+      ],
+      "theilSen": {
+        "slope": -0.0623,
+        "intercept": 37635.92
+      },
+      "ols": {
+        "slope": -0.0753,
+        "intercept": 37998.33
+      },
+      "parentKey": "LT|gas",
+      "msrp": 52500
+    },
+    "2024|RST|gas": {
+      "year": 2024,
+      "trim": "RST",
+      "powertrain": "gas",
+      "n": 13,
+      "mileageRange": [
+        9476,
+        135640
+      ],
+      "theilSen": {
+        "slope": -0.2038,
+        "intercept": 47631.66
+      },
+      "ols": {
+        "slope": -0.127,
+        "intercept": 45845.53
+      },
+      "parentKey": "RST|gas",
+      "msrp": 54700
+    },
+    "2024|High Country|gas": {
+      "year": 2024,
+      "trim": "High Country",
+      "powertrain": "gas",
+      "n": 4,
+      "mileageRange": [
+        12492,
+        28506
+      ],
+      "theilSen": {
+        "slope": 0.0608,
+        "intercept": 50250.6
+      },
+      "ols": {
+        "slope": 0.1945,
+        "intercept": 46960.74
+      },
+      "parentKey": "High Country|gas",
+      "msrp": 64450
+    },
+    "2024|LTZ|gas": {
+      "year": 2024,
+      "trim": "LTZ",
+      "powertrain": "gas",
+      "n": 3,
+      "mileageRange": [
+        10740,
+        74664
+      ],
+      "theilSen": {
+        "slope": -0.1274,
+        "intercept": 47653.51
+      },
+      "ols": {
+        "slope": -0.1318,
+        "intercept": 48298.54
+      },
+      "parentKey": "LTZ|gas",
+      "msrp": 57200
+    },
+    "2024|Custom Trail Boss|gas": {
+      "year": 2024,
+      "trim": "Custom Trail Boss",
+      "powertrain": "gas",
+      "n": 4,
+      "mileageRange": [
+        15641,
+        58408
+      ],
+      "theilSen": {
+        "slope": -0.1176,
+        "intercept": 45017.79
+      },
+      "ols": {
+        "slope": -0.0997,
+        "intercept": 43981.93
+      },
+      "parentKey": "Custom Trail Boss|gas",
+      "msrp": 51800
+    },
+    "2024|LT Trail Boss|gas": {
+      "year": 2024,
+      "trim": "LT Trail Boss",
+      "powertrain": "gas",
+      "n": 4,
+      "mileageRange": [
+        49437,
+        69512
+      ],
+      "theilSen": {
+        "slope": -0.0331,
+        "intercept": 44691.84
+      },
+      "ols": {
+        "slope": -0.0269,
+        "intercept": 44370.14
+      },
+      "parentKey": "LT Trail Boss|gas",
+      "msrp": 58000
+    }
+  },
+  "parents": {
+    "RST|diesel": {
+      "slope": -0.1855,
+      "intercept": 46351.83
+    },
+    "LTZ|diesel": {
+      "slope": -0.1717,
+      "intercept": 47539.45
+    },
+    "High Country|diesel": {
+      "slope": -0.2012,
+      "intercept": 55735.45
+    },
+    "Custom|gas": {
+      "slope": -0.1174,
+      "intercept": 35582.86
+    },
+    "LT|gas": {
+      "slope": -0.1367,
+      "intercept": 39318.12
+    },
+    "RST|gas": {
+      "slope": -0.1466,
+      "intercept": 45584.55
+    },
+    "LTZ|gas": {
+      "slope": -0.1203,
+      "intercept": 45157.83
+    },
+    "Custom Trail Boss|gas": {
+      "slope": -0.1557,
+      "intercept": 43225.29
+    },
+    "Work Truck|gas": {
+      "slope": -0.1162,
+      "intercept": 31453.81
+    },
+    "LT Trail Boss|gas": {
+      "slope": -0.1962,
+      "intercept": 52083.19
+    },
+    "High Country|gas": {
+      "slope": -0.2394,
+      "intercept": 56005.83
+    },
+    "LT|diesel": {
+      "slope": -0.2462,
+      "intercept": 45763.01
+    },
+    "LT Trail Boss|diesel": {
+      "slope": -0.3642,
+      "intercept": 58788.19
+    },
+    "ZR2|gas": {
+      "slope": -0.2577,
+      "intercept": 58333.33
+    },
+    "ZR2|diesel": {
+      "slope": -0.1626,
+      "intercept": 54251.98
+    }
+  },
+  "depreciation": {
+    "RST|diesel": [
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 89348,
+        "marketValue": 26798,
+        "msrp": 43150,
+        "retained": 0.621
+      },
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 75247,
+        "marketValue": 28897,
+        "msrp": 45700,
+        "retained": 0.632
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 79158,
+        "marketValue": 33562,
+        "msrp": 53900,
+        "retained": 0.623
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 45252,
+        "marketValue": 40582,
+        "msrp": 56600,
+        "retained": 0.717
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 47097,
+        "marketValue": 37393,
+        "msrp": 54700,
+        "retained": 0.684
+      }
+    ],
+    "LTZ|diesel": [
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 91737,
+        "marketValue": 30448,
+        "msrp": 49000,
+        "retained": 0.621
+      },
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 113383,
+        "marketValue": 27107,
+        "msrp": 53000,
+        "retained": 0.511
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 70497,
+        "marketValue": 35921,
+        "msrp": 58300,
+        "retained": 0.616
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 46415,
+        "marketValue": 41193,
+        "msrp": 60800,
+        "retained": 0.678
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 57855,
+        "marketValue": 38904,
+        "msrp": 60800,
+        "retained": 0.64
+      }
+    ],
+    "High Country|diesel": [
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 143341,
+        "marketValue": 28527,
+        "msrp": 56500,
+        "retained": 0.505
+      },
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 152533,
+        "marketValue": 27506,
+        "msrp": 57700,
+        "retained": 0.477
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 63171,
+        "marketValue": 42473,
+        "msrp": 63300,
+        "retained": 0.671
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 73399,
+        "marketValue": 42012,
+        "msrp": 65600,
+        "retained": 0.64
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 66742,
+        "marketValue": 43996,
+        "msrp": 66200,
+        "retained": 0.665
+      }
+    ],
+    "Custom|gas": [
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 95776,
+        "marketValue": 23610,
+        "msrp": 37300,
+        "retained": 0.633
+      },
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 85004,
+        "marketValue": 24280,
+        "msrp": 38900,
+        "retained": 0.624
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 73874,
+        "marketValue": 26944,
+        "msrp": 43900,
+        "retained": 0.614
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 64065,
+        "marketValue": 28192,
+        "msrp": 45900,
+        "retained": 0.614
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 29595,
+        "marketValue": 33402,
+        "msrp": 45900,
+        "retained": 0.728
+      }
+    ],
+    "LT|gas": [
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 126149,
+        "marketValue": 21014,
+        "msrp": 39900,
+        "retained": 0.527
+      },
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 79074,
+        "marketValue": 25829,
+        "msrp": 44500,
+        "retained": 0.58
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 79263,
+        "marketValue": 27783,
+        "msrp": 47000,
+        "retained": 0.591
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 34860,
+        "marketValue": 35126,
+        "msrp": 52500,
+        "retained": 0.669
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 34225,
+        "marketValue": 35502,
+        "msrp": 52500,
+        "retained": 0.676
+      }
+    ],
+    "RST|gas": [
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 103375,
+        "marketValue": 29803,
+        "msrp": 44800,
+        "retained": 0.665
+      },
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 89077,
+        "marketValue": 30774,
+        "msrp": 47500,
+        "retained": 0.648
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 73093,
+        "marketValue": 34272,
+        "msrp": 49600,
+        "retained": 0.691
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 50962,
+        "marketValue": 39806,
+        "msrp": 56600,
+        "retained": 0.703
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 32721,
+        "marketValue": 40962,
+        "msrp": 54700,
+        "retained": 0.749
+      }
+    ],
+    "LTZ|gas": [
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 91915,
+        "marketValue": 33046,
+        "msrp": 49000,
+        "retained": 0.674
+      },
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 87568,
+        "marketValue": 32372,
+        "msrp": 53000,
+        "retained": 0.611
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 90671,
+        "marketValue": 35355,
+        "msrp": 58300,
+        "retained": 0.606
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 28277,
+        "marketValue": 40802,
+        "msrp": 60800,
+        "retained": 0.671
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 33005,
+        "marketValue": 43607,
+        "msrp": 57200,
+        "retained": 0.762
+      }
+    ],
+    "Custom Trail Boss|gas": [
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 80576,
+        "marketValue": 28684,
+        "msrp": 42200,
+        "retained": 0.68
+      },
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 67597,
+        "marketValue": 31773,
+        "msrp": 44100,
+        "retained": 0.72
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 54105,
+        "marketValue": 35636,
+        "msrp": 52100,
+        "retained": 0.684
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 28499,
+        "marketValue": 41908,
+        "msrp": 51800,
+        "retained": 0.809
+      }
+    ],
+    "Work Truck|gas": [
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 98692,
+        "marketValue": 16554,
+        "msrp": 34600,
+        "retained": 0.478
+      },
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 89497,
+        "marketValue": 21240,
+        "msrp": 34850,
+        "retained": 0.609
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 63240,
+        "marketValue": 24673,
+        "msrp": 34800,
+        "retained": 0.709
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 75550,
+        "marketValue": 23072,
+        "msrp": 36300,
+        "retained": 0.636
+      }
+    ],
+    "LT Trail Boss|gas": [
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 105755,
+        "marketValue": 28249,
+        "msrp": 48800,
+        "retained": 0.579
+      },
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 86176,
+        "marketValue": 34076,
+        "msrp": 51500,
+        "retained": 0.662
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 107756,
+        "marketValue": 27923,
+        "msrp": 52800,
+        "retained": 0.529
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 71203,
+        "marketValue": 39781,
+        "msrp": 58300,
+        "retained": 0.682
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 60852,
+        "marketValue": 42312,
+        "msrp": 58000,
+        "retained": 0.73
+      }
+    ],
+    "High Country|gas": [
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 110884,
+        "marketValue": 32667,
+        "msrp": 56500,
+        "retained": 0.578
+      },
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 68636,
+        "marketValue": 36816,
+        "msrp": 57700,
+        "retained": 0.638
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 98264,
+        "marketValue": 31422,
+        "msrp": 60750,
+        "retained": 0.517
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 27616,
+        "marketValue": 48792,
+        "msrp": 65600,
+        "retained": 0.744
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 25063,
+        "marketValue": 52183,
+        "msrp": 64450,
+        "retained": 0.81
+      }
+    ],
+    "LT|diesel": [
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 63894,
+        "marketValue": 31336,
+        "msrp": 46300,
+        "retained": 0.677
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 48089,
+        "marketValue": 33922,
+        "msrp": 47550,
+        "retained": 0.713
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 63696,
+        "marketValue": 28689,
+        "msrp": 50700,
+        "retained": 0.566
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 71884,
+        "marketValue": 34192,
+        "msrp": 50400,
+        "retained": 0.678
+      }
+    ],
+    "LT Trail Boss|diesel": [
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 41000,
+        "marketValue": 40089,
+        "msrp": 55600,
+        "retained": 0.721
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 54487,
+        "marketValue": 39826,
+        "msrp": 58300,
+        "retained": 0.683
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 37998,
+        "marketValue": 41348,
+        "msrp": 58000,
+        "retained": 0.713
+      }
+    ],
+    "ZR2|gas": [
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 45084,
+        "marketValue": 45217,
+        "msrp": 68400,
+        "retained": 0.661
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 30747,
+        "marketValue": 52051,
+        "msrp": 71500,
+        "retained": 0.728
+      }
+    ],
+    "ZR2|diesel": [
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 48639,
+        "marketValue": 46344,
+        "msrp": 69900,
+        "retained": 0.663
+      }
+    ]
+  }
+}

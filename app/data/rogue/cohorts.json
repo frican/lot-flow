@@ -1,0 +1,481 @@
+{
+  "generatedAt": "2026-12-29",
+  "bands": {
+    "great": -0.1,
+    "good": -0.05,
+    "fair": 0.05,
+    "high": 0.1
+  },
+  "cohorts": {
+    "2021|S|gas": {
+      "year": 2021,
+      "trim": "S",
+      "powertrain": "gas",
+      "n": 8,
+      "mileageRange": [
+        43519,
+        205415
+      ],
+      "theilSen": {
+        "slope": -0.0839,
+        "intercept": 23153.09
+      },
+      "ols": {
+        "slope": -0.0727,
+        "intercept": 22648.1
+      },
+      "parentKey": "S|gas",
+      "msrp": 26750
+    },
+    "2021|SV|gas": {
+      "year": 2021,
+      "trim": "SV",
+      "powertrain": "gas",
+      "n": 21,
+      "mileageRange": [
+        21571,
+        156784
+      ],
+      "theilSen": {
+        "slope": -0.0727,
+        "intercept": 22005.03
+      },
+      "ols": {
+        "slope": -0.0822,
+        "intercept": 23188.43
+      },
+      "parentKey": "SV|gas",
+      "msrp": 27740
+    },
+    "2021|SL|gas": {
+      "year": 2021,
+      "trim": "SL",
+      "powertrain": "gas",
+      "n": 10,
+      "mileageRange": [
+        17896,
+        165000
+      ],
+      "theilSen": {
+        "slope": -0.1004,
+        "intercept": 27066.51
+      },
+      "ols": {
+        "slope": -0.114,
+        "intercept": 28779.79
+      },
+      "parentKey": "SL|gas",
+      "msrp": 32400
+    },
+    "2021|Platinum|gas": {
+      "year": 2021,
+      "trim": "Platinum",
+      "powertrain": "gas",
+      "n": 5,
+      "mileageRange": [
+        11651,
+        76000
+      ],
+      "theilSen": {
+        "slope": -0.0722,
+        "intercept": 25546.12
+      },
+      "ols": {
+        "slope": -0.0708,
+        "intercept": 25535.78
+      },
+      "parentKey": "Platinum|gas",
+      "msrp": 35830
+    },
+    "2022|S|gas": {
+      "year": 2022,
+      "trim": "S",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        63117,
+        67448
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "S|gas",
+      "msrp": 27150
+    },
+    "2022|SV|gas": {
+      "year": 2022,
+      "trim": "SV",
+      "powertrain": "gas",
+      "n": 20,
+      "mileageRange": [
+        10845,
+        158145
+      ],
+      "theilSen": {
+        "slope": -0.0495,
+        "intercept": 18518.43
+      },
+      "ols": {
+        "slope": -0.055,
+        "intercept": 19676.57
+      },
+      "parentKey": "SV|gas",
+      "msrp": 28840
+    },
+    "2022|SL|gas": {
+      "year": 2022,
+      "trim": "SL",
+      "powertrain": "gas",
+      "n": 5,
+      "mileageRange": [
+        38033,
+        67780
+      ],
+      "theilSen": {
+        "slope": -0.1067,
+        "intercept": 22887.82
+      },
+      "ols": {
+        "slope": -0.0492,
+        "intercept": 20457.51
+      },
+      "parentKey": "SL|gas",
+      "msrp": 33500
+    },
+    "2022|Platinum|gas": {
+      "year": 2022,
+      "trim": "Platinum",
+      "powertrain": "gas",
+      "n": 4,
+      "mileageRange": [
+        86235,
+        95807
+      ],
+      "theilSen": {
+        "slope": -0.0509,
+        "intercept": 22418.93
+      },
+      "ols": {
+        "slope": -0.2222,
+        "intercept": 37666.54
+      },
+      "parentKey": "Platinum|gas",
+      "msrp": 36930
+    },
+    "2023|S|gas": {
+      "year": 2023,
+      "trim": "S",
+      "powertrain": "gas",
+      "n": 44,
+      "mileageRange": [
+        6661,
+        97324
+      ],
+      "theilSen": {
+        "slope": -0.0641,
+        "intercept": 21133.5
+      },
+      "ols": {
+        "slope": -0.0695,
+        "intercept": 21237.45
+      },
+      "parentKey": "S|gas",
+      "msrp": 28860
+    },
+    "2023|SV|gas": {
+      "year": 2023,
+      "trim": "SV",
+      "powertrain": "gas",
+      "n": 156,
+      "mileageRange": [
+        2411,
+        150998
+      ],
+      "theilSen": {
+        "slope": -0.0818,
+        "intercept": 22641.19
+      },
+      "ols": {
+        "slope": -0.0768,
+        "intercept": 22366.09
+      },
+      "parentKey": "SV|gas",
+      "msrp": 29050
+    },
+    "2023|SL|gas": {
+      "year": 2023,
+      "trim": "SL",
+      "powertrain": "gas",
+      "n": 36,
+      "mileageRange": [
+        7167,
+        101823
+      ],
+      "theilSen": {
+        "slope": -0.1165,
+        "intercept": 26305.69
+      },
+      "ols": {
+        "slope": -0.1207,
+        "intercept": 26666.43
+      },
+      "parentKey": "SL|gas",
+      "msrp": 33710
+    },
+    "2023|Platinum|gas": {
+      "year": 2023,
+      "trim": "Platinum",
+      "powertrain": "gas",
+      "n": 15,
+      "mileageRange": [
+        27224,
+        102923
+      ],
+      "theilSen": {
+        "slope": -0.1005,
+        "intercept": 26733.59
+      },
+      "ols": {
+        "slope": -0.0881,
+        "intercept": 26255.39
+      },
+      "parentKey": "Platinum|gas",
+      "msrp": 38640
+    },
+    "2024|S|gas": {
+      "year": 2024,
+      "trim": "S",
+      "powertrain": "gas",
+      "n": 25,
+      "mileageRange": [
+        25773,
+        136653
+      ],
+      "theilSen": {
+        "slope": -0.0564,
+        "intercept": 21836.42
+      },
+      "ols": {
+        "slope": -0.0637,
+        "intercept": 22137.3
+      },
+      "parentKey": "S|gas",
+      "msrp": 28420
+    },
+    "2024|SV|gas": {
+      "year": 2024,
+      "trim": "SV",
+      "powertrain": "gas",
+      "n": 55,
+      "mileageRange": [
+        7537,
+        103746
+      ],
+      "theilSen": {
+        "slope": -0.0854,
+        "intercept": 23796.57
+      },
+      "ols": {
+        "slope": -0.0766,
+        "intercept": 23104.25
+      },
+      "parentKey": "SV|gas",
+      "msrp": 30110
+    },
+    "2024|SL|gas": {
+      "year": 2024,
+      "trim": "SL",
+      "powertrain": "gas",
+      "n": 5,
+      "mileageRange": [
+        11777,
+        61650
+      ],
+      "theilSen": {
+        "slope": -0.0334,
+        "intercept": 22113.35
+      },
+      "ols": {
+        "slope": -0.047,
+        "intercept": 23622.65
+      },
+      "parentKey": "SL|gas",
+      "msrp": 35270
+    },
+    "2024|Platinum|gas": {
+      "year": 2024,
+      "trim": "Platinum",
+      "powertrain": "gas",
+      "n": 6,
+      "mileageRange": [
+        11112,
+        59577
+      ],
+      "theilSen": {
+        "slope": -0.1443,
+        "intercept": 30969.17
+      },
+      "ols": {
+        "slope": -0.155,
+        "intercept": 31235.28
+      },
+      "parentKey": "Platinum|gas",
+      "msrp": 38700
+    }
+  },
+  "parents": {
+    "S|gas": {
+      "slope": -0.0608,
+      "intercept": 21238.29
+    },
+    "SV|gas": {
+      "slope": -0.0793,
+      "intercept": 22673.04
+    },
+    "SL|gas": {
+      "slope": -0.1036,
+      "intercept": 25801.08
+    },
+    "Platinum|gas": {
+      "slope": -0.1211,
+      "intercept": 28699.26
+    }
+  },
+  "depreciation": {
+    "S|gas": [
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 87665,
+        "marketValue": 15794,
+        "msrp": 26750,
+        "retained": 0.59
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 65282,
+        "marketValue": 16040,
+        "msrp": 27150,
+        "retained": 0.591
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 44260,
+        "marketValue": 18296,
+        "msrp": 28860,
+        "retained": 0.634
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 58511,
+        "marketValue": 18536,
+        "msrp": 28420,
+        "retained": 0.652
+      }
+    ],
+    "SV|gas": [
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 73774,
+        "marketValue": 16644,
+        "msrp": 27740,
+        "retained": 0.6
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 50531,
+        "marketValue": 16014,
+        "msrp": 28840,
+        "retained": 0.555
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 41917,
+        "marketValue": 19212,
+        "msrp": 29050,
+        "retained": 0.661
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 40963,
+        "marketValue": 20300,
+        "msrp": 30110,
+        "retained": 0.674
+      }
+    ],
+    "SL|gas": [
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 92656,
+        "marketValue": 17762,
+        "msrp": 32400,
+        "retained": 0.548
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 58135,
+        "marketValue": 16665,
+        "msrp": 33500,
+        "retained": 0.497
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 37792,
+        "marketValue": 21904,
+        "msrp": 33710,
+        "retained": 0.65
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 38324,
+        "marketValue": 22448,
+        "msrp": 35270,
+        "retained": 0.636
+      }
+    ],
+    "Platinum|gas": [
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 63315,
+        "marketValue": 21126,
+        "msrp": 35830,
+        "retained": 0.59
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 91198,
+        "marketValue": 17522,
+        "msrp": 36930,
+        "retained": 0.474
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 47143,
+        "marketValue": 21996,
+        "msrp": 38640,
+        "retained": 0.569
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 24669,
+        "marketValue": 27409,
+        "msrp": 38700,
+        "retained": 0.708
+      }
+    ]
+  }
+}

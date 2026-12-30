@@ -1,0 +1,607 @@
+{
+  "generatedAt": "2026-12-29",
+  "bands": {
+    "great": -0.1,
+    "good": -0.05,
+    "fair": 0.05,
+    "high": 0.1
+  },
+  "cohorts": {
+    "2020|XLT|gas": {
+      "year": 2020,
+      "trim": "XLT",
+      "powertrain": "gas",
+      "n": 6,
+      "mileageRange": [
+        51725,
+        159860
+      ],
+      "theilSen": {
+        "slope": -0.1456,
+        "intercept": 40219.42
+      },
+      "ols": {
+        "slope": -0.1242,
+        "intercept": 38031.24
+      },
+      "parentKey": "XLT|gas",
+      "msrp": 43515
+    },
+    "2020|XL|gas": {
+      "year": 2020,
+      "trim": "XL",
+      "powertrain": "gas",
+      "n": 6,
+      "mileageRange": [
+        78954,
+        398812
+      ],
+      "theilSen": {
+        "slope": -0.0056,
+        "intercept": 18045.78
+      },
+      "ols": {
+        "slope": -0.034,
+        "intercept": 21198.7
+      },
+      "parentKey": "XL|gas",
+      "msrp": 35772
+    },
+    "2020|King Ranch|gas": {
+      "year": 2020,
+      "trim": "King Ranch",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        78225,
+        78225
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "King Ranch|gas",
+      "msrp": 56715
+    },
+    "2020|Lariat|gas": {
+      "year": 2020,
+      "trim": "Lariat",
+      "powertrain": "gas",
+      "n": 6,
+      "mileageRange": [
+        46514,
+        143524
+      ],
+      "theilSen": {
+        "slope": -0.1667,
+        "intercept": 47803.48
+      },
+      "ols": {
+        "slope": -0.3033,
+        "intercept": 66374.09
+      },
+      "parentKey": "Lariat|gas",
+      "msrp": 50285
+    },
+    "2020|Limited|gas": {
+      "year": 2020,
+      "trim": "Limited",
+      "powertrain": "gas",
+      "n": 3,
+      "mileageRange": [
+        50946,
+        99350
+      ],
+      "theilSen": {
+        "slope": -0.1621,
+        "intercept": 44505.15
+      },
+      "ols": {
+        "slope": -0.078,
+        "intercept": 40862.47
+      },
+      "parentKey": "Limited|gas",
+      "msrp": 71160
+    },
+    "2020|Raptor|gas": {
+      "year": 2020,
+      "trim": "Raptor",
+      "powertrain": "gas",
+      "n": 5,
+      "mileageRange": [
+        11420,
+        135157
+      ],
+      "theilSen": {
+        "slope": -0.1478,
+        "intercept": 56566.41
+      },
+      "ols": {
+        "slope": -0.012,
+        "intercept": 43307.19
+      },
+      "parentKey": "Raptor|gas",
+      "msrp": 56440
+    },
+    "2021|Raptor|gas": {
+      "year": 2021,
+      "trim": "Raptor",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        102768,
+        102768
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Raptor|gas",
+      "msrp": 64145
+    },
+    "2022|Raptor|gas": {
+      "year": 2022,
+      "trim": "Raptor",
+      "powertrain": "gas",
+      "n": 5,
+      "mileageRange": [
+        47535,
+        105583
+      ],
+      "theilSen": {
+        "slope": -0.1078,
+        "intercept": 64100.29
+      },
+      "ols": {
+        "slope": -0.109,
+        "intercept": 63595.31
+      },
+      "parentKey": "Raptor|gas",
+      "msrp": 69905
+    },
+    "2023|Raptor|gas": {
+      "year": 2023,
+      "trim": "Raptor",
+      "powertrain": "gas",
+      "n": 11,
+      "mileageRange": [
+        19083,
+        126052
+      ],
+      "theilSen": {
+        "slope": -0.1529,
+        "intercept": 69093.61
+      },
+      "ols": {
+        "slope": -0.1685,
+        "intercept": 69724.82
+      },
+      "parentKey": "Raptor|gas",
+      "msrp": 76775
+    },
+    "2024|STX|gas": {
+      "year": 2024,
+      "trim": "STX",
+      "powertrain": "gas",
+      "n": 13,
+      "mileageRange": [
+        15654,
+        123624
+      ],
+      "theilSen": {
+        "slope": -0.098,
+        "intercept": 40150.1
+      },
+      "ols": {
+        "slope": -0.1033,
+        "intercept": 40436.1
+      },
+      "parentKey": "STX|gas",
+      "msrp": 48335
+    },
+    "2024|XLT|gas": {
+      "year": 2024,
+      "trim": "XLT",
+      "powertrain": "gas",
+      "n": 18,
+      "mileageRange": [
+        14887,
+        113688
+      ],
+      "theilSen": {
+        "slope": -0.105,
+        "intercept": 44726.42
+      },
+      "ols": {
+        "slope": -0.1111,
+        "intercept": 44708.95
+      },
+      "parentKey": "XLT|gas",
+      "msrp": 53950
+    },
+    "2024|Raptor|gas": {
+      "year": 2024,
+      "trim": "Raptor",
+      "powertrain": "gas",
+      "n": 6,
+      "mileageRange": [
+        10430,
+        56649
+      ],
+      "theilSen": {
+        "slope": -0.007,
+        "intercept": 72044.68
+      },
+      "ols": {
+        "slope": 0.1012,
+        "intercept": 70452.84
+      },
+      "parentKey": "Raptor|gas",
+      "msrp": 78440
+    },
+    "2024|Tremor|gas": {
+      "year": 2024,
+      "trim": "Tremor",
+      "powertrain": "gas",
+      "n": 3,
+      "mileageRange": [
+        18977,
+        36792
+      ],
+      "theilSen": {
+        "slope": -0.318,
+        "intercept": 62205.31
+      },
+      "ols": {
+        "slope": -0.1975,
+        "intercept": 57661.02
+      },
+      "parentKey": "Tremor|gas",
+      "msrp": 64350
+    },
+    "2024|Lariat|gas": {
+      "year": 2024,
+      "trim": "Lariat",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        23714,
+        23714
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Lariat|gas",
+      "msrp": 65395
+    },
+    "2024|King Ranch|gas": {
+      "year": 2024,
+      "trim": "King Ranch",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        23100,
+        53149
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "King Ranch|gas",
+      "msrp": 73845
+    },
+    "2024|Platinum|gas": {
+      "year": 2024,
+      "trim": "Platinum",
+      "powertrain": "gas",
+      "n": 3,
+      "mileageRange": [
+        40822,
+        58904
+      ],
+      "theilSen": {
+        "slope": -0.2764,
+        "intercept": 68281.51
+      },
+      "ols": {
+        "slope": -0.2312,
+        "intercept": 66629.9
+      },
+      "parentKey": "Platinum|gas",
+      "msrp": 74150
+    },
+    "2024|XL|gas": {
+      "year": 2024,
+      "trim": "XL",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        12727,
+        16653
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "XL|gas",
+      "msrp": 39472
+    },
+    "2024|XLT|hybrid": {
+      "year": 2024,
+      "trim": "XLT",
+      "powertrain": "hybrid",
+      "n": 21,
+      "mileageRange": [
+        12614,
+        45399
+      ],
+      "theilSen": {
+        "slope": -0.0548,
+        "intercept": 43473.59
+      },
+      "ols": {
+        "slope": -0.0547,
+        "intercept": 43568.38
+      },
+      "parentKey": "XLT|hybrid",
+      "msrp": 53950
+    },
+    "2024|Lariat|hybrid": {
+      "year": 2024,
+      "trim": "Lariat",
+      "powertrain": "hybrid",
+      "n": 2,
+      "mileageRange": [
+        48300,
+        66299
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Lariat|hybrid",
+      "msrp": 65395
+    },
+    "2024|King Ranch|hybrid": {
+      "year": 2024,
+      "trim": "King Ranch",
+      "powertrain": "hybrid",
+      "n": 4,
+      "mileageRange": [
+        35860,
+        123444
+      ],
+      "theilSen": {
+        "slope": -0.1257,
+        "intercept": 62006.14
+      },
+      "ols": {
+        "slope": -0.1179,
+        "intercept": 60893.3
+      },
+      "parentKey": "King Ranch|hybrid",
+      "msrp": 73845
+    }
+  },
+  "parents": {
+    "XLT|gas": {
+      "slope": -0.1758,
+      "intercept": 46733.55
+    },
+    "XL|gas": {
+      "slope": -0.0423,
+      "intercept": 23120.25
+    },
+    "King Ranch|gas": {
+      "slope": -0.6807,
+      "intercept": 77721.04
+    },
+    "Lariat|gas": {
+      "slope": -0.2577,
+      "intercept": 59860.11
+    },
+    "Limited|gas": {
+      "slope": -0.1621,
+      "intercept": 44505.15
+    },
+    "Raptor|gas": {
+      "slope": -0.2258,
+      "intercept": 74030.94
+    },
+    "STX|gas": {
+      "slope": -0.098,
+      "intercept": 40150.1
+    },
+    "Tremor|gas": {
+      "slope": -0.318,
+      "intercept": 62205.31
+    },
+    "Platinum|gas": {
+      "slope": -0.2764,
+      "intercept": 68281.51
+    },
+    "XLT|hybrid": {
+      "slope": -0.0548,
+      "intercept": 43473.59
+    },
+    "King Ranch|hybrid": {
+      "slope": -0.1257,
+      "intercept": 62006.14
+    }
+  },
+  "depreciation": {
+    "XLT|gas": [
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 92430,
+        "marketValue": 26760,
+        "msrp": 43515,
+        "retained": 0.615
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 33307,
+        "marketValue": 41230,
+        "msrp": 53950,
+        "retained": 0.764
+      }
+    ],
+    "XL|gas": [
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 111093,
+        "marketValue": 17420,
+        "msrp": 35772,
+        "retained": 0.487
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 14690,
+        "marketValue": 51548,
+        "msrp": 39472,
+        "retained": 1.306
+      }
+    ],
+    "King Ranch|gas": [
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 78225,
+        "marketValue": 37264,
+        "msrp": 56715,
+        "retained": 0.657
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 38124,
+        "marketValue": 57606,
+        "msrp": 73845,
+        "retained": 0.78
+      }
+    ],
+    "Lariat|gas": [
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 122758,
+        "marketValue": 27338,
+        "msrp": 50285,
+        "retained": 0.544
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 23714,
+        "marketValue": 53603,
+        "msrp": 65395,
+        "retained": 0.82
+      }
+    ],
+    "Limited|gas": [
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 93575,
+        "marketValue": 29341,
+        "msrp": 71160,
+        "retained": 0.412
+      }
+    ],
+    "Raptor|gas": [
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 81684,
+        "marketValue": 46632,
+        "msrp": 56440,
+        "retained": 0.826
+      },
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 102768,
+        "marketValue": 40420,
+        "msrp": 64145,
+        "retained": 0.63
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 65566,
+        "marketValue": 55686,
+        "msrp": 69905,
+        "retained": 0.797
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 57675,
+        "marketValue": 60277,
+        "msrp": 76775,
+        "retained": 0.785
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 41115,
+        "marketValue": 71755,
+        "msrp": 78440,
+        "retained": 0.915
+      }
+    ],
+    "STX|gas": [
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 33488,
+        "marketValue": 36867,
+        "msrp": 48335,
+        "retained": 0.763
+      }
+    ],
+    "Tremor|gas": [
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 19817,
+        "marketValue": 55904,
+        "msrp": 64350,
+        "retained": 0.869
+      }
+    ],
+    "Platinum|gas": [
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 55983,
+        "marketValue": 52807,
+        "msrp": 74150,
+        "retained": 0.712
+      }
+    ],
+    "XLT|hybrid": [
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 25521,
+        "marketValue": 42075,
+        "msrp": 53950,
+        "retained": 0.78
+      }
+    ],
+    "Lariat|hybrid": [
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 57299,
+        "marketValue": 49715,
+        "msrp": 65395,
+        "retained": 0.76
+      }
+    ],
+    "King Ranch|hybrid": [
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 45385,
+        "marketValue": 56302,
+        "msrp": 73845,
+        "retained": 0.762
+      }
+    ]
+  }
+}
