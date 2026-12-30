@@ -66,16 +66,17 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 16172,
-      "expected": 14878,
+      "marketValue": 16205,
+      "expected": 14880,
       "adjustments": {
-        "config": 0.0337,
+        "config": 0.0317,
         "accidents": -0.07,
         "owners": -0.04
       },
-      "dealDelta": -1604,
-      "dealPct": -0.1078,
-      "rating": "great",
+      "dealDelta": -1606,
+      "dealPct": -0.1079,
+      "rating": "good",
+      "usualMiss": 0.0877,
       "dealScore": 1.0,
       "basis": "pooled",
       "cohortN": 2,
@@ -113,7 +114,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Alpharetta",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "White",
     "interiorColor": "Black",
@@ -156,15 +157,17 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 15908,
-      "expected": 14997,
+      "marketValue": 15928,
+      "expected": 15146,
       "adjustments": {
-        "config": -0.043,
-        "owners": -0.015
+        "config": -0.0444,
+        "owners": -0.015,
+        "cpo": 0.01
       },
-      "dealDelta": 3416,
-      "dealPct": 0.2278,
+      "dealDelta": 3267,
+      "dealPct": 0.2157,
       "rating": "overpriced",
+      "usualMiss": 0.0877,
       "dealScore": 0.5,
       "basis": "pooled",
       "cohortN": 2,
@@ -176,7 +179,24 @@
         "negotiability": "medium"
       },
       "trust": "verified"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "kiaofalpharetta.com",
+      "feed": {
+        "mileage": 67448,
+        "price": 18413
+      },
+      "page": {
+        "mileage": 67448,
+        "price": 18413,
+        "trim": "S",
+        "color": "Glacier White",
+        "cpo": "dealer"
+      }
+    },
+    "cpoSite": "dealer"
   },
   {
     "id": "api-5n1bt3ba1nc681357",
@@ -245,15 +265,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 16158,
+      "marketValue": 16151,
       "expected": 15526,
       "adjustments": {
-        "config": -0.0245,
+        "config": -0.024,
         "owners": -0.015
       },
       "dealDelta": -148,
       "dealPct": -0.0096,
       "rating": "fair",
+      "usualMiss": 0.0692,
       "dealScore": 0.65,
       "basis": "cohort",
       "cohortN": 20,
@@ -265,6 +286,21 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantabestusedcars.com",
+      "feed": {
+        "mileage": 47632,
+        "price": 15378
+      },
+      "page": {
+        "mileage": 47632,
+        "price": 15378,
+        "trim": "SV",
+        "color": "Silver"
+      }
     }
   },
   {
@@ -334,14 +370,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 15372,
+      "marketValue": 15364,
       "expected": 14996,
       "adjustments": {
-        "config": -0.0245
+        "config": -0.024
       },
       "dealDelta": 5202,
       "dealPct": 0.3469,
       "rating": "overpriced",
+      "usualMiss": 0.0692,
       "dealScore": 0.05,
       "basis": "cohort",
       "cohortN": 20,
@@ -353,6 +390,15 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "evmitsubishi.com",
+      "feed": {
+        "mileage": 63507,
+        "price": 20198
+      }
     }
   },
   {
@@ -422,14 +468,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 14008,
+      "marketValue": 14001,
       "expected": 13665,
       "adjustments": {
-        "config": -0.0245
+        "config": -0.024
       },
       "dealDelta": 3430,
       "dealPct": 0.251,
       "rating": "overpriced",
+      "usualMiss": 0.0692,
       "dealScore": 0.1,
       "basis": "cohort",
       "cohortN": 20,
@@ -510,14 +557,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 16863,
+      "marketValue": 16855,
       "expected": 16450,
       "adjustments": {
-        "config": -0.0245
+        "config": -0.024
       },
       "dealDelta": 1928,
       "dealPct": 0.1172,
-      "rating": "overpriced",
+      "rating": "high",
+      "usualMiss": 0.0692,
       "dealScore": 0.35,
       "basis": "cohort",
       "cohortN": 20,
@@ -529,6 +577,21 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantabestusedcars.com",
+      "feed": {
+        "mileage": 33410,
+        "price": 18378
+      },
+      "page": {
+        "mileage": 33410,
+        "price": 18378,
+        "trim": "SV",
+        "color": "Gray"
+      }
     }
   },
   {
@@ -598,17 +661,18 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 15812,
+      "marketValue": 15804,
       "expected": 14114,
       "adjustments": {
-        "config": -0.0245,
+        "config": -0.024,
         "accidents": -0.07,
         "owners": -0.015
       },
       "dealDelta": 3240,
       "dealPct": 0.2296,
       "rating": "overpriced",
-      "dealScore": 0.2,
+      "usualMiss": 0.0692,
+      "dealScore": 0.15,
       "basis": "cohort",
       "cohortN": 20,
       "confidence": 1.0,
@@ -688,14 +752,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 15718,
+      "marketValue": 15710,
       "expected": 15333,
       "adjustments": {
-        "config": -0.0245
+        "config": -0.024
       },
       "dealDelta": 45,
       "dealPct": 0.0029,
       "rating": "fair",
+      "usualMiss": 0.0692,
       "dealScore": 0.55,
       "basis": "cohort",
       "cohortN": 20,
@@ -707,6 +772,21 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantabestusedcars.com",
+      "feed": {
+        "mileage": 56525,
+        "price": 15378
+      },
+      "page": {
+        "mileage": 56525,
+        "price": 15378,
+        "trim": "SV",
+        "color": "White"
+      }
     }
   },
   {
@@ -776,16 +856,17 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 16066,
+      "marketValue": 16058,
       "expected": 14341,
       "adjustments": {
-        "config": -0.0245,
+        "config": -0.024,
         "accidents": -0.07,
         "owners": -0.015
       },
       "dealDelta": 1287,
       "dealPct": 0.0898,
       "rating": "high",
+      "usualMiss": 0.0692,
       "dealScore": 0.4,
       "basis": "cohort",
       "cohortN": 20,
@@ -797,6 +878,21 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantabestusedcars.com",
+      "feed": {
+        "mileage": 49492,
+        "price": 15628
+      },
+      "page": {
+        "mileage": 49492,
+        "price": 15628,
+        "trim": "SV",
+        "color": "Black"
+      }
     }
   },
   {
@@ -866,14 +962,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 17044,
+      "marketValue": 17036,
       "expected": 16627,
       "adjustments": {
-        "config": -0.0245
+        "config": -0.024
       },
       "dealDelta": -749,
       "dealPct": -0.045,
       "rating": "fair",
+      "usualMiss": 0.0692,
       "dealScore": 0.75,
       "basis": "cohort",
       "cohortN": 20,
@@ -885,6 +982,21 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantabestusedcars.com",
+      "feed": {
+        "mileage": 29755,
+        "price": 15878
+      },
+      "page": {
+        "mileage": 29755,
+        "price": 15878,
+        "trim": "SV",
+        "color": "White"
+      }
     }
   },
   {
@@ -954,15 +1066,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 14304,
+      "marketValue": 14297,
       "expected": 14094,
       "adjustments": {
-        "config": -0.0245,
+        "config": -0.024,
         "oneOwner": 0.01
       },
       "dealDelta": -966,
       "dealPct": -0.0685,
-      "rating": "good",
+      "rating": "fair",
+      "usualMiss": 0.0692,
       "dealScore": 0.85,
       "basis": "cohort",
       "cohortN": 20,
@@ -974,6 +1087,21 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantabestusedcars.com",
+      "feed": {
+        "mileage": 85048,
+        "price": 13128
+      },
+      "page": {
+        "mileage": 85048,
+        "price": 13128,
+        "trim": "SV",
+        "color": "Black"
+      }
     }
   },
   {
@@ -1043,14 +1171,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 14011,
+      "marketValue": 14005,
       "expected": 13668,
       "adjustments": {
-        "config": -0.0245
+        "config": -0.024
       },
       "dealDelta": -1040,
       "dealPct": -0.0761,
       "rating": "good",
+      "usualMiss": 0.0692,
       "dealScore": 0.9,
       "basis": "cohort",
       "cohortN": 20,
@@ -1062,6 +1191,21 @@
         "negotiability": "low"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantabestusedcars.com",
+      "feed": {
+        "mileage": 90963,
+        "price": 12628
+      },
+      "page": {
+        "mileage": 90963,
+        "price": 12628,
+        "trim": "SV",
+        "color": "Gray"
+      }
     }
   },
   {
@@ -1131,26 +1275,29 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 10682,
-      "expected": 10525,
-      "adjustments": {
-        "config": -0.0245,
-        "oneOwner": 0.01
-      },
-      "dealDelta": -1147,
-      "dealPct": -0.109,
-      "rating": "great",
-      "dealScore": 0.95,
-      "basis": "cohort",
+      "basis": "mileage-range",
       "cohortN": 20,
-      "confidence": 1.0,
-      "ratingConfident": true,
       "signals": {
         "listedDays": 67,
         "cohortMedianDaysListed": 60,
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantabestusedcars.com",
+      "feed": {
+        "mileage": 158145,
+        "price": 9378
+      },
+      "page": {
+        "mileage": 158145,
+        "price": 9378,
+        "trim": "SV",
+        "color": "White"
+      }
     }
   },
   {
@@ -1220,14 +1367,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 16274,
+      "marketValue": 16266,
       "expected": 15876,
       "adjustments": {
-        "config": -0.0245
+        "config": -0.024
       },
       "dealDelta": 822,
       "dealPct": 0.0518,
-      "rating": "high",
+      "rating": "fair",
+      "usualMiss": 0.0692,
       "dealScore": 0.5,
       "basis": "cohort",
       "cohortN": 20,
@@ -1308,14 +1456,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 16940,
+      "marketValue": 16932,
       "expected": 16525,
       "adjustments": {
-        "config": -0.0245
+        "config": -0.024
       },
       "dealDelta": -147,
       "dealPct": -0.0089,
       "rating": "fair",
+      "usualMiss": 0.0692,
       "dealScore": 0.6,
       "basis": "cohort",
       "cohortN": 20,
@@ -1327,6 +1476,21 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantabestusedcars.com",
+      "feed": {
+        "mileage": 31861,
+        "price": 16378
+      },
+      "page": {
+        "mileage": 31861,
+        "price": 16378,
+        "trim": "SV",
+        "color": "Silver"
+      }
     }
   },
   {
@@ -1353,7 +1517,7 @@
     "distanceMi": 12,
     "state": "GA",
     "city": "Atlanta",
-    "cpo": "unknown",
+    "cpo": "manufacturer",
     "cpoFeed": true,
     "exteriorColor": "Super Black",
     "interiorColor": "Charcoal",
@@ -1396,17 +1560,18 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 15963,
-      "expected": 15495,
+      "marketValue": 15956,
+      "expected": 15806,
       "adjustments": {
-        "config": -0.0245,
+        "config": -0.024,
         "owners": -0.015,
-        "cpo": 0.01
+        "cpo": 0.03
       },
-      "dealDelta": 3274,
-      "dealPct": 0.2113,
+      "dealDelta": 2963,
+      "dealPct": 0.1875,
       "rating": "overpriced",
-      "dealScore": 0.15,
+      "usualMiss": 0.0692,
+      "dealScore": 0.25,
       "basis": "cohort",
       "cohortN": 20,
       "confidence": 1.0,
@@ -1417,7 +1582,24 @@
         "negotiability": "medium"
       },
       "trust": "verified"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "mikerezinissan.com",
+      "feed": {
+        "mileage": 51570,
+        "price": 18769
+      },
+      "page": {
+        "mileage": 51570,
+        "price": 18769,
+        "trim": "SV",
+        "color": "Super Black",
+        "cpo": "manufacturer"
+      }
+    },
+    "cpoSite": "manufacturer"
   },
   {
     "id": "api-5n1bt3baxnc706837",
@@ -1486,15 +1668,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 16068,
+      "marketValue": 16061,
       "expected": 15832,
       "adjustments": {
-        "config": -0.0245,
+        "config": -0.024,
         "oneOwner": 0.01
       },
       "dealDelta": -1204,
       "dealPct": -0.076,
       "rating": "good",
+      "usualMiss": 0.0692,
       "dealScore": 1.0,
       "basis": "cohort",
       "cohortN": 20,
@@ -1506,6 +1689,21 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantabestusedcars.com",
+      "feed": {
+        "mileage": 49446,
+        "price": 14628
+      },
+      "page": {
+        "mileage": 49446,
+        "price": 14628,
+        "trim": "SV",
+        "color": "Gray"
+      }
     }
   },
   {
@@ -1575,15 +1773,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 16177,
+      "marketValue": 16169,
       "expected": 15939,
       "adjustments": {
-        "config": -0.0245,
+        "config": -0.024,
         "oneOwner": 0.01
       },
       "dealDelta": -940,
       "dealPct": -0.059,
-      "rating": "good",
+      "rating": "fair",
+      "usualMiss": 0.0692,
       "dealScore": 0.8,
       "basis": "cohort",
       "cohortN": 20,
@@ -1595,6 +1794,19 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "1stchoiceautosga.com",
+      "feed": {
+        "mileage": 47251,
+        "price": 14999
+      },
+      "page": {
+        "mileage": 47251,
+        "trim": "SV"
+      }
     }
   },
   {
@@ -1664,14 +1876,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 13678,
-      "expected": 14413,
+      "marketValue": 13672,
+      "expected": 14406,
       "adjustments": {
         "config": 0.0537
       },
-      "dealDelta": 2585,
-      "dealPct": 0.1794,
+      "dealDelta": 2592,
+      "dealPct": 0.1799,
       "rating": "overpriced",
+      "usualMiss": 0.0692,
       "dealScore": 0.3,
       "basis": "cohort",
       "cohortN": 20,
@@ -1683,6 +1896,15 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carmax.com",
+      "feed": {
+        "mileage": 97679,
+        "price": 16998
+      }
     }
   },
   {
@@ -1752,15 +1974,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 17981,
-      "expected": 18947,
+      "marketValue": 17972,
+      "expected": 18938,
       "adjustments": {
         "config": 0.0537
       },
-      "dealDelta": 3043,
-      "dealPct": 0.1606,
+      "dealDelta": 3052,
+      "dealPct": 0.1612,
       "rating": "overpriced",
-      "dealScore": 0.25,
+      "usualMiss": 0.0692,
+      "dealScore": 0.2,
       "basis": "cohort",
       "cohortN": 20,
       "confidence": 1.0,
@@ -1771,6 +1994,15 @@
         "negotiability": "low"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carvana.com",
+      "feed": {
+        "mileage": 10845,
+        "price": 21990
+      }
     }
   },
   {
@@ -1840,14 +2072,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 12625,
-      "expected": 13303,
+      "marketValue": 12619,
+      "expected": 13297,
       "adjustments": {
         "config": 0.0537
       },
-      "dealDelta": 892,
-      "dealPct": 0.067,
-      "rating": "high",
+      "dealDelta": 898,
+      "dealPct": 0.0675,
+      "rating": "fair",
+      "usualMiss": 0.0692,
       "dealScore": 0.45,
       "basis": "cohort",
       "cohortN": 20,
@@ -1928,15 +2161,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 15665,
-      "expected": 15477,
+      "marketValue": 15650,
+      "expected": 15474,
       "adjustments": {
-        "config": -0.0218,
+        "config": -0.0211,
         "oneOwner": 0.01
       },
-      "dealDelta": -349,
-      "dealPct": -0.0226,
+      "dealDelta": -346,
+      "dealPct": -0.0223,
       "rating": "fair",
+      "usualMiss": 0.0757,
       "dealScore": 0.8,
       "basis": "pooled",
       "cohortN": 5,
@@ -1948,6 +2182,21 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantabestusedcars.com",
+      "feed": {
+        "mileage": 67780,
+        "price": 15128
+      },
+      "page": {
+        "mileage": 67780,
+        "price": 15128,
+        "trim": "SL",
+        "color": "Gray"
+      }
     }
   },
   {
@@ -2017,16 +2266,17 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 15976,
+      "marketValue": 15964,
       "expected": 14690,
       "adjustments": {
-        "config": -0.0218,
+        "config": -0.0211,
         "accidents": -0.07,
         "oneOwner": 0.01
       },
       "dealDelta": 938,
       "dealPct": 0.0638,
-      "rating": "high",
+      "rating": "fair",
+      "usualMiss": 0.0757,
       "dealScore": 0.6,
       "basis": "pooled",
       "cohortN": 5,
@@ -2038,6 +2288,21 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantabestusedcars.com",
+      "feed": {
+        "mileage": 64781,
+        "price": 15628
+      },
+      "page": {
+        "mileage": 64781,
+        "price": 15628,
+        "trim": "SL",
+        "color": "Gray"
+      }
     }
   },
   {
@@ -2107,16 +2372,17 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 16665,
-      "expected": 14916,
+      "marketValue": 16660,
+      "expected": 14923,
       "adjustments": {
-        "config": -0.0218,
+        "config": -0.0211,
         "accidents": -0.07,
         "owners": -0.015
       },
-      "dealDelta": 5082,
-      "dealPct": 0.3407,
+      "dealDelta": 5075,
+      "dealPct": 0.3401,
       "rating": "overpriced",
+      "usualMiss": 0.0757,
       "dealScore": 0.2,
       "basis": "pooled",
       "cohortN": 5,
@@ -2128,6 +2394,15 @@
         "negotiability": "low"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carmax.com",
+      "feed": {
+        "mileage": 58135,
+        "price": 19998
+      }
     }
   },
   {
@@ -2197,15 +2472,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 18748,
-      "expected": 18064,
+      "marketValue": 18767,
+      "expected": 18096,
       "adjustments": {
-        "config": -0.0218,
+        "config": -0.0211,
         "owners": -0.015
       },
-      "dealDelta": -1686,
-      "dealPct": -0.0934,
+      "dealDelta": -1718,
+      "dealPct": -0.0949,
       "rating": "good",
+      "usualMiss": 0.0757,
       "dealScore": 1.0,
       "basis": "pooled",
       "cohortN": 5,
@@ -2217,6 +2493,21 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantabestusedcars.com",
+      "feed": {
+        "mileage": 38033,
+        "price": 16378
+      },
+      "page": {
+        "mileage": 38033,
+        "price": 16378,
+        "trim": "SL",
+        "color": "Gray"
+      }
     }
   },
   {
@@ -2286,14 +2577,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 17323,
-      "expected": 18303,
+      "marketValue": 17326,
+      "expected": 18312,
       "adjustments": {
-        "config": 0.0566
+        "config": 0.0569
       },
-      "dealDelta": 2695,
-      "dealPct": 0.1472,
-      "rating": "overpriced",
+      "dealDelta": 2686,
+      "dealPct": 0.1467,
+      "rating": "high",
+      "usualMiss": 0.0757,
       "dealScore": 0.4,
       "basis": "pooled",
       "cohortN": 5,
@@ -2305,6 +2597,15 @@
         "negotiability": "low"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carmax.com",
+      "feed": {
+        "mileage": 51785,
+        "price": 20998
+      }
     }
   },
   {
@@ -2374,14 +2675,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 16135,
-      "expected": 17001,
+      "marketValue": 16127,
+      "expected": 16994,
       "adjustments": {
         "config": 0.0537
       },
-      "dealDelta": -623,
-      "dealPct": -0.0367,
+      "dealDelta": -616,
+      "dealPct": -0.0362,
       "rating": "fair",
+      "usualMiss": 0.0692,
       "dealScore": 0.7,
       "basis": "cohort",
       "cohortN": 20,
@@ -2393,6 +2695,21 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantabestusedcars.com",
+      "feed": {
+        "mileage": 48101,
+        "price": 16378
+      },
+      "page": {
+        "mileage": 48101,
+        "price": 16378,
+        "trim": "SV",
+        "color": "Gray"
+      }
     }
   },
   {
@@ -2462,15 +2779,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 17796,
-      "expected": 17473,
+      "marketValue": 17801,
+      "expected": 17464,
       "adjustments": {
-        "config": -0.0279,
+        "config": -0.0286,
         "oneOwner": 0.01
       },
-      "dealDelta": 316,
-      "dealPct": 0.0181,
+      "dealDelta": 325,
+      "dealPct": 0.0186,
       "rating": "fair",
+      "usualMiss": 0.0662,
       "dealScore": 0.5,
       "basis": "pooled",
       "cohortN": 4,
@@ -2551,16 +2869,17 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 17247,
-      "expected": 15341,
+      "marketValue": 17222,
+      "expected": 15307,
       "adjustments": {
-        "config": -0.0279,
+        "config": -0.0286,
         "accidents": -0.07,
         "owners": -0.015
       },
-      "dealDelta": 3478,
-      "dealPct": 0.2267,
+      "dealDelta": 3512,
+      "dealPct": 0.2294,
       "rating": "overpriced",
+      "usualMiss": 0.0662,
       "dealScore": 0.25,
       "basis": "pooled",
       "cohortN": 4,
@@ -2572,6 +2891,21 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "regalauto.com",
+      "feed": {
+        "mileage": 93465,
+        "price": 18819
+      },
+      "page": {
+        "mileage": 93465,
+        "price": 17771,
+        "trim": "Platinum",
+        "color": "Pearl White"
+      }
     }
   },
   {
@@ -2641,14 +2975,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 18122,
-      "expected": 17617,
+      "marketValue": 18145,
+      "expected": 17626,
       "adjustments": {
-        "config": -0.0279
+        "config": -0.0286
       },
-      "dealDelta": -489,
-      "dealPct": -0.0278,
+      "dealDelta": -498,
+      "dealPct": -0.0282,
       "rating": "fair",
+      "usualMiss": 0.0662,
       "dealScore": 0.75,
       "basis": "pooled",
       "cohortN": 4,
@@ -2660,6 +2995,21 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantabestusedcars.com",
+      "feed": {
+        "mileage": 86235,
+        "price": 17128
+      },
+      "page": {
+        "mileage": 86235,
+        "price": 17128,
+        "trim": "Platinum",
+        "color": "Gray"
+      }
     }
   },
   {
@@ -2729,14 +3079,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 16963,
-      "expected": 17812,
+      "marketValue": 16923,
+      "expected": 17748,
       "adjustments": {
-        "config": 0.05
+        "config": 0.0487
       },
-      "dealDelta": -2684,
-      "dealPct": -0.1507,
+      "dealDelta": -2620,
+      "dealPct": -0.1476,
       "rating": "great",
+      "usualMiss": 0.0662,
       "dealScore": 1.0,
       "basis": "pooled",
       "cohortN": 4,
@@ -2748,6 +3099,21 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantabestusedcars.com",
+      "feed": {
+        "mileage": 95807,
+        "price": 15128
+      },
+      "page": {
+        "mileage": 95807,
+        "price": 15128,
+        "trim": "Platinum",
+        "color": "Silver"
+      }
     }
   }
 ]

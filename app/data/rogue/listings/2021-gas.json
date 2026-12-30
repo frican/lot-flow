@@ -66,26 +66,25 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 16585,
-      "expected": 16031,
-      "adjustments": {
-        "config": -0.043,
-        "oneOwner": 0.01
+      "basis": "page-mismatch",
+      "mismatch": {
+        "price": 20141
+      }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "gravityautossandysprings.com",
+      "feed": {
+        "mileage": 78241,
+        "price": 16957
       },
-      "dealDelta": 926,
-      "dealPct": 0.0577,
-      "rating": "high",
-      "dealScore": 0.5,
-      "basis": "cohort",
-      "cohortN": 8,
-      "confidence": 0.833,
-      "ratingConfident": true,
-      "signals": {
-        "listedDays": 110,
-        "cohortMedianDaysListed": 72,
-        "negotiability": "high"
-      },
-      "trust": "verified"
+      "page": {
+        "mileage": 78241,
+        "price": 20141,
+        "trim": "S",
+        "color": "Black"
+      }
     }
   },
   {
@@ -155,23 +154,33 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 15849,
-      "expected": 15849,
+      "marketValue": 14611,
+      "expected": 14611,
       "adjustments": {},
-      "dealDelta": 1141,
-      "dealPct": 0.072,
-      "rating": "high",
-      "dealScore": 0.375,
+      "dealDelta": 2379,
+      "dealPct": 0.1629,
+      "rating": "overpriced",
+      "usualMiss": 0.0639,
+      "dealScore": 0.429,
       "basis": "cohort",
-      "cohortN": 8,
-      "confidence": 0.833,
+      "cohortN": 7,
+      "confidence": 0.792,
       "ratingConfident": true,
       "signals": {
         "listedDays": 2,
-        "cohortMedianDaysListed": 72,
+        "cohortMedianDaysListed": 45,
         "negotiability": "low"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carvana.com",
+      "feed": {
+        "mileage": 87006,
+        "price": 16990
+      }
     }
   },
   {
@@ -241,27 +250,41 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 11614,
-      "expected": 10171,
+      "marketValue": 10530,
+      "expected": 9207,
       "adjustments": {
-        "config": -0.043,
+        "config": -0.0444,
         "accidents": -0.07,
         "owners": -0.015
       },
-      "dealDelta": -171,
-      "dealPct": -0.0168,
-      "rating": "fair",
-      "dealScore": 0.625,
+      "dealDelta": 793,
+      "dealPct": 0.0861,
+      "rating": "high",
+      "usualMiss": 0.0639,
+      "dealScore": 0.571,
       "basis": "cohort",
-      "cohortN": 8,
-      "confidence": 0.833,
+      "cohortN": 7,
+      "confidence": 0.792,
       "ratingConfident": true,
       "signals": {
         "listedDays": 100,
-        "cohortMedianDaysListed": 72,
+        "cohortMedianDaysListed": 45,
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "unitedluxurymotors.com",
+      "feed": {
+        "mileage": 137452,
+        "price": 10000
+      },
+      "page": {
+        "mileage": 137452,
+        "price": 10000
+      }
     }
   },
   {
@@ -331,25 +354,40 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 12354,
-      "expected": 12770,
+      "marketValue": 11242,
+      "expected": 11599,
       "adjustments": {
-        "config": 0.0337
+        "config": 0.0317
       },
-      "dealDelta": -1171,
-      "dealPct": -0.0917,
-      "rating": "good",
-      "dealScore": 0.875,
+      "dealDelta": 0,
+      "dealPct": 0.0,
+      "rating": "fair",
+      "usualMiss": 0.0639,
+      "dealScore": 0.857,
       "basis": "cohort",
-      "cohortN": 8,
-      "confidence": 0.833,
+      "cohortN": 7,
+      "confidence": 0.792,
       "ratingConfident": true,
       "signals": {
         "listedDays": 156,
-        "cohortMedianDaysListed": 72,
+        "cohortMedianDaysListed": 45,
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "ontheroadagaincars.com",
+      "feed": {
+        "mileage": 128644,
+        "price": 11599
+      },
+      "page": {
+        "mileage": 128644,
+        "price": 11599,
+        "color": "White"
+      }
     }
   },
   {
@@ -419,26 +457,36 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 15738,
-      "expected": 16025,
+      "marketValue": 14504,
+      "expected": 14740,
       "adjustments": {
-        "config": 0.0337,
+        "config": 0.0317,
         "owners": -0.015
       },
-      "dealDelta": -1128,
-      "dealPct": -0.0704,
-      "rating": "good",
-      "dealScore": 0.75,
+      "dealDelta": 157,
+      "dealPct": 0.0107,
+      "rating": "fair",
+      "usualMiss": 0.0639,
+      "dealScore": 0.714,
       "basis": "cohort",
-      "cohortN": 8,
-      "confidence": 0.833,
+      "cohortN": 7,
+      "confidence": 0.792,
       "ratingConfident": true,
       "signals": {
         "listedDays": 15,
-        "cohortMedianDaysListed": 72,
+        "cohortMedianDaysListed": 45,
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "nissanofathens.com",
+      "feed": {
+        "mileage": 88324,
+        "price": 14897
+      }
     }
   },
   {
@@ -508,25 +556,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 19500,
-      "expected": 20157,
-      "adjustments": {
-        "config": 0.0337
-      },
-      "dealDelta": 5333,
-      "dealPct": 0.2645,
-      "rating": "overpriced",
-      "dealScore": 0.125,
-      "basis": "cohort",
-      "cohortN": 8,
-      "confidence": 0.833,
-      "ratingConfident": true,
+      "basis": "mileage-range",
+      "cohortN": 7,
       "signals": {
         "listedDays": 45,
-        "cohortMedianDaysListed": 72,
+        "cohortMedianDaysListed": 45,
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "robots-disallow",
+      "host": "group1auto.cms.dealer.com",
+      "feed": {
+        "mileage": 43519,
+        "price": 25490
+      }
     }
   },
   {
@@ -596,16 +642,17 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 16644,
-      "expected": 14857,
+      "marketValue": 16641,
+      "expected": 14861,
       "adjustments": {
-        "config": -0.0245,
+        "config": -0.024,
         "accidents": -0.07,
         "owners": -0.015
       },
-      "dealDelta": -479,
-      "dealPct": -0.0322,
+      "dealDelta": -483,
+      "dealPct": -0.0325,
       "rating": "fair",
+      "usualMiss": 0.0745,
       "dealScore": 0.81,
       "basis": "cohort",
       "cohortN": 21,
@@ -617,6 +664,21 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantabestusedcars.com",
+      "feed": {
+        "mileage": 73774,
+        "price": 14378
+      },
+      "page": {
+        "mileage": 73774,
+        "price": 14378,
+        "trim": "SV",
+        "color": "Gray"
+      }
     }
   },
   {
@@ -686,15 +748,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 14841,
-      "expected": 14623,
+      "marketValue": 14836,
+      "expected": 14625,
       "adjustments": {
-        "config": -0.0245,
+        "config": -0.024,
         "oneOwner": 0.01
       },
-      "dealDelta": 1375,
-      "dealPct": 0.094,
+      "dealDelta": 1373,
+      "dealPct": 0.0939,
       "rating": "high",
+      "usualMiss": 0.0745,
       "dealScore": 0.333,
       "basis": "cohort",
       "cohortN": 21,
@@ -706,6 +769,15 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carmax.com",
+      "feed": {
+        "mileage": 98580,
+        "price": 15998
+      }
     }
   },
   {
@@ -732,7 +804,7 @@
     "distanceMi": 22,
     "state": "GA",
     "city": "Snellville",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Gray",
     "interiorColor": "Gray",
@@ -775,15 +847,17 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 15587,
-      "expected": 15206,
+      "marketValue": 15583,
+      "expected": 15361,
       "adjustments": {
-        "config": -0.0245
+        "config": -0.024,
+        "cpo": 0.01
       },
-      "dealDelta": -1211,
-      "dealPct": -0.0796,
+      "dealDelta": -1366,
+      "dealPct": -0.0889,
       "rating": "good",
-      "dealScore": 0.905,
+      "usualMiss": 0.0745,
+      "dealScore": 0.952,
       "basis": "cohort",
       "cohortN": 21,
       "confidence": 1.0,
@@ -794,6 +868,22 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "cpoSite": "dealer",
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "alphacarland.com",
+      "feed": {
+        "mileage": 88320,
+        "price": 13995
+      },
+      "page": {
+        "mileage": 88320,
+        "price": 13995,
+        "color": "Gray",
+        "cpo": "dealer"
+      }
     }
   },
   {
@@ -863,16 +953,17 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 12776,
-      "expected": 12277,
+      "marketValue": 12769,
+      "expected": 12276,
       "adjustments": {
-        "config": -0.0245,
+        "config": -0.024,
         "owners": -0.015
       },
-      "dealDelta": -1278,
-      "dealPct": -0.1041,
-      "rating": "great",
-      "dealScore": 0.952,
+      "dealDelta": -1277,
+      "dealPct": -0.104,
+      "rating": "good",
+      "usualMiss": 0.0745,
+      "dealScore": 0.905,
       "basis": "cohort",
       "cohortN": 21,
       "confidence": 1.0,
@@ -883,6 +974,19 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "phoenixmotorsales.net",
+      "feed": {
+        "mileage": 127000,
+        "price": 10999
+      },
+      "page": {
+        "mileage": 127000,
+        "price": 10499
+      }
     }
   },
   {
@@ -909,7 +1013,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Kennesaw",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Red",
     "interiorColor": "Gray",
@@ -953,14 +1057,16 @@
     "cohortReady": true,
     "valuation": {
       "marketValue": 20438,
-      "expected": 20137,
+      "expected": 20346,
       "adjustments": {
-        "config": -0.0245,
-        "oneOwner": 0.01
+        "config": -0.024,
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": 4752,
-      "dealPct": 0.236,
+      "dealDelta": 4543,
+      "dealPct": 0.2233,
       "rating": "overpriced",
+      "usualMiss": 0.0745,
       "dealScore": 0.048,
       "basis": "cohort",
       "cohortN": 21,
@@ -972,7 +1078,24 @@
         "negotiability": "medium"
       },
       "trust": "verified"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "towncenternissan.com",
+      "feed": {
+        "mileage": 21571,
+        "price": 24889
+      },
+      "page": {
+        "mileage": 21571,
+        "price": 23990,
+        "trim": "SV",
+        "color": "Red",
+        "cpo": "dealer"
+      }
+    },
+    "cpoSite": "dealer"
   },
   {
     "id": "api-5n1at3ba6mc838827",
@@ -998,7 +1121,7 @@
     "distanceMi": 12,
     "state": "GA",
     "city": "Atlanta",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Caspian Blue Metallic",
     "interiorColor": "Gray",
@@ -1041,17 +1164,19 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 16762,
-      "expected": 15371,
+      "marketValue": 16759,
+      "expected": 15539,
       "adjustments": {
-        "config": -0.0245,
+        "config": -0.024,
         "accidents": -0.07,
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": 2651,
-      "dealPct": 0.1725,
+      "dealDelta": 2483,
+      "dealPct": 0.1598,
       "rating": "overpriced",
-      "dealScore": 0.143,
+      "usualMiss": 0.0745,
+      "dealScore": 0.19,
       "basis": "cohort",
       "cohortN": 21,
       "confidence": 1.0,
@@ -1062,7 +1187,24 @@
         "negotiability": "medium"
       },
       "trust": "verified"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "mikerezinissan.com",
+      "feed": {
+        "mileage": 72150,
+        "price": 18022
+      },
+      "page": {
+        "mileage": 72150,
+        "price": 18022,
+        "trim": "SV",
+        "color": "Caspian Blue Metallic",
+        "cpo": "dealer"
+      }
+    },
+    "cpoSite": "dealer"
   },
   {
     "id": "api-5n1at3ba9mc712493",
@@ -1131,17 +1273,18 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 13321,
-      "expected": 12216,
+      "marketValue": 13315,
+      "expected": 12215,
       "adjustments": {
-        "config": -0.0245,
+        "config": -0.024,
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 2577,
+      "dealDelta": 2578,
       "dealPct": 0.211,
       "rating": "overpriced",
-      "dealScore": 0.19,
+      "usualMiss": 0.0745,
+      "dealScore": 0.143,
       "basis": "cohort",
       "cohortN": 21,
       "confidence": 1.0,
@@ -1152,6 +1295,15 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "evmitsubishi.com",
+      "feed": {
+        "mileage": 119500,
+        "price": 14793
+      }
     }
   },
   {
@@ -1221,15 +1373,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 10612,
-      "expected": 10042,
+      "marketValue": 10603,
+      "expected": 10038,
       "adjustments": {
-        "config": -0.0245,
+        "config": -0.024,
         "owners": -0.03
       },
-      "dealDelta": -664,
-      "dealPct": -0.0661,
-      "rating": "good",
+      "dealDelta": -660,
+      "dealPct": -0.0657,
+      "rating": "fair",
+      "usualMiss": 0.0745,
       "dealScore": 0.857,
       "basis": "cohort",
       "cohortN": 21,
@@ -1241,6 +1394,21 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantabestusedcars.com",
+      "feed": {
+        "mileage": 156784,
+        "price": 9378
+      },
+      "page": {
+        "mileage": 156784,
+        "price": 9378,
+        "trim": "SV",
+        "color": "Black"
+      }
     }
   },
   {
@@ -1310,14 +1478,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 13457,
+      "marketValue": 13451,
       "expected": 13128,
       "adjustments": {
-        "config": -0.0245
+        "config": -0.024
       },
       "dealDelta": 0,
       "dealPct": 0.0,
       "rating": "fair",
+      "usualMiss": 0.0745,
       "dealScore": 0.667,
       "basis": "cohort",
       "cohortN": 21,
@@ -1329,6 +1498,21 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantabestusedcars.com",
+      "feed": {
+        "mileage": 117628,
+        "price": 13128
+      },
+      "page": {
+        "mileage": 117628,
+        "price": 13128,
+        "trim": "SV",
+        "color": "Gray"
+      }
     }
   },
   {
@@ -1398,15 +1582,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 18313,
-      "expected": 17597,
+      "marketValue": 18311,
+      "expected": 17603,
       "adjustments": {
-        "config": -0.0245,
+        "config": -0.024,
         "owners": -0.015
       },
-      "dealDelta": -1433,
-      "dealPct": -0.0814,
+      "dealDelta": -1439,
+      "dealPct": -0.0818,
       "rating": "good",
+      "usualMiss": 0.0745,
       "dealScore": 1.0,
       "basis": "cohort",
       "cohortN": 21,
@@ -1418,6 +1603,15 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "almkiaperry.com",
+      "feed": {
+        "mileage": 50812,
+        "price": 16164
+      }
     }
   },
   {
@@ -1487,15 +1681,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 19220,
-      "expected": 18469,
+      "marketValue": 19219,
+      "expected": 18477,
       "adjustments": {
-        "config": -0.0245,
+        "config": -0.024,
         "owners": -0.015
       },
-      "dealDelta": 1529,
-      "dealPct": 0.0828,
+      "dealDelta": 1521,
+      "dealPct": 0.0823,
       "rating": "high",
+      "usualMiss": 0.0745,
       "dealScore": 0.238,
       "basis": "cohort",
       "cohortN": 21,
@@ -1507,6 +1702,15 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carmax.com",
+      "feed": {
+        "mileage": 38319,
+        "price": 19998
+      }
     }
   },
   {
@@ -1576,14 +1780,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 13998,
-      "expected": 13655,
+      "marketValue": 13992,
+      "expected": 13656,
       "adjustments": {
-        "config": -0.0245
+        "config": -0.024
       },
-      "dealDelta": 1440,
+      "dealDelta": 1439,
       "dealPct": 0.1054,
-      "rating": "overpriced",
+      "rating": "high",
+      "usualMiss": 0.0745,
       "dealScore": 0.286,
       "basis": "cohort",
       "cohortN": 21,
@@ -1664,15 +1869,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 18304,
-      "expected": 18997,
+      "marketValue": 18302,
+      "expected": 18996,
       "adjustments": {
         "config": 0.0537,
         "owners": -0.015
       },
-      "dealDelta": 1,
-      "dealPct": 0.0,
+      "dealDelta": 2,
+      "dealPct": 0.0001,
       "rating": "fair",
+      "usualMiss": 0.0745,
       "dealScore": 0.619,
       "basis": "cohort",
       "cohortN": 21,
@@ -1684,6 +1890,15 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carmax.com",
+      "feed": {
+        "mileage": 50937,
+        "price": 18998
+      }
     }
   },
   {
@@ -1753,15 +1968,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 18180,
-      "expected": 18582,
+      "marketValue": 18178,
+      "expected": 18580,
       "adjustments": {
         "config": 0.0537,
         "owners": -0.03
       },
-      "dealDelta": 416,
-      "dealPct": 0.0224,
+      "dealDelta": 418,
+      "dealPct": 0.0225,
       "rating": "fair",
+      "usualMiss": 0.0745,
       "dealScore": 0.524,
       "basis": "cohort",
       "cohortN": 21,
@@ -1773,6 +1989,15 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carmax.com",
+      "feed": {
+        "mileage": 52632,
+        "price": 18998
+      }
     }
   },
   {
@@ -1842,16 +2067,17 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 17346,
-      "expected": 16724,
+      "marketValue": 17344,
+      "expected": 16722,
       "adjustments": {
         "config": 0.0537,
         "accidents": -0.07,
         "owners": -0.015
       },
-      "dealDelta": -96,
-      "dealPct": -0.0058,
+      "dealDelta": -94,
+      "dealPct": -0.0056,
       "rating": "fair",
+      "usualMiss": 0.0745,
       "dealScore": 0.714,
       "basis": "cohort",
       "cohortN": 21,
@@ -1863,6 +2089,21 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantabestusedcars.com",
+      "feed": {
+        "mileage": 64109,
+        "price": 16628
+      },
+      "page": {
+        "mileage": 64109,
+        "price": 16628,
+        "trim": "SV",
+        "color": "Blue"
+      }
     }
   },
   {
@@ -1939,8 +2180,9 @@
         "owners": -0.015
       },
       "dealDelta": -318,
-      "dealPct": -0.0157,
+      "dealPct": -0.0156,
       "rating": "fair",
+      "usualMiss": 0.0745,
       "dealScore": 0.762,
       "basis": "cohort",
       "cohortN": 21,
@@ -1952,6 +2194,15 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carmax.com",
+      "feed": {
+        "mileage": 33448,
+        "price": 19998
+      }
     }
   },
   {
@@ -2021,14 +2272,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 16872,
-      "expected": 17777,
+      "marketValue": 16868,
+      "expected": 17775,
       "adjustments": {
         "config": 0.0537
       },
-      "dealDelta": 221,
-      "dealPct": 0.0124,
+      "dealDelta": 223,
+      "dealPct": 0.0126,
       "rating": "fair",
+      "usualMiss": 0.0745,
       "dealScore": 0.571,
       "basis": "cohort",
       "cohortN": 21,
@@ -2040,6 +2292,15 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carmax.com",
+      "feed": {
+        "mileage": 70643,
+        "price": 17998
+      }
     }
   },
   {
@@ -2109,18 +2370,19 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23656,
-      "expected": 23141,
+      "marketValue": 22861,
+      "expected": 22380,
       "adjustments": {
-        "config": -0.0218
+        "config": -0.0211
       },
-      "dealDelta": 8349,
-      "dealPct": 0.3608,
+      "dealDelta": 9110,
+      "dealPct": 0.4071,
       "rating": "overpriced",
-      "dealScore": 0.1,
+      "usualMiss": 0.0858,
+      "dealScore": 0.111,
       "basis": "cohort",
-      "cohortN": 10,
-      "confidence": 0.917,
+      "cohortN": 9,
+      "confidence": 0.875,
       "ratingConfident": true,
       "signals": {
         "listedDays": 45,
@@ -2128,6 +2390,15 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "robots-disallow",
+      "host": "group1auto.cms.dealer.com",
+      "feed": {
+        "mileage": 33966,
+        "price": 31490
+      }
     }
   },
   {
@@ -2197,20 +2468,21 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 12374,
-      "expected": 11076,
+      "marketValue": 11360,
+      "expected": 10176,
       "adjustments": {
-        "config": -0.0218,
+        "config": -0.0211,
         "accidents": -0.07,
         "owners": -0.015
       },
-      "dealDelta": -1081,
-      "dealPct": -0.0976,
-      "rating": "good",
-      "dealScore": 0.7,
+      "dealDelta": -181,
+      "dealPct": -0.0178,
+      "rating": "fair",
+      "usualMiss": 0.0858,
+      "dealScore": 0.667,
       "basis": "cohort",
-      "cohortN": 10,
-      "confidence": 0.917,
+      "cohortN": 9,
+      "confidence": 0.875,
       "ratingConfident": true,
       "signals": {
         "listedDays": 9,
@@ -2218,6 +2490,19 @@
         "negotiability": "low"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "vipkars.com",
+      "feed": {
+        "mileage": 146323,
+        "price": 9995
+      },
+      "page": {
+        "mileage": 146323,
+        "trim": "SL"
+      }
     }
   },
   {
@@ -2287,18 +2572,19 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 15282,
-      "expected": 14950,
+      "marketValue": 14325,
+      "expected": 14024,
       "adjustments": {
-        "config": -0.0218
+        "config": -0.0211
       },
-      "dealDelta": 1048,
-      "dealPct": 0.0701,
+      "dealDelta": 1974,
+      "dealPct": 0.1408,
       "rating": "high",
-      "dealScore": 0.4,
+      "usualMiss": 0.0858,
+      "dealScore": 0.333,
       "basis": "cohort",
-      "cohortN": 10,
-      "confidence": 0.917,
+      "cohortN": 9,
+      "confidence": 0.875,
       "ratingConfident": true,
       "signals": {
         "listedDays": 7,
@@ -2306,6 +2592,15 @@
         "negotiability": "low"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carmax.com",
+      "feed": {
+        "mileage": 117357,
+        "price": 15998
+      }
     }
   },
   {
@@ -2375,18 +2670,19 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 19519,
-      "expected": 19094,
+      "marketValue": 18644,
+      "expected": 18251,
       "adjustments": {
-        "config": -0.0218
+        "config": -0.0211
       },
-      "dealDelta": -1216,
-      "dealPct": -0.0637,
-      "rating": "good",
-      "dealScore": 0.8,
+      "dealDelta": -373,
+      "dealPct": -0.0205,
+      "rating": "fair",
+      "usualMiss": 0.0858,
+      "dealScore": 0.778,
       "basis": "cohort",
-      "cohortN": 10,
-      "confidence": 0.917,
+      "cohortN": 9,
+      "confidence": 0.875,
       "ratingConfident": true,
       "signals": {
         "listedDays": 62,
@@ -2394,6 +2690,21 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantabestusedcars.com",
+      "feed": {
+        "mileage": 75167,
+        "price": 17878
+      },
+      "page": {
+        "mileage": 75167,
+        "price": 17878,
+        "trim": "SL",
+        "color": "Gray"
+      }
     }
   },
   {
@@ -2463,18 +2774,19 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 10499,
-      "expected": 10270,
+      "marketValue": 9449,
+      "expected": 9250,
       "adjustments": {
-        "config": -0.0218
+        "config": -0.0211
       },
-      "dealDelta": 729,
-      "dealPct": 0.071,
-      "rating": "high",
-      "dealScore": 0.6,
+      "dealDelta": 1749,
+      "dealPct": 0.1891,
+      "rating": "overpriced",
+      "usualMiss": 0.0858,
+      "dealScore": 0.444,
       "basis": "cohort",
-      "cohortN": 10,
-      "confidence": 0.917,
+      "cohortN": 9,
+      "confidence": 0.875,
       "ratingConfident": true,
       "signals": {
         "listedDays": 21,
@@ -2482,6 +2794,19 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "affordabledreamcars.com",
+      "feed": {
+        "mileage": 165000,
+        "price": 10999
+      },
+      "page": {
+        "mileage": 165000,
+        "price": 10999
+      }
     }
   },
   {
@@ -2551,18 +2876,19 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 15149,
-      "expected": 14819,
+      "marketValue": 14190,
+      "expected": 13891,
       "adjustments": {
-        "config": -0.0218
+        "config": -0.0211
       },
-      "dealDelta": 1576,
-      "dealPct": 0.1063,
+      "dealDelta": 2504,
+      "dealPct": 0.1803,
       "rating": "overpriced",
-      "dealScore": 0.3,
+      "usualMiss": 0.0858,
+      "dealScore": 0.222,
       "basis": "cohort",
-      "cohortN": 10,
-      "confidence": 0.917,
+      "cohortN": 9,
+      "confidence": 0.875,
       "ratingConfident": true,
       "signals": {
         "listedDays": 41,
@@ -2639,20 +2965,21 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25270,
-      "expected": 23236,
+      "marketValue": 24506,
+      "expected": 22551,
       "adjustments": {
-        "config": -0.0218,
+        "config": -0.0211,
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 754,
-      "dealPct": 0.0324,
+      "dealDelta": 1439,
+      "dealPct": 0.0638,
       "rating": "fair",
-      "dealScore": 0.5,
+      "usualMiss": 0.0858,
+      "dealScore": 0.556,
       "basis": "cohort",
-      "cohortN": 10,
-      "confidence": 0.917,
+      "cohortN": 9,
+      "confidence": 0.875,
       "ratingConfident": true,
       "signals": {
         "listedDays": 42,
@@ -2660,6 +2987,15 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carvana.com",
+      "feed": {
+        "mileage": 17896,
+        "price": 23990
+      }
     }
   },
   {
@@ -2729,27 +3065,41 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 16994,
-      "expected": 15288,
+      "marketValue": 15714,
+      "expected": 14116,
       "adjustments": {
-        "config": -0.043,
+        "config": -0.0444,
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": -2289,
-      "dealPct": -0.1497,
-      "rating": "great",
+      "dealDelta": -1117,
+      "dealPct": -0.0791,
+      "rating": "good",
+      "usualMiss": 0.0639,
       "dealScore": 1.0,
       "basis": "cohort",
-      "cohortN": 8,
-      "confidence": 0.833,
+      "cohortN": 7,
+      "confidence": 0.792,
       "ratingConfident": true,
       "signals": {
         "listedDays": 104,
-        "cohortMedianDaysListed": 72,
+        "cohortMedianDaysListed": 45,
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "1stchoiceautosga.com",
+      "feed": {
+        "mileage": 73372,
+        "price": 12999
+      },
+      "page": {
+        "mileage": 73372,
+        "trim": "S"
+      }
     }
   },
   {
@@ -2819,25 +3169,28 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 5909,
-      "expected": 6108,
-      "adjustments": {
-        "config": 0.0337
-      },
-      "dealDelta": 5185,
-      "dealPct": 0.8488,
-      "rating": "overpriced",
-      "dealScore": 0.25,
-      "basis": "cohort",
-      "cohortN": 8,
-      "confidence": 0.833,
-      "ratingConfident": true,
+      "basis": "mileage-range",
+      "cohortN": 7,
       "signals": {
         "listedDays": 18,
-        "cohortMedianDaysListed": 72,
+        "cohortMedianDaysListed": 45,
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "caautosale.com",
+      "feed": {
+        "mileage": 205415,
+        "price": 11293
+      },
+      "page": {
+        "mileage": 205415,
+        "price": 11293,
+        "color": "Blue"
+      }
     }
   },
   {
@@ -2907,16 +3260,17 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 12511,
-      "expected": 11473,
+      "marketValue": 12504,
+      "expected": 11472,
       "adjustments": {
-        "config": -0.0245,
+        "config": -0.024,
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 526,
-      "dealPct": 0.0459,
+      "dealDelta": 527,
+      "dealPct": 0.046,
       "rating": "fair",
+      "usualMiss": 0.0745,
       "dealScore": 0.476,
       "basis": "cohort",
       "cohortN": 21,
@@ -2928,6 +3282,19 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlbestautos.com",
+      "feed": {
+        "mileage": 130645,
+        "price": 11999
+      },
+      "page": {
+        "mileage": 130645,
+        "price": 11999
+      }
     }
   },
   {
@@ -2997,14 +3364,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 18157,
-      "expected": 17712,
+      "marketValue": 18155,
+      "expected": 17719,
       "adjustments": {
-        "config": -0.0245
+        "config": -0.024
       },
-      "dealDelta": 1286,
-      "dealPct": 0.0726,
-      "rating": "high",
+      "dealDelta": 1279,
+      "dealPct": 0.0722,
+      "rating": "fair",
+      "usualMiss": 0.0745,
       "dealScore": 0.381,
       "basis": "cohort",
       "cohortN": 21,
@@ -3016,6 +3384,15 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carmax.com",
+      "feed": {
+        "mileage": 52960,
+        "price": 18998
+      }
     }
   },
   {
@@ -3085,14 +3462,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 16513,
-      "expected": 17399,
+      "marketValue": 16509,
+      "expected": 17396,
       "adjustments": {
         "config": 0.0537
       },
-      "dealDelta": 3394,
-      "dealPct": 0.1951,
+      "dealDelta": 3397,
+      "dealPct": 0.1953,
       "rating": "overpriced",
+      "usualMiss": 0.0745,
       "dealScore": 0.095,
       "basis": "cohort",
       "cohortN": 21,
@@ -3104,6 +3482,15 @@
         "negotiability": "low"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "evmitsubishi.com",
+      "feed": {
+        "mileage": 75583,
+        "price": 20793
+      }
     }
   },
   {
@@ -3173,15 +3560,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 10909,
-      "expected": 11322,
+      "marketValue": 10900,
+      "expected": 11313,
       "adjustments": {
         "config": 0.0537,
         "owners": -0.015
       },
-      "dealDelta": 842,
-      "dealPct": 0.0744,
+      "dealDelta": 851,
+      "dealPct": 0.0752,
       "rating": "high",
+      "usualMiss": 0.0745,
       "dealScore": 0.429,
       "basis": "cohort",
       "cohortN": 21,
@@ -3193,6 +3581,15 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "almkiaperry.com",
+      "feed": {
+        "mileage": 152700,
+        "price": 12164
+      }
     }
   },
   {
@@ -3219,7 +3616,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Kennesaw",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "White",
     "interiorColor": "Gray",
@@ -3262,27 +3659,31 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 17710,
-      "expected": 17065,
-      "adjustments": {
-        "config": -0.0218,
-        "owners": -0.015
+      "basis": "page-mismatch",
+      "mismatch": {
+        "mileage": 82190,
+        "price": 20990,
+        "sold": true
+      }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "towncenternissan.com",
+      "feed": {
+        "mileage": 93178,
+        "price": 18889
       },
-      "dealDelta": 1824,
-      "dealPct": 0.1069,
-      "rating": "overpriced",
-      "dealScore": 0.2,
-      "basis": "cohort",
-      "cohortN": 10,
-      "confidence": 0.917,
-      "ratingConfident": true,
-      "signals": {
-        "listedDays": 7,
-        "cohortMedianDaysListed": 42,
-        "negotiability": "low"
-      },
-      "trust": "verified"
-    }
+      "page": {
+        "mileage": 82190,
+        "price": 20990,
+        "sold": true,
+        "trim": "SL",
+        "color": "White",
+        "cpo": "dealer"
+      }
+    },
+    "cpoSite": "dealer"
   },
   {
     "id": "api-jn8at3ca2mw014670",
@@ -3351,18 +3752,19 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 17815,
-      "expected": 17427,
+      "marketValue": 16907,
+      "expected": 16551,
       "adjustments": {
-        "config": -0.0218
+        "config": -0.0211
       },
-      "dealDelta": -2299,
-      "dealPct": -0.1319,
-      "rating": "great",
+      "dealDelta": -1423,
+      "dealPct": -0.086,
+      "rating": "good",
+      "usualMiss": 0.0858,
       "dealScore": 1.0,
       "basis": "cohort",
-      "cohortN": 10,
-      "confidence": 0.917,
+      "cohortN": 9,
+      "confidence": 0.875,
       "ratingConfident": true,
       "signals": {
         "listedDays": 74,
@@ -3370,6 +3772,21 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantabestusedcars.com",
+      "feed": {
+        "mileage": 92134,
+        "price": 15128
+      },
+      "page": {
+        "mileage": 92134,
+        "price": 15128,
+        "trim": "SL",
+        "color": "Blue"
+      }
     }
   },
   {
@@ -3439,19 +3856,20 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 22976,
-      "expected": 23912,
+      "marketValue": 22168,
+      "expected": 23078,
       "adjustments": {
-        "config": 0.0566,
+        "config": 0.0569,
         "owners": -0.015
       },
-      "dealDelta": -1914,
-      "dealPct": -0.0801,
-      "rating": "good",
-      "dealScore": 0.9,
+      "dealDelta": -1080,
+      "dealPct": -0.0468,
+      "rating": "fair",
+      "usualMiss": 0.0858,
+      "dealScore": 0.889,
       "basis": "cohort",
-      "cohortN": 10,
-      "confidence": 0.917,
+      "cohortN": 9,
+      "confidence": 0.875,
       "ratingConfident": true,
       "signals": {
         "listedDays": 87,
@@ -3459,6 +3877,15 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carmax.com",
+      "feed": {
+        "mileage": 40737,
+        "price": 21998
+      }
     }
   },
   {
@@ -3528,25 +3955,39 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 19591,
-      "expected": 19045,
+      "marketValue": 19721,
+      "expected": 19156,
       "adjustments": {
-        "config": -0.0279
+        "config": -0.0286
       },
-      "dealDelta": 455,
-      "dealPct": 0.0239,
+      "dealDelta": 344,
+      "dealPct": 0.0179,
       "rating": "fair",
-      "dealScore": 0.6,
+      "usualMiss": 0.0529,
+      "dealScore": 0.75,
       "basis": "pooled",
-      "cohortN": 5,
-      "confidence": 0.425,
+      "cohortN": 4,
+      "confidence": 0.4,
       "ratingConfident": false,
       "signals": {
         "listedDays": 43,
-        "cohortMedianDaysListed": 46,
+        "cohortMedianDaysListed": 48,
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "exquisiteautocollection.com",
+      "feed": {
+        "mileage": 76000,
+        "price": 19500
+      },
+      "page": {
+        "mileage": 76000,
+        "price": 19500
+      }
     }
   },
   {
@@ -3616,27 +4057,37 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21389,
-      "expected": 19026,
+      "marketValue": 21618,
+      "expected": 19214,
       "adjustments": {
-        "config": -0.0279,
+        "config": -0.0286,
         "accidents": -0.07,
         "owners": -0.015
       },
-      "dealDelta": 1767,
-      "dealPct": 0.0929,
+      "dealDelta": 1579,
+      "dealPct": 0.0822,
       "rating": "high",
-      "dealScore": 0.2,
+      "usualMiss": 0.0529,
+      "dealScore": 0.25,
       "basis": "pooled",
-      "cohortN": 5,
-      "confidence": 0.425,
+      "cohortN": 4,
+      "confidence": 0.4,
       "ratingConfident": false,
       "signals": {
         "listedDays": 58,
-        "cohortMedianDaysListed": 46,
+        "cohortMedianDaysListed": 48,
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "grandhyundaicanton.com",
+      "feed": {
+        "mileage": 61144,
+        "price": 20793
+      }
     }
   },
   {
@@ -3706,26 +4157,20 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27381,
-      "expected": 26884,
-      "adjustments": {
-        "config": -0.0279,
-        "oneOwner": 0.01
+      "basis": "mileage-suspect"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "amazingluxurycarsgeorgia.com",
+      "feed": {
+        "mileage": 11651,
+        "price": 23999
       },
-      "dealDelta": -2885,
-      "dealPct": -0.1073,
-      "rating": "great",
-      "dealScore": 1.0,
-      "basis": "pooled",
-      "cohortN": 5,
-      "confidence": 0.425,
-      "ratingConfident": false,
-      "signals": {
-        "listedDays": 46,
-        "cohortMedianDaysListed": 46,
-        "negotiability": "medium"
-      },
-      "trust": "verified"
+      "page": {
+        "mileage": 11651,
+        "price": 23999
+      }
     }
   },
   {
@@ -3795,26 +4240,36 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20203,
-      "expected": 19346,
+      "marketValue": 20368,
+      "expected": 19488,
       "adjustments": {
-        "config": -0.0279,
+        "config": -0.0286,
         "owners": -0.015
       },
-      "dealDelta": 644,
-      "dealPct": 0.0333,
+      "dealDelta": 502,
+      "dealPct": 0.0258,
       "rating": "fair",
-      "dealScore": 0.4,
+      "usualMiss": 0.0529,
+      "dealScore": 0.5,
       "basis": "pooled",
-      "cohortN": 5,
-      "confidence": 0.425,
+      "cohortN": 4,
+      "confidence": 0.4,
       "ratingConfident": false,
       "signals": {
         "listedDays": 53,
-        "cohortMedianDaysListed": 46,
+        "cohortMedianDaysListed": 48,
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carvana.com",
+      "feed": {
+        "mileage": 70937,
+        "price": 19990
+      }
     }
   },
   {
@@ -3884,25 +4339,35 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21126,
-      "expected": 22183,
+      "marketValue": 21341,
+      "expected": 22380,
       "adjustments": {
-        "config": 0.05
+        "config": 0.0487
       },
-      "dealDelta": -193,
-      "dealPct": -0.0087,
+      "dealDelta": -390,
+      "dealPct": -0.0174,
       "rating": "fair",
-      "dealScore": 0.8,
+      "usualMiss": 0.0529,
+      "dealScore": 1.0,
       "basis": "pooled",
-      "cohortN": 5,
-      "confidence": 0.425,
+      "cohortN": 4,
+      "confidence": 0.4,
       "ratingConfident": false,
       "signals": {
         "listedDays": 0,
-        "cohortMedianDaysListed": 46,
+        "cohortMedianDaysListed": 48,
         "negotiability": "low"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carvana.com",
+      "feed": {
+        "mileage": 63315,
+        "price": 21990
+      }
     }
   }
 ]

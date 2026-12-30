@@ -78,6 +78,7 @@
       "dealDelta": -924,
       "dealPct": -0.031,
       "rating": "fair",
+      "usualMiss": 0.0557,
       "dealScore": 1.0,
       "basis": "cohort",
       "cohortN": 6,
@@ -94,6 +95,15 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "angelakrauseford.com",
+      "feed": {
+        "mileage": 68456,
+        "price": 28867
+      }
     }
   },
   {
@@ -120,7 +130,7 @@
     "distanceMi": 13,
     "state": "GA",
     "city": "Lithia Springs",
-    "cpo": "none",
+    "cpo": "manufacturer",
     "cpoFeed": false,
     "exteriorColor": "Silver",
     "interiorColor": "Black",
@@ -164,14 +174,16 @@
     "cohortReady": true,
     "valuation": {
       "marketValue": 28116,
-      "expected": 25726,
+      "expected": 26569,
       "adjustments": {
         "accidents": -0.07,
-        "owners": -0.015
+        "owners": -0.015,
+        "cpo": 0.03
       },
-      "dealDelta": 2572,
-      "dealPct": 0.1,
+      "dealDelta": 1729,
+      "dealPct": 0.0651,
       "rating": "high",
+      "usualMiss": 0.0557,
       "dealScore": 0.333,
       "basis": "cohort",
       "cohortN": 6,
@@ -183,6 +195,34 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Blind Spot Monitor",
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "Panoramic Roof",
+      "Power Liftgate",
+      "Second-Row Captain's Chairs",
+      "Surround View",
+      "Tow Package"
+    ],
+    "cpoSite": "manufacturer",
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "lithiaspringsford.com",
+      "feed": {
+        "mileage": 84500,
+        "price": 28298
+      },
+      "page": {
+        "mileage": 84500,
+        "price": 27493,
+        "trim": "ST",
+        "color": "Silver Metallic",
+        "cpo": "manufacturer"
+      }
     }
   },
   {
@@ -209,7 +249,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Kennesaw",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Blue",
     "interiorColor": "Black",
@@ -253,13 +293,15 @@
     "cohortReady": true,
     "valuation": {
       "marketValue": 29142,
-      "expected": 27977,
+      "expected": 28268,
       "adjustments": {
-        "owners": -0.04
+        "owners": -0.04,
+        "cpo": 0.01
       },
-      "dealDelta": -84,
-      "dealPct": -0.003,
+      "dealDelta": -375,
+      "dealPct": -0.0133,
       "rating": "fair",
+      "usualMiss": 0.0557,
       "dealScore": 0.833,
       "basis": "cohort",
       "cohortN": 6,
@@ -271,7 +313,35 @@
         "negotiability": "high"
       },
       "trust": "verified"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "grandinfiniti.com",
+      "feed": {
+        "mileage": 72564,
+        "price": 27893
+      },
+      "page": {
+        "mileage": 72564,
+        "price": 27393,
+        "trim": "ST",
+        "color": "Blue Metallic",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "B&O Audio",
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "Navigation",
+      "Power Liftgate",
+      "Second-Row Captain's Chairs",
+      "Surround View",
+      "Wireless Charging"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-1fm5k8gc7mgc08898",
@@ -297,7 +367,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Roswell",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Gray Metallic",
     "interiorColor": "Ebony",
@@ -345,14 +415,16 @@
     "cohortReady": true,
     "valuation": {
       "marketValue": 26996,
-      "expected": 25376,
+      "expected": 25646,
       "adjustments": {
         "accidents": -0.07,
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": 1620,
-      "dealPct": 0.0638,
-      "rating": "high",
+      "dealDelta": 1350,
+      "dealPct": 0.0526,
+      "rating": "fair",
+      "usualMiss": 0.0557,
       "dealScore": 0.5,
       "basis": "cohort",
       "cohortN": 6,
@@ -364,7 +436,35 @@
         "negotiability": "low"
       },
       "trust": "verified"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "nalleylexusroswell.com",
+      "feed": {
+        "mileage": 97512,
+        "price": 26996
+      },
+      "page": {
+        "mileage": 97512,
+        "price": 26996,
+        "trim": "ST",
+        "color": "Gray Metallic",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "B&O Audio",
+      "Blind Spot Monitor",
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "Panoramic Roof",
+      "Power Liftgate",
+      "Second-Row Captain's Chairs",
+      "Surround View",
+      "Wireless Charging"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-1fm5k8gcxmga67535",
@@ -390,7 +490,7 @@
     "distanceMi": 24,
     "state": "GA",
     "city": "Dallas",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Black",
     "interiorColor": "Black",
@@ -438,13 +538,15 @@
     "cohortReady": true,
     "valuation": {
       "marketValue": 27953,
-      "expected": 27534,
+      "expected": 27813,
       "adjustments": {
-        "owners": -0.015
+        "owners": -0.015,
+        "cpo": 0.01
       },
-      "dealDelta": 419,
-      "dealPct": 0.0152,
+      "dealDelta": 140,
+      "dealPct": 0.005,
       "rating": "fair",
+      "usualMiss": 0.0557,
       "dealScore": 0.667,
       "basis": "cohort",
       "cohortN": 6,
@@ -461,7 +563,37 @@
         "negotiability": "high"
       },
       "trust": "verified"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "hardychevroletgmc.com",
+      "feed": {
+        "mileage": 86389,
+        "price": 27953
+      },
+      "page": {
+        "mileage": 86389,
+        "price": 27953,
+        "trim": "ST",
+        "color": "Black Metallic",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "B&O Audio",
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "Navigation",
+      "Panoramic Roof",
+      "Power Liftgate",
+      "Second-Row Captain's Chairs",
+      "Surround View",
+      "Tow Package",
+      "Wireless Charging"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-1fm5k8gcxmgb49216",
@@ -487,7 +619,7 @@
     "distanceMi": 14,
     "state": "GA",
     "city": "Atlanta",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Agate Black",
     "interiorColor": "Ebony",
@@ -531,14 +663,16 @@
     "cohortReady": true,
     "valuation": {
       "marketValue": 29261,
-      "expected": 26335,
+      "expected": 26627,
       "adjustments": {
         "accidents": -0.07,
-        "owners": -0.03
+        "owners": -0.03,
+        "cpo": 0.01
       },
-      "dealDelta": 3684,
-      "dealPct": 0.1399,
+      "dealDelta": 3392,
+      "dealPct": 0.1274,
       "rating": "overpriced",
+      "usualMiss": 0.0557,
       "dealScore": 0.167,
       "basis": "cohort",
       "cohortN": 6,
@@ -550,7 +684,35 @@
         "negotiability": "high"
       },
       "trust": "verified"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "nalleylexusroswell.com",
+      "feed": {
+        "mileage": 71190,
+        "price": 30019
+      },
+      "page": {
+        "mileage": 71190,
+        "price": 31117,
+        "trim": "ST",
+        "color": "Agate Black",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "B&O Audio",
+      "Blind Spot Monitor",
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "Panoramic Roof",
+      "Power Liftgate",
+      "Second-Row Captain's Chairs",
+      "Surround View",
+      "Wireless Charging"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-1fm5k8hc8mgc25272",
@@ -623,15 +785,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 22548,
-      "expected": 21195,
+      "marketValue": 22631,
+      "expected": 21273,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 672,
-      "dealPct": 0.0317,
+      "dealDelta": 594,
+      "dealPct": 0.0279,
       "rating": "fair",
+      "usualMiss": 0.0578,
       "dealScore": 1.0,
       "basis": "pooled",
       "cohortN": 2,
@@ -648,6 +811,15 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "angelakrauseford.com",
+      "feed": {
+        "mileage": 100976,
+        "price": 21867
+      }
     }
   },
   {
@@ -674,7 +846,7 @@
     "distanceMi": 17,
     "state": "GA",
     "city": "Lithonia",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Infinite Blue Tinted",
     "interiorColor": "Ebony",
@@ -721,15 +893,17 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24105,
-      "expected": 22659,
+      "marketValue": 24022,
+      "expected": 22821,
       "adjustments": {
         "accidents": -0.07,
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": 2127,
-      "dealPct": 0.0939,
+      "dealDelta": 1965,
+      "dealPct": 0.0861,
       "rating": "high",
+      "usualMiss": 0.0578,
       "dealScore": 0.5,
       "basis": "pooled",
       "cohortN": 2,
@@ -746,7 +920,35 @@
         "negotiability": "high"
       },
       "trust": "verified"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "stonecresttoyota.com",
+      "feed": {
+        "mileage": 93778,
+        "price": 24786
+      },
+      "page": {
+        "mileage": 93778,
+        "price": 26009,
+        "trim": "Platinum",
+        "color": "Infinite Blue Tinted",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "B&O Audio",
+      "Blind Spot Monitor",
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "Navigation",
+      "Panoramic Roof",
+      "Power Liftgate",
+      "Second-Row Captain's Chairs"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-1fm5k8lc3mgb87554",
@@ -815,15 +1017,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30313,
-      "expected": 30920,
+      "marketValue": 30426,
+      "expected": 31034,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": -2256,
-      "dealPct": -0.073,
+      "dealDelta": -2370,
+      "dealPct": -0.0764,
       "rating": "good",
+      "usualMiss": 0.0571,
       "dealScore": 1.0,
       "basis": "msrp_curve",
       "cohortN": 1,
@@ -835,6 +1038,15 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "almfordmarietta.com",
+      "feed": {
+        "mileage": 70810,
+        "price": 28664
+      }
     }
   },
   {
@@ -908,19 +1120,8 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 11820,
-      "expected": 11938,
-      "adjustments": {
-        "oneOwner": 0.01
-      },
-      "dealDelta": -1939,
-      "dealPct": -0.1624,
-      "rating": "great",
-      "dealScore": 1.0,
-      "basis": "pooled",
+      "basis": "mileage-range",
       "cohortN": 2,
-      "confidence": 0.35,
-      "ratingConfident": false,
       "signals": {
         "listedDays": 4,
         "cohortMedianDaysListed": 5,
@@ -983,7 +1184,24 @@
     ],
     "urlOrigin": "search",
     "trimSearch": "Base",
-    "powertrainSearch": "gas"
+    "powertrainSearch": "gas",
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "1stchoiceautosga.com",
+      "feed": {
+        "mileage": 144776,
+        "price": 9999
+      },
+      "page": {
+        "mileage": 144776,
+        "trim": "Base"
+      }
+    },
+    "options": [
+      "Blind Spot Monitor",
+      "Power Liftgate"
+    ]
   },
   {
     "id": "api-1fmsk7bh9mga55523",
@@ -1009,7 +1227,7 @@
     "distanceMi": 20,
     "state": "GA",
     "city": "Alpharetta",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "White",
     "interiorColor": "Tan",
@@ -1057,13 +1275,15 @@
     "cohortReady": true,
     "valuation": {
       "marketValue": 15076,
-      "expected": 14850,
+      "expected": 15001,
       "adjustments": {
-        "owners": -0.015
+        "owners": -0.015,
+        "cpo": 0.01
       },
-      "dealDelta": 2047,
-      "dealPct": 0.1378,
-      "rating": "overpriced",
+      "dealDelta": 1896,
+      "dealPct": 0.1264,
+      "rating": "high",
+      "usualMiss": 0.0662,
       "dealScore": 0.5,
       "basis": "pooled",
       "cohortN": 2,
@@ -1120,7 +1340,29 @@
     ],
     "urlOrigin": "search",
     "stock": "PFA55523",
-    "trimSearch": "Base"
+    "trimSearch": "Base",
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "krauseautogroup.com",
+      "feed": {
+        "mileage": 119178,
+        "price": 16897
+      },
+      "page": {
+        "mileage": 119179,
+        "price": 15799,
+        "trim": "Base",
+        "color": "Oxford White",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Blind Spot Monitor",
+      "Power Liftgate",
+      "Second-Row Captain's Chairs"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-1fmsk7dh2mga48961",
@@ -1202,6 +1444,7 @@
       "dealDelta": -380,
       "dealPct": -0.0188,
       "rating": "fair",
+      "usualMiss": 0.0538,
       "dealScore": 0.667,
       "basis": "cohort",
       "cohortN": 18,
@@ -1218,6 +1461,15 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "angelakrauseford.com",
+      "feed": {
+        "mileage": 66794,
+        "price": 19867
+      }
     }
   },
   {
@@ -1287,23 +1539,28 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 12154,
-      "expected": 12154,
-      "adjustments": {},
-      "dealDelta": -159,
-      "dealPct": -0.0131,
-      "rating": "fair",
-      "dealScore": 0.556,
-      "basis": "cohort",
+      "basis": "mileage-range",
       "cohortN": 18,
-      "confidence": 1.0,
-      "ratingConfident": true,
       "signals": {
         "listedDays": 23,
         "cohortMedianDaysListed": 40,
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "peachautosales.com",
+      "feed": {
+        "mileage": 164819,
+        "price": 11995
+      },
+      "page": {
+        "mileage": 164819,
+        "price": 11995,
+        "trim": "XLT"
+      }
     }
   },
   {
@@ -1381,6 +1638,7 @@
       "dealDelta": -1791,
       "dealPct": -0.0734,
       "rating": "good",
+      "usualMiss": 0.0538,
       "dealScore": 0.944,
       "basis": "cohort",
       "cohortN": 18,
@@ -1392,6 +1650,15 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "almkiaperry.com",
+      "feed": {
+        "mileage": 40869,
+        "price": 22604
+      }
     }
   },
   {
@@ -1473,6 +1740,7 @@
       "dealDelta": -998,
       "dealPct": -0.059,
       "rating": "good",
+      "usualMiss": 0.0538,
       "dealScore": 0.889,
       "basis": "cohort",
       "cohortN": 18,
@@ -1484,6 +1752,15 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "error",
+      "host": "group1hondawoodstock.com",
+      "feed": {
+        "mileage": 119592,
+        "price": 15925
+      }
     }
   },
   {
@@ -1561,6 +1838,7 @@
       "dealDelta": 959,
       "dealPct": 0.0389,
       "rating": "fair",
+      "usualMiss": 0.0538,
       "dealScore": 0.333,
       "basis": "cohort",
       "cohortN": 18,
@@ -1572,6 +1850,15 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carvana.com",
+      "feed": {
+        "mileage": 38512,
+        "price": 25590
+      }
     }
   },
   {
@@ -1647,6 +1934,7 @@
       "dealDelta": 159,
       "dealPct": 0.0076,
       "rating": "fair",
+      "usualMiss": 0.0538,
       "dealScore": 0.444,
       "basis": "cohort",
       "cohortN": 18,
@@ -1658,6 +1946,15 @@
         "negotiability": "low"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carvana.com",
+      "feed": {
+        "mileage": 79538,
+        "price": 20990
+      }
     }
   },
   {
@@ -1740,6 +2037,7 @@
       "dealDelta": 3948,
       "dealPct": 0.246,
       "rating": "overpriced",
+      "usualMiss": 0.0538,
       "dealScore": 0.111,
       "basis": "cohort",
       "cohortN": 18,
@@ -1756,6 +2054,15 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "fivebrothersautosales.com",
+      "feed": {
+        "mileage": 108992,
+        "price": 19999
+      }
     }
   },
   {
@@ -1831,6 +2138,7 @@
       "dealDelta": 13093,
       "dealPct": 0.4866,
       "rating": "overpriced",
+      "usualMiss": 0.0538,
       "dealScore": 0.056,
       "basis": "cohort",
       "cohortN": 18,
@@ -1842,6 +2150,15 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "page-gone",
+      "host": "bmwofmiddleburgheights.com",
+      "feed": {
+        "mileage": 19842,
+        "price": 39999
+      }
     }
   },
   {
@@ -1917,6 +2234,7 @@
       "dealDelta": -369,
       "dealPct": -0.019,
       "rating": "fair",
+      "usualMiss": 0.0538,
       "dealScore": 0.611,
       "basis": "cohort",
       "cohortN": 18,
@@ -1928,6 +2246,15 @@
         "negotiability": "low"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carvana.com",
+      "feed": {
+        "mileage": 94010,
+        "price": 18990
+      }
     }
   },
   {
@@ -2006,6 +2333,7 @@
       "dealDelta": -883,
       "dealPct": -0.0423,
       "rating": "fair",
+      "usualMiss": 0.0538,
       "dealScore": 0.833,
       "basis": "cohort",
       "cohortN": 18,
@@ -2017,6 +2345,20 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "importplusautosales.com",
+      "feed": {
+        "mileage": 65986,
+        "price": 19995
+      },
+      "page": {
+        "mileage": 65986,
+        "price": 19995,
+        "trim": "XLT"
+      }
     }
   },
   {
@@ -2043,7 +2385,7 @@
     "distanceMi": 13,
     "state": "GA",
     "city": "Marietta",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Gray",
     "interiorColor": "Light Slate",
@@ -2091,12 +2433,15 @@
     "cohortReady": true,
     "valuation": {
       "marketValue": 22441,
-      "expected": 22441,
-      "adjustments": {},
-      "dealDelta": 1666,
-      "dealPct": 0.0742,
+      "expected": 22666,
+      "adjustments": {
+        "cpo": 0.01
+      },
+      "dealDelta": 1441,
+      "dealPct": 0.0636,
       "rating": "high",
-      "dealScore": 0.222,
+      "usualMiss": 0.0538,
+      "dealScore": 0.278,
       "basis": "cohort",
       "cohortN": 18,
       "confidence": 1.0,
@@ -2107,7 +2452,28 @@
         "negotiability": "medium"
       },
       "trust": "verified"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "pugmire.com",
+      "feed": {
+        "mileage": 63714,
+        "price": 24107
+      },
+      "page": {
+        "mileage": 63714,
+        "price": 23009,
+        "trim": "XLT",
+        "color": "Gray",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Power Liftgate",
+      "Second-Row Captain's Chairs"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-1fmsk7dh9mgb28113",
@@ -2182,6 +2548,7 @@
       "dealDelta": 759,
       "dealPct": 0.0395,
       "rating": "fair",
+      "usualMiss": 0.0538,
       "dealScore": 0.389,
       "basis": "cohort",
       "cohortN": 18,
@@ -2193,6 +2560,20 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "williamdautosales.net",
+      "feed": {
+        "mileage": 95221,
+        "price": 19995
+      },
+      "page": {
+        "mileage": 95221,
+        "price": 19995,
+        "trim": "XLT"
+      }
     }
   },
   {
@@ -2270,6 +2651,7 @@
       "dealDelta": -430,
       "dealPct": -0.0157,
       "rating": "fair",
+      "usualMiss": 0.0538,
       "dealScore": 0.722,
       "basis": "cohort",
       "cohortN": 18,
@@ -2281,6 +2663,15 @@
         "negotiability": "low"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carmax.com",
+      "feed": {
+        "mileage": 17375,
+        "price": 26998
+      }
     }
   },
   {
@@ -2362,6 +2753,7 @@
       "dealDelta": -1725,
       "dealPct": -0.0888,
       "rating": "good",
+      "usualMiss": 0.068,
       "dealScore": 1.0,
       "basis": "cohort",
       "cohortN": 9,
@@ -2378,6 +2770,15 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "cobbluxurycars.com",
+      "feed": {
+        "mileage": 98191,
+        "price": 17697
+      }
     }
   },
   {
@@ -2452,7 +2853,8 @@
       "adjustments": {},
       "dealDelta": -1554,
       "dealPct": -0.0559,
-      "rating": "good",
+      "rating": "fair",
+      "usualMiss": 0.068,
       "dealScore": 0.889,
       "basis": "cohort",
       "cohortN": 9,
@@ -2464,6 +2866,15 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "stiverscdjr.com",
+      "feed": {
+        "mileage": 33886,
+        "price": 26260
+      }
     }
   },
   {
@@ -2539,6 +2950,7 @@
       "dealDelta": 2488,
       "dealPct": 0.1374,
       "rating": "overpriced",
+      "usualMiss": 0.0538,
       "dealScore": 0.167,
       "basis": "cohort",
       "cohortN": 18,
@@ -2550,6 +2962,15 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carvana.com",
+      "feed": {
+        "mileage": 106359,
+        "price": 20590
+      }
     }
   },
   {
@@ -2631,6 +3052,7 @@
       "dealDelta": -1968,
       "dealPct": -0.0953,
       "rating": "good",
+      "usualMiss": 0.0538,
       "dealScore": 1.0,
       "basis": "cohort",
       "cohortN": 18,
@@ -2647,6 +3069,15 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "volkswagenofmarietta.com",
+      "feed": {
+        "mileage": 83390,
+        "price": 18676
+      }
     }
   },
   {
@@ -2673,7 +3104,7 @@
     "distanceMi": 11,
     "state": "GA",
     "city": "Atlanta",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "White",
     "interiorColor": "Tan",
@@ -2717,13 +3148,15 @@
     "cohortReady": true,
     "valuation": {
       "marketValue": 22893,
-      "expected": 22549,
+      "expected": 22778,
       "adjustments": {
-        "owners": -0.015
+        "owners": -0.015,
+        "cpo": 0.01
       },
-      "dealDelta": -552,
-      "dealPct": -0.0245,
+      "dealDelta": -781,
+      "dealPct": -0.0343,
       "rating": "fair",
+      "usualMiss": 0.0538,
       "dealScore": 0.778,
       "basis": "cohort",
       "cohortN": 18,
@@ -2735,7 +3168,32 @@
         "negotiability": "high"
       },
       "trust": "verified"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantabmw.com",
+      "feed": {
+        "mileage": 59280,
+        "price": 21997
+      },
+      "page": {
+        "mileage": 59280,
+        "price": 21997,
+        "trim": "XLT",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Blind Spot Monitor",
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "Navigation",
+      "Power Liftgate",
+      "Second-Row Captain's Chairs"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-1fmsk8dh6mgb38670",
@@ -2812,7 +3270,8 @@
       "dealDelta": 1627,
       "dealPct": 0.0652,
       "rating": "high",
-      "dealScore": 0.278,
+      "usualMiss": 0.0538,
+      "dealScore": 0.222,
       "basis": "cohort",
       "cohortN": 18,
       "confidence": 1.0,
@@ -2823,6 +3282,15 @@
         "negotiability": "low"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carvana.com",
+      "feed": {
+        "mileage": 41366,
+        "price": 26590
+      }
     }
   },
   {
@@ -2900,6 +3368,7 @@
       "dealDelta": 115,
       "dealPct": 0.0053,
       "rating": "fair",
+      "usualMiss": 0.0538,
       "dealScore": 0.5,
       "basis": "cohort",
       "cohortN": 18,
@@ -2986,6 +3455,7 @@
       "dealDelta": 3629,
       "dealPct": 0.1782,
       "rating": "overpriced",
+      "usualMiss": 0.068,
       "dealScore": 0.222,
       "basis": "cohort",
       "cohortN": 9,
@@ -2997,7 +3467,28 @@
         "negotiability": "high"
       },
       "trust": "verified"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "williamdautosales.net",
+      "feed": {
+        "mileage": 93045,
+        "price": 23995
+      },
+      "page": {
+        "mileage": 93045,
+        "price": 23995,
+        "trim": "Limited"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "B&O Audio",
+      "Heated Steering Wheel",
+      "Navigation",
+      "Wireless Charging"
+    ]
   },
   {
     "id": "api-1fmsk8fh2mgb51574",
@@ -3072,6 +3563,7 @@
       "dealDelta": 0,
       "dealPct": 0.0,
       "rating": "fair",
+      "usualMiss": 0.068,
       "dealScore": 0.556,
       "basis": "cohort",
       "cohortN": 9,
@@ -3083,6 +3575,15 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carvana.com",
+      "feed": {
+        "mileage": 80142,
+        "price": 21990
+      }
     }
   },
   {
@@ -3160,7 +3661,8 @@
       },
       "dealDelta": 3513,
       "dealPct": 0.1342,
-      "rating": "overpriced",
+      "rating": "high",
+      "usualMiss": 0.068,
       "dealScore": 0.333,
       "basis": "cohort",
       "cohortN": 9,
@@ -3172,6 +3674,15 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "atlantaautov.com",
+      "feed": {
+        "mileage": 33546,
+        "price": 29698
+      }
     }
   },
   {
@@ -3241,20 +3752,8 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 10457,
-      "expected": 9830,
-      "adjustments": {
-        "accidents": -0.07,
-        "oneOwner": 0.01
-      },
-      "dealDelta": 5165,
-      "dealPct": 0.5254,
-      "rating": "overpriced",
-      "dealScore": 0.111,
-      "basis": "cohort",
+      "basis": "mileage-range",
       "cohortN": 9,
-      "confidence": 0.875,
-      "ratingConfident": true,
       "signals": {
         "listedDays": 23,
         "cohortMedianDaysListed": 47,
@@ -3287,7 +3786,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Roswell",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Blue Metallic",
     "interiorColor": "Sandstone",
@@ -3331,13 +3830,15 @@
     "cohortReady": true,
     "valuation": {
       "marketValue": 21552,
-      "expected": 21229,
+      "expected": 21444,
       "adjustments": {
-        "owners": -0.015
+        "owners": -0.015,
+        "cpo": 0.01
       },
-      "dealDelta": -1258,
-      "dealPct": -0.0593,
+      "dealDelta": -1473,
+      "dealPct": -0.0687,
       "rating": "good",
+      "usualMiss": 0.068,
       "dealScore": 0.667,
       "basis": "cohort",
       "cohortN": 9,
@@ -3349,7 +3850,33 @@
         "negotiability": "high"
       },
       "trust": "verified"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "toyotaofroswell.com",
+      "feed": {
+        "mileage": 83619,
+        "price": 19971
+      },
+      "page": {
+        "mileage": 83619,
+        "price": 21069,
+        "trim": "Limited",
+        "color": "Blue Metallic",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "B&O Audio",
+      "Blind Spot Monitor",
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "Navigation",
+      "Power Liftgate"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-1fmsk8fhxmgb55307",
@@ -3424,6 +3951,7 @@
       "dealDelta": -1522,
       "dealPct": -0.0735,
       "rating": "good",
+      "usualMiss": 0.068,
       "dealScore": 0.778,
       "basis": "cohort",
       "cohortN": 9,
@@ -3516,6 +4044,7 @@
       "dealDelta": 656,
       "dealPct": 0.03,
       "rating": "fair",
+      "usualMiss": 0.068,
       "dealScore": 0.444,
       "basis": "cohort",
       "cohortN": 9,
@@ -3527,6 +4056,15 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "page-gone",
+      "host": "stiversfordsouth.net",
+      "feed": {
+        "mileage": 78371,
+        "price": 22536
+      }
     }
   },
   {
@@ -3596,12 +4134,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23387,
-      "expected": 23387,
+      "marketValue": 23471,
+      "expected": 23471,
       "adjustments": {},
-      "dealDelta": 611,
-      "dealPct": 0.0261,
+      "dealDelta": 527,
+      "dealPct": 0.0224,
       "rating": "fair",
+      "usualMiss": 0.0571,
       "dealScore": 1.0,
       "basis": "msrp_curve",
       "cohortN": 1,
@@ -3613,6 +4152,15 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carmax.com",
+      "feed": {
+        "mileage": 86605,
+        "price": 23998
+      }
     }
   }
 ]

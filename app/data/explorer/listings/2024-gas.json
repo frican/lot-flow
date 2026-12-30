@@ -23,7 +23,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Star White Tri-Coat",
     "interiorColor": "Ebony",
@@ -71,14 +71,16 @@
     "cohortReady": true,
     "valuation": {
       "marketValue": 40276,
-      "expected": 40679,
+      "expected": 41082,
       "adjustments": {
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": -61,
-      "dealPct": -0.0015,
+      "dealDelta": -464,
+      "dealPct": -0.0113,
       "rating": "fair",
-      "dealScore": 0.5,
+      "usualMiss": 0.0542,
+      "dealScore": 0.75,
       "basis": "pooled",
       "cohortN": 4,
       "confidence": 0.4,
@@ -89,7 +91,35 @@
         "negotiability": "medium"
       },
       "trust": "verified"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "lexusgwinnett.com",
+      "feed": {
+        "mileage": 41494,
+        "price": 40618
+      },
+      "page": {
+        "mileage": 41494,
+        "price": 40618,
+        "trim": "ST",
+        "color": "Star White Tri-Coat",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "B&O Audio",
+      "Blind Spot Monitor",
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "Navigation",
+      "Panoramic Roof",
+      "Power Liftgate",
+      "Surround View",
+      "Wireless Charging"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-1fm5k8gc1rga31210",
@@ -164,6 +194,7 @@
       "dealDelta": 2604,
       "dealPct": 0.082,
       "rating": "high",
+      "usualMiss": 0.0542,
       "dealScore": 0.25,
       "basis": "pooled",
       "cohortN": 4,
@@ -175,6 +206,15 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carlblackchevy.com",
+      "feed": {
+        "mileage": 83644,
+        "price": 34346
+      }
     }
   },
   {
@@ -256,6 +296,7 @@
       "dealDelta": -2519,
       "dealPct": -0.0598,
       "rating": "good",
+      "usualMiss": 0.0542,
       "dealScore": 1.0,
       "basis": "pooled",
       "cohortN": 4,
@@ -272,6 +313,15 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "error",
+      "host": "acuracarland.com",
+      "feed": {
+        "mileage": 34457,
+        "price": 39599
+      }
     }
   },
   {
@@ -347,7 +397,8 @@
       "dealDelta": -342,
       "dealPct": -0.0072,
       "rating": "fair",
-      "dealScore": 0.75,
+      "usualMiss": 0.0542,
+      "dealScore": 0.5,
       "basis": "pooled",
       "cohortN": 4,
       "confidence": 0.4,
@@ -358,6 +409,15 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carmax.com",
+      "feed": {
+        "mileage": 6606,
+        "price": 46998
+      }
     }
   },
   {
@@ -427,24 +487,47 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 41269,
-      "expected": 41269,
-      "adjustments": {},
-      "dealDelta": -2910,
-      "dealPct": -0.0705,
-      "rating": "good",
-      "dealScore": 1.0,
-      "basis": "msrp_curve",
-      "cohortN": 1,
-      "confidence": 0.19,
-      "ratingConfident": false,
+      "basis": "none",
+      "cohortN": 0,
       "signals": {
         "listedDays": 150,
-        "cohortMedianDaysListed": 150,
         "negotiability": "high"
       },
-      "trust": "verified"
-    }
+      "trust": "verified",
+      "titleBrand": "branded",
+      "titleBrandSource": "vdp",
+      "rating": "branded",
+      "ratingConfident": true
+    },
+    "options": [
+      "Adaptive Cruise",
+      "B&O Audio",
+      "Blind Spot Monitor",
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "Power Liftgate",
+      "Second-Row Captain's Chairs",
+      "Surround View",
+      "Tow Package",
+      "Ventilated Seats"
+    ],
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "axautos.com",
+      "feed": {
+        "mileage": 36637,
+        "price": 38359
+      },
+      "page": {
+        "mileage": 36637,
+        "price": 39359,
+        "trim": "Platinum",
+        "color": "Black"
+      }
+    },
+    "titleBrand": "branded",
+    "titleBrandSource": "vdp"
   },
   {
     "id": "api-1fmsk7dh0rga16193",
@@ -521,6 +604,7 @@
       "dealDelta": -309,
       "dealPct": -0.0104,
       "rating": "fair",
+      "usualMiss": 0.0537,
       "dealScore": 0.636,
       "basis": "cohort",
       "cohortN": 11,
@@ -532,6 +616,15 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "atlantavolkswagen.com",
+      "feed": {
+        "mileage": 34669,
+        "price": 29396
+      }
     }
   },
   {
@@ -601,23 +694,28 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21507,
-      "expected": 21507,
-      "adjustments": {},
-      "dealDelta": -1512,
-      "dealPct": -0.0703,
-      "rating": "good",
-      "dealScore": 0.909,
-      "basis": "cohort",
+      "basis": "mileage-range",
       "cohortN": 11,
-      "confidence": 0.958,
-      "ratingConfident": true,
       "signals": {
         "listedDays": 52,
         "cohortMedianDaysListed": 91,
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "williamdautosales.net",
+      "feed": {
+        "mileage": 140848,
+        "price": 19995
+      },
+      "page": {
+        "mileage": 140848,
+        "price": 19995,
+        "trim": "XLT"
+      }
     }
   },
   {
@@ -644,7 +742,7 @@
     "distanceMi": 16,
     "state": "GA",
     "city": "Marietta",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Blue",
     "interiorColor": "Black",
@@ -692,13 +790,15 @@
     "cohortReady": true,
     "valuation": {
       "marketValue": 30953,
-      "expected": 31262,
+      "expected": 31572,
       "adjustments": {
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": 26,
-      "dealPct": 0.0008,
+      "dealDelta": -284,
+      "dealPct": -0.009,
       "rating": "fair",
+      "usualMiss": 0.0537,
       "dealScore": 0.545,
       "basis": "cohort",
       "cohortN": 11,
@@ -710,7 +810,29 @@
         "negotiability": "high"
       },
       "trust": "verified"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "grandinfiniti.com",
+      "feed": {
+        "mileage": 13966,
+        "price": 31288
+      },
+      "page": {
+        "mileage": 13966,
+        "price": 31288,
+        "trim": "XLT",
+        "color": "Blue Metallic",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Heated Seats",
+      "Power Liftgate",
+      "Second-Row Captain's Chairs"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-1fmsk7dh4rga87610",
@@ -736,7 +858,7 @@
     "distanceMi": 24,
     "state": "GA",
     "city": "Dallas",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Blue",
     "interiorColor": "Tan",
@@ -780,14 +902,16 @@
     "cohortReady": true,
     "valuation": {
       "marketValue": 30630,
-      "expected": 30936,
+      "expected": 31242,
       "adjustments": {
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": -1237,
-      "dealPct": -0.04,
+      "dealDelta": -1543,
+      "dealPct": -0.0494,
       "rating": "fair",
-      "dealScore": 0.818,
+      "usualMiss": 0.0537,
+      "dealScore": 0.909,
       "basis": "cohort",
       "cohortN": 11,
       "confidence": 0.958,
@@ -798,7 +922,29 @@
         "negotiability": "high"
       },
       "trust": "verified"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "hardychevroletgmc.com",
+      "feed": {
+        "mileage": 18302,
+        "price": 29699
+      },
+      "page": {
+        "mileage": 18302,
+        "price": 29100,
+        "trim": "XLT",
+        "color": "Blue Metallic",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Heated Seats",
+      "Power Liftgate",
+      "Second-Row Captain's Chairs"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-1fmsk7dh6rga67701",
@@ -875,6 +1021,7 @@
       "dealDelta": -3688,
       "dealPct": -0.1234,
       "rating": "great",
+      "usualMiss": 0.0537,
       "dealScore": 1.0,
       "basis": "cohort",
       "cohortN": 11,
@@ -886,6 +1033,15 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "error",
+      "host": "jimellis.com",
+      "feed": {
+        "mileage": 32288,
+        "price": 26196
+      }
     }
   },
   {
@@ -961,6 +1117,7 @@
       "dealDelta": 323,
       "dealPct": 0.0111,
       "rating": "fair",
+      "usualMiss": 0.0537,
       "dealScore": 0.455,
       "basis": "cohort",
       "cohortN": 11,
@@ -972,6 +1129,15 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carlblackchevy.com",
+      "feed": {
+        "mileage": 40675,
+        "price": 29287
+      }
     }
   },
   {
@@ -1050,6 +1216,7 @@
       "dealDelta": 2229,
       "dealPct": 0.08,
       "rating": "high",
+      "usualMiss": 0.0537,
       "dealScore": 0.091,
       "basis": "cohort",
       "cohortN": 11,
@@ -1061,6 +1228,15 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "hardysuperstore.com",
+      "feed": {
+        "mileage": 31541,
+        "price": 30094
+      }
     }
   },
   {
@@ -1138,6 +1314,7 @@
       "dealDelta": -1051,
       "dealPct": -0.0347,
       "rating": "fair",
+      "usualMiss": 0.0537,
       "dealScore": 0.727,
       "basis": "cohort",
       "cohortN": 11,
@@ -1149,6 +1326,15 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "almkiaperry.com",
+      "feed": {
+        "mileage": 17148,
+        "price": 29204
+      }
     }
   },
   {
@@ -1175,7 +1361,7 @@
     "distanceMi": 24,
     "state": "GA",
     "city": "Lithonia",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Black",
     "interiorColor": "Black",
@@ -1223,14 +1409,16 @@
     "cohortReady": true,
     "valuation": {
       "marketValue": 29254,
-      "expected": 26767,
+      "expected": 27059,
       "adjustments": {
         "accidents": -0.07,
-        "owners": -0.015
+        "owners": -0.015,
+        "cpo": 0.01
       },
-      "dealDelta": 2563,
-      "dealPct": 0.0958,
+      "dealDelta": 2271,
+      "dealPct": 0.0839,
       "rating": "high",
+      "usualMiss": 0.0562,
       "dealScore": 0.5,
       "basis": "pooled",
       "cohortN": 2,
@@ -1247,7 +1435,32 @@
         "negotiability": "high"
       },
       "trust": "verified"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "stonecresthonda.com",
+      "feed": {
+        "mileage": 51271,
+        "price": 29330
+      },
+      "page": {
+        "mileage": 51271,
+        "price": 29270,
+        "trim": "Limited",
+        "color": "Black Metallic",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "B&O Audio",
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "Navigation",
+      "Second-Row Captain's Chairs",
+      "Surround View"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-1fmsk7fh4rga30384",
@@ -1322,6 +1535,7 @@
       "dealDelta": -76,
       "dealPct": -0.0029,
       "rating": "fair",
+      "usualMiss": 0.0562,
       "dealScore": 1.0,
       "basis": "pooled",
       "cohortN": 2,
@@ -1333,6 +1547,15 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carlblackchevy.com",
+      "feed": {
+        "mileage": 69355,
+        "price": 26446
+      }
     }
   },
   {
@@ -1359,7 +1582,7 @@
     "distanceMi": 24,
     "state": "GA",
     "city": "Dallas",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Gray",
     "interiorColor": "Black",
@@ -1403,14 +1626,16 @@
     "cohortReady": true,
     "valuation": {
       "marketValue": 30535,
-      "expected": 30840,
+      "expected": 31145,
       "adjustments": {
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": 1758,
-      "dealPct": 0.057,
-      "rating": "high",
-      "dealScore": 0.273,
+      "dealDelta": 1453,
+      "dealPct": 0.0466,
+      "rating": "fair",
+      "usualMiss": 0.0537,
+      "dealScore": 0.182,
       "basis": "cohort",
       "cohortN": 11,
       "confidence": 0.958,
@@ -1421,7 +1646,29 @@
         "negotiability": "medium"
       },
       "trust": "verified"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "hardychevroletgmc.com",
+      "feed": {
+        "mileage": 19577,
+        "price": 32598
+      },
+      "page": {
+        "mileage": 19577,
+        "price": 31999,
+        "trim": "XLT",
+        "color": "Gray Metallic",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Heated Seats",
+      "Power Liftgate",
+      "Second-Row Captain's Chairs"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-1fmsk8dh3rga47752",
@@ -1447,7 +1694,7 @@
     "distanceMi": 24,
     "state": "GA",
     "city": "Dallas",
-    "cpo": "unknown",
+    "cpo": "manufacturer",
     "cpoFeed": true,
     "exteriorColor": "Blue",
     "interiorColor": "Black",
@@ -1491,15 +1738,16 @@
     "cohortReady": true,
     "valuation": {
       "marketValue": 27986,
-      "expected": 27846,
+      "expected": 28406,
       "adjustments": {
         "owners": -0.015,
-        "cpo": 0.01
+        "cpo": 0.03
       },
-      "dealDelta": 1915,
-      "dealPct": 0.0688,
-      "rating": "high",
-      "dealScore": 0.182,
+      "dealDelta": 1355,
+      "dealPct": 0.0477,
+      "rating": "fair",
+      "usualMiss": 0.0537,
+      "dealScore": 0.273,
       "basis": "cohort",
       "cohortN": 11,
       "confidence": 0.958,
@@ -1510,6 +1758,29 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "options": [
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "Power Liftgate",
+      "Second-Row Captain's Chairs"
+    ],
+    "cpoSite": "manufacturer",
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "hardychevroletgmc.com",
+      "feed": {
+        "mileage": 53811,
+        "price": 29761
+      },
+      "page": {
+        "mileage": 53811,
+        "price": 29162,
+        "trim": "XLT",
+        "color": "Blue Metallic",
+        "cpo": "manufacturer"
+      }
     }
   },
   {
@@ -1587,6 +1858,7 @@
       "dealDelta": 433,
       "dealPct": 0.0152,
       "rating": "fair",
+      "usualMiss": 0.0537,
       "dealScore": 0.364,
       "basis": "cohort",
       "cohortN": 11,
@@ -1598,6 +1870,15 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "almkiaperry.com",
+      "feed": {
+        "mileage": 42020,
+        "price": 28864
+      }
     }
   }
 ]

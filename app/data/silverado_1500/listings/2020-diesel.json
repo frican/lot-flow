@@ -66,15 +66,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29697,
-      "expected": 27802,
+      "marketValue": 29712,
+      "expected": 27776,
       "adjustments": {
-        "config": -0.0731,
+        "config": -0.0744,
         "oneOwner": 0.01
       },
-      "dealDelta": -2857,
-      "dealPct": -0.1028,
-      "rating": "great",
+      "dealDelta": -2831,
+      "dealPct": -0.1019,
+      "rating": "good",
+      "usualMiss": 0.0894,
       "dealScore": 0.75,
       "basis": "pooled",
       "cohortN": 4,
@@ -86,6 +87,15 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "error",
+      "host": "buddychevy.com",
+      "feed": {
+        "mileage": 73718,
+        "price": 24945
+      }
     }
   },
   {
@@ -155,15 +165,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29040,
-      "expected": 26514,
+      "marketValue": 29055,
+      "expected": 26489,
       "adjustments": {
-        "config": -0.0731,
+        "config": -0.0744,
         "owners": -0.015
       },
-      "dealDelta": -4600,
-      "dealPct": -0.1735,
-      "rating": "great",
+      "dealDelta": -4575,
+      "dealPct": -0.1727,
+      "rating": "good",
+      "usualMiss": 0.0894,
       "dealScore": 1.0,
       "basis": "pooled",
       "cohortN": 4,
@@ -244,14 +255,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24556,
-      "expected": 24908,
+      "marketValue": 24572,
+      "expected": 24931,
       "adjustments": {
-        "config": 0.0143
+        "config": 0.0146
       },
-      "dealDelta": 2825,
-      "dealPct": 0.1134,
-      "rating": "overpriced",
+      "dealDelta": 2802,
+      "dealPct": 0.1124,
+      "rating": "high",
+      "usualMiss": 0.0894,
       "dealScore": 0.5,
       "basis": "pooled",
       "cohortN": 4,
@@ -332,25 +344,27 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 16734,
-      "expected": 16974,
-      "adjustments": {
-        "config": 0.0143
-      },
-      "dealDelta": 3025,
-      "dealPct": 0.1782,
-      "rating": "overpriced",
-      "dealScore": 0.25,
-      "basis": "pooled",
+      "basis": "mileage-range",
       "cohortN": 4,
-      "confidence": 0.4,
-      "ratingConfident": false,
       "signals": {
         "listedDays": 13,
         "cohortMedianDaysListed": 34,
         "negotiability": "low"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "northgeorgiaautobrokers.com",
+      "feed": {
+        "mileage": 143608,
+        "price": 19999
+      },
+      "page": {
+        "mileage": 143608,
+        "price": 19999
+      }
     }
   },
   {
@@ -420,16 +434,17 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30448,
-      "expected": 28837,
+      "marketValue": 30563,
+      "expected": 28950,
       "adjustments": {
-        "config": 0.0075,
+        "config": 0.0077,
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 1116,
-      "dealPct": 0.0387,
+      "dealDelta": 1003,
+      "dealPct": 0.0346,
       "rating": "fair",
+      "usualMiss": 0.0675,
       "dealScore": 1.0,
       "basis": "msrp_curve",
       "cohortN": 1,
@@ -441,6 +456,15 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "hardysuperstore.com",
+      "feed": {
+        "mileage": 91737,
+        "price": 29953
+      }
     }
   },
   {
@@ -510,14 +534,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28527,
-      "expected": 27671,
+      "marketValue": 28505,
+      "expected": 27650,
       "adjustments": {
         "owners": -0.03
       },
-      "dealDelta": -716,
-      "dealPct": -0.0259,
+      "dealDelta": -695,
+      "dealPct": -0.0251,
       "rating": "fair",
+      "usualMiss": 0.0675,
       "dealScore": 1.0,
       "basis": "msrp_curve",
       "cohortN": 1,
@@ -529,6 +554,15 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "singingrivernissan.com",
+      "feed": {
+        "mileage": 143341,
+        "price": 26955
+      }
     }
   }
 ]

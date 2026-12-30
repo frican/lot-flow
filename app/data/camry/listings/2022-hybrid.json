@@ -83,7 +83,8 @@
       },
       "dealDelta": 1056,
       "dealPct": 0.0638,
-      "rating": "high",
+      "rating": "fair",
+      "usualMiss": 0.0821,
       "dealScore": 0.571,
       "basis": "cohort",
       "cohortN": 7,
@@ -116,6 +117,23 @@
         "mileage": 113491,
         "price": null
       }
+    ],
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "1stchoiceautosga.com",
+      "feed": {
+        "mileage": 113491,
+        "price": 17598
+      },
+      "page": {
+        "mileage": 113491,
+        "trim": "LE",
+        "powertrain": "hybrid"
+      }
+    },
+    "options": [
+      "Adaptive Cruise"
     ]
   },
   {
@@ -186,14 +204,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 15882,
-      "expected": 16041,
+      "marketValue": 15879,
+      "expected": 16038,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -42,
-      "dealPct": -0.0026,
+      "dealDelta": -39,
+      "dealPct": -0.0024,
       "rating": "fair",
+      "usualMiss": 0.0821,
       "dealScore": 0.714,
       "basis": "cohort",
       "cohortN": 7,
@@ -343,15 +362,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 19208,
-      "expected": 18055,
+      "marketValue": 19211,
+      "expected": 18058,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": -457,
-      "dealPct": -0.0253,
+      "dealDelta": -460,
+      "dealPct": -0.0255,
       "rating": "fair",
+      "usualMiss": 0.0821,
       "dealScore": 1.0,
       "basis": "cohort",
       "cohortN": 7,
@@ -473,20 +493,8 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27568,
-      "expected": 25914,
-      "adjustments": {
-        "accidents": -0.07,
-        "oneOwner": 0.01
-      },
-      "dealDelta": -3966,
-      "dealPct": -0.1531,
-      "rating": "great",
-      "dealScore": 1.0,
-      "basis": "cohort",
+      "basis": "mileage-range",
       "cohortN": 7,
-      "confidence": 0.792,
-      "ratingConfident": true,
       "signals": {
         "listedDays": 53,
         "cohortMedianDaysListed": 29,
@@ -579,15 +587,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21559,
-      "expected": 19403,
+      "marketValue": 21566,
+      "expected": 19409,
       "adjustments": {
         "accidents": -0.07,
         "owners": -0.03
       },
-      "dealDelta": 1374,
-      "dealPct": 0.0708,
-      "rating": "high",
+      "dealDelta": 1368,
+      "dealPct": 0.0705,
+      "rating": "fair",
+      "usualMiss": 0.0821,
       "dealScore": 0.429,
       "basis": "cohort",
       "cohortN": 7,
@@ -756,6 +765,7 @@
       "dealDelta": 13270,
       "dealPct": 0.7932,
       "rating": "overpriced",
+      "usualMiss": 0.0821,
       "dealScore": 0.286,
       "basis": "cohort",
       "cohortN": 7,
@@ -871,19 +881,8 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28875,
-      "expected": 29164,
-      "adjustments": {
-        "cpo": 0.01
-      },
-      "dealDelta": -4964,
-      "dealPct": -0.1702,
-      "rating": "great",
-      "dealScore": 1.0,
-      "basis": "cohort",
+      "basis": "mileage-range",
       "cohortN": 7,
-      "confidence": 0.792,
-      "ratingConfident": true,
       "signals": {
         "listedDays": 8,
         "cohortMedianDaysListed": 29,
@@ -965,19 +964,8 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25397,
-      "expected": 25016,
-      "adjustments": {
-        "owners": -0.015
-      },
-      "dealDelta": -3017,
-      "dealPct": -0.1206,
-      "rating": "great",
-      "dealScore": 1.0,
-      "basis": "cohort",
+      "basis": "mileage-range",
       "cohortN": 7,
-      "confidence": 0.792,
-      "ratingConfident": true,
       "signals": {
         "listedDays": 4,
         "cohortMedianDaysListed": 29,
@@ -1058,19 +1046,8 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33293,
-      "expected": 33626,
-      "adjustments": {
-        "oneOwner": 0.01
-      },
-      "dealDelta": -3628,
-      "dealPct": -0.1079,
-      "rating": "great",
-      "dealScore": 1.0,
-      "basis": "cohort",
+      "basis": "mileage-range",
       "cohortN": 7,
-      "confidence": 0.792,
-      "ratingConfident": true,
       "signals": {
         "listedDays": 75,
         "cohortMedianDaysListed": 29,
@@ -1159,14 +1136,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 19426,
-      "expected": 19620,
+      "marketValue": 19429,
+      "expected": 19624,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 14380,
-      "dealPct": 0.7329,
+      "dealDelta": 14376,
+      "dealPct": 0.7326,
       "rating": "overpriced",
+      "usualMiss": 0.0821,
       "dealScore": 0.0,
       "basis": "cohort",
       "cohortN": 7,
@@ -1308,15 +1286,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 18407,
-      "expected": 17302,
+      "marketValue": 18408,
+      "expected": 17304,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 2698,
-      "dealPct": 0.1559,
-      "rating": "overpriced",
+      "dealDelta": 2696,
+      "dealPct": 0.1558,
+      "rating": "high",
+      "usualMiss": 0.0821,
       "dealScore": 0.286,
       "basis": "cohort",
       "cohortN": 7,
@@ -1450,14 +1429,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25745,
-      "expected": 26003,
+      "marketValue": 25733,
+      "expected": 25990,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 669,
-      "dealPct": 0.0257,
+      "dealDelta": 682,
+      "dealPct": 0.0262,
       "rating": "fair",
+      "usualMiss": 0.0572,
       "dealScore": 0.5,
       "basis": "pooled",
       "cohortN": 4,
@@ -1568,12 +1548,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24901,
-      "expected": 24901,
+      "marketValue": 24889,
+      "expected": 24889,
       "adjustments": {},
-      "dealDelta": 1787,
-      "dealPct": 0.0718,
+      "dealDelta": 1799,
+      "dealPct": 0.0723,
       "rating": "high",
+      "usualMiss": 0.0572,
       "dealScore": 0.0,
       "basis": "pooled",
       "cohortN": 4,
@@ -1706,14 +1687,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27407,
-      "expected": 26996,
+      "marketValue": 27394,
+      "expected": 26983,
       "adjustments": {
         "owners": -0.015
       },
-      "dealDelta": 453,
-      "dealPct": 0.0168,
+      "dealDelta": 466,
+      "dealPct": 0.0173,
       "rating": "fair",
+      "usualMiss": 0.0572,
       "dealScore": 0.5,
       "basis": "pooled",
       "cohortN": 4,
@@ -1837,15 +1819,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24348,
-      "expected": 22887,
+      "marketValue": 24337,
+      "expected": 22877,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 828,
-      "dealPct": 0.0362,
+      "dealDelta": 838,
+      "dealPct": 0.0366,
       "rating": "fair",
+      "usualMiss": 0.0572,
       "dealScore": 0.5,
       "basis": "pooled",
       "cohortN": 4,
@@ -1903,7 +1886,16 @@
     "urlOrigin": "search",
     "stock": "NU585068",
     "trimSearch": "XLE",
-    "powertrainSearch": "hybrid"
+    "powertrainSearch": "hybrid",
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "shop.group1fordatlanta.com",
+      "feed": {
+        "mileage": 66453,
+        "price": 23715
+      }
+    }
   },
   {
     "id": "api-4t1f31ak5nu579554",
@@ -1929,7 +1921,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Gray",
     "interiorColor": "Gray",
@@ -1993,7 +1985,31 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "sonicvipservices.com",
+      "feed": {
+        "mileage": 55385,
+        "price": 24096
+      },
+      "page": {
+        "mileage": 55385,
+        "price": 24196,
+        "trim": "XLE",
+        "powertrain": "hybrid",
+        "color": "Gray",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Blind Spot Monitor",
+      "Heated Seats",
+      "Power Driver Seat"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-4t1k31ak2nu599470",
@@ -2062,14 +2078,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30324,
-      "expected": 30627,
+      "marketValue": 30311,
+      "expected": 30614,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": -212,
-      "dealPct": -0.0069,
+      "dealDelta": -199,
+      "dealPct": -0.0065,
       "rating": "fair",
+      "usualMiss": 0.0648,
       "dealScore": 0.5,
       "basis": "pooled",
       "cohortN": 2,
@@ -2194,15 +2211,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27052,
-      "expected": 24753,
+      "marketValue": 27038,
+      "expected": 24740,
       "adjustments": {
         "accidents": -0.07,
         "owners": -0.015
       },
-      "dealDelta": 3237,
-      "dealPct": 0.1308,
+      "dealDelta": 3250,
+      "dealPct": 0.1314,
       "rating": "overpriced",
+      "usualMiss": 0.0648,
       "dealScore": 0.0,
       "basis": "pooled",
       "cohortN": 2,
@@ -2279,7 +2297,7 @@
     "distanceMi": 16,
     "state": "GA",
     "city": "Marietta",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "White",
     "interiorColor": "Black",
@@ -2343,14 +2361,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25842,
-      "expected": 26101,
+      "marketValue": 25832,
+      "expected": 26349,
       "adjustments": {
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": -1412,
-      "dealPct": -0.0541,
-      "rating": "good",
+      "dealDelta": -1660,
+      "dealPct": -0.063,
+      "rating": "fair",
+      "usualMiss": 0.0669,
       "dealScore": 0.8,
       "basis": "pooled",
       "cohortN": 5,
@@ -2397,7 +2417,24 @@
     ],
     "stock": "578975",
     "trimSearch": "SE",
-    "powertrainSearch": "hybrid"
+    "powertrainSearch": "hybrid",
+    "options": [
+      "Blind Spot Monitor"
+    ],
+    "cpoSite": "dealer",
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "gaautoworld.com",
+      "feed": {
+        "mileage": 57812,
+        "price": 24689
+      },
+      "page": {
+        "mileage": 57812,
+        "cpo": "dealer"
+      }
+    }
   },
   {
     "id": "api-4t1s31ak4nu583657",
@@ -2478,7 +2515,8 @@
       },
       "dealDelta": 1139,
       "dealPct": 0.0638,
-      "rating": "high",
+      "rating": "fair",
+      "usualMiss": 0.0669,
       "dealScore": 0.6,
       "basis": "pooled",
       "cohortN": 5,
@@ -2547,7 +2585,26 @@
     ],
     "urlOrigin": "search",
     "trimSearch": "SE",
-    "powertrainSearch": "hybrid"
+    "powertrainSearch": "hybrid",
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "southernautoimports.com",
+      "feed": {
+        "mileage": 126877,
+        "price": 18989
+      },
+      "page": {
+        "mileage": 126877,
+        "trim": "XSE",
+        "powertrain": "hybrid"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Blind Spot Monitor",
+      "Heated Seats"
+    ]
   },
   {
     "id": "api-4t1s31ak9nu033788",
@@ -2617,12 +2674,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23820,
-      "expected": 23820,
+      "marketValue": 23814,
+      "expected": 23814,
       "adjustments": {},
-      "dealDelta": -821,
-      "dealPct": -0.0345,
+      "dealDelta": -815,
+      "dealPct": -0.0342,
       "rating": "fair",
+      "usualMiss": 0.0669,
       "dealScore": 0.6,
       "basis": "pooled",
       "cohortN": 5,
@@ -2749,15 +2807,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23079,
-      "expected": 22963,
+      "marketValue": 23073,
+      "expected": 22957,
       "adjustments": {
         "owners": -0.015,
         "cpo": 0.01
       },
-      "dealDelta": 2151,
-      "dealPct": 0.0937,
+      "dealDelta": 2157,
+      "dealPct": 0.0939,
       "rating": "high",
+      "usualMiss": 0.0669,
       "dealScore": 0.2,
       "basis": "pooled",
       "cohortN": 5,
@@ -2896,15 +2955,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 15632,
-      "expected": 14069,
+      "marketValue": 15637,
+      "expected": 14073,
       "adjustments": {
         "accidents": -0.07,
         "owners": -0.03
       },
-      "dealDelta": 2429,
-      "dealPct": 0.1727,
+      "dealDelta": 2425,
+      "dealPct": 0.1723,
       "rating": "overpriced",
+      "usualMiss": 0.0669,
       "dealScore": 0.0,
       "basis": "pooled",
       "cohortN": 5,
@@ -3032,15 +3092,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27258,
-      "expected": 25623,
+      "marketValue": 27257,
+      "expected": 25621,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 1205,
-      "dealPct": 0.047,
+      "dealDelta": 1207,
+      "dealPct": 0.0471,
       "rating": "fair",
+      "usualMiss": 0.0653,
       "dealScore": 1.0,
       "basis": "msrp_curve",
       "cohortN": 1,

@@ -74,7 +74,8 @@
       },
       "dealDelta": 1827,
       "dealPct": 0.0929,
-      "rating": "high",
+      "rating": "fair",
+      "usualMiss": 0.0929,
       "dealScore": 0.667,
       "basis": "pooled",
       "cohortN": 3,
@@ -124,7 +125,16 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "atlas-autos.com",
+      "feed": {
+        "mileage": 54878,
+        "price": 21499
+      }
+    }
   },
   {
     "id": "api-4t1c31ak8lu541073",
@@ -200,6 +210,7 @@
       "dealDelta": 103,
       "dealPct": 0.0047,
       "rating": "fair",
+      "usualMiss": 0.0929,
       "dealScore": 0.667,
       "basis": "pooled",
       "cohortN": 3,
@@ -416,14 +427,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 14791,
-      "expected": 14939,
+      "marketValue": 14796,
+      "expected": 14944,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 15061,
-      "dealPct": 1.0081,
+      "dealDelta": 15056,
+      "dealPct": 1.0074,
       "rating": "overpriced",
+      "usualMiss": 0.0929,
       "dealScore": 0.333,
       "basis": "pooled",
       "cohortN": 3,
@@ -548,7 +560,16 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-15"
+    "searchedAt": "2026-12-15",
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "robots-disallow",
+      "host": "shannonfosterdemo.com",
+      "feed": {
+        "mileage": 11753,
+        "price": 30990
+      }
+    }
   },
   {
     "id": "api-4t1f31ak4lu539141",
@@ -574,7 +595,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Maroon",
     "interiorColor": "Tan",
@@ -627,7 +648,31 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-15"
+    "searchedAt": "2026-12-15",
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "sonicvipservices.com",
+      "feed": {
+        "mileage": 35025,
+        "price": 24386
+      },
+      "page": {
+        "mileage": 35025,
+        "price": 24486,
+        "trim": "XLE",
+        "powertrain": "hybrid",
+        "color": "Maroon",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Blind Spot Monitor",
+      "Heated Seats",
+      "Power Driver Seat"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-4t1f31ak6lu536905",
@@ -713,20 +758,8 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 12712,
-      "expected": 11950,
-      "adjustments": {
-        "accidents": -0.07,
-        "oneOwner": 0.01
-      },
-      "dealDelta": 3077,
-      "dealPct": 0.2575,
-      "rating": "overpriced",
-      "dealScore": 0.0,
-      "basis": "pooled",
+      "basis": "mileage-range",
       "cohortN": 2,
-      "confidence": 0.35,
-      "ratingConfident": false,
       "signals": {
         "listedDays": 95,
         "cohortMedianDaysListed": 58,
@@ -837,14 +870,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29698,
-      "expected": 29995,
+      "marketValue": 29692,
+      "expected": 29989,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -2502,
-      "dealPct": -0.0834,
+      "dealDelta": -2496,
+      "dealPct": -0.0832,
       "rating": "good",
+      "usualMiss": 0.0706,
       "dealScore": 1.0,
       "basis": "pooled",
       "cohortN": 2,

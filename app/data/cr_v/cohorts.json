@@ -25,6 +25,12 @@
         "intercept": 28204.5
       },
       "parentKey": "EX-L|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
       "msrp": 31550
     },
     "2020|EX|gas": {
@@ -45,6 +51,12 @@
         "intercept": 28305.94
       },
       "parentKey": "EX|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
       "msrp": 29060
     },
     "2020|Touring|gas": {
@@ -59,6 +71,12 @@
       "theilSen": null,
       "ols": null,
       "parentKey": "Touring|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
       "msrp": 34750
     },
     "2020|LX|gas": {
@@ -79,6 +97,12 @@
         "intercept": 27681.88
       },
       "parentKey": "LX|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
       "msrp": 25050
     },
     "2020|EX|hybrid": {
@@ -93,6 +117,12 @@
       "theilSen": null,
       "ols": null,
       "parentKey": "EX|hybrid",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
       "msrp": 30360
     },
     "2020|EX-L|hybrid": {
@@ -107,26 +137,38 @@
       "theilSen": null,
       "ols": null,
       "parentKey": "EX-L|hybrid",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
       "msrp": 32850
     },
     "2021|EX|gas": {
       "year": 2021,
       "trim": "EX",
       "powertrain": "gas",
-      "n": 8,
+      "n": 6,
       "mileageRange": [
-        17720,
+        32017,
         98524
       ],
       "theilSen": {
-        "slope": -0.0455,
-        "intercept": 25525.66
+        "slope": -0.0861,
+        "intercept": 29166.06
       },
       "ols": {
-        "slope": -0.0373,
-        "intercept": 25011.07
+        "slope": -0.078,
+        "intercept": 28300.85
       },
       "parentKey": "EX|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
       "msrp": 27860
     },
     "2021|Touring|gas": {
@@ -147,6 +189,12 @@
         "intercept": 30743.09
       },
       "parentKey": "Touring|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
       "msrp": 34400
     },
     "2021|EX-L|gas": {
@@ -167,6 +215,12 @@
         "intercept": 29503.96
       },
       "parentKey": "EX-L|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
       "msrp": 30450
     },
     "2021|SE|gas": {
@@ -187,21 +241,13 @@
         "intercept": 30058.47
       },
       "parentKey": "SE|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
       "msrp": 26550
-    },
-    "2021|EX-L|hybrid": {
-      "year": 2021,
-      "trim": "EX-L",
-      "powertrain": "hybrid",
-      "n": 1,
-      "mileageRange": [
-        112326,
-        112326
-      ],
-      "theilSen": null,
-      "ols": null,
-      "parentKey": "EX-L|hybrid",
-      "msrp": 33150
     },
     "2021|Touring|hybrid": {
       "year": 2021,
@@ -215,6 +261,12 @@
       "theilSen": null,
       "ols": null,
       "parentKey": "Touring|hybrid",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
       "msrp": 36350
     },
     "2022|EX|gas": {
@@ -235,6 +287,12 @@
         "intercept": 29447.12
       },
       "parentKey": "EX|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
       "msrp": 29310
     },
     "2022|SE|gas": {
@@ -255,6 +313,12 @@
         "intercept": 28467.17
       },
       "parentKey": "SE|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
       "msrp": 28750
     },
     "2022|EX-L|gas": {
@@ -275,6 +339,12 @@
         "intercept": 30441.04
       },
       "parentKey": "EX-L|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
       "msrp": 31900
     },
     "2022|Touring|gas": {
@@ -295,6 +365,12 @@
         "intercept": 31817.73
       },
       "parentKey": "Touring|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
       "msrp": 36600
     },
     "2022|EX|hybrid": {
@@ -309,6 +385,12 @@
       "theilSen": null,
       "ols": null,
       "parentKey": "EX|hybrid",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
       "msrp": 32010
     },
     "2022|Touring|hybrid": {
@@ -323,26 +405,38 @@
       "theilSen": null,
       "ols": null,
       "parentKey": "Touring|hybrid",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
       "msrp": 37800
     },
     "2023|EX-L|gas": {
       "year": 2023,
       "trim": "EX-L",
       "powertrain": "gas",
-      "n": 9,
+      "n": 10,
       "mileageRange": [
         16562,
         145403
       ],
       "theilSen": {
-        "slope": -0.073,
-        "intercept": 32831.14
+        "slope": -0.0706,
+        "intercept": 32740.28
       },
       "ols": {
-        "slope": -0.0736,
-        "intercept": 32503.7
+        "slope": -0.0735,
+        "intercept": 32541.93
       },
       "parentKey": "EX-L|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
       "msrp": 33710
     },
     "2023|EX|gas": {
@@ -357,6 +451,12 @@
       "theilSen": null,
       "ols": null,
       "parentKey": "EX|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
       "msrp": 31060
     },
     "2023|Sport|hybrid": {
@@ -377,20 +477,32 @@
         "intercept": 32299.17
       },
       "parentKey": "Sport|hybrid",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
       "msrp": 32400
     },
     "2023|Sport Touring|hybrid": {
       "year": 2023,
       "trim": "Sport Touring",
       "powertrain": "hybrid",
-      "n": 2,
+      "n": 1,
       "mileageRange": [
-        11000,
+        28809,
         28809
       ],
       "theilSen": null,
       "ols": null,
       "parentKey": "Sport Touring|hybrid",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
       "msrp": 39100
     },
     "2024|LX|gas": {
@@ -411,6 +523,12 @@
         "intercept": 28990.71
       },
       "parentKey": "LX|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
       "msrp": 29500
     },
     "2024|EX|gas": {
@@ -431,6 +549,12 @@
         "intercept": 33203.27
       },
       "parentKey": "EX|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
       "msrp": 32010
     },
     "2024|EX-L|gas": {
@@ -451,6 +575,12 @@
         "intercept": 33983.62
       },
       "parentKey": "EX-L|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
       "msrp": 34660
     },
     "2024|Sport-L|hybrid": {
@@ -471,6 +601,12 @@
         "intercept": 36533.13
       },
       "parentKey": "Sport-L|hybrid",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
       "msrp": 37050
     },
     "2024|Sport|hybrid": {
@@ -491,6 +627,12 @@
         "intercept": 36512.26
       },
       "parentKey": "Sport|hybrid",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
       "msrp": 34050
     },
     "2024|Sport Touring|hybrid": {
@@ -511,17 +653,23 @@
         "intercept": 39573.04
       },
       "parentKey": "Sport Touring|hybrid",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
       "msrp": 40200
     }
   },
   "parents": {
     "EX-L|gas": {
-      "slope": -0.1219,
-      "intercept": 32925.89
+      "slope": -0.1207,
+      "intercept": 32869.8
     },
     "EX|gas": {
-      "slope": -0.1122,
-      "intercept": 32491.92
+      "slope": -0.1157,
+      "intercept": 32704.31
     },
     "Touring|gas": {
       "slope": -0.0671,
@@ -534,10 +682,6 @@
     "EX|hybrid": {
       "slope": -0.0521,
       "intercept": 24842.27
-    },
-    "EX-L|hybrid": {
-      "slope": -0.0458,
-      "intercept": 23643.4
     },
     "SE|gas": {
       "slope": -0.0865,
@@ -552,8 +696,8 @@
       "intercept": 33465.88
     },
     "Sport Touring|hybrid": {
-      "slope": -0.1081,
-      "intercept": 38411.36
+      "slope": -0.125,
+      "intercept": 39082.32
     },
     "Sport-L|hybrid": {
       "slope": -0.1017,
@@ -589,8 +733,8 @@
       {
         "year": 2023,
         "age": 3,
-        "medianMileage": 39885,
-        "marketValue": 29919,
+        "medianMileage": 42111,
+        "marketValue": 29925,
         "msrp": 33710,
         "retained": 0.888
       },
@@ -608,41 +752,41 @@
         "year": 2020,
         "age": 6,
         "medianMileage": 100075,
-        "marketValue": 20497,
+        "marketValue": 19970,
         "msrp": 29060,
-        "retained": 0.705
+        "retained": 0.687
       },
       {
         "year": 2021,
         "age": 5,
-        "medianMileage": 58518,
-        "marketValue": 22866,
+        "medianMileage": 60415,
+        "marketValue": 23963,
         "msrp": 27860,
-        "retained": 0.821
+        "retained": 0.86
       },
       {
         "year": 2022,
         "age": 4,
         "medianMileage": 63432,
-        "marketValue": 24236,
+        "marketValue": 25196,
         "msrp": 29310,
-        "retained": 0.827
+        "retained": 0.86
       },
       {
         "year": 2023,
         "age": 3,
         "medianMileage": 29694,
-        "marketValue": 27936,
+        "marketValue": 28010,
         "msrp": 31060,
-        "retained": 0.899
+        "retained": 0.902
       },
       {
         "year": 2024,
         "age": 2,
         "medianMileage": 38417,
-        "marketValue": 29438,
+        "marketValue": 29530,
         "msrp": 32010,
-        "retained": 0.92
+        "retained": 0.923
       }
     ],
     "Touring|gas": [
@@ -650,9 +794,9 @@
         "year": 2020,
         "age": 6,
         "medianMileage": 66781,
-        "marketValue": 23194,
+        "marketValue": 26992,
         "msrp": 34750,
-        "retained": 0.667
+        "retained": 0.777
       },
       {
         "year": 2021,
@@ -694,17 +838,17 @@
         "year": 2020,
         "age": 6,
         "medianMileage": 87413,
-        "marketValue": 20296,
+        "marketValue": 19588,
         "msrp": 30360,
-        "retained": 0.669
+        "retained": 0.645
       },
       {
         "year": 2022,
         "age": 4,
         "medianMileage": 121613,
-        "marketValue": 20758,
+        "marketValue": 20764,
         "msrp": 32010,
-        "retained": 0.648
+        "retained": 0.649
       }
     ],
     "EX-L|hybrid": [
@@ -712,17 +856,9 @@
         "year": 2020,
         "age": 6,
         "medianMileage": 105448,
-        "marketValue": 18812,
+        "marketValue": 21656,
         "msrp": 32850,
-        "retained": 0.573
-      },
-      {
-        "year": 2021,
-        "age": 5,
-        "medianMileage": 112326,
-        "marketValue": 21726,
-        "msrp": 33150,
-        "retained": 0.655
+        "retained": 0.659
       }
     ],
     "SE|gas": [
@@ -738,9 +874,9 @@
         "year": 2022,
         "age": 4,
         "medianMileage": 99900,
-        "marketValue": 20269,
+        "marketValue": 21835,
         "msrp": 28750,
-        "retained": 0.705
+        "retained": 0.759
       }
     ],
     "Touring|hybrid": [
@@ -748,17 +884,17 @@
         "year": 2021,
         "age": 5,
         "medianMileage": 58438,
-        "marketValue": 27104,
+        "marketValue": 27356,
         "msrp": 36350,
-        "retained": 0.746
+        "retained": 0.753
       },
       {
         "year": 2022,
         "age": 4,
         "medianMileage": 48415,
-        "marketValue": 31562,
+        "marketValue": 31670,
         "msrp": 37800,
-        "retained": 0.835
+        "retained": 0.838
       }
     ],
     "Sport|hybrid": [
@@ -774,27 +910,27 @@
         "year": 2024,
         "age": 2,
         "medianMileage": 40984,
-        "marketValue": 31029,
+        "marketValue": 31164,
         "msrp": 34050,
-        "retained": 0.911
+        "retained": 0.915
       }
     ],
     "Sport Touring|hybrid": [
       {
         "year": 2023,
         "age": 3,
-        "medianMileage": 19904,
-        "marketValue": 33344,
+        "medianMileage": 28809,
+        "marketValue": 35350,
         "msrp": 39100,
-        "retained": 0.853
+        "retained": 0.904
       },
       {
         "year": 2024,
         "age": 2,
         "medianMileage": 24221,
-        "marketValue": 35792,
+        "marketValue": 36553,
         "msrp": 40200,
-        "retained": 0.89
+        "retained": 0.909
       }
     ],
     "Sport-L|hybrid": [

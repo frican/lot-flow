@@ -67,7 +67,7 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 15320,
+      "marketValue": 15321,
       "expected": 15091,
       "adjustments": {
         "owners": -0.015
@@ -75,6 +75,7 @@
       "dealDelta": -92,
       "dealPct": -0.0061,
       "rating": "fair",
+      "usualMiss": 0.0606,
       "dealScore": 0.667,
       "basis": "pooled",
       "cohortN": 3,
@@ -372,20 +373,8 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 13332,
-      "expected": 12532,
-      "adjustments": {
-        "accidents": -0.07,
-        "oneOwner": 0.01
-      },
-      "dealDelta": 1066,
-      "dealPct": 0.0851,
-      "rating": "high",
-      "dealScore": 0.333,
-      "basis": "pooled",
+      "basis": "mileage-range",
       "cohortN": 3,
-      "confidence": 0.375,
-      "ratingConfident": false,
       "signals": {
         "listedDays": 102,
         "cohortMedianDaysListed": 75,
@@ -413,6 +402,23 @@
         "mileage": null,
         "price": null
       }
+    ],
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "1stchoiceautosga.com",
+      "feed": {
+        "mileage": 151984,
+        "price": 13598
+      },
+      "page": {
+        "mileage": 151984,
+        "trim": "LE",
+        "powertrain": "hybrid"
+      }
+    },
+    "options": [
+      "Adaptive Cruise"
     ]
   },
   {
@@ -494,8 +500,9 @@
       "expected": 15995,
       "adjustments": {},
       "dealDelta": 0,
-      "dealPct": -0.0,
+      "dealPct": 0.0,
       "rating": "fair",
+      "usualMiss": 0.0606,
       "dealScore": 0.667,
       "basis": "pooled",
       "cohortN": 3,
@@ -554,7 +561,16 @@
     "trimSite": "LE",
     "powertrainSite": "hybrid",
     "urlOrigin": "search",
-    "stock": "022958"
+    "stock": "022958",
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "climaxautoga.com",
+      "feed": {
+        "mileage": 124177,
+        "price": 15995
+      }
+    }
   },
   {
     "id": "api-4t1c31ak9mu554223",
@@ -783,14 +799,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26871,
-      "expected": 27139,
+      "marketValue": 26877,
+      "expected": 27146,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -2648,
-      "dealPct": -0.0976,
+      "dealDelta": -2655,
+      "dealPct": -0.0978,
       "rating": "good",
+      "usualMiss": 0.0653,
       "dealScore": 0.0,
       "basis": "msrp_curve",
       "cohortN": 1,
@@ -932,23 +949,26 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20388,
-      "expected": 20388,
+      "marketValue": 21842,
+      "expected": 21842,
       "adjustments": {},
-      "dealDelta": -1029,
-      "dealPct": -0.0505,
-      "rating": "good",
+      "dealDelta": -2483,
+      "dealPct": -0.1137,
+      "rating": "branded",
+      "usualMiss": 0.0653,
       "dealScore": 1.0,
-      "basis": "pooled",
-      "cohortN": 3,
-      "confidence": 0.375,
-      "ratingConfident": false,
+      "basis": "msrp_curve",
+      "cohortN": 1,
+      "confidence": 0.19,
+      "ratingConfident": true,
       "signals": {
         "listedDays": 38,
-        "cohortMedianDaysListed": 31,
+        "cohortMedianDaysListed": 28,
         "negotiability": "medium"
       },
-      "trust": "verified"
+      "trust": "verified",
+      "titleBrand": "branded",
+      "titleBrandSource": "vdp"
     },
     "trimSite": "SE",
     "powertrainSite": "hybrid",
@@ -968,7 +988,25 @@
     "urlOrigin": "stored",
     "options": [
       "Adaptive Cruise"
-    ]
+    ],
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "axautos.com",
+      "feed": {
+        "mileage": 90208,
+        "price": 19359
+      },
+      "page": {
+        "mileage": 90208,
+        "price": 19359,
+        "trim": "SE",
+        "powertrain": "hybrid",
+        "color": "Red"
+      }
+    },
+    "titleBrand": "branded",
+    "titleBrandSource": "vdp"
   },
   {
     "id": "api-4t1k31ak0mu024217",
@@ -1102,15 +1140,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26192,
-      "expected": 24621,
+      "marketValue": 26190,
+      "expected": 24618,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 1527,
-      "dealPct": 0.062,
-      "rating": "high",
+      "dealDelta": 1530,
+      "dealPct": 0.0621,
+      "rating": "fair",
+      "usualMiss": 0.0651,
       "dealScore": 1.0,
       "basis": "pooled",
       "cohortN": 2,
@@ -1165,6 +1204,24 @@
         "mileage": null,
         "price": null
       }
+    ],
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantausedcarsinc.com",
+      "feed": {
+        "mileage": 36401,
+        "price": 26148
+      },
+      "page": {
+        "mileage": 36401,
+        "trim": "XSE"
+      }
+    },
+    "options": [
+      "Heated Seats",
+      "Moonroof",
+      "Power Driver Seat"
     ]
   },
   {
@@ -1238,15 +1295,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26457,
-      "expected": 24870,
+      "marketValue": 26455,
+      "expected": 24867,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 1826,
-      "dealPct": 0.0734,
+      "dealDelta": 1829,
+      "dealPct": 0.0735,
       "rating": "high",
+      "usualMiss": 0.0651,
       "dealScore": 0.0,
       "basis": "pooled",
       "cohortN": 2,
@@ -1354,22 +1412,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 19495,
-      "expected": 19690,
+      "marketValue": 21123,
+      "expected": 21334,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -52,
-      "dealPct": -0.0026,
-      "rating": "fair",
-      "dealScore": 0.333,
-      "basis": "pooled",
-      "cohortN": 3,
-      "confidence": 0.375,
+      "dealDelta": -1696,
+      "dealPct": -0.0795,
+      "rating": "good",
+      "usualMiss": 0.0653,
+      "dealScore": 0.0,
+      "basis": "msrp_curve",
+      "cohortN": 1,
+      "confidence": 0.19,
       "ratingConfident": false,
       "signals": {
         "listedDays": 28,
-        "cohortMedianDaysListed": 31,
+        "cohortMedianDaysListed": 28,
         "negotiability": "medium"
       },
       "trust": "verified"
@@ -1452,7 +1511,7 @@
     "distanceMi": 20,
     "state": "GA",
     "city": "Alpharetta",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Supersonic Red",
     "interiorColor": "Black",
@@ -1499,31 +1558,10 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 10698,
-      "expected": 10056,
-      "adjustments": {
-        "accidents": -0.07,
-        "oneOwner": 0.01
-      },
-      "dealDelta": 5710,
-      "dealPct": 0.5678,
-      "rating": "overpriced",
-      "dealScore": 0.333,
-      "basis": "pooled",
-      "cohortN": 3,
-      "confidence": 0.375,
-      "ratingConfident": false,
-      "signals": {
-        "listedDays": 31,
-        "cohortMedianDaysListed": 31,
-        "priceDrop": {
-          "total": 672,
-          "pct": -0.0409,
-          "drops": 1
-        },
-        "negotiability": "high"
-      },
-      "trust": "verified"
+      "basis": "page-mismatch",
+      "mismatch": {
+        "price": 13769
+      }
     },
     "searchedAt": "2026-12-08",
     "trimSite": "SE",
@@ -1577,6 +1615,31 @@
     "urlOrigin": "search",
     "stock": "AFA05724B",
     "trimSearch": "XSE",
-    "powertrainSearch": "hybrid"
+    "powertrainSearch": "hybrid",
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "krauseautogroup.com",
+      "feed": {
+        "mileage": 187863,
+        "price": 15766
+      },
+      "page": {
+        "mileage": 187863,
+        "price": 13769,
+        "trim": "SE",
+        "powertrain": "hybrid",
+        "color": "Supersonic Red",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Blind Spot Monitor",
+      "Leather Seats",
+      "Moonroof",
+      "Power Driver Seat"
+    ],
+    "cpoSite": "dealer"
   }
 ]

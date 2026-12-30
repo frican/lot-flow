@@ -75,6 +75,7 @@
       "dealDelta": 1860,
       "dealPct": 0.0638,
       "rating": "high",
+      "usualMiss": 0.0288,
       "dealScore": 0.333,
       "basis": "cohort",
       "cohortN": 9,
@@ -86,6 +87,15 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carmax.com",
+      "feed": {
+        "mileage": 15328,
+        "price": 30998
+      }
     }
   },
   {
@@ -112,7 +122,7 @@
     "distanceMi": 17,
     "state": "GA",
     "city": "Lithonia",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Black",
     "interiorColor": "Gray",
@@ -156,13 +166,15 @@
     "cohortReady": true,
     "valuation": {
       "marketValue": 29631,
-      "expected": 29927,
+      "expected": 30223,
       "adjustments": {
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": 132,
-      "dealPct": 0.0044,
+      "dealDelta": -164,
+      "dealPct": -0.0054,
       "rating": "fair",
+      "usualMiss": 0.0288,
       "dealScore": 0.667,
       "basis": "cohort",
       "cohortN": 9,
@@ -174,7 +186,25 @@
         "negotiability": "medium"
       },
       "trust": "verified"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "stonecresthonda.com",
+      "feed": {
+        "mileage": 39347,
+        "price": 30059
+      },
+      "page": {
+        "mileage": 39347,
+        "price": 30059,
+        "trim": "Sport",
+        "powertrain": "hybrid",
+        "color": "Crystal Black Pearl",
+        "cpo": "dealer"
+      }
+    },
+    "cpoSite": "dealer"
   },
   {
     "id": "api-2hkrs6h93ph818830",
@@ -200,7 +230,7 @@
     "distanceMi": 5,
     "state": "GA",
     "city": "Atlanta",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Red",
     "interiorColor": "Black",
@@ -243,25 +273,49 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 34307,
-      "expected": 34650,
+      "marketValue": 37150,
+      "expected": 37893,
       "adjustments": {
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": -2291,
-      "dealPct": -0.0661,
-      "rating": "good",
+      "dealDelta": -5534,
+      "dealPct": -0.146,
+      "rating": "branded",
+      "usualMiss": 0.0365,
       "dealScore": 1.0,
-      "basis": "pooled",
-      "cohortN": 2,
-      "confidence": 0.35,
-      "ratingConfident": false,
+      "basis": "msrp_curve",
+      "cohortN": 1,
+      "confidence": 0.19,
+      "ratingConfident": true,
       "signals": {
         "listedDays": 236,
-        "cohortMedianDaysListed": 181,
+        "cohortMedianDaysListed": 126,
         "negotiability": "high"
       },
-      "trust": "verified"
+      "trust": "verified",
+      "titleBrand": "rebuilt",
+      "titleBrandSource": "vdp"
+    },
+    "titleBrand": "rebuilt",
+    "titleBrandSource": "vdp",
+    "cpoSite": "dealer",
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "axautos.com",
+      "feed": {
+        "mileage": 11000,
+        "price": 32359
+      },
+      "page": {
+        "mileage": 11000,
+        "price": 33359,
+        "trim": "Sport Touring",
+        "powertrain": "hybrid",
+        "color": "Red",
+        "cpo": "dealer"
+      }
     }
   },
   {
@@ -338,6 +392,7 @@
       "dealDelta": 1947,
       "dealPct": 0.0687,
       "rating": "high",
+      "usualMiss": 0.0288,
       "dealScore": 0.222,
       "basis": "cohort",
       "cohortN": 9,
@@ -349,6 +404,15 @@
         "negotiability": "low"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "autonation.com",
+      "feed": {
+        "mileage": 30345,
+        "price": 30282
+      }
     }
   },
   {
@@ -375,7 +439,7 @@
     "distanceMi": 22,
     "state": "GA",
     "city": "Roswell",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "White",
     "interiorColor": "Gray",
@@ -417,13 +481,15 @@
     "cohortReady": true,
     "valuation": {
       "marketValue": 29177,
-      "expected": 28739,
+      "expected": 29031,
       "adjustments": {
-        "owners": -0.015
+        "owners": -0.015,
+        "cpo": 0.01
       },
-      "dealDelta": 252,
-      "dealPct": 0.0088,
+      "dealDelta": -40,
+      "dealPct": -0.0014,
       "rating": "fair",
+      "usualMiss": 0.0288,
       "dealScore": 0.556,
       "basis": "cohort",
       "cohortN": 9,
@@ -435,7 +501,25 @@
         "negotiability": "medium"
       },
       "trust": "verified"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "palmerdodgegeorgia.com",
+      "feed": {
+        "mileage": 47324,
+        "price": 28991
+      },
+      "page": {
+        "mileage": 47324,
+        "price": 29990,
+        "trim": "Sport",
+        "powertrain": "hybrid",
+        "color": "Platinum White Pearl",
+        "cpo": "dealer"
+      }
+    },
+    "cpoSite": "dealer"
   },
   {
     "id": "api-7fars5h52pe002931",
@@ -510,6 +594,7 @@
       "dealDelta": -500,
       "dealPct": -0.0164,
       "rating": "fair",
+      "usualMiss": 0.0288,
       "dealScore": 1.0,
       "basis": "cohort",
       "cohortN": 9,
@@ -521,6 +606,15 @@
         "negotiability": "low"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carmax.com",
+      "feed": {
+        "mileage": 29410,
+        "price": 29998
+      }
     }
   },
   {
@@ -547,7 +641,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Kennesaw",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "White",
     "interiorColor": "Black",
@@ -589,14 +683,16 @@
     "cohortReady": true,
     "valuation": {
       "marketValue": 29483,
-      "expected": 27714,
+      "expected": 28008,
       "adjustments": {
         "accidents": -0.07,
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": 4424,
-      "dealPct": 0.1596,
+      "dealDelta": 4130,
+      "dealPct": 0.1474,
       "rating": "overpriced",
+      "usualMiss": 0.0288,
       "dealScore": 0.111,
       "basis": "cohort",
       "cohortN": 9,
@@ -608,7 +704,25 @@
         "negotiability": "low"
       },
       "trust": "verified"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "subaruofkennesaw.com",
+      "feed": {
+        "mileage": 41952,
+        "price": 32138
+      },
+      "page": {
+        "mileage": 41952,
+        "price": 31343,
+        "trim": "Sport",
+        "powertrain": "hybrid",
+        "color": "White",
+        "cpo": "dealer"
+      }
+    },
+    "cpoSite": "dealer"
   },
   {
     "id": "api-7fars6h53pe029920",
@@ -683,6 +797,7 @@
       "dealDelta": -227,
       "dealPct": -0.0081,
       "rating": "fair",
+      "usualMiss": 0.0288,
       "dealScore": 0.778,
       "basis": "cohort",
       "cohortN": 9,
@@ -694,6 +809,15 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "mallofgamini.com",
+      "feed": {
+        "mileage": 70527,
+        "price": 27908
+      }
     }
   },
   {
@@ -769,6 +893,7 @@
       "dealDelta": -316,
       "dealPct": -0.0109,
       "rating": "fair",
+      "usualMiss": 0.0288,
       "dealScore": 0.889,
       "basis": "cohort",
       "cohortN": 9,
@@ -780,6 +905,15 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "group1auto.com",
+      "feed": {
+        "mileage": 57027,
+        "price": 28595
+      }
     }
   },
   {
@@ -855,6 +989,7 @@
       "dealDelta": 361,
       "dealPct": 0.0129,
       "rating": "fair",
+      "usualMiss": 0.0288,
       "dealScore": 0.444,
       "basis": "cohort",
       "cohortN": 9,
@@ -866,6 +1001,15 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "almkiaperry.com",
+      "feed": {
+        "mileage": 54543,
+        "price": 28264
+      }
     }
   },
   {
@@ -892,7 +1036,7 @@
     "distanceMi": 25,
     "state": "GA",
     "city": "Dallas",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Blue",
     "interiorColor": "Unspecified",
@@ -933,25 +1077,45 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32381,
-      "expected": 32705,
+      "marketValue": 35350,
+      "expected": 36057,
       "adjustments": {
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": 1624,
-      "dealPct": 0.0497,
+      "dealDelta": -1728,
+      "dealPct": -0.0479,
       "rating": "fair",
-      "dealScore": 0.5,
-      "basis": "pooled",
-      "cohortN": 2,
-      "confidence": 0.35,
+      "usualMiss": 0.0365,
+      "dealScore": 1.0,
+      "basis": "msrp_curve",
+      "cohortN": 1,
+      "confidence": 0.19,
       "ratingConfident": false,
       "signals": {
         "listedDays": 126,
-        "cohortMedianDaysListed": 181,
+        "cohortMedianDaysListed": 126,
         "negotiability": "high"
       },
       "trust": "verified"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "hardychevroletgmc.com",
+      "feed": {
+        "mileage": 28809,
+        "price": 34329
+      },
+      "page": {
+        "mileage": 28809,
+        "price": 33730,
+        "trim": "Sport Touring",
+        "powertrain": "hybrid",
+        "color": "Canyon River Blue Metallic",
+        "cpo": "dealer"
+      }
+    },
+    "cpoSite": "dealer"
   }
 ]

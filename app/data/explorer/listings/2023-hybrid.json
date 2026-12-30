@@ -23,7 +23,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Alpharetta",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Iconic Silver",
     "interiorColor": "Ebony",
@@ -66,14 +66,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 40805,
-      "expected": 41214,
+      "marketValue": 41211,
+      "expected": 42035,
       "adjustments": {
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": -7412,
-      "dealPct": -0.1798,
+      "dealDelta": -8233,
+      "dealPct": -0.1959,
       "rating": "great",
+      "usualMiss": 0.0571,
       "dealScore": 1.0,
       "basis": "msrp_curve",
       "cohortN": 1,
@@ -85,6 +87,35 @@
         "negotiability": "low"
       },
       "trust": "verified"
+    },
+    "options": [
+      "Adaptive Cruise",
+      "B&O Audio",
+      "Blind Spot Monitor",
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "Navigation",
+      "Panoramic Roof",
+      "Power Liftgate",
+      "Second-Row Captain's Chairs",
+      "Tow Package"
+    ],
+    "cpoSite": "dealer",
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "kiaofalpharetta.com",
+      "feed": {
+        "mileage": 23750,
+        "price": 33802
+      },
+      "page": {
+        "mileage": 23750,
+        "price": 34727,
+        "trim": "Limited",
+        "color": "Iconic Silver",
+        "cpo": "dealer"
+      }
     }
   }
 ]

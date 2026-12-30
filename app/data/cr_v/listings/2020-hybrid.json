@@ -23,7 +23,7 @@
     "distanceMi": 16,
     "state": "GA",
     "city": "Marietta",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Silver",
     "interiorColor": "Black",
@@ -65,14 +65,16 @@
     "cohortReady": true,
     "valuation": {
       "marketValue": 19588,
-      "expected": 17923,
+      "expected": 18119,
       "adjustments": {
         "accidents": -0.07,
-        "owners": -0.015
+        "owners": -0.015,
+        "cpo": 0.01
       },
-      "dealDelta": 1676,
-      "dealPct": 0.0935,
+      "dealDelta": 1480,
+      "dealPct": 0.0817,
       "rating": "high",
+      "usualMiss": 0.0365,
       "dealScore": 0.5,
       "basis": "pooled",
       "cohortN": 2,
@@ -84,7 +86,23 @@
         "negotiability": "high"
       },
       "trust": "verified"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "gaautoworld.com",
+      "feed": {
+        "mileage": 100994,
+        "price": 19599
+      },
+      "page": {
+        "mileage": 100994,
+        "trim": "EX",
+        "powertrain": "hybrid",
+        "cpo": "dealer"
+      }
+    },
+    "cpoSite": "dealer"
   },
   {
     "id": "api-7fart6h56le024248",
@@ -151,23 +169,23 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 21004,
-      "expected": 21004,
-      "adjustments": {},
-      "dealDelta": -11,
-      "dealPct": -0.0005,
-      "rating": "fair",
-      "dealScore": 1.0,
-      "basis": "pooled",
+      "basis": "mileage-range",
       "cohortN": 2,
-      "confidence": 0.35,
-      "ratingConfident": false,
       "signals": {
         "listedDays": 29,
         "cohortMedianDaysListed": 50,
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "unitedbmw.com",
+      "feed": {
+        "mileage": 73833,
+        "price": 20993
+      }
     }
   },
   {
@@ -235,16 +253,17 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20628,
-      "expected": 20628,
+      "marketValue": 25022,
+      "expected": 25022,
       "adjustments": {},
-      "dealDelta": 0,
-      "dealPct": 0.0,
-      "rating": "fair",
+      "dealDelta": -4394,
+      "dealPct": -0.1756,
+      "rating": "great",
+      "usualMiss": 0.0365,
       "dealScore": 1.0,
-      "basis": "pooled",
+      "basis": "msrp_curve",
       "cohortN": 2,
-      "confidence": 0.35,
+      "confidence": 0.204,
       "ratingConfident": false,
       "signals": {
         "listedDays": 145,
@@ -252,6 +271,22 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantabestusedcars.com",
+      "feed": {
+        "mileage": 65806,
+        "price": 20628
+      },
+      "page": {
+        "mileage": 65806,
+        "price": 20628,
+        "trim": "EX-L",
+        "powertrain": "hybrid",
+        "color": "Gray"
+      }
     }
   },
   {
@@ -319,16 +354,17 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 16995,
-      "expected": 16995,
+      "marketValue": 18291,
+      "expected": 18291,
       "adjustments": {},
-      "dealDelta": 0,
-      "dealPct": 0.0,
-      "rating": "fair",
-      "dealScore": 1.0,
-      "basis": "pooled",
+      "dealDelta": -1296,
+      "dealPct": -0.0709,
+      "rating": "good",
+      "usualMiss": 0.0365,
+      "dealScore": 0.5,
+      "basis": "msrp_curve",
       "cohortN": 2,
-      "confidence": 0.35,
+      "confidence": 0.204,
       "ratingConfident": false,
       "signals": {
         "listedDays": 8,

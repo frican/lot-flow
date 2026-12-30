@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29",
+  "generatedAt": "2026-12-30",
   "bands": {
     "great": -0.1,
     "good": -0.05,
@@ -17,14 +17,20 @@
         143608
       ],
       "theilSen": {
-        "slope": -0.0811,
-        "intercept": 32121.18
+        "slope": -0.0817,
+        "intercept": 32205.3
       },
       "ols": {
-        "slope": -0.08,
-        "intercept": 32327.91
+        "slope": -0.0807,
+        "intercept": 32406.72
       },
       "parentKey": "RST|diesel",
+      "bands": {
+        "great": -0.1788,
+        "good": -0.0894,
+        "fair": 0.0894,
+        "high": 0.1788
+      },
       "msrp": 43150
     },
     "2020|LTZ|diesel": {
@@ -39,6 +45,12 @@
       "theilSen": null,
       "ols": null,
       "parentKey": "LTZ|diesel",
+      "bands": {
+        "great": -0.135,
+        "good": -0.0675,
+        "fair": 0.0675,
+        "high": 0.135
+      },
       "msrp": 49000
     },
     "2020|High Country|diesel": {
@@ -53,26 +65,38 @@
       "theilSen": null,
       "ols": null,
       "parentKey": "High Country|diesel",
+      "bands": {
+        "great": -0.135,
+        "good": -0.0675,
+        "fair": 0.0675,
+        "high": 0.135
+      },
       "msrp": 56500
     },
     "2020|Custom|gas": {
       "year": 2020,
       "trim": "Custom",
       "powertrain": "gas",
-      "n": 9,
+      "n": 8,
       "mileageRange": [
         39928,
         196000
       ],
       "theilSen": {
-        "slope": -0.0566,
-        "intercept": 29029.82
+        "slope": -0.0639,
+        "intercept": 29729.51
       },
       "ols": {
-        "slope": -0.0373,
-        "intercept": 26481.72
+        "slope": -0.042,
+        "intercept": 27561.94
       },
       "parentKey": "Custom|gas",
+      "bands": {
+        "great": -0.1308,
+        "good": -0.0654,
+        "fair": 0.0654,
+        "high": 0.1308
+      },
       "msrp": 37300
     },
     "2020|LT|gas": {
@@ -85,14 +109,20 @@
         179038
       ],
       "theilSen": {
-        "slope": -0.0981,
-        "intercept": 33394.53
+        "slope": -0.0964,
+        "intercept": 33119.65
       },
       "ols": {
         "slope": -0.0968,
-        "intercept": 33246.48
+        "intercept": 33240.56
       },
       "parentKey": "LT|gas",
+      "bands": {
+        "great": -0.1941,
+        "good": -0.097,
+        "fair": 0.097,
+        "high": 0.1941
+      },
       "msrp": 39900
     },
     "2020|RST|gas": {
@@ -105,35 +135,21 @@
         133648
       ],
       "theilSen": {
-        "slope": -0.1046,
-        "intercept": 40619.07
+        "slope": -0.0967,
+        "intercept": 39848.74
       },
       "ols": {
-        "slope": -0.096,
-        "intercept": 39269.63
+        "slope": -0.095,
+        "intercept": 39175.41
       },
       "parentKey": "RST|gas",
+      "bands": {
+        "great": -0.1585,
+        "good": -0.0793,
+        "fair": 0.0793,
+        "high": 0.1585
+      },
       "msrp": 44800
-    },
-    "2020|LTZ|gas": {
-      "year": 2020,
-      "trim": "LTZ",
-      "powertrain": "gas",
-      "n": 3,
-      "mileageRange": [
-        89900,
-        192010
-      ],
-      "theilSen": {
-        "slope": -0.1286,
-        "intercept": 44852.64
-      },
-      "ols": {
-        "slope": -0.1534,
-        "intercept": 49656.65
-      },
-      "parentKey": "LTZ|gas",
-      "msrp": 49000
     },
     "2020|Custom Trail Boss|gas": {
       "year": 2020,
@@ -147,6 +163,12 @@
       "theilSen": null,
       "ols": null,
       "parentKey": "Custom Trail Boss|gas",
+      "bands": {
+        "great": -0.127,
+        "good": -0.0635,
+        "fair": 0.0635,
+        "high": 0.127
+      },
       "msrp": 42200
     },
     "2020|Work Truck|gas": {
@@ -159,14 +181,20 @@
         145600
       ],
       "theilSen": {
-        "slope": -0.1259,
-        "intercept": 28983.52
+        "slope": -0.1276,
+        "intercept": 29158.5
       },
       "ols": {
-        "slope": -0.1136,
-        "intercept": 28731.61
+        "slope": -0.1139,
+        "intercept": 28836.9
       },
       "parentKey": "Work Truck|gas",
+      "bands": {
+        "great": -0.2032,
+        "good": -0.1016,
+        "fair": 0.1016,
+        "high": 0.2032
+      },
       "msrp": 34600
     },
     "2020|LT Trail Boss|gas": {
@@ -181,7 +209,33 @@
       "theilSen": null,
       "ols": null,
       "parentKey": "LT Trail Boss|gas",
+      "bands": {
+        "great": -0.1344,
+        "good": -0.0672,
+        "fair": 0.0672,
+        "high": 0.1344
+      },
       "msrp": 48800
+    },
+    "2020|LTZ|gas": {
+      "year": 2020,
+      "trim": "LTZ",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        89900,
+        91915
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "LTZ|gas",
+      "bands": {
+        "great": -0.1479,
+        "good": -0.0739,
+        "fair": 0.0739,
+        "high": 0.1479
+      },
+      "msrp": 49000
     },
     "2020|High Country|gas": {
       "year": 2020,
@@ -195,6 +249,12 @@
       "theilSen": null,
       "ols": null,
       "parentKey": "High Country|gas",
+      "bands": {
+        "great": -0.135,
+        "good": -0.0675,
+        "fair": 0.0675,
+        "high": 0.135
+      },
       "msrp": 56500
     },
     "2021|LT|diesel": {
@@ -209,6 +269,12 @@
       "theilSen": null,
       "ols": null,
       "parentKey": "LT|diesel",
+      "bands": {
+        "great": -0.135,
+        "good": -0.0675,
+        "fair": 0.0675,
+        "high": 0.135
+      },
       "msrp": 46300
     },
     "2021|RST|diesel": {
@@ -223,6 +289,12 @@
       "theilSen": null,
       "ols": null,
       "parentKey": "RST|diesel",
+      "bands": {
+        "great": -0.146,
+        "good": -0.073,
+        "fair": 0.073,
+        "high": 0.146
+      },
       "msrp": 45700
     },
     "2021|LTZ|diesel": {
@@ -236,13 +308,19 @@
       ],
       "theilSen": {
         "slope": -0.1189,
-        "intercept": 40431.58
+        "intercept": 40425.76
       },
       "ols": {
         "slope": -0.1159,
-        "intercept": 40301.49
+        "intercept": 40295.69
       },
       "parentKey": "LTZ|diesel",
+      "bands": {
+        "great": -0.1465,
+        "good": -0.0733,
+        "fair": 0.0733,
+        "high": 0.1465
+      },
       "msrp": 53000
     },
     "2021|High Country|diesel": {
@@ -257,6 +335,12 @@
       "theilSen": null,
       "ols": null,
       "parentKey": "High Country|diesel",
+      "bands": {
+        "great": -0.135,
+        "good": -0.0675,
+        "fair": 0.0675,
+        "high": 0.135
+      },
       "msrp": 57700
     },
     "2021|Custom|gas": {
@@ -269,14 +353,20 @@
         185951
       ],
       "theilSen": {
-        "slope": -0.1217,
-        "intercept": 34625.76
+        "slope": -0.121,
+        "intercept": 34463.18
       },
       "ols": {
-        "slope": -0.1057,
-        "intercept": 33977.12
+        "slope": -0.1051,
+        "intercept": 33832.38
       },
       "parentKey": "Custom|gas",
+      "bands": {
+        "great": -0.157,
+        "good": -0.0785,
+        "fair": 0.0785,
+        "high": 0.157
+      },
       "msrp": 38900
     },
     "2021|LT|gas": {
@@ -289,14 +379,20 @@
         107569
       ],
       "theilSen": {
-        "slope": -0.0708,
-        "intercept": 31426.12
+        "slope": -0.0705,
+        "intercept": 31378.56
       },
       "ols": {
-        "slope": -0.0878,
-        "intercept": 33292.02
+        "slope": -0.0872,
+        "intercept": 33215.01
       },
       "parentKey": "LT|gas",
+      "bands": {
+        "great": -0.1234,
+        "good": -0.0617,
+        "fair": 0.0617,
+        "high": 0.1234
+      },
       "msrp": 44500
     },
     "2021|RST|gas": {
@@ -309,14 +405,20 @@
         167470
       ],
       "theilSen": {
-        "slope": -0.1049,
-        "intercept": 40119.38
+        "slope": -0.1041,
+        "intercept": 40026.44
       },
       "ols": {
-        "slope": -0.1266,
-        "intercept": 42774.89
+        "slope": -0.125,
+        "intercept": 42580.5
       },
       "parentKey": "RST|gas",
+      "bands": {
+        "great": -0.1283,
+        "good": -0.0641,
+        "fair": 0.0641,
+        "high": 0.1283
+      },
       "msrp": 47500
     },
     "2021|High Country|gas": {
@@ -329,14 +431,20 @@
         79130
       ],
       "theilSen": {
-        "slope": 0.2076,
-        "intercept": 22567.21
+        "slope": 0.2359,
+        "intercept": 20536.18
       },
       "ols": {
-        "slope": 0.0503,
-        "intercept": 33968.54
+        "slope": 0.0571,
+        "intercept": 33516.99
       },
       "parentKey": "High Country|gas",
+      "bands": {
+        "great": -0.1583,
+        "good": -0.0791,
+        "fair": 0.0791,
+        "high": 0.1583
+      },
       "msrp": 57700
     },
     "2021|Custom Trail Boss|gas": {
@@ -349,14 +457,20 @@
         152007
       ],
       "theilSen": {
-        "slope": -0.102,
-        "intercept": 38664.95
+        "slope": -0.1022,
+        "intercept": 38490.47
       },
       "ols": {
-        "slope": -0.1182,
-        "intercept": 39855.61
+        "slope": -0.1174,
+        "intercept": 39725.53
       },
       "parentKey": "Custom Trail Boss|gas",
+      "bands": {
+        "great": -0.1312,
+        "good": -0.0656,
+        "fair": 0.0656,
+        "high": 0.1312
+      },
       "msrp": 44100
     },
     "2021|LT Trail Boss|gas": {
@@ -369,14 +483,20 @@
         213868
       ],
       "theilSen": {
-        "slope": -0.1316,
-        "intercept": 45419.55
+        "slope": -0.1318,
+        "intercept": 45384.24
       },
       "ols": {
-        "slope": -0.1163,
-        "intercept": 43869.75
+        "slope": -0.1164,
+        "intercept": 43883.06
       },
       "parentKey": "LT Trail Boss|gas",
+      "bands": {
+        "great": -0.1522,
+        "good": -0.0761,
+        "fair": 0.0761,
+        "high": 0.1522
+      },
       "msrp": 51500
     },
     "2021|Work Truck|gas": {
@@ -389,14 +509,20 @@
         158598
       ],
       "theilSen": {
-        "slope": -0.1074,
-        "intercept": 31028.67
+        "slope": -0.1064,
+        "intercept": 31024.44
       },
       "ols": {
-        "slope": -0.1073,
-        "intercept": 31025.5
+        "slope": -0.1064,
+        "intercept": 31025.0
       },
       "parentKey": "Work Truck|gas",
+      "bands": {
+        "great": -0.1232,
+        "good": -0.0616,
+        "fair": 0.0616,
+        "high": 0.1232
+      },
       "msrp": 34850
     },
     "2021|LTZ|gas": {
@@ -411,6 +537,12 @@
       "theilSen": null,
       "ols": null,
       "parentKey": "LTZ|gas",
+      "bands": {
+        "great": -0.1473,
+        "good": -0.0737,
+        "fair": 0.0737,
+        "high": 0.1473
+      },
       "msrp": 53000
     },
     "2022|RST|diesel": {
@@ -424,13 +556,19 @@
       ],
       "theilSen": {
         "slope": 0.1288,
-        "intercept": 22476.87
+        "intercept": 22470.74
       },
       "ols": {
         "slope": 0.1364,
-        "intercept": 22350.3
+        "intercept": 22344.2
       },
       "parentKey": "RST|diesel",
+      "bands": {
+        "great": -0.1375,
+        "good": -0.0687,
+        "fair": 0.0687,
+        "high": 0.1375
+      },
       "msrp": 53900
     },
     "2022|LTZ|diesel": {
@@ -443,14 +581,20 @@
         94317
       ],
       "theilSen": {
-        "slope": -0.142,
-        "intercept": 45227.16
+        "slope": -0.1433,
+        "intercept": 45346.99
       },
       "ols": {
-        "slope": -0.1415,
-        "intercept": 45426.84
+        "slope": -0.1428,
+        "intercept": 45537.57
       },
       "parentKey": "LTZ|diesel",
+      "bands": {
+        "great": -0.1236,
+        "good": -0.0618,
+        "fair": 0.0618,
+        "high": 0.1236
+      },
       "msrp": 58300
     },
     "2022|High Country|diesel": {
@@ -465,6 +609,12 @@
       "theilSen": null,
       "ols": null,
       "parentKey": "High Country|diesel",
+      "bands": {
+        "great": -0.135,
+        "good": -0.0675,
+        "fair": 0.0675,
+        "high": 0.135
+      },
       "msrp": 63300
     },
     "2022|LT|diesel": {
@@ -479,6 +629,12 @@
       "theilSen": null,
       "ols": null,
       "parentKey": "LT|diesel",
+      "bands": {
+        "great": -0.1251,
+        "good": -0.0626,
+        "fair": 0.0626,
+        "high": 0.1251
+      },
       "msrp": 47550
     },
     "2022|LT Trail Boss|diesel": {
@@ -493,26 +649,38 @@
       "theilSen": null,
       "ols": null,
       "parentKey": "LT Trail Boss|diesel",
+      "bands": {
+        "great": -0.135,
+        "good": -0.0675,
+        "fair": 0.0675,
+        "high": 0.135
+      },
       "msrp": 55600
     },
     "2022|Custom|gas": {
       "year": 2022,
       "trim": "Custom",
       "powertrain": "gas",
-      "n": 12,
+      "n": 11,
       "mileageRange": [
         42337,
         116820
       ],
       "theilSen": {
-        "slope": -0.0866,
-        "intercept": 33344.31
+        "slope": -0.0885,
+        "intercept": 33353.47
       },
       "ols": {
-        "slope": -0.0983,
-        "intercept": 33658.6
+        "slope": -0.1195,
+        "intercept": 35711.18
       },
       "parentKey": "Custom|gas",
+      "bands": {
+        "great": -0.1362,
+        "good": -0.0681,
+        "fair": 0.0681,
+        "high": 0.1362
+      },
       "msrp": 43900
     },
     "2022|LT|gas": {
@@ -526,13 +694,19 @@
       ],
       "theilSen": {
         "slope": -0.0218,
-        "intercept": 29511.53
+        "intercept": 29458.25
       },
       "ols": {
-        "slope": -0.0133,
-        "intercept": 28985.89
+        "slope": -0.0136,
+        "intercept": 28984.38
       },
       "parentKey": "LT|gas",
+      "bands": {
+        "great": -0.1417,
+        "good": -0.0709,
+        "fair": 0.0709,
+        "high": 0.1417
+      },
       "msrp": 47000
     },
     "2022|LTZ|gas": {
@@ -545,14 +719,20 @@
         93787
       ],
       "theilSen": {
-        "slope": -0.0929,
-        "intercept": 44176.87
+        "slope": -0.0934,
+        "intercept": 44395.6
       },
       "ols": {
         "slope": -0.0955,
-        "intercept": 44218.27
+        "intercept": 44430.82
       },
       "parentKey": "LTZ|gas",
+      "bands": {
+        "great": -0.1238,
+        "good": -0.0619,
+        "fair": 0.0619,
+        "high": 0.1238
+      },
       "msrp": 58300
     },
     "2022|LT Trail Boss|gas": {
@@ -566,33 +746,45 @@
       ],
       "theilSen": {
         "slope": 0.0354,
-        "intercept": 29323.37
+        "intercept": 29354.07
       },
       "ols": {
-        "slope": -0.0292,
-        "intercept": 33913.19
+        "slope": -0.0293,
+        "intercept": 33948.7
       },
       "parentKey": "LT Trail Boss|gas",
+      "bands": {
+        "great": -0.1571,
+        "good": -0.0785,
+        "fair": 0.0785,
+        "high": 0.1571
+      },
       "msrp": 52800
     },
     "2022|RST|gas": {
       "year": 2022,
       "trim": "RST",
       "powertrain": "gas",
-      "n": 14,
+      "n": 13,
       "mileageRange": [
-        32249,
+        43067,
         120546
       ],
       "theilSen": {
-        "slope": -0.1081,
-        "intercept": 42171.68
+        "slope": -0.1511,
+        "intercept": 46142.7
       },
       "ols": {
-        "slope": -0.119,
-        "intercept": 43826.93
+        "slope": -0.1593,
+        "intercept": 47516.35
       },
       "parentKey": "RST|gas",
+      "bands": {
+        "great": -0.1416,
+        "good": -0.0708,
+        "fair": 0.0708,
+        "high": 0.1416
+      },
       "msrp": 49600
     },
     "2022|High Country|gas": {
@@ -607,6 +799,12 @@
       "theilSen": null,
       "ols": null,
       "parentKey": "High Country|gas",
+      "bands": {
+        "great": -0.157,
+        "good": -0.0785,
+        "fair": 0.0785,
+        "high": 0.157
+      },
       "msrp": 60750
     },
     "2022|Work Truck|gas": {
@@ -619,14 +817,20 @@
         67026
       ],
       "theilSen": {
-        "slope": 0.8623,
-        "intercept": -31294.78
+        "slope": 0.8512,
+        "intercept": -30770.32
       },
       "ols": {
-        "slope": -0.0711,
-        "intercept": 28733.14
+        "slope": -0.0706,
+        "intercept": 28493.61
       },
       "parentKey": "Work Truck|gas",
+      "bands": {
+        "great": -0.1485,
+        "good": -0.0742,
+        "fair": 0.0742,
+        "high": 0.1485
+      },
       "msrp": 34800
     },
     "2022|ZR2|gas": {
@@ -647,6 +851,12 @@
         "intercept": 48722.07
       },
       "parentKey": "ZR2|gas",
+      "bands": {
+        "great": -0.1425,
+        "good": -0.0712,
+        "fair": 0.0712,
+        "high": 0.1425
+      },
       "msrp": 68400
     },
     "2023|LT|diesel": {
@@ -659,14 +869,20 @@
         80651
       ],
       "theilSen": {
-        "slope": -0.3709,
-        "intercept": 54425.05
+        "slope": -0.3688,
+        "intercept": 54272.19
       },
       "ols": {
-        "slope": -0.3443,
-        "intercept": 51332.41
+        "slope": -0.3425,
+        "intercept": 51207.21
       },
       "parentKey": "LT|diesel",
+      "bands": {
+        "great": -0.1499,
+        "good": -0.075,
+        "fair": 0.075,
+        "high": 0.1499
+      },
       "msrp": 50700
     },
     "2023|RST|diesel": {
@@ -679,14 +895,20 @@
         83820
       ],
       "theilSen": {
-        "slope": -0.0824,
-        "intercept": 43481.52
+        "slope": -0.0823,
+        "intercept": 43469.67
       },
       "ols": {
-        "slope": -0.1083,
-        "intercept": 45325.34
+        "slope": -0.1082,
+        "intercept": 45312.97
       },
       "parentKey": "RST|diesel",
+      "bands": {
+        "great": -0.1557,
+        "good": -0.0779,
+        "fair": 0.0779,
+        "high": 0.1557
+      },
       "msrp": 56600
     },
     "2023|LTZ|diesel": {
@@ -699,14 +921,20 @@
         91415
       ],
       "theilSen": {
-        "slope": -0.1346,
-        "intercept": 47229.11
+        "slope": -0.1345,
+        "intercept": 47222.31
       },
       "ols": {
         "slope": -0.1212,
-        "intercept": 46131.33
+        "intercept": 46124.69
       },
       "parentKey": "LTZ|diesel",
+      "bands": {
+        "great": -0.1333,
+        "good": -0.0667,
+        "fair": 0.0667,
+        "high": 0.1333
+      },
       "msrp": 60800
     },
     "2023|High Country|diesel": {
@@ -721,6 +949,12 @@
       "theilSen": null,
       "ols": null,
       "parentKey": "High Country|diesel",
+      "bands": {
+        "great": -0.135,
+        "good": -0.0675,
+        "fair": 0.0675,
+        "high": 0.135
+      },
       "msrp": 65600
     },
     "2023|LT Trail Boss|diesel": {
@@ -735,6 +969,12 @@
       "theilSen": null,
       "ols": null,
       "parentKey": "LT Trail Boss|diesel",
+      "bands": {
+        "great": -0.135,
+        "good": -0.0675,
+        "fair": 0.0675,
+        "high": 0.135
+      },
       "msrp": 58300
     },
     "2023|Custom|gas": {
@@ -747,34 +987,46 @@
         117039
       ],
       "theilSen": {
-        "slope": -0.0668,
-        "intercept": 32470.64
+        "slope": -0.0671,
+        "intercept": 32334.4
       },
       "ols": {
-        "slope": -0.072,
-        "intercept": 32795.5
+        "slope": -0.0723,
+        "intercept": 32665.55
       },
       "parentKey": "Custom|gas",
+      "bands": {
+        "great": -0.1381,
+        "good": -0.0691,
+        "fair": 0.0691,
+        "high": 0.1381
+      },
       "msrp": 45900
     },
     "2023|LT|gas": {
       "year": 2023,
       "trim": "LT",
       "powertrain": "gas",
-      "n": 14,
+      "n": 13,
       "mileageRange": [
-        16128,
+        23228,
         119765
       ],
       "theilSen": {
-        "slope": -0.0662,
-        "intercept": 37434.45
+        "slope": -0.0951,
+        "intercept": 38884.21
       },
       "ols": {
-        "slope": -0.0332,
-        "intercept": 36181.88
+        "slope": -0.0428,
+        "intercept": 36813.08
       },
       "parentKey": "LT|gas",
+      "bands": {
+        "great": -0.1224,
+        "good": -0.0612,
+        "fair": 0.0612,
+        "high": 0.1224
+      },
       "msrp": 52500
     },
     "2023|RST|gas": {
@@ -787,14 +1039,20 @@
         132863
       ],
       "theilSen": {
-        "slope": -0.132,
-        "intercept": 46533.0
+        "slope": -0.1334,
+        "intercept": 46600.3
       },
       "ols": {
-        "slope": -0.1145,
-        "intercept": 47413.02
+        "slope": -0.1144,
+        "intercept": 47383.58
       },
       "parentKey": "RST|gas",
+      "bands": {
+        "great": -0.1333,
+        "good": -0.0666,
+        "fair": 0.0666,
+        "high": 0.1333
+      },
       "msrp": 56600
     },
     "2023|LTZ|gas": {
@@ -807,14 +1065,20 @@
         87813
       ],
       "theilSen": {
-        "slope": -0.0328,
-        "intercept": 41052.66
+        "slope": -0.033,
+        "intercept": 41255.92
       },
       "ols": {
-        "slope": -0.0378,
-        "intercept": 41594.54
+        "slope": -0.0373,
+        "intercept": 41716.04
       },
       "parentKey": "LTZ|gas",
+      "bands": {
+        "great": -0.1436,
+        "good": -0.0718,
+        "fair": 0.0718,
+        "high": 0.1436
+      },
       "msrp": 60800
     },
     "2023|High Country|gas": {
@@ -829,6 +1093,12 @@
       "theilSen": null,
       "ols": null,
       "parentKey": "High Country|gas",
+      "bands": {
+        "great": -0.135,
+        "good": -0.0675,
+        "fair": 0.0675,
+        "high": 0.135
+      },
       "msrp": 65600
     },
     "2023|Work Truck|gas": {
@@ -843,6 +1113,12 @@
       "theilSen": null,
       "ols": null,
       "parentKey": "Work Truck|gas",
+      "bands": {
+        "great": -0.135,
+        "good": -0.0675,
+        "fair": 0.0675,
+        "high": 0.135
+      },
       "msrp": 36300
     },
     "2023|Custom Trail Boss|gas": {
@@ -857,6 +1133,12 @@
       "theilSen": null,
       "ols": null,
       "parentKey": "Custom Trail Boss|gas",
+      "bands": {
+        "great": -0.135,
+        "good": -0.0675,
+        "fair": 0.0675,
+        "high": 0.135
+      },
       "msrp": 52100
     },
     "2023|LT Trail Boss|gas": {
@@ -869,14 +1151,20 @@
         104045
       ],
       "theilSen": {
-        "slope": -0.2109,
-        "intercept": 54638.08
+        "slope": -0.2124,
+        "intercept": 54735.71
       },
       "ols": {
-        "slope": -0.2101,
-        "intercept": 55530.77
+        "slope": -0.211,
+        "intercept": 55560.71
       },
       "parentKey": "LT Trail Boss|gas",
+      "bands": {
+        "great": -0.1291,
+        "good": -0.0646,
+        "fair": 0.0646,
+        "high": 0.1291
+      },
       "msrp": 58300
     },
     "2023|ZR2|gas": {
@@ -891,6 +1179,12 @@
       "theilSen": null,
       "ols": null,
       "parentKey": "ZR2|gas",
+      "bands": {
+        "great": -0.1316,
+        "good": -0.0658,
+        "fair": 0.0658,
+        "high": 0.1316
+      },
       "msrp": 71500
     },
     "2024|LT|diesel": {
@@ -905,6 +1199,12 @@
       "theilSen": null,
       "ols": null,
       "parentKey": "LT|diesel",
+      "bands": {
+        "great": -0.1368,
+        "good": -0.0684,
+        "fair": 0.0684,
+        "high": 0.1368
+      },
       "msrp": 50400
     },
     "2024|RST|diesel": {
@@ -918,13 +1218,19 @@
       ],
       "theilSen": {
         "slope": -0.1032,
-        "intercept": 42301.33
+        "intercept": 42289.79
       },
       "ols": {
         "slope": -0.0961,
-        "intercept": 42401.87
+        "intercept": 42390.31
       },
       "parentKey": "RST|diesel",
+      "bands": {
+        "great": -0.125,
+        "good": -0.0625,
+        "fair": 0.0625,
+        "high": 0.125
+      },
       "msrp": 54700
     },
     "2024|LTZ|diesel": {
@@ -939,6 +1245,12 @@
       "theilSen": null,
       "ols": null,
       "parentKey": "LTZ|diesel",
+      "bands": {
+        "great": -0.1368,
+        "good": -0.0684,
+        "fair": 0.0684,
+        "high": 0.1368
+      },
       "msrp": 60800
     },
     "2024|High Country|diesel": {
@@ -953,6 +1265,12 @@
       "theilSen": null,
       "ols": null,
       "parentKey": "High Country|diesel",
+      "bands": {
+        "great": -0.1321,
+        "good": -0.0661,
+        "fair": 0.0661,
+        "high": 0.1321
+      },
       "msrp": 66200
     },
     "2024|LT Trail Boss|diesel": {
@@ -967,6 +1285,12 @@
       "theilSen": null,
       "ols": null,
       "parentKey": "LT Trail Boss|diesel",
+      "bands": {
+        "great": -0.135,
+        "good": -0.0675,
+        "fair": 0.0675,
+        "high": 0.135
+      },
       "msrp": 58000
     },
     "2024|ZR2|diesel": {
@@ -987,6 +1311,12 @@
         "intercept": 56582.36
       },
       "parentKey": "ZR2|diesel",
+      "bands": {
+        "great": -0.135,
+        "good": -0.0675,
+        "fair": 0.0675,
+        "high": 0.135
+      },
       "msrp": 69900
     },
     "2024|Custom|gas": {
@@ -999,34 +1329,46 @@
         116920
       ],
       "theilSen": {
-        "slope": -0.0614,
-        "intercept": 35218.24
+        "slope": -0.0605,
+        "intercept": 35016.03
       },
       "ols": {
-        "slope": -0.0745,
-        "intercept": 35925.25
+        "slope": -0.0738,
+        "intercept": 35745.29
       },
       "parentKey": "Custom|gas",
+      "bands": {
+        "great": -0.1315,
+        "good": -0.0657,
+        "fair": 0.0657,
+        "high": 0.1315
+      },
       "msrp": 45900
     },
     "2024|LT|gas": {
       "year": 2024,
       "trim": "LT",
       "powertrain": "gas",
-      "n": 14,
+      "n": 13,
       "mileageRange": [
         18229,
         126062
       ],
       "theilSen": {
-        "slope": -0.0623,
-        "intercept": 37635.92
+        "slope": -0.0558,
+        "intercept": 37785.72
       },
       "ols": {
-        "slope": -0.0753,
-        "intercept": 37998.33
+        "slope": -0.077,
+        "intercept": 38314.82
       },
       "parentKey": "LT|gas",
+      "bands": {
+        "great": -0.1184,
+        "good": -0.0592,
+        "fair": 0.0592,
+        "high": 0.1184
+      },
       "msrp": 52500
     },
     "2024|RST|gas": {
@@ -1039,14 +1381,20 @@
         135640
       ],
       "theilSen": {
-        "slope": -0.2038,
-        "intercept": 47631.66
+        "slope": -0.2007,
+        "intercept": 47530.55
       },
       "ols": {
-        "slope": -0.127,
-        "intercept": 45845.53
+        "slope": -0.1264,
+        "intercept": 45771.66
       },
       "parentKey": "RST|gas",
+      "bands": {
+        "great": -0.115,
+        "good": -0.0575,
+        "fair": 0.0575,
+        "high": 0.115
+      },
       "msrp": 54700
     },
     "2024|High Country|gas": {
@@ -1059,14 +1407,20 @@
         28506
       ],
       "theilSen": {
-        "slope": 0.0608,
-        "intercept": 50250.6
+        "slope": 0.1364,
+        "intercept": 48409.54
       },
       "ols": {
-        "slope": 0.1945,
-        "intercept": 46960.74
+        "slope": 0.2163,
+        "intercept": 46524.41
       },
       "parentKey": "High Country|gas",
+      "bands": {
+        "great": -0.1187,
+        "good": -0.0593,
+        "fair": 0.0593,
+        "high": 0.1187
+      },
       "msrp": 64450
     },
     "2024|LTZ|gas": {
@@ -1079,14 +1433,20 @@
         74664
       ],
       "theilSen": {
-        "slope": -0.1274,
-        "intercept": 47653.51
+        "slope": -0.1293,
+        "intercept": 47983.39
       },
       "ols": {
-        "slope": -0.1318,
-        "intercept": 48298.54
+        "slope": -0.1338,
+        "intercept": 48643.22
       },
       "parentKey": "LTZ|gas",
+      "bands": {
+        "great": -0.1339,
+        "good": -0.067,
+        "fair": 0.067,
+        "high": 0.1339
+      },
       "msrp": 57200
     },
     "2024|Custom Trail Boss|gas": {
@@ -1099,14 +1459,20 @@
         58408
       ],
       "theilSen": {
-        "slope": -0.1176,
-        "intercept": 45017.79
+        "slope": -0.1174,
+        "intercept": 44984.75
       },
       "ols": {
-        "slope": -0.0997,
-        "intercept": 43981.93
+        "slope": -0.0994,
+        "intercept": 43944.01
       },
       "parentKey": "Custom Trail Boss|gas",
+      "bands": {
+        "great": -0.1192,
+        "good": -0.0596,
+        "fair": 0.0596,
+        "high": 0.1192
+      },
       "msrp": 51800
     },
     "2024|LT Trail Boss|gas": {
@@ -1119,65 +1485,71 @@
         69512
       ],
       "theilSen": {
-        "slope": -0.0331,
-        "intercept": 44691.84
+        "slope": -0.0119,
+        "intercept": 43422.9
       },
       "ols": {
-        "slope": -0.0269,
-        "intercept": 44370.14
+        "slope": -0.025,
+        "intercept": 44243.3
       },
       "parentKey": "LT Trail Boss|gas",
+      "bands": {
+        "great": -0.1301,
+        "good": -0.0651,
+        "fair": 0.0651,
+        "high": 0.1301
+      },
       "msrp": 58000
     }
   },
   "parents": {
     "RST|diesel": {
-      "slope": -0.1855,
-      "intercept": 46351.83
+      "slope": -0.1854,
+      "intercept": 46339.19
     },
     "LTZ|diesel": {
-      "slope": -0.1717,
-      "intercept": 47539.45
+      "slope": -0.172,
+      "intercept": 47541.35
     },
     "High Country|diesel": {
       "slope": -0.2012,
       "intercept": 55735.45
     },
     "Custom|gas": {
-      "slope": -0.1174,
-      "intercept": 35582.86
+      "slope": -0.1182,
+      "intercept": 35663.36
     },
     "LT|gas": {
-      "slope": -0.1367,
-      "intercept": 39318.12
+      "slope": -0.1396,
+      "intercept": 39499.33
     },
     "RST|gas": {
-      "slope": -0.1466,
-      "intercept": 45584.55
-    },
-    "LTZ|gas": {
-      "slope": -0.1203,
-      "intercept": 45157.83
+      "slope": -0.1502,
+      "intercept": 45740.57
     },
     "Custom Trail Boss|gas": {
-      "slope": -0.1557,
-      "intercept": 43225.29
+      "slope": -0.157,
+      "intercept": 43174.81
     },
     "Work Truck|gas": {
-      "slope": -0.1162,
-      "intercept": 31453.81
+      "slope": -0.117,
+      "intercept": 31566.92
     },
     "LT Trail Boss|gas": {
-      "slope": -0.1962,
-      "intercept": 52083.19
+      "slope": -0.1964,
+      "intercept": 52034.43
+    },
+    "LTZ|gas": {
+      "slope": -0.1012,
+      "intercept": 44664.12
     },
     "High Country|gas": {
-      "slope": -0.2394,
-      "intercept": 56005.83
+      "slope": -0.2387,
+      "intercept": 56127.83
     },
     "LT|diesel": {
-      "slope": -0.2462,
-      "intercept": 45763.01
+      "slope": -0.247,
+      "intercept": 45780.97
     },
     "LT Trail Boss|diesel": {
       "slope": -0.3642,
@@ -1198,23 +1570,23 @@
         "year": 2020,
         "age": 6,
         "medianMileage": 89348,
-        "marketValue": 26798,
+        "marketValue": 29055,
         "msrp": 43150,
-        "retained": 0.621
+        "retained": 0.673
       },
       {
         "year": 2021,
         "age": 5,
         "medianMileage": 75247,
-        "marketValue": 28897,
+        "marketValue": 28916,
         "msrp": 45700,
-        "retained": 0.632
+        "retained": 0.633
       },
       {
         "year": 2022,
         "age": 4,
         "medianMileage": 79158,
-        "marketValue": 33562,
+        "marketValue": 33554,
         "msrp": 53900,
         "retained": 0.623
       },
@@ -1222,7 +1594,7 @@
         "year": 2023,
         "age": 3,
         "medianMileage": 45252,
-        "marketValue": 40582,
+        "marketValue": 40571,
         "msrp": 56600,
         "retained": 0.717
       },
@@ -1230,9 +1602,9 @@
         "year": 2024,
         "age": 2,
         "medianMileage": 47097,
-        "marketValue": 37393,
+        "marketValue": 37382,
         "msrp": 54700,
-        "retained": 0.684
+        "retained": 0.683
       }
     ],
     "LTZ|diesel": [
@@ -1240,15 +1612,15 @@
         "year": 2020,
         "age": 6,
         "medianMileage": 91737,
-        "marketValue": 30448,
+        "marketValue": 30563,
         "msrp": 49000,
-        "retained": 0.621
+        "retained": 0.624
       },
       {
         "year": 2021,
         "age": 5,
         "medianMileage": 113383,
-        "marketValue": 27107,
+        "marketValue": 27104,
         "msrp": 53000,
         "retained": 0.511
       },
@@ -1256,7 +1628,7 @@
         "year": 2022,
         "age": 4,
         "medianMileage": 70497,
-        "marketValue": 35921,
+        "marketValue": 35916,
         "msrp": 58300,
         "retained": 0.616
       },
@@ -1264,15 +1636,15 @@
         "year": 2023,
         "age": 3,
         "medianMileage": 46415,
-        "marketValue": 41193,
+        "marketValue": 41186,
         "msrp": 60800,
-        "retained": 0.678
+        "retained": 0.677
       },
       {
         "year": 2024,
         "age": 2,
         "medianMileage": 57855,
-        "marketValue": 38904,
+        "marketValue": 38898,
         "msrp": 60800,
         "retained": 0.64
       }
@@ -1282,7 +1654,7 @@
         "year": 2020,
         "age": 6,
         "medianMileage": 143341,
-        "marketValue": 28527,
+        "marketValue": 28505,
         "msrp": 56500,
         "retained": 0.505
       },
@@ -1290,25 +1662,25 @@
         "year": 2021,
         "age": 5,
         "medianMileage": 152533,
-        "marketValue": 27506,
+        "marketValue": 27406,
         "msrp": 57700,
-        "retained": 0.477
+        "retained": 0.475
       },
       {
         "year": 2022,
         "age": 4,
         "medianMileage": 63171,
-        "marketValue": 42473,
+        "marketValue": 42608,
         "msrp": 63300,
-        "retained": 0.671
+        "retained": 0.673
       },
       {
         "year": 2023,
         "age": 3,
         "medianMileage": 73399,
-        "marketValue": 42012,
+        "marketValue": 42060,
         "msrp": 65600,
-        "retained": 0.64
+        "retained": 0.641
       },
       {
         "year": 2024,
@@ -1323,8 +1695,8 @@
       {
         "year": 2020,
         "age": 6,
-        "medianMileage": 95776,
-        "marketValue": 23610,
+        "medianMileage": 98032,
+        "marketValue": 23612,
         "msrp": 37300,
         "retained": 0.633
       },
@@ -1332,31 +1704,31 @@
         "year": 2021,
         "age": 5,
         "medianMileage": 85004,
-        "marketValue": 24280,
+        "marketValue": 24515,
         "msrp": 38900,
-        "retained": 0.624
+        "retained": 0.63
       },
       {
         "year": 2022,
         "age": 4,
-        "medianMileage": 73874,
-        "marketValue": 26944,
+        "medianMileage": 74225,
+        "marketValue": 26787,
         "msrp": 43900,
-        "retained": 0.614
+        "retained": 0.61
       },
       {
         "year": 2023,
         "age": 3,
         "medianMileage": 64065,
-        "marketValue": 28192,
+        "marketValue": 28092,
         "msrp": 45900,
-        "retained": 0.614
+        "retained": 0.612
       },
       {
         "year": 2024,
         "age": 2,
         "medianMileage": 29595,
-        "marketValue": 33402,
+        "marketValue": 33435,
         "msrp": 45900,
         "retained": 0.728
       }
@@ -1366,15 +1738,15 @@
         "year": 2020,
         "age": 6,
         "medianMileage": 126149,
-        "marketValue": 21014,
+        "marketValue": 20958,
         "msrp": 39900,
-        "retained": 0.527
+        "retained": 0.525
       },
       {
         "year": 2021,
         "age": 5,
         "medianMileage": 79074,
-        "marketValue": 25829,
+        "marketValue": 25800,
         "msrp": 44500,
         "retained": 0.58
       },
@@ -1382,25 +1754,25 @@
         "year": 2022,
         "age": 4,
         "medianMileage": 79263,
-        "marketValue": 27783,
+        "marketValue": 27728,
         "msrp": 47000,
-        "retained": 0.591
+        "retained": 0.59
       },
       {
         "year": 2023,
         "age": 3,
-        "medianMileage": 34860,
-        "marketValue": 35126,
+        "medianMileage": 36425,
+        "marketValue": 35567,
         "msrp": 52500,
-        "retained": 0.669
+        "retained": 0.677
       },
       {
         "year": 2024,
         "age": 2,
-        "medianMileage": 34225,
-        "marketValue": 35502,
+        "medianMileage": 32755,
+        "marketValue": 36095,
         "msrp": 52500,
-        "retained": 0.676
+        "retained": 0.688
       }
     ],
     "RST|gas": [
@@ -1408,83 +1780,41 @@
         "year": 2020,
         "age": 6,
         "medianMileage": 103375,
-        "marketValue": 29803,
+        "marketValue": 30290,
         "msrp": 44800,
-        "retained": 0.665
+        "retained": 0.676
       },
       {
         "year": 2021,
         "age": 5,
         "medianMileage": 89077,
-        "marketValue": 30774,
+        "marketValue": 30758,
         "msrp": 47500,
         "retained": 0.648
       },
       {
         "year": 2022,
         "age": 4,
-        "medianMileage": 73093,
-        "marketValue": 34272,
+        "medianMileage": 75018,
+        "marketValue": 34810,
         "msrp": 49600,
-        "retained": 0.691
+        "retained": 0.702
       },
       {
         "year": 2023,
         "age": 3,
         "medianMileage": 50962,
-        "marketValue": 39806,
+        "marketValue": 40040,
         "msrp": 56600,
-        "retained": 0.703
+        "retained": 0.707
       },
       {
         "year": 2024,
         "age": 2,
         "medianMileage": 32721,
-        "marketValue": 40962,
+        "marketValue": 41071,
         "msrp": 54700,
-        "retained": 0.749
-      }
-    ],
-    "LTZ|gas": [
-      {
-        "year": 2020,
-        "age": 6,
-        "medianMileage": 91915,
-        "marketValue": 33046,
-        "msrp": 49000,
-        "retained": 0.674
-      },
-      {
-        "year": 2021,
-        "age": 5,
-        "medianMileage": 87568,
-        "marketValue": 32372,
-        "msrp": 53000,
-        "retained": 0.611
-      },
-      {
-        "year": 2022,
-        "age": 4,
-        "medianMileage": 90671,
-        "marketValue": 35355,
-        "msrp": 58300,
-        "retained": 0.606
-      },
-      {
-        "year": 2023,
-        "age": 3,
-        "medianMileage": 28277,
-        "marketValue": 40802,
-        "msrp": 60800,
-        "retained": 0.671
-      },
-      {
-        "year": 2024,
-        "age": 2,
-        "medianMileage": 33005,
-        "marketValue": 43607,
-        "msrp": 57200,
-        "retained": 0.762
+        "retained": 0.751
       }
     ],
     "Custom Trail Boss|gas": [
@@ -1492,33 +1822,33 @@
         "year": 2020,
         "age": 6,
         "medianMileage": 80576,
-        "marketValue": 28684,
+        "marketValue": 28923,
         "msrp": 42200,
-        "retained": 0.68
+        "retained": 0.685
       },
       {
         "year": 2021,
         "age": 5,
         "medianMileage": 67597,
-        "marketValue": 31773,
+        "marketValue": 31582,
         "msrp": 44100,
-        "retained": 0.72
+        "retained": 0.716
       },
       {
         "year": 2023,
         "age": 3,
         "medianMileage": 54105,
-        "marketValue": 35636,
+        "marketValue": 35727,
         "msrp": 52100,
-        "retained": 0.684
+        "retained": 0.686
       },
       {
         "year": 2024,
         "age": 2,
         "medianMileage": 28499,
-        "marketValue": 41908,
+        "marketValue": 41874,
         "msrp": 51800,
-        "retained": 0.809
+        "retained": 0.808
       }
     ],
     "Work Truck|gas": [
@@ -1526,31 +1856,31 @@
         "year": 2020,
         "age": 6,
         "medianMileage": 98692,
-        "marketValue": 16554,
+        "marketValue": 16564,
         "msrp": 34600,
-        "retained": 0.478
+        "retained": 0.479
       },
       {
         "year": 2021,
         "age": 5,
         "medianMileage": 89497,
-        "marketValue": 21240,
+        "marketValue": 21350,
         "msrp": 34850,
-        "retained": 0.609
+        "retained": 0.613
       },
       {
         "year": 2022,
         "age": 4,
         "medianMileage": 63240,
-        "marketValue": 24673,
+        "marketValue": 24418,
         "msrp": 34800,
-        "retained": 0.709
+        "retained": 0.702
       },
       {
         "year": 2023,
         "age": 3,
         "medianMileage": 75550,
-        "marketValue": 23072,
+        "marketValue": 23094,
         "msrp": 36300,
         "retained": 0.636
       }
@@ -1560,7 +1890,7 @@
         "year": 2020,
         "age": 6,
         "medianMileage": 105755,
-        "marketValue": 28249,
+        "marketValue": 28278,
         "msrp": 48800,
         "retained": 0.579
       },
@@ -1568,15 +1898,15 @@
         "year": 2021,
         "age": 5,
         "medianMileage": 86176,
-        "marketValue": 34076,
+        "marketValue": 35417,
         "msrp": 51500,
-        "retained": 0.662
+        "retained": 0.688
       },
       {
         "year": 2022,
         "age": 4,
         "medianMileage": 107756,
-        "marketValue": 27923,
+        "marketValue": 27952,
         "msrp": 52800,
         "retained": 0.529
       },
@@ -1584,17 +1914,59 @@
         "year": 2023,
         "age": 3,
         "medianMileage": 71203,
-        "marketValue": 39781,
+        "marketValue": 39646,
         "msrp": 58300,
-        "retained": 0.682
+        "retained": 0.68
       },
       {
         "year": 2024,
         "age": 2,
         "medianMileage": 60852,
-        "marketValue": 42312,
+        "marketValue": 42246,
         "msrp": 58000,
-        "retained": 0.73
+        "retained": 0.728
+      }
+    ],
+    "LTZ|gas": [
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 90907,
+        "marketValue": 35916,
+        "msrp": 49000,
+        "retained": 0.733
+      },
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 87568,
+        "marketValue": 32532,
+        "msrp": 53000,
+        "retained": 0.614
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 90671,
+        "marketValue": 35592,
+        "msrp": 58300,
+        "retained": 0.61
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 28277,
+        "marketValue": 40895,
+        "msrp": 60800,
+        "retained": 0.673
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 33005,
+        "marketValue": 44341,
+        "msrp": 57200,
+        "retained": 0.775
       }
     ],
     "High Country|gas": [
@@ -1602,41 +1974,41 @@
         "year": 2020,
         "age": 6,
         "medianMileage": 110884,
-        "marketValue": 32667,
+        "marketValue": 32742,
         "msrp": 56500,
-        "retained": 0.578
+        "retained": 0.58
       },
       {
         "year": 2021,
         "age": 5,
         "medianMileage": 68636,
-        "marketValue": 36816,
+        "marketValue": 36729,
         "msrp": 57700,
-        "retained": 0.638
+        "retained": 0.637
       },
       {
         "year": 2022,
         "age": 4,
         "medianMileage": 98264,
-        "marketValue": 31422,
+        "marketValue": 31347,
         "msrp": 60750,
-        "retained": 0.517
+        "retained": 0.516
       },
       {
         "year": 2023,
         "age": 3,
         "medianMileage": 27616,
-        "marketValue": 48792,
+        "marketValue": 48999,
         "msrp": 65600,
-        "retained": 0.744
+        "retained": 0.747
       },
       {
         "year": 2024,
         "age": 2,
         "medianMileage": 25063,
-        "marketValue": 52183,
+        "marketValue": 52237,
         "msrp": 64450,
-        "retained": 0.81
+        "retained": 0.811
       }
     ],
     "LT|diesel": [
@@ -1644,15 +2016,15 @@
         "year": 2021,
         "age": 5,
         "medianMileage": 63894,
-        "marketValue": 31336,
+        "marketValue": 31473,
         "msrp": 46300,
-        "retained": 0.677
+        "retained": 0.68
       },
       {
         "year": 2022,
         "age": 4,
         "medianMileage": 48089,
-        "marketValue": 33922,
+        "marketValue": 33904,
         "msrp": 47550,
         "retained": 0.713
       },
@@ -1660,7 +2032,7 @@
         "year": 2023,
         "age": 3,
         "medianMileage": 63696,
-        "marketValue": 28689,
+        "marketValue": 28713,
         "msrp": 50700,
         "retained": 0.566
       },
@@ -1668,9 +2040,9 @@
         "year": 2024,
         "age": 2,
         "medianMileage": 71884,
-        "marketValue": 34192,
+        "marketValue": 44253,
         "msrp": 50400,
-        "retained": 0.678
+        "retained": 0.878
       }
     ],
     "LT Trail Boss|diesel": [
@@ -1678,25 +2050,25 @@
         "year": 2022,
         "age": 4,
         "medianMileage": 41000,
-        "marketValue": 40089,
+        "marketValue": 40273,
         "msrp": 55600,
-        "retained": 0.721
+        "retained": 0.724
       },
       {
         "year": 2023,
         "age": 3,
         "medianMileage": 54487,
-        "marketValue": 39826,
+        "marketValue": 39927,
         "msrp": 58300,
-        "retained": 0.683
+        "retained": 0.685
       },
       {
         "year": 2024,
         "age": 2,
         "medianMileage": 37998,
-        "marketValue": 41348,
+        "marketValue": 41449,
         "msrp": 58000,
-        "retained": 0.713
+        "retained": 0.715
       }
     ],
     "ZR2|gas": [
@@ -1704,17 +2076,17 @@
         "year": 2022,
         "age": 4,
         "medianMileage": 45084,
-        "marketValue": 45217,
+        "marketValue": 45447,
         "msrp": 68400,
-        "retained": 0.661
+        "retained": 0.664
       },
       {
         "year": 2023,
         "age": 3,
         "medianMileage": 30747,
-        "marketValue": 52051,
+        "marketValue": 49045,
         "msrp": 71500,
-        "retained": 0.728
+        "retained": 0.686
       }
     ],
     "ZR2|diesel": [
@@ -1722,9 +2094,9 @@
         "year": 2024,
         "age": 2,
         "medianMileage": 48639,
-        "marketValue": 46344,
+        "marketValue": 44754,
         "msrp": 69900,
-        "retained": 0.663
+        "retained": 0.64
       }
     ]
   }

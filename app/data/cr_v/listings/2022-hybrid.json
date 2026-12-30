@@ -66,14 +66,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20758,
-      "expected": 20966,
+      "marketValue": 20764,
+      "expected": 20972,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -2464,
-      "dealPct": -0.1175,
+      "dealDelta": -2470,
+      "dealPct": -0.1178,
       "rating": "great",
+      "usualMiss": 0.0365,
       "dealScore": 1.0,
       "basis": "msrp_curve",
       "cohortN": 1,
@@ -85,6 +86,20 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "vccarsg.com",
+      "feed": {
+        "mileage": 121613,
+        "price": 18502
+      },
+      "page": {
+        "mileage": 121613,
+        "trim": "EX",
+        "powertrain": "hybrid"
+      }
     }
   },
   {
@@ -154,15 +169,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 31562,
-      "expected": 28879,
+      "marketValue": 31670,
+      "expected": 28978,
       "adjustments": {
         "accidents": -0.07,
         "owners": -0.015
       },
-      "dealDelta": -580,
-      "dealPct": -0.0201,
+      "dealDelta": -679,
+      "dealPct": -0.0234,
       "rating": "fair",
+      "usualMiss": 0.0365,
       "dealScore": 1.0,
       "basis": "msrp_curve",
       "cohortN": 1,
@@ -174,6 +190,15 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "edvoyles.com",
+      "feed": {
+        "mileage": 48415,
+        "price": 28299
+      }
     }
   }
 ]

@@ -66,14 +66,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 17825,
-      "expected": 18635,
+      "marketValue": 17907,
+      "expected": 18732,
       "adjustments": {
-        "config": 0.0454
+        "config": 0.046
       },
-      "dealDelta": -636,
-      "dealPct": -0.0341,
+      "dealDelta": -733,
+      "dealPct": -0.0391,
       "rating": "fair",
+      "usualMiss": 0.0548,
       "dealScore": 1.0,
       "basis": "msrp_curve",
       "cohortN": 1,
@@ -85,6 +86,15 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "page-gone",
+      "host": "atlbestautos.com",
+      "feed": {
+        "mileage": 151250,
+        "price": 17999
+      }
     }
   },
   {
@@ -154,14 +164,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26513,
+      "marketValue": 26508,
       "expected": 26909,
       "adjustments": {
-        "config": 0.0149
+        "config": 0.0151
       },
       "dealDelta": 169,
       "dealPct": 0.0063,
       "rating": "fair",
+      "usualMiss": 0.0505,
       "dealScore": 1.0,
       "basis": "pooled",
       "cohortN": 2,
@@ -173,6 +184,15 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "not-this-car",
+      "host": "edvoyleschryslerjeep.net",
+      "feed": {
+        "mileage": 129917,
+        "price": 27078
+      }
     }
   },
   {
@@ -199,7 +219,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Patriot Blue Pearl Coat",
     "interiorColor": "Black premium leather",
@@ -242,15 +262,17 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33663,
-      "expected": 33140,
+      "marketValue": 33656,
+      "expected": 33482,
       "adjustments": {
-        "config": 0.0149,
-        "owners": -0.03
+        "config": 0.0151,
+        "owners": -0.03,
+        "cpo": 0.01
       },
-      "dealDelta": 856,
-      "dealPct": 0.0258,
+      "dealDelta": 514,
+      "dealPct": 0.0154,
       "rating": "fair",
+      "usualMiss": 0.0505,
       "dealScore": 0.5,
       "basis": "pooled",
       "cohortN": 2,
@@ -262,7 +284,24 @@
         "negotiability": "medium"
       },
       "trust": "verified"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "sonicvipservices.com",
+      "feed": {
+        "mileage": 59043,
+        "price": 33996
+      },
+      "page": {
+        "mileage": 59043,
+        "price": 33996,
+        "trim": "Limited",
+        "color": "Blue",
+        "cpo": "dealer"
+      }
+    },
+    "cpoSite": "dealer"
   },
   {
     "id": "api-1c6srflmxln302443",
@@ -331,14 +370,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25893,
-      "expected": 24081,
+      "marketValue": 26026,
+      "expected": 24204,
       "adjustments": {
         "accidents": -0.07
       },
-      "dealDelta": 2857,
-      "dealPct": 0.1187,
+      "dealDelta": 2734,
+      "dealPct": 0.113,
       "rating": "overpriced",
+      "usualMiss": 0.0548,
       "dealScore": 1.0,
       "basis": "msrp_curve",
       "cohortN": 1,
@@ -350,6 +390,15 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "drivecityautos.com",
+      "feed": {
+        "mileage": 113050,
+        "price": 26938
+      }
     }
   }
 ]

@@ -167,15 +167,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25184,
-      "expected": 23673,
+      "marketValue": 25166,
+      "expected": 23656,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 1855,
-      "dealPct": 0.0784,
+      "dealDelta": 1872,
+      "dealPct": 0.0791,
       "rating": "high",
+      "usualMiss": 0.0556,
       "dealScore": 0.333,
       "basis": "cohort",
       "cohortN": 21,
@@ -597,6 +598,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carvana.com",
+      "feed": {
+        "mileage": 27291,
+        "price": 33990
+      }
     }
   },
   {
@@ -707,7 +717,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "unknown",
+    "cpo": "manufacturer",
     "cpoFeed": true,
     "exteriorColor": "Black",
     "interiorColor": "Black",
@@ -772,7 +782,28 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-01"
+    "searchedAt": "2026-12-01",
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantatoyota.com",
+      "feed": {
+        "mileage": 72187,
+        "price": 22500
+      },
+      "page": {
+        "mileage": 72187,
+        "price": 23594,
+        "trim": "LE",
+        "color": "Midnight Black Metallic",
+        "cpo": "manufacturer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Wireless Charging"
+    ],
+    "cpoSite": "manufacturer"
   },
   {
     "id": "api-4t1daack0su076469",
@@ -1070,7 +1101,16 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-01"
+    "searchedAt": "2026-12-01",
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "worldtoyota.com",
+      "feed": {
+        "mileage": 74195,
+        "price": 25897
+      }
+    }
   },
   {
     "id": "api-4t1daack0su093269",
@@ -1307,15 +1347,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27288,
-      "expected": 25651,
+      "marketValue": 27273,
+      "expected": 25636,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 2243,
-      "dealPct": 0.0874,
+      "dealDelta": 2258,
+      "dealPct": 0.0881,
       "rating": "high",
+      "usualMiss": 0.0556,
       "dealScore": 0.19,
       "basis": "cohort",
       "cohortN": 21,
@@ -1562,7 +1603,7 @@
     "distanceMi": 15,
     "state": "GA",
     "city": "Union City",
-    "cpo": "none",
+    "cpo": "manufacturer",
     "cpoFeed": false,
     "exteriorColor": "Wind Chill Pearl",
     "interiorColor": "Cockpit Red",
@@ -1606,7 +1647,32 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "valdostatoyota.com",
+      "feed": {
+        "mileage": 20442,
+        "price": 35892
+      },
+      "page": {
+        "mileage": 20442,
+        "price": 35892,
+        "trim": "XSE",
+        "color": "Wind Chill Pearl",
+        "cpo": "manufacturer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Heated Steering Wheel",
+      "Leather Seats",
+      "Moonroof",
+      "Navigation",
+      "Panoramic Roof"
+    ],
+    "cpoSite": "manufacturer"
   },
   {
     "id": "api-4t1daack0su185658",
@@ -1691,15 +1757,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30061,
-      "expected": 31263,
+      "marketValue": 30043,
+      "expected": 31245,
       "adjustments": {
         "oneOwner": 0.01,
         "cpo": 0.03
       },
-      "dealDelta": -1494,
-      "dealPct": -0.0478,
+      "dealDelta": -1476,
+      "dealPct": -0.0472,
       "rating": "fair",
+      "usualMiss": 0.0505,
       "dealScore": 0.852,
       "basis": "cohort",
       "cohortN": 27,
@@ -1810,14 +1877,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30083,
-      "expected": 30384,
+      "marketValue": 30066,
+      "expected": 30366,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 1593,
-      "dealPct": 0.0524,
+      "dealDelta": 1611,
+      "dealPct": 0.053,
       "rating": "high",
+      "usualMiss": 0.0505,
       "dealScore": 0.296,
       "basis": "cohort",
       "cohortN": 27,
@@ -1951,14 +2019,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29076,
-      "expected": 29366,
+      "marketValue": 29059,
+      "expected": 29349,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 2828,
-      "dealPct": 0.0963,
+      "dealDelta": 2845,
+      "dealPct": 0.0969,
       "rating": "high",
+      "usualMiss": 0.0505,
       "dealScore": 0.148,
       "basis": "cohort",
       "cohortN": 27,
@@ -2715,15 +2784,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24261,
-      "expected": 22805,
+      "marketValue": 24242,
+      "expected": 22788,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 94,
-      "dealPct": 0.0041,
+      "dealDelta": 111,
+      "dealPct": 0.0049,
       "rating": "fair",
+      "usualMiss": 0.0556,
       "dealScore": 0.762,
       "basis": "cohort",
       "cohortN": 21,
@@ -3107,16 +3177,17 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25178,
-      "expected": 23919,
+      "marketValue": 25160,
+      "expected": 23902,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 1581,
-      "dealPct": 0.0661,
+      "dealDelta": 1598,
+      "dealPct": 0.0669,
       "rating": "high",
+      "usualMiss": 0.0556,
       "dealScore": 0.381,
       "basis": "cohort",
       "cohortN": 21,
@@ -3265,19 +3336,8 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24191,
-      "expected": 24433,
-      "adjustments": {
-        "oneOwner": 0.01
-      },
-      "dealDelta": -2161,
-      "dealPct": -0.0885,
-      "rating": "good",
-      "dealScore": 0.963,
-      "basis": "cohort",
+      "basis": "mileage-range",
       "cohortN": 27,
-      "confidence": 1.0,
-      "ratingConfident": true,
       "signals": {
         "listedDays": 35,
         "cohortMedianDaysListed": 24,
@@ -3322,6 +3382,23 @@
         "mileage": null,
         "price": null
       }
+    ],
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "vccarsg.com",
+      "feed": {
+        "mileage": 102818,
+        "price": 22272
+      },
+      "page": {
+        "mileage": 102818,
+        "trim": "SE",
+        "powertrain": "hybrid"
+      }
+    },
+    "options": [
+      "Heated Steering Wheel"
     ]
   },
   {
@@ -3624,7 +3701,7 @@
     "distanceMi": 13,
     "state": "GA",
     "city": "Lithia Springs",
-    "cpo": "unknown",
+    "cpo": "dealer",
     "cpoFeed": true,
     "exteriorColor": "Midnight Black Metallic",
     "interiorColor": "Black",
@@ -3685,7 +3762,31 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-08"
+    "searchedAt": "2026-12-08",
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "autonationhondathorntonroad.com",
+      "feed": {
+        "mileage": 89562,
+        "price": 22185
+      },
+      "page": {
+        "mileage": 89562,
+        "price": 22185,
+        "trim": "LE",
+        "color": "Midnight Black",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Blind Spot Monitor",
+      "Heated Seats",
+      "Power Driver Seat",
+      "Wireless Charging"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-4t1daack0su536584",
@@ -3767,6 +3868,7 @@
       "dealDelta": -1323,
       "dealPct": -0.0385,
       "rating": "fair",
+      "usualMiss": 0.0559,
       "dealScore": 0.857,
       "basis": "cohort",
       "cohortN": 7,
@@ -3810,7 +3912,16 @@
       "Moonroof",
       "Navigation",
       "Panoramic Roof"
-    ]
+    ],
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "not-this-car",
+      "host": "mariettatoyota.com",
+      "feed": {
+        "mileage": 44955,
+        "price": 33070
+      }
+    }
   },
   {
     "id": "api-4t1daack0su544877",
@@ -3903,15 +4014,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29866,
-      "expected": 27328,
+      "marketValue": 29849,
+      "expected": 27312,
       "adjustments": {
         "accidents": -0.07,
         "owners": -0.015
       },
-      "dealDelta": 167,
-      "dealPct": 0.0061,
+      "dealDelta": 183,
+      "dealPct": 0.0067,
       "rating": "fair",
+      "usualMiss": 0.0505,
       "dealScore": 0.519,
       "basis": "cohort",
       "cohortN": 27,
@@ -3944,7 +4056,16 @@
         "price": null
       }
     ],
-    "urlOrigin": "search"
+    "urlOrigin": "search",
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "jimellismazdamarietta.com",
+      "feed": {
+        "mileage": 20842,
+        "price": 27495
+      }
+    }
   },
   {
     "id": "api-4t1daack0su546189",
@@ -4109,15 +4230,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27972,
-      "expected": 26294,
+      "marketValue": 27956,
+      "expected": 26278,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 410,
-      "dealPct": 0.0156,
+      "dealDelta": 426,
+      "dealPct": 0.0162,
       "rating": "fair",
+      "usualMiss": 0.0505,
       "dealScore": 0.444,
       "basis": "cohort",
       "cohortN": 27,
@@ -4349,15 +4471,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26837,
-      "expected": 25227,
+      "marketValue": 26821,
+      "expected": 25212,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 10227,
-      "dealPct": 0.4054,
+      "dealDelta": 10242,
+      "dealPct": 0.4062,
       "rating": "overpriced",
+      "usualMiss": 0.0556,
       "dealScore": 0.0,
       "basis": "cohort",
       "cohortN": 21,
@@ -4663,14 +4786,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29202,
-      "expected": 29494,
+      "marketValue": 29191,
+      "expected": 29483,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 3703,
-      "dealPct": 0.1256,
-      "rating": "overpriced",
+      "dealDelta": 3714,
+      "dealPct": 0.126,
+      "rating": "high",
+      "usualMiss": 0.0676,
       "dealScore": 0.25,
       "basis": "pooled",
       "cohortN": 4,
@@ -4723,7 +4847,16 @@
     "urlOrigin": "search",
     "stock": "SR0010",
     "trimSearch": "XLE",
-    "powertrainSearch": "hybrid"
+    "powertrainSearch": "hybrid",
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "landmarkdodgechryslerjeep.net",
+      "feed": {
+        "mileage": 49563,
+        "price": 33197
+      }
+    }
   },
   {
     "id": "api-4t1daack0su573537",
@@ -4749,7 +4882,7 @@
     "distanceMi": 16,
     "state": "GA",
     "city": "Marietta",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Black",
     "interiorColor": "Unspecified",
@@ -4824,7 +4957,30 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "grandinfiniti.com",
+      "feed": {
+        "mileage": 40112,
+        "price": 27500
+      },
+      "page": {
+        "mileage": 40112,
+        "price": 28798,
+        "trim": "SE",
+        "color": "Midnight Black Metallic",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "Moonroof",
+      "Power Driver Seat"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-4t1daack0su579998",
@@ -4894,6 +5050,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carvana.com",
+      "feed": {
+        "mileage": 38899,
+        "price": 27990
+      }
     }
   },
   {
@@ -5556,12 +5721,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29685,
-      "expected": 29685,
+      "marketValue": 29668,
+      "expected": 29668,
       "adjustments": {},
-      "dealDelta": 313,
-      "dealPct": 0.0105,
+      "dealDelta": 330,
+      "dealPct": 0.0111,
       "rating": "fair",
+      "usualMiss": 0.0505,
       "dealScore": 0.444,
       "basis": "cohort",
       "cohortN": 27,
@@ -5670,12 +5836,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27697,
-      "expected": 27697,
+      "marketValue": 27682,
+      "expected": 27682,
       "adjustments": {},
-      "dealDelta": 2301,
-      "dealPct": 0.0831,
+      "dealDelta": 2316,
+      "dealPct": 0.0837,
       "rating": "high",
+      "usualMiss": 0.0556,
       "dealScore": 0.19,
       "basis": "cohort",
       "cohortN": 21,
@@ -6052,6 +6219,7 @@
       "dealDelta": -1143,
       "dealPct": -0.0316,
       "rating": "fair",
+      "usualMiss": 0.0559,
       "dealScore": 0.714,
       "basis": "cohort",
       "cohortN": 7,
@@ -6178,6 +6346,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "autonation.com",
+      "feed": {
+        "mileage": 21276,
+        "price": 36189
+      }
     }
   },
   {
@@ -6256,14 +6433,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23488,
-      "expected": 23723,
+      "marketValue": 23468,
+      "expected": 23703,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1224,
-      "dealPct": -0.0516,
-      "rating": "good",
+      "dealDelta": -1204,
+      "dealPct": -0.0508,
+      "rating": "fair",
+      "usualMiss": 0.0556,
       "dealScore": 0.952,
       "basis": "cohort",
       "cohortN": 21,
@@ -6408,15 +6586,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28390,
-      "expected": 28674,
+      "marketValue": 28373,
+      "expected": 28657,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1881,
-      "dealPct": -0.0656,
+      "dealDelta": -1864,
+      "dealPct": -0.0651,
       "rating": "good",
-      "dealScore": 0.926,
+      "usualMiss": 0.0505,
+      "dealScore": 0.889,
       "basis": "cohort",
       "cohortN": 27,
       "confidence": 1.0,
@@ -6472,7 +6651,26 @@
       }
     ],
     "urlOrigin": "search",
-    "trimSearch": "SE"
+    "trimSearch": "SE",
+    "options": [
+      "Adaptive Cruise",
+      "Blind Spot Monitor"
+    ],
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "grandmotorcars.com",
+      "feed": {
+        "mileage": 42170,
+        "price": 26793
+      },
+      "page": {
+        "mileage": 42170,
+        "price": 26093,
+        "trim": "SE",
+        "color": "White"
+      }
+    }
   },
   {
     "id": "api-4t1daack1su005149",
@@ -6817,15 +7015,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24349,
-      "expected": 22888,
+      "marketValue": 24331,
+      "expected": 22871,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 2109,
-      "dealPct": 0.0921,
+      "dealDelta": 2126,
+      "dealPct": 0.093,
       "rating": "high",
+      "usualMiss": 0.0556,
       "dealScore": 0.238,
       "basis": "cohort",
       "cohortN": 21,
@@ -6858,7 +7057,16 @@
         "price": null
       }
     ],
-    "urlOrigin": "search"
+    "urlOrigin": "search",
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "worldtoyota.com",
+      "feed": {
+        "mileage": 58558,
+        "price": 24997
+      }
+    }
   },
   {
     "id": "api-4t1daack1su020234",
@@ -6946,6 +7154,7 @@
       "dealDelta": 0,
       "dealPct": 0.0,
       "rating": "fair",
+      "usualMiss": 0.0559,
       "dealScore": 0.571,
       "basis": "cohort",
       "cohortN": 7,
@@ -7250,14 +7459,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29454,
-      "expected": 29749,
+      "marketValue": 29437,
+      "expected": 29731,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1750,
-      "dealPct": -0.0588,
+      "dealDelta": -1732,
+      "dealPct": -0.0583,
       "rating": "good",
+      "usualMiss": 0.0505,
       "dealScore": 0.852,
       "basis": "cohort",
       "cohortN": 27,
@@ -7562,7 +7772,16 @@
         "mileage": null,
         "price": null
       }
-    ]
+    ],
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carvana.com",
+      "feed": {
+        "mileage": 44148,
+        "price": 31590
+      }
+    }
   },
   {
     "id": "api-4t1daack1su059020",
@@ -7676,7 +7895,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "unknown",
+    "cpo": "manufacturer",
     "cpoFeed": true,
     "exteriorColor": "Black",
     "interiorColor": "Black",
@@ -7741,7 +7960,28 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-21"
+    "searchedAt": "2026-12-21",
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantatoyota.com",
+      "feed": {
+        "mileage": 53506,
+        "price": 23700
+      },
+      "page": {
+        "mileage": 53506,
+        "price": 24794,
+        "trim": "LE",
+        "color": "Midnight Black Metallic",
+        "cpo": "manufacturer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Wireless Charging"
+    ],
+    "cpoSite": "manufacturer"
   },
   {
     "id": "api-4t1daack1su071250",
@@ -8125,14 +8365,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27616,
-      "expected": 27892,
+      "marketValue": 27600,
+      "expected": 27876,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 1725,
-      "dealPct": 0.0618,
+      "dealDelta": 1741,
+      "dealPct": 0.0624,
       "rating": "high",
+      "usualMiss": 0.0505,
       "dealScore": 0.296,
       "basis": "cohort",
       "cohortN": 27,
@@ -8514,7 +8755,16 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-21"
+    "searchedAt": "2026-12-21",
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "jimellishyundai.com",
+      "feed": {
+        "mileage": 27592,
+        "price": 28724
+      }
+    }
   },
   {
     "id": "api-4t1daack1su134315",
@@ -8540,7 +8790,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "unknown",
+    "cpo": "manufacturer",
     "cpoFeed": true,
     "exteriorColor": "Underground",
     "interiorColor": "Black",
@@ -8589,7 +8839,28 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-21"
+    "searchedAt": "2026-12-21",
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantatoyota.com",
+      "feed": {
+        "mileage": 53459,
+        "price": 25000
+      },
+      "page": {
+        "mileage": 53459,
+        "price": 26094,
+        "trim": "LE",
+        "color": "Underground",
+        "cpo": "manufacturer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Wireless Charging"
+    ],
+    "cpoSite": "manufacturer"
   },
   {
     "id": "api-4t1daack1su134928",
@@ -8676,7 +8947,16 @@
     "valuation": {
       "basis": "not-ready"
     },
-    "searchedAt": "2026-12-21"
+    "searchedAt": "2026-12-21",
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "worldtoyota.com",
+      "feed": {
+        "mileage": 57609,
+        "price": 25097
+      }
+    }
   },
   {
     "id": "api-4t1daack1su135951",
@@ -8846,6 +9126,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "group1auto.com",
+      "feed": {
+        "mileage": 32682,
+        "price": 28193
+      }
     }
   },
   {
@@ -9183,16 +9472,17 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27124,
-      "expected": 25768,
+      "marketValue": 27108,
+      "expected": 25753,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01,
         "cpo": 0.01
       },
-      "dealDelta": 230,
-      "dealPct": 0.0089,
+      "dealDelta": 245,
+      "dealPct": 0.0095,
       "rating": "fair",
+      "usualMiss": 0.0556,
       "dealScore": 0.714,
       "basis": "cohort",
       "cohortN": 21,
@@ -9795,15 +10085,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30447,
-      "expected": 30751,
+      "marketValue": 30429,
+      "expected": 30733,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 20,
-      "dealPct": 0.0006,
+      "dealDelta": 38,
+      "dealPct": 0.0012,
       "rating": "fair",
-      "dealScore": 0.556,
+      "usualMiss": 0.0505,
+      "dealScore": 0.519,
       "basis": "cohort",
       "cohortN": 27,
       "confidence": 1.0,
@@ -10131,6 +10422,7 @@
       "dealDelta": 652,
       "dealPct": 0.018,
       "rating": "fair",
+      "usualMiss": 0.0559,
       "dealScore": 0.286,
       "basis": "cohort",
       "cohortN": 7,
@@ -10361,14 +10653,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30422,
-      "expected": 30726,
+      "marketValue": 30404,
+      "expected": 30708,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -1228,
-      "dealPct": -0.04,
+      "dealDelta": -1210,
+      "dealPct": -0.0394,
       "rating": "fair",
+      "usualMiss": 0.0505,
       "dealScore": 0.815,
       "basis": "cohort",
       "cohortN": 27,
@@ -10717,7 +11010,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "unknown",
+    "cpo": "manufacturer",
     "cpoFeed": true,
     "exteriorColor": "Midnight Black Metallic",
     "interiorColor": "Black",
@@ -10765,7 +11058,28 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantatoyota.com",
+      "feed": {
+        "mileage": 56643,
+        "price": 25000
+      },
+      "page": {
+        "mileage": 56643,
+        "price": 26094,
+        "trim": "LE",
+        "color": "Midnight Black Metallic",
+        "cpo": "manufacturer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Wireless Charging"
+    ],
+    "cpoSite": "manufacturer"
   },
   {
     "id": "api-4t1daack1su525867",
@@ -10939,14 +11253,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27003,
-      "expected": 27273,
+      "marketValue": 26988,
+      "expected": 27258,
       "adjustments": {
         "cpo": 0.01
       },
-      "dealDelta": -199,
-      "dealPct": -0.0073,
+      "dealDelta": -184,
+      "dealPct": -0.0067,
       "rating": "fair",
+      "usualMiss": 0.0505,
       "dealScore": 0.593,
       "basis": "cohort",
       "cohortN": 27,
@@ -11132,12 +11447,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28915,
-      "expected": 28915,
+      "marketValue": 28899,
+      "expected": 28899,
       "adjustments": {},
-      "dealDelta": 1062,
-      "dealPct": 0.0367,
+      "dealDelta": 1078,
+      "dealPct": 0.0373,
       "rating": "fair",
+      "usualMiss": 0.0505,
       "dealScore": 0.333,
       "basis": "cohort",
       "cohortN": 27,
@@ -11272,15 +11588,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27437,
-      "expected": 25791,
+      "marketValue": 27422,
+      "expected": 25776,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 9783,
-      "dealPct": 0.3793,
+      "dealDelta": 9798,
+      "dealPct": 0.3801,
       "rating": "overpriced",
+      "usualMiss": 0.0505,
       "dealScore": 0.0,
       "basis": "cohort",
       "cohortN": 27,
@@ -11399,15 +11716,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24946,
-      "expected": 25195,
+      "marketValue": 24928,
+      "expected": 25177,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 596,
-      "dealPct": 0.0237,
+      "dealDelta": 614,
+      "dealPct": 0.0244,
       "rating": "fair",
-      "dealScore": 0.667,
+      "usualMiss": 0.0556,
+      "dealScore": 0.619,
       "basis": "cohort",
       "cohortN": 21,
       "confidence": 1.0,
@@ -11950,7 +12268,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "unknown",
+    "cpo": "manufacturer",
     "cpoFeed": true,
     "exteriorColor": "Black",
     "interiorColor": "Black",
@@ -12014,7 +12332,29 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantatoyota.com",
+      "feed": {
+        "mileage": 56986,
+        "price": 24700
+      },
+      "page": {
+        "mileage": 56986,
+        "price": 25794,
+        "trim": "SE",
+        "color": "Midnight Black Metallic",
+        "cpo": "manufacturer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Power Driver Seat",
+      "Wireless Charging"
+    ],
+    "cpoSite": "manufacturer"
   },
   {
     "id": "api-4t1daack1su590525",
@@ -12183,6 +12523,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "evmitsubishi.com",
+      "feed": {
+        "mileage": 87920,
+        "price": 24093
+      }
     }
   },
   {
@@ -12340,15 +12689,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 23659,
-      "expected": 22240,
+      "marketValue": 23640,
+      "expected": 22221,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 3547,
-      "dealPct": 0.1595,
+      "dealDelta": 3566,
+      "dealPct": 0.1605,
       "rating": "overpriced",
+      "usualMiss": 0.0556,
       "dealScore": 0.048,
       "basis": "cohort",
       "cohortN": 21,
@@ -12772,19 +13122,8 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29368,
-      "expected": 29661,
-      "adjustments": {
-        "cpo": 0.01
-      },
-      "dealDelta": 2413,
-      "dealPct": 0.0813,
-      "rating": "high",
-      "dealScore": 0.143,
-      "basis": "cohort",
+      "basis": "mileage-range",
       "cohortN": 7,
-      "confidence": 0.792,
-      "ratingConfident": true,
       "signals": {
         "listedDays": 53,
         "cohortMedianDaysListed": 35,
@@ -13064,6 +13403,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carvana.com",
+      "feed": {
+        "mileage": 8535,
+        "price": 36990
+      }
     }
   },
   {
@@ -13619,13 +13967,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24156,
-      "expected": 24156,
+      "marketValue": 24137,
+      "expected": 24137,
       "adjustments": {},
-      "dealDelta": 2794,
-      "dealPct": 0.1157,
+      "dealDelta": 2813,
+      "dealPct": 0.1165,
       "rating": "overpriced",
-      "dealScore": 0.143,
+      "usualMiss": 0.0556,
+      "dealScore": 0.095,
       "basis": "cohort",
       "cohortN": 21,
       "confidence": 1.0,
@@ -13770,14 +14119,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27572,
-      "expected": 27848,
+      "marketValue": 27557,
+      "expected": 27832,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 1843,
-      "dealPct": 0.0662,
+      "dealDelta": 1859,
+      "dealPct": 0.0668,
       "rating": "high",
+      "usualMiss": 0.0556,
       "dealScore": 0.333,
       "basis": "cohort",
       "cohortN": 21,
@@ -14023,7 +14373,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "unknown",
+    "cpo": "manufacturer",
     "cpoFeed": true,
     "exteriorColor": "White",
     "interiorColor": "Black",
@@ -14083,7 +14433,29 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantatoyota.com",
+      "feed": {
+        "mileage": 51102,
+        "price": 26200
+      },
+      "page": {
+        "mileage": 51102,
+        "price": 27294,
+        "trim": "SE",
+        "color": "Ice Cap",
+        "cpo": "manufacturer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Power Driver Seat",
+      "Wireless Charging"
+    ],
+    "cpoSite": "manufacturer"
   },
   {
     "id": "api-4t1daack2su060385",
@@ -14109,7 +14481,7 @@
     "distanceMi": 13,
     "state": "GA",
     "city": "Morrow",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Red",
     "interiorColor": "Gray",
@@ -14153,7 +14525,26 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "enterprisecarsales.com",
+      "feed": {
+        "mileage": 49870,
+        "price": 24898
+      },
+      "page": {
+        "mileage": 49870,
+        "trim": "LE",
+        "color": "Red",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Blind Spot Monitor"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-4t1daack2su061553",
@@ -14549,7 +14940,7 @@
     "distanceMi": 13,
     "state": "GA",
     "city": "Lithia Springs",
-    "cpo": "unknown",
+    "cpo": "dealer",
     "cpoFeed": true,
     "exteriorColor": "Midnight Black Metallic",
     "interiorColor": "Black cloth",
@@ -14609,7 +15000,31 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "autonationhondathorntonroad.com",
+      "feed": {
+        "mileage": 27248,
+        "price": 26441
+      },
+      "page": {
+        "mileage": 27248,
+        "price": 26441,
+        "trim": "LE",
+        "color": "Midnight Black",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Blind Spot Monitor",
+      "Heated Seats",
+      "Power Driver Seat",
+      "Wireless Charging"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-4t1daack2su083438",
@@ -14854,15 +15269,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26894,
-      "expected": 25280,
+      "marketValue": 26878,
+      "expected": 25265,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 3364,
-      "dealPct": 0.1331,
+      "dealDelta": 3379,
+      "dealPct": 0.1337,
       "rating": "overpriced",
+      "usualMiss": 0.0556,
       "dealScore": 0.095,
       "basis": "cohort",
       "cohortN": 21,
@@ -15503,14 +15919,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29482,
-      "expected": 29039,
+      "marketValue": 29464,
+      "expected": 29022,
       "adjustments": {
         "owners": -0.015
       },
-      "dealDelta": 3652,
-      "dealPct": 0.1257,
+      "dealDelta": 3669,
+      "dealPct": 0.1264,
       "rating": "overpriced",
+      "usualMiss": 0.0505,
       "dealScore": 0.148,
       "basis": "cohort",
       "cohortN": 27,
@@ -15729,14 +16146,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30335,
-      "expected": 30638,
+      "marketValue": 30317,
+      "expected": 30620,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 561,
-      "dealPct": 0.0183,
+      "dealDelta": 579,
+      "dealPct": 0.0189,
       "rating": "fair",
+      "usualMiss": 0.0505,
       "dealScore": 0.407,
       "basis": "cohort",
       "cohortN": 27,
@@ -16053,7 +16471,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Kennesaw",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Red",
     "interiorColor": "Unspecified",
@@ -16117,7 +16535,27 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "grandinfiniti.com",
+      "feed": {
+        "mileage": 47365,
+        "price": 25900
+      },
+      "page": {
+        "mileage": 47365,
+        "price": 25400,
+        "trim": "SE",
+        "color": "Red",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Power Driver Seat"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-4t1daack2su129222",
@@ -16303,15 +16741,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26617,
-      "expected": 25020,
+      "marketValue": 26601,
+      "expected": 25005,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 869,
-      "dealPct": 0.0347,
+      "dealDelta": 884,
+      "dealPct": 0.0354,
       "rating": "fair",
+      "usualMiss": 0.0556,
       "dealScore": 0.619,
       "basis": "cohort",
       "cohortN": 21,
@@ -16611,6 +17050,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carmax.com",
+      "feed": {
+        "mileage": 48619,
+        "price": 23998
+      }
     }
   },
   {
@@ -16928,15 +17376,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28343,
-      "expected": 26643,
+      "marketValue": 28329,
+      "expected": 26629,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 1405,
-      "dealPct": 0.0527,
-      "rating": "high",
+      "dealDelta": 1419,
+      "dealPct": 0.0533,
+      "rating": "fair",
+      "usualMiss": 0.0556,
       "dealScore": 0.429,
       "basis": "cohort",
       "cohortN": 21,
@@ -17226,14 +17675,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29972,
-      "expected": 30272,
+      "marketValue": 29954,
+      "expected": 30254,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 2297,
-      "dealPct": 0.0759,
+      "dealDelta": 2315,
+      "dealPct": 0.0765,
       "rating": "high",
+      "usualMiss": 0.0505,
       "dealScore": 0.185,
       "basis": "cohort",
       "cohortN": 27,
@@ -17573,14 +18023,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25854,
-      "expected": 26112,
+      "marketValue": 25845,
+      "expected": 26103,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -3715,
-      "dealPct": -0.1423,
+      "dealDelta": -3706,
+      "dealPct": -0.142,
       "rating": "great",
+      "usualMiss": 0.0676,
       "dealScore": 0.75,
       "basis": "pooled",
       "cohortN": 4,
@@ -17734,15 +18185,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24023,
-      "expected": 22582,
+      "marketValue": 24004,
+      "expected": 22564,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 810,
-      "dealPct": 0.0359,
+      "dealDelta": 828,
+      "dealPct": 0.0367,
       "rating": "fair",
+      "usualMiss": 0.0556,
       "dealScore": 0.619,
       "basis": "cohort",
       "cohortN": 21,
@@ -18143,15 +18595,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27292,
-      "expected": 25655,
+      "marketValue": 27276,
+      "expected": 25640,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 797,
-      "dealPct": 0.0311,
+      "dealDelta": 812,
+      "dealPct": 0.0317,
       "rating": "fair",
+      "usualMiss": 0.0505,
       "dealScore": 0.37,
       "basis": "cohort",
       "cohortN": 27,
@@ -18549,6 +19002,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "hyundailumberton.com",
+      "feed": {
+        "mileage": 60068,
+        "price": 23664
+      }
     }
   },
   {
@@ -18619,6 +19081,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "not-this-car",
+      "host": "mariettatoyota.com",
+      "feed": {
+        "mileage": 29654,
+        "price": 29588
+      }
     }
   },
   {
@@ -18849,14 +19320,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 25521,
-      "expected": 25776,
+      "marketValue": 25503,
+      "expected": 25758,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 2915,
-      "dealPct": 0.1131,
+      "dealDelta": 2933,
+      "dealPct": 0.1138,
       "rating": "overpriced",
+      "usualMiss": 0.0556,
       "dealScore": 0.095,
       "basis": "cohort",
       "cohortN": 21,
@@ -19553,14 +20025,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30548,
-      "expected": 30853,
+      "marketValue": 30536,
+      "expected": 30841,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": -57,
-      "dealPct": -0.0019,
+      "dealDelta": -45,
+      "dealPct": -0.0015,
       "rating": "fair",
+      "usualMiss": 0.0676,
       "dealScore": 0.5,
       "basis": "pooled",
       "cohortN": 4,
@@ -19617,7 +20090,16 @@
     ],
     "stock": "SU606103",
     "trimSearch": "XLE",
-    "powertrainSearch": "hybrid"
+    "powertrainSearch": "hybrid",
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "not-this-car",
+      "host": "magnetismmotors.com",
+      "feed": {
+        "mileage": 38718,
+        "price": 30796
+      }
+    }
   },
   {
     "id": "api-4t1daack2su608806",
@@ -20367,15 +20849,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26302,
-      "expected": 24724,
+      "marketValue": 26285,
+      "expected": 24708,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": -734,
-      "dealPct": -0.0297,
+      "dealDelta": -718,
+      "dealPct": -0.0291,
       "rating": "fair",
+      "usualMiss": 0.0556,
       "dealScore": 0.905,
       "basis": "cohort",
       "cohortN": 21,
@@ -20596,6 +21079,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "group1auto.com",
+      "feed": {
+        "mileage": 59054,
+        "price": 27461
+      }
     }
   },
   {
@@ -21006,6 +21498,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "jimellistoyota.com",
+      "feed": {
+        "mileage": 49426,
+        "price": 26528
+      }
     }
   },
   {
@@ -21442,7 +21943,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "White",
     "interiorColor": "Black",
@@ -21486,7 +21987,32 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "sonicvipservices.com",
+      "feed": {
+        "mileage": 47161,
+        "price": 23396
+      },
+      "page": {
+        "mileage": 47199,
+        "price": 23496,
+        "trim": "LE",
+        "color": "White",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Blind Spot Monitor",
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "Power Driver Seat",
+      "Wireless Charging"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-4t1daack3su047256",
@@ -21807,13 +22333,14 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28358,
-      "expected": 28358,
+      "marketValue": 28342,
+      "expected": 28342,
       "adjustments": {},
-      "dealDelta": 853,
-      "dealPct": 0.0301,
+      "dealDelta": 869,
+      "dealPct": 0.0307,
       "rating": "fair",
-      "dealScore": 0.37,
+      "usualMiss": 0.0505,
+      "dealScore": 0.333,
       "basis": "cohort",
       "cohortN": 27,
       "confidence": 1.0,
@@ -22111,15 +22638,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26186,
-      "expected": 24615,
+      "marketValue": 26170,
+      "expected": 24599,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 1779,
-      "dealPct": 0.0723,
+      "dealDelta": 1795,
+      "dealPct": 0.073,
       "rating": "high",
+      "usualMiss": 0.0556,
       "dealScore": 0.333,
       "basis": "cohort",
       "cohortN": 21,
@@ -22200,7 +22728,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Black",
     "interiorColor": "Black",
@@ -22268,7 +22796,36 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "rickcasekiaduluth.com",
+      "feed": {
+        "mileage": 33079,
+        "price": 34173
+      },
+      "page": {
+        "mileage": 33079,
+        "price": 34173,
+        "trim": "XSE",
+        "color": "Midnight Black Metallic",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Blind Spot Monitor",
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "Leather Seats",
+      "Moonroof",
+      "Panoramic Roof",
+      "Power Driver Seat",
+      "Ventilated Seats",
+      "Wireless Charging"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-4t1daack3su079463",
@@ -22434,14 +22991,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29072,
-      "expected": 29363,
+      "marketValue": 29055,
+      "expected": 29346,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 8211,
-      "dealPct": 0.2796,
+      "dealDelta": 8228,
+      "dealPct": 0.2804,
       "rating": "overpriced",
+      "usualMiss": 0.0505,
       "dealScore": 0.037,
       "basis": "cohort",
       "cohortN": 27,
@@ -22951,6 +23509,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "robots-disallow",
+      "host": "greenwayhondaofflorenceal.cms.dealer.com",
+      "feed": {
+        "mileage": 68043,
+        "price": 24392
+      }
     }
   },
   {
@@ -23275,6 +23842,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "edvoyles.com",
+      "feed": {
+        "mileage": 49958,
+        "price": 28408
+      }
     }
   },
   {
@@ -23351,6 +23927,7 @@
       "dealDelta": 1688,
       "dealPct": 0.0492,
       "rating": "fair",
+      "usualMiss": 0.0559,
       "dealScore": 0.143,
       "basis": "cohort",
       "cohortN": 7,
@@ -23542,6 +24119,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "almkiaperry.com",
+      "feed": {
+        "mileage": 52857,
+        "price": 27664
+      }
     }
   },
   {
@@ -23684,14 +24270,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27390,
-      "expected": 27664,
+      "marketValue": 27375,
+      "expected": 27648,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 334,
-      "dealPct": 0.0121,
+      "dealDelta": 350,
+      "dealPct": 0.0127,
       "rating": "fair",
+      "usualMiss": 0.0505,
       "dealScore": 0.444,
       "basis": "cohort",
       "cohortN": 27,
@@ -24261,14 +24848,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 30575,
-      "expected": 30881,
+      "marketValue": 30557,
+      "expected": 30862,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 564,
-      "dealPct": 0.0183,
+      "dealDelta": 583,
+      "dealPct": 0.0189,
       "rating": "fair",
+      "usualMiss": 0.0505,
       "dealScore": 0.407,
       "basis": "cohort",
       "cohortN": 27,
@@ -24639,6 +25227,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "group1toyotastonemountain.com",
+      "feed": {
+        "mileage": 10739,
+        "price": 28297
+      }
     }
   },
   {
@@ -25040,12 +25637,13 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 24299,
-      "expected": 24299,
+      "marketValue": 24281,
+      "expected": 24281,
       "adjustments": {},
-      "dealDelta": 2699,
-      "dealPct": 0.1111,
+      "dealDelta": 2717,
+      "dealPct": 0.1119,
       "rating": "overpriced",
+      "usualMiss": 0.0556,
       "dealScore": 0.143,
       "basis": "cohort",
       "cohortN": 21,
@@ -25194,7 +25792,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "unknown",
+    "cpo": "manufacturer",
     "cpoFeed": true,
     "exteriorColor": "Celestial Silver Metallic",
     "interiorColor": "Black",
@@ -25250,7 +25848,28 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantatoyota.com",
+      "feed": {
+        "mileage": 68690,
+        "price": 23800
+      },
+      "page": {
+        "mileage": 68690,
+        "price": 24894,
+        "trim": "LE",
+        "color": "Celestial Silver Metallic",
+        "cpo": "manufacturer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Wireless Charging"
+    ],
+    "cpoSite": "manufacturer"
   },
   {
     "id": "api-4t1daack3su527751",
@@ -25669,7 +26288,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "unknown",
+    "cpo": "manufacturer",
     "cpoFeed": true,
     "exteriorColor": "Underground",
     "interiorColor": "Boulder",
@@ -25713,7 +26332,29 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantatoyota.com",
+      "feed": {
+        "mileage": 63436,
+        "price": 26100
+      },
+      "page": {
+        "mileage": 63436,
+        "price": 27194,
+        "trim": "SE",
+        "color": "Underground",
+        "cpo": "manufacturer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Power Driver Seat",
+      "Wireless Charging"
+    ],
+    "cpoSite": "manufacturer"
   },
   {
     "id": "api-4t1daack3su556148",
@@ -25739,7 +26380,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "unknown",
+    "cpo": "manufacturer",
     "cpoFeed": true,
     "exteriorColor": "Blue",
     "interiorColor": "Black",
@@ -25795,7 +26436,29 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantatoyota.com",
+      "feed": {
+        "mileage": 57962,
+        "price": 26200
+      },
+      "page": {
+        "mileage": 57962,
+        "price": 27294,
+        "trim": "SE",
+        "color": "Ocean Gem",
+        "cpo": "manufacturer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Power Driver Seat",
+      "Wireless Charging"
+    ],
+    "cpoSite": "manufacturer"
   },
   {
     "id": "api-4t1daack3su556697",
@@ -26119,15 +26782,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27920,
-      "expected": 26245,
+      "marketValue": 27904,
+      "expected": 26230,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 2626,
-      "dealPct": 0.1,
-      "rating": "overpriced",
+      "dealDelta": 2641,
+      "dealPct": 0.1007,
+      "rating": "high",
+      "usualMiss": 0.0505,
       "dealScore": 0.185,
       "basis": "cohort",
       "cohortN": 27,
@@ -26264,6 +26928,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "mallofgamini.com",
+      "feed": {
+        "mileage": 39880,
+        "price": 29224
+      }
     }
   },
   {
@@ -26338,14 +27011,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29072,
-      "expected": 29363,
+      "marketValue": 29055,
+      "expected": 29346,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 9311,
-      "dealPct": 0.3171,
+      "dealDelta": 9328,
+      "dealPct": 0.3179,
       "rating": "overpriced",
+      "usualMiss": 0.0505,
       "dealScore": 0.0,
       "basis": "cohort",
       "cohortN": 27,
@@ -26473,6 +27147,7 @@
       "dealDelta": 6434,
       "dealPct": 0.1766,
       "rating": "overpriced",
+      "usualMiss": 0.0559,
       "dealScore": 0.0,
       "basis": "cohort",
       "cohortN": 7,
@@ -26844,14 +27519,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 33428,
-      "expected": 33762,
+      "marketValue": 33415,
+      "expected": 33749,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 403,
-      "dealPct": 0.0119,
+      "dealDelta": 416,
+      "dealPct": 0.0123,
       "rating": "fair",
+      "usualMiss": 0.0676,
       "dealScore": 0.25,
       "basis": "pooled",
       "cohortN": 4,
@@ -27146,6 +27822,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carvana.com",
+      "feed": {
+        "mileage": 15297,
+        "price": 29990
+      }
     }
   },
   {
@@ -27480,6 +28165,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "hyundailumberton.com",
+      "feed": {
+        "mileage": 58660,
+        "price": 24164
+      }
     }
   },
   {
@@ -27722,15 +28416,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28436,
-      "expected": 26730,
+      "marketValue": 28420,
+      "expected": 26715,
       "adjustments": {
         "accidents": -0.07,
         "oneOwner": 0.01
       },
-      "dealDelta": 2957,
-      "dealPct": 0.1106,
+      "dealDelta": 2972,
+      "dealPct": 0.1113,
       "rating": "overpriced",
+      "usualMiss": 0.0505,
       "dealScore": 0.148,
       "basis": "cohort",
       "cohortN": 27,
@@ -27883,14 +28578,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 29104,
-      "expected": 29395,
+      "marketValue": 29087,
+      "expected": 29378,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 6979,
-      "dealPct": 0.2374,
+      "dealDelta": 6996,
+      "dealPct": 0.2381,
       "rating": "overpriced",
+      "usualMiss": 0.0505,
       "dealScore": 0.111,
       "basis": "cohort",
       "cohortN": 27,
@@ -28405,6 +29101,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carvana.com",
+      "feed": {
+        "mileage": 33566,
+        "price": 25990
+      }
     }
   },
   {
@@ -29731,7 +30436,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "unknown",
+    "cpo": "manufacturer",
     "cpoFeed": true,
     "exteriorColor": "White",
     "interiorColor": "Black",
@@ -29791,7 +30496,29 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantatoyota.com",
+      "feed": {
+        "mileage": 58407,
+        "price": 26200
+      },
+      "page": {
+        "mileage": 58407,
+        "price": 27294,
+        "trim": "SE",
+        "color": "Ice Cap",
+        "cpo": "manufacturer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Power Driver Seat",
+      "Wireless Charging"
+    ],
+    "cpoSite": "manufacturer"
   },
   {
     "id": "api-4t1daack4su142635",
@@ -30065,7 +30792,7 @@
     "distanceMi": 16,
     "state": "GA",
     "city": "Marietta",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Silver",
     "interiorColor": "Black",
@@ -30109,7 +30836,27 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "enterprisecarsales.com",
+      "feed": {
+        "mileage": 54224,
+        "price": 24398
+      },
+      "page": {
+        "mileage": 54224,
+        "price": 23999,
+        "trim": "LE",
+        "color": "Silver",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Blind Spot Monitor"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-4t1daack4su157605",
@@ -30967,7 +31714,7 @@
     "distanceMi": 16,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Gray",
     "interiorColor": "Black",
@@ -31015,7 +31762,27 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "enterprisecarsales.com",
+      "feed": {
+        "mileage": 61729,
+        "price": 25898
+      },
+      "page": {
+        "mileage": 61729,
+        "price": 25499,
+        "trim": "SE",
+        "color": "Gray",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Blind Spot Monitor"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-4t1daack4su509923",
@@ -31413,6 +32180,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "hyundailumberton.com",
+      "feed": {
+        "mileage": 54929,
+        "price": 23664
+      }
     }
   },
   {
@@ -32263,6 +33039,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carvana.com",
+      "feed": {
+        "mileage": 16290,
+        "price": 29590
+      }
     }
   },
   {
@@ -32668,7 +33453,7 @@
     "distanceMi": 15,
     "state": "GA",
     "city": "Marietta",
-    "cpo": "none",
+    "cpo": "manufacturer",
     "cpoFeed": false,
     "exteriorColor": "Midnight Black Metallic",
     "interiorColor": "Boulder",
@@ -32712,7 +33497,28 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "mariettatoyota.com",
+      "feed": {
+        "mileage": 32261,
+        "price": 27775
+      },
+      "page": {
+        "mileage": 32261,
+        "price": 27775,
+        "trim": "LE",
+        "color": "Midnight Black Metallic",
+        "cpo": "manufacturer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Blind Spot Monitor"
+    ],
+    "cpoSite": "manufacturer"
   },
   {
     "id": "api-4t1daack4su626109",
@@ -33214,7 +34020,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Silver",
     "interiorColor": "Gray",
@@ -33262,7 +34068,31 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "sonicvipservices.com",
+      "feed": {
+        "mileage": 19692,
+        "price": 25096
+      },
+      "page": {
+        "mileage": 19692,
+        "price": 25196,
+        "trim": "LE",
+        "color": "Silver",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Blind Spot Monitor",
+      "Heated Seats",
+      "Power Driver Seat",
+      "Wireless Charging"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-4t1daack5su001816",
@@ -33460,7 +34290,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Unspecified",
     "interiorColor": "Black",
@@ -33558,7 +34388,28 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "grandinfiniti.com",
+      "feed": {
+        "mileage": 77210,
+        "price": 26738
+      },
+      "page": {
+        "mileage": 77210,
+        "price": 29838,
+        "trim": "SE",
+        "color": "Ice",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Moonroof",
+      "Power Driver Seat"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-4t1daack5su019037",
@@ -34202,7 +35053,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "unknown",
+    "cpo": "manufacturer",
     "cpoFeed": true,
     "exteriorColor": "Midnight Black Metallic",
     "interiorColor": "Black",
@@ -34250,7 +35101,28 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantatoyota.com",
+      "feed": {
+        "mileage": 53860,
+        "price": 25000
+      },
+      "page": {
+        "mileage": 53860,
+        "price": 26094,
+        "trim": "LE",
+        "color": "Midnight Black Metallic",
+        "cpo": "manufacturer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Wireless Charging"
+    ],
+    "cpoSite": "manufacturer"
   },
   {
     "id": "api-4t1daack5su034699",
@@ -34592,7 +35464,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "unknown",
+    "cpo": "manufacturer",
     "cpoFeed": true,
     "exteriorColor": "Black",
     "interiorColor": "Black",
@@ -34652,7 +35524,29 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantatoyota.com",
+      "feed": {
+        "mileage": 52070,
+        "price": 26200
+      },
+      "page": {
+        "mileage": 52070,
+        "price": 27294,
+        "trim": "SE",
+        "color": "Midnight Black Metallic",
+        "cpo": "manufacturer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Power Driver Seat",
+      "Wireless Charging"
+    ],
+    "cpoSite": "manufacturer"
   },
   {
     "id": "api-4t1daack5su049784",
@@ -35404,6 +36298,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carmax.com",
+      "feed": {
+        "mileage": 41290,
+        "price": 24998
+      }
     }
   },
   {
@@ -35632,6 +36535,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "worldtoyota.com",
+      "feed": {
+        "mileage": 49269,
+        "price": 26076
+      }
     }
   },
   {
@@ -36116,6 +37028,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "almkiaperry.com",
+      "feed": {
+        "mileage": 49358,
+        "price": 26164
+      }
     }
   },
   {
@@ -36186,7 +37107,24 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "amazingluxurycarsgeorgia.com",
+      "feed": {
+        "mileage": 39643,
+        "price": 31999
+      },
+      "page": {
+        "mileage": 39643,
+        "price": 31999
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Navigation"
+    ]
   },
   {
     "id": "api-4t1daack5su146077",
@@ -36828,6 +37766,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carvana.com",
+      "feed": {
+        "mileage": 11834,
+        "price": 35590
+      }
     }
   },
   {
@@ -40136,7 +41083,7 @@
     "distanceMi": 13,
     "state": "GA",
     "city": "Lithia Springs",
-    "cpo": "unknown",
+    "cpo": "dealer",
     "cpoFeed": true,
     "exteriorColor": "Celestial Silver Metallic",
     "interiorColor": "Boulder",
@@ -40200,7 +41147,32 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "autonationhondathorntonroad.com",
+      "feed": {
+        "mileage": 47636,
+        "price": 25189
+      },
+      "page": {
+        "mileage": 47636,
+        "price": 25189,
+        "trim": "LE",
+        "color": "Celestial Silver",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Blind Spot Monitor",
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "Power Driver Seat",
+      "Wireless Charging"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-4t1daack6su049812",
@@ -40302,7 +41274,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Midnight Black Metallic",
     "interiorColor": "Black",
@@ -40362,7 +41334,30 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "grandinfiniti.com",
+      "feed": {
+        "mileage": 34915,
+        "price": 31238
+      },
+      "page": {
+        "mileage": 34915,
+        "price": 34163,
+        "trim": "XLE",
+        "color": "Midnight Black Metallic",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "Power Driver Seat"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-4t1daack6su060809",
@@ -40687,6 +41682,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carmax.com",
+      "feed": {
+        "mileage": 54989,
+        "price": 24998
+      }
     }
   },
   {
@@ -41064,6 +42068,19 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "bmvw.com",
+      "feed": {
+        "mileage": 23608,
+        "price": 31800
+      },
+      "page": {
+        "mileage": 23608,
+        "trim": "XLE"
+      }
     }
   },
   {
@@ -41090,7 +42107,7 @@
     "distanceMi": 16,
     "state": "GA",
     "city": "Marietta",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Gray",
     "interiorColor": "Black",
@@ -41134,7 +42151,27 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "enterprisecarsales.com",
+      "feed": {
+        "mileage": 50397,
+        "price": 26698
+      },
+      "page": {
+        "mileage": 50427,
+        "price": 26299,
+        "trim": "SE",
+        "color": "Gray",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Blind Spot Monitor"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-4t1daack6su109250",
@@ -41360,6 +42397,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "almkiasouth.com",
+      "feed": {
+        "mileage": 53083,
+        "price": 27664
+      }
     }
   },
   {
@@ -41732,7 +42778,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "unknown",
+    "cpo": "manufacturer",
     "cpoFeed": true,
     "exteriorColor": "Black",
     "interiorColor": "Black",
@@ -41792,7 +42838,29 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantatoyota.com",
+      "feed": {
+        "mileage": 56994,
+        "price": 25000
+      },
+      "page": {
+        "mileage": 56994,
+        "price": 26094,
+        "trim": "SE",
+        "color": "Midnight Black Metallic",
+        "cpo": "manufacturer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Power Driver Seat",
+      "Wireless Charging"
+    ],
+    "cpoSite": "manufacturer"
   },
   {
     "id": "api-4t1daack6su151482",
@@ -42787,6 +43855,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "group1auto.com",
+      "feed": {
+        "mileage": 61194,
+        "price": 25578
+      }
     }
   },
   {
@@ -43132,6 +44209,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "robots-disallow",
+      "host": "newtonkia.cms.dealer.com",
+      "feed": {
+        "mileage": 61683,
+        "price": 26936
+      }
     }
   },
   {
@@ -43748,6 +44834,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carmax.com",
+      "feed": {
+        "mileage": 29170,
+        "price": 30998
+      }
     }
   },
   {
@@ -44598,7 +45693,24 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "johnthornton.com",
+      "feed": {
+        "mileage": 19900,
+        "price": 28402
+      },
+      "page": {
+        "mileage": 19900,
+        "price": 28402,
+        "trim": "LE"
+      }
+    },
+    "options": [
+      "Power Driver Seat"
+    ]
   },
   {
     "id": "api-4t1daack6su625799",
@@ -44984,6 +46096,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carvana.com",
+      "feed": {
+        "mileage": 46749,
+        "price": 26990
+      }
     }
   },
   {
@@ -45659,7 +46780,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "unknown",
+    "cpo": "manufacturer",
     "cpoFeed": true,
     "exteriorColor": "Black",
     "interiorColor": "Boulder",
@@ -45723,7 +46844,28 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantatoyota.com",
+      "feed": {
+        "mileage": 90188,
+        "price": 20800
+      },
+      "page": {
+        "mileage": 90188,
+        "price": 21894,
+        "trim": "LE",
+        "color": "Midnight Black Metallic",
+        "cpo": "manufacturer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Wireless Charging"
+    ],
+    "cpoSite": "manufacturer"
   },
   {
     "id": "api-4t1daack7su054744",
@@ -45833,7 +46975,7 @@
     "distanceMi": 15,
     "state": "GA",
     "city": "Marietta",
-    "cpo": "none",
+    "cpo": "manufacturer",
     "cpoFeed": false,
     "exteriorColor": "Ocean Gem",
     "interiorColor": "Boulder",
@@ -45877,7 +47019,28 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "mariettatoyota.com",
+      "feed": {
+        "mileage": 13435,
+        "price": 30682
+      },
+      "page": {
+        "mileage": 13435,
+        "price": 30682,
+        "trim": "SE",
+        "color": "Ocean Gem",
+        "cpo": "manufacturer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Blind Spot Monitor"
+    ],
+    "cpoSite": "manufacturer"
   },
   {
     "id": "api-4t1daack7su079918",
@@ -46256,6 +47419,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "page-gone",
+      "host": "nalleybmw.com",
+      "feed": {
+        "mileage": 59721,
+        "price": 25364
+      }
     }
   },
   {
@@ -47110,6 +48282,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "hyundaiathens.com",
+      "feed": {
+        "mileage": 61139,
+        "price": 26264
+      }
     }
   },
   {
@@ -47711,6 +48892,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "group1auto.com",
+      "feed": {
+        "mileage": 51579,
+        "price": 28193
+      }
     }
   },
   {
@@ -48007,7 +49197,7 @@
     "distanceMi": 15,
     "state": "GA",
     "city": "Marietta",
-    "cpo": "unknown",
+    "cpo": "manufacturer",
     "cpoFeed": true,
     "exteriorColor": "Black",
     "interiorColor": "Black",
@@ -48059,7 +49249,29 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "mariettatoyota.com",
+      "feed": {
+        "mileage": 14249,
+        "price": 29727
+      },
+      "page": {
+        "mileage": 14249,
+        "price": 29727,
+        "trim": "SE",
+        "color": "MIDNIGHT BLACK METAL",
+        "cpo": "manufacturer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Blind Spot Monitor",
+      "Power Driver Seat"
+    ],
+    "cpoSite": "manufacturer"
   },
   {
     "id": "api-4t1daack7su205596",
@@ -48601,6 +49813,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "evmitsubishi.com",
+      "feed": {
+        "mileage": 77793,
+        "price": 24188
+      }
     }
   },
   {
@@ -48762,6 +49983,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "page-gone",
+      "host": "atlantatoyota.com",
+      "feed": {
+        "mileage": 57013,
+        "price": 24700
+      }
     }
   },
   {
@@ -49736,6 +50966,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "page-gone",
+      "host": "gwinnettplaceford.com",
+      "feed": {
+        "mileage": 53315,
+        "price": 23797
+      }
     }
   },
   {
@@ -49814,6 +51053,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "almgmcsouth.com",
+      "feed": {
+        "mileage": 31089,
+        "price": 27464
+      }
     }
   },
   {
@@ -50296,6 +51544,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "genesismacon.com",
+      "feed": {
+        "mileage": 58537,
+        "price": 27164
+      }
     }
   },
   {
@@ -50836,7 +52093,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "unknown",
+    "cpo": "manufacturer",
     "cpoFeed": true,
     "exteriorColor": "Blue",
     "interiorColor": "Black",
@@ -50896,7 +52153,35 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantatoyota.com",
+      "feed": {
+        "mileage": 25664,
+        "price": 34000
+      },
+      "page": {
+        "mileage": 25664,
+        "price": 35094,
+        "trim": "XSE",
+        "color": "Ocean Gem",
+        "cpo": "manufacturer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Blind Spot Monitor",
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "JBL Premium Audio",
+      "Moonroof",
+      "Panoramic Roof",
+      "Power Driver Seat",
+      "Wireless Charging"
+    ],
+    "cpoSite": "manufacturer"
   },
   {
     "id": "api-4t1daack8su010977",
@@ -51911,7 +53196,7 @@
     "distanceMi": 15,
     "state": "GA",
     "city": "Marietta",
-    "cpo": "unknown",
+    "cpo": "manufacturer",
     "cpoFeed": true,
     "exteriorColor": "Black",
     "interiorColor": "Black",
@@ -51959,7 +53244,32 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "mariettatoyota.com",
+      "feed": {
+        "mileage": 20016,
+        "price": 34226
+      },
+      "page": {
+        "mileage": 20016,
+        "price": 34226,
+        "trim": "XLE",
+        "color": "MIDNIGHT BLACK METAL",
+        "cpo": "manufacturer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Blind Spot Monitor",
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "Leather Seats",
+      "Navigation"
+    ],
+    "cpoSite": "manufacturer"
   },
   {
     "id": "api-4t1daack8su072542",
@@ -52647,6 +53957,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "conyersnissan.com",
+      "feed": {
+        "mileage": 43117,
+        "price": 30586
+      }
     }
   },
   {
@@ -52876,6 +54195,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "autonation.com",
+      "feed": {
+        "mileage": 29655,
+        "price": 27990
+      }
     }
   },
   {
@@ -53141,7 +54469,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Roswell",
-    "cpo": "none",
+    "cpo": "manufacturer",
     "cpoFeed": false,
     "exteriorColor": "Wind Chill Pearl/Midnight Black Metallic",
     "interiorColor": "Cockpit Red leather",
@@ -53189,7 +54517,34 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "stonecresttoyota.com",
+      "feed": {
+        "mileage": 14835,
+        "price": 37773
+      },
+      "page": {
+        "mileage": 14835,
+        "price": 37773,
+        "trim": "XSE",
+        "color": "Midnight Black Metallic",
+        "cpo": "manufacturer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Blind Spot Monitor",
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "JBL Premium Audio",
+      "Panoramic Roof",
+      "Power Driver Seat",
+      "Wireless Charging"
+    ],
+    "cpoSite": "manufacturer"
   },
   {
     "id": "api-4t1daack8su177680",
@@ -53355,6 +54710,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carvana.com",
+      "feed": {
+        "mileage": 6685,
+        "price": 30990
+      }
     }
   },
   {
@@ -53577,6 +54941,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carmax.com",
+      "feed": {
+        "mileage": 5628,
+        "price": 28998
+      }
     }
   },
   {
@@ -53886,6 +55259,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "group1auto.com",
+      "feed": {
+        "mileage": 39689,
+        "price": 34591
+      }
     }
   },
   {
@@ -54036,6 +55418,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "page-gone",
+      "host": "atlantatoyota.com",
+      "feed": {
+        "mileage": 54239,
+        "price": 25500
+      }
     }
   },
   {
@@ -54742,7 +56133,7 @@
     "distanceMi": 15,
     "state": "GA",
     "city": "Union City",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Celestial Silver",
     "interiorColor": "Black",
@@ -54790,7 +56181,28 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "nalleylexusroswell.com",
+      "feed": {
+        "mileage": 23513,
+        "price": 29646
+      },
+      "page": {
+        "mileage": 23513,
+        "price": 29646,
+        "trim": "LE",
+        "color": "Celestial Silver",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Wireless Charging"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-4t1daack8su534825",
@@ -55707,7 +57119,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "unknown",
+    "cpo": "manufacturer",
     "cpoFeed": true,
     "exteriorColor": "Underground",
     "interiorColor": "Boulder",
@@ -55751,7 +57163,28 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantatoyota.com",
+      "feed": {
+        "mileage": 31086,
+        "price": 27000
+      },
+      "page": {
+        "mileage": 31086,
+        "price": 28094,
+        "trim": "LE",
+        "color": "Underground",
+        "cpo": "manufacturer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Wireless Charging"
+    ],
+    "cpoSite": "manufacturer"
   },
   {
     "id": "api-4t1daack8su591171",
@@ -57292,6 +58725,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carmax.com",
+      "feed": {
+        "mileage": 31036,
+        "price": 33998
+      }
     }
   },
   {
@@ -58388,6 +59830,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "carvana.com",
+      "feed": {
+        "mileage": 12809,
+        "price": 35990
+      }
     }
   },
   {
@@ -58633,7 +60084,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Kennesaw",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Black",
     "interiorColor": "Boulder",
@@ -58689,7 +60140,29 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "cobbcountytoyota.com",
+      "feed": {
+        "mileage": 61560,
+        "price": 29985
+      },
+      "page": {
+        "mileage": 61560,
+        "price": 27577,
+        "trim": "SE",
+        "color": "Underground",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Blind Spot Monitor",
+      "Power Driver Seat"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-4t1daack9su099409",
@@ -59468,6 +60941,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "almkiaperry.com",
+      "feed": {
+        "mileage": 56402,
+        "price": 27164
+      }
     }
   },
   {
@@ -59494,7 +60976,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "unknown",
+    "cpo": "manufacturer",
     "cpoFeed": true,
     "exteriorColor": "Black",
     "interiorColor": "Black",
@@ -59554,7 +61036,29 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantatoyota.com",
+      "feed": {
+        "mileage": 53063,
+        "price": 26200
+      },
+      "page": {
+        "mileage": 53063,
+        "price": 27294,
+        "trim": "SE",
+        "color": "Midnight Black Metallic",
+        "cpo": "manufacturer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Power Driver Seat",
+      "Wireless Charging"
+    ],
+    "cpoSite": "manufacturer"
   },
   {
     "id": "api-4t1daack9su147085",
@@ -60016,7 +61520,7 @@
     "distanceMi": 17,
     "state": "GA",
     "city": "Lithonia",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Celestial Silver Metallic",
     "interiorColor": "Unspecified",
@@ -60084,7 +61588,27 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "nalleyinfinitiatlanta.com",
+      "feed": {
+        "mileage": 63033,
+        "price": 26330
+      },
+      "page": {
+        "mileage": 63033,
+        "price": 25232,
+        "trim": "LE",
+        "color": "Celestial Silver Metallic",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-4t1daack9su513966",
@@ -60182,7 +61706,7 @@
     "distanceMi": 13,
     "state": "GA",
     "city": "Morrow",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Unspecified",
     "interiorColor": "Black",
@@ -60230,7 +61754,28 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "nissanoflithiasprings.com",
+      "feed": {
+        "mileage": 52094,
+        "price": 23996
+      },
+      "page": {
+        "mileage": 52094,
+        "price": 23996,
+        "trim": "LE",
+        "color": "White",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Blind Spot Monitor"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-4t1daack9su519279",
@@ -61130,6 +62675,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "group1toyotastonemountain.com",
+      "feed": {
+        "mileage": 60503,
+        "price": 26992
+      }
     }
   },
   {
@@ -61426,7 +62980,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "unknown",
+    "cpo": "manufacturer",
     "cpoFeed": true,
     "exteriorColor": "Celestial Silver Metallic",
     "interiorColor": "Black",
@@ -61478,7 +63032,28 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "atlantatoyota.com",
+      "feed": {
+        "mileage": 52928,
+        "price": 24800
+      },
+      "page": {
+        "mileage": 52928,
+        "price": 25894,
+        "trim": "LE",
+        "color": "Celestial Silver Metallic",
+        "cpo": "manufacturer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Wireless Charging"
+    ],
+    "cpoSite": "manufacturer"
   },
   {
     "id": "api-4t1daack9su548121",
@@ -63470,7 +65045,7 @@
     "distanceMi": 15,
     "state": "GA",
     "city": "Marietta",
-    "cpo": "unknown",
+    "cpo": "manufacturer",
     "cpoFeed": true,
     "exteriorColor": "Supersonic Red/black",
     "interiorColor": "Black",
@@ -63514,7 +65089,34 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "mariettatoyota.com",
+      "feed": {
+        "mileage": 27131,
+        "price": 35713
+      },
+      "page": {
+        "mileage": 27131,
+        "price": 35713,
+        "trim": "XSE",
+        "color": "SUPERSONIC RED/BLACK",
+        "cpo": "manufacturer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Blind Spot Monitor",
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "Leather Seats",
+      "Moonroof",
+      "Navigation",
+      "Panoramic Roof"
+    ],
+    "cpoSite": "manufacturer"
   },
   {
     "id": "api-4t1daackxsu060683",
@@ -63816,6 +65418,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "mercedesbenzatlantasouth.com",
+      "feed": {
+        "mileage": 53910,
+        "price": 25789
+      }
     }
   },
   {
@@ -64382,7 +65993,24 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "vccarsg.com",
+      "feed": {
+        "mileage": 72249,
+        "price": 24782
+      },
+      "page": {
+        "mileage": 72249,
+        "trim": "SE",
+        "powertrain": "hybrid"
+      }
+    },
+    "options": [
+      "Heated Steering Wheel"
+    ]
   },
   {
     "id": "api-4t1daackxsu129520",
@@ -64943,6 +66571,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "almkiaperry.com",
+      "feed": {
+        "mileage": 56509,
+        "price": 25964
+      }
     }
   },
   {
@@ -66067,6 +67704,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "hyundaiathens.com",
+      "feed": {
+        "mileage": 54460,
+        "price": 26164
+      }
     }
   },
   {
@@ -66709,6 +68355,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "error",
+      "host": "reederchevy.com",
+      "feed": {
+        "mileage": 43289,
+        "price": 26927
+      }
     }
   },
   {
@@ -66883,6 +68538,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "autonation.com",
+      "feed": {
+        "mileage": 38189,
+        "price": 32985
+      }
     }
   },
   {
@@ -67380,7 +69044,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Kennesaw",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Gray",
     "interiorColor": "Unspecified",
@@ -67444,7 +69108,28 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "grandinfiniti.com",
+      "feed": {
+        "mileage": 30710,
+        "price": 27295
+      },
+      "page": {
+        "mileage": 30710,
+        "price": 26795,
+        "trim": "SE",
+        "color": "Heavy Metal",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Moonroof",
+      "Power Driver Seat"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-4t1daackxsu636840",
@@ -67518,6 +69203,15 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "page-gone",
+      "host": "stonecresttoyota.com",
+      "feed": {
+        "mileage": 14791,
+        "price": 30321
+      }
     }
   },
   {
@@ -67716,7 +69410,7 @@
     "distanceMi": 16,
     "state": "GA",
     "city": "Marietta",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Heavy Metal",
     "interiorColor": "Black",
@@ -67780,7 +69474,29 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "grandinfiniti.com",
+      "feed": {
+        "mileage": 26612,
+        "price": 32996
+      },
+      "page": {
+        "mileage": 26612,
+        "price": 34294,
+        "trim": "XLE",
+        "color": "Heavy Metal",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "Power Driver Seat"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-4t1dbadk3su021770",
@@ -67877,7 +69593,7 @@
     "distanceMi": 13,
     "state": "GA",
     "city": "Lithia Springs",
-    "cpo": "unknown",
+    "cpo": "dealer",
     "cpoFeed": true,
     "exteriorColor": "Black",
     "interiorColor": "Black",
@@ -67945,7 +69661,31 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "mbmarietta.com",
+      "feed": {
+        "mileage": 72470,
+        "price": 26175
+      },
+      "page": {
+        "mileage": 72470,
+        "price": 25799,
+        "trim": "LE",
+        "color": "Underground",
+        "cpo": "dealer"
+      }
+    },
+    "options": [
+      "Adaptive Cruise",
+      "Blind Spot Monitor",
+      "Heated Seats",
+      "Power Driver Seat",
+      "Wireless Charging"
+    ],
+    "cpoSite": "dealer"
   },
   {
     "id": "api-4t1dbadk4su502319",
@@ -68175,7 +69915,23 @@
     "cohortReady": false,
     "valuation": {
       "basis": "not-ready"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "amazingluxurycarsgeorgia.com",
+      "feed": {
+        "mileage": 51326,
+        "price": 26939
+      },
+      "page": {
+        "mileage": 51326,
+        "price": 26939
+      }
+    },
+    "options": [
+      "Adaptive Cruise"
+    ]
   },
   {
     "id": "api-4t1dbadk6su508378",

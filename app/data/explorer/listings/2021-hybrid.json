@@ -23,7 +23,7 @@
     "distanceMi": 22,
     "state": "GA",
     "city": "Roswell",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Silver",
     "interiorColor": "Black",
@@ -70,14 +70,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 26158,
-      "expected": 25766,
+      "marketValue": 26253,
+      "expected": 26121,
       "adjustments": {
-        "owners": -0.015
+        "owners": -0.015,
+        "cpo": 0.01
       },
-      "dealDelta": -4776,
-      "dealPct": -0.1853,
+      "dealDelta": -5131,
+      "dealPct": -0.1964,
       "rating": "great",
+      "usualMiss": 0.0571,
       "dealScore": 1.0,
       "basis": "msrp_curve",
       "cohortN": 1,
@@ -89,6 +91,30 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "options": [
+      "Heated Seats",
+      "Heated Steering Wheel",
+      "Power Liftgate",
+      "Surround View",
+      "Ventilated Seats"
+    ],
+    "cpoSite": "dealer",
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "palmerdodgegeorgia.com",
+      "feed": {
+        "mileage": 81958,
+        "price": 20990
+      },
+      "page": {
+        "mileage": 81958,
+        "price": 20990,
+        "trim": "Limited",
+        "color": "Silver Metallic",
+        "cpo": "dealer"
+      }
     }
   }
 ]

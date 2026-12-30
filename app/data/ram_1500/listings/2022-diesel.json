@@ -23,7 +23,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Duluth",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Black",
     "interiorColor": "Black",
@@ -66,28 +66,32 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 27887,
-      "expected": 24408,
-      "adjustments": {
-        "config": -0.0435,
-        "accidents": -0.07,
-        "owners": -0.015
-      },
-      "dealDelta": 2265,
-      "dealPct": 0.0928,
-      "rating": "high",
-      "dealScore": 0.5,
-      "basis": "pooled",
+      "basis": "mileage-range",
       "cohortN": 2,
-      "confidence": 0.35,
-      "ratingConfident": false,
       "signals": {
         "listedDays": 11,
         "cohortMedianDaysListed": 19,
         "negotiability": "low"
       },
       "trust": "verified"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "rickcasekiaduluth.com",
+      "feed": {
+        "mileage": 86739,
+        "price": 26673
+      },
+      "page": {
+        "mileage": 86739,
+        "price": 26673,
+        "trim": "Big Horn",
+        "color": "Diamond Black Crystal Pearlcoat",
+        "cpo": "dealer"
+      }
+    },
+    "cpoSite": "dealer"
   },
   {
     "id": "api-1c6rrehm1nn307387",
@@ -113,7 +117,7 @@
     "distanceMi": 24,
     "state": "GA",
     "city": "Conyers",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Black",
     "interiorColor": "Black",
@@ -156,16 +160,18 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 37336,
-      "expected": 32591,
+      "marketValue": 37352,
+      "expected": 32920,
       "adjustments": {
-        "config": -0.0714,
+        "config": -0.0723,
         "accidents": -0.07,
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": 4174,
-      "dealPct": 0.1281,
-      "rating": "overpriced",
+      "dealDelta": 3845,
+      "dealPct": 0.1168,
+      "rating": "high",
+      "usualMiss": 0.061,
       "dealScore": 0.5,
       "basis": "pooled",
       "cohortN": 2,
@@ -177,7 +183,24 @@
         "negotiability": "high"
       },
       "trust": "verified"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "courtesyofatlanta.com",
+      "feed": {
+        "mileage": 61411,
+        "price": 36765
+      },
+      "page": {
+        "mileage": 61411,
+        "price": 36666,
+        "trim": "Limited",
+        "color": "Diamond Black Crystal Pearlcoat",
+        "cpo": "dealer"
+      }
+    },
+    "cpoSite": "dealer"
   },
   {
     "id": "api-1c6rrejm6nn398571",
@@ -246,14 +269,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 42607,
-      "expected": 43033,
+      "marketValue": 42696,
+      "expected": 43123,
       "adjustments": {
         "oneOwner": 0.01
       },
-      "dealDelta": 745,
-      "dealPct": 0.0173,
+      "dealDelta": 655,
+      "dealPct": 0.0152,
       "rating": "fair",
+      "usualMiss": 0.0548,
       "dealScore": 1.0,
       "basis": "msrp_curve",
       "cohortN": 1,
@@ -265,6 +289,15 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "evmitsubishi.com",
+      "feed": {
+        "mileage": 11646,
+        "price": 43778
+      }
     }
   },
   {
@@ -334,14 +367,15 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20925,
-      "expected": 21876,
+      "marketValue": 20918,
+      "expected": 21881,
       "adjustments": {
-        "config": 0.0454
+        "config": 0.046
       },
-      "dealDelta": 2,
-      "dealPct": 0.0001,
+      "dealDelta": -3,
+      "dealPct": -0.0001,
       "rating": "fair",
+      "usualMiss": 0.0522,
       "dealScore": 1.0,
       "basis": "pooled",
       "cohortN": 2,
@@ -422,16 +456,17 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 31691,
-      "expected": 29430,
+      "marketValue": 31707,
+      "expected": 29451,
       "adjustments": {
-        "config": 0.0149,
+        "config": 0.0151,
         "accidents": -0.07,
         "owners": -0.015
       },
-      "dealDelta": 445,
-      "dealPct": 0.0151,
+      "dealDelta": 424,
+      "dealPct": 0.0144,
       "rating": "fair",
+      "usualMiss": 0.061,
       "dealScore": 1.0,
       "basis": "pooled",
       "cohortN": 2,
@@ -443,6 +478,15 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "mcdonoughnissan.com",
+      "feed": {
+        "mileage": 117376,
+        "price": 29875
+      }
     }
   },
   {
@@ -518,6 +562,7 @@
       "dealDelta": -710,
       "dealPct": -0.0199,
       "rating": "fair",
+      "usualMiss": 0.0548,
       "dealScore": 1.0,
       "basis": "pooled",
       "cohortN": 3,
@@ -529,6 +574,21 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "gravityautossandysprings.com",
+      "feed": {
+        "mileage": 51909,
+        "price": 34993
+      },
+      "page": {
+        "mileage": 51909,
+        "price": 38177,
+        "trim": "Rebel",
+        "color": "Black"
+      }
     }
   },
   {
@@ -555,7 +615,7 @@
     "distanceMi": 18,
     "state": "GA",
     "city": "Stonecrest",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Blue",
     "interiorColor": "Black",
@@ -599,13 +659,15 @@
     "cohortReady": true,
     "valuation": {
       "marketValue": 37617,
-      "expected": 37993,
+      "expected": 38369,
       "adjustments": {
-        "oneOwner": 0.01
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": 2072,
-      "dealPct": 0.0545,
-      "rating": "high",
+      "dealDelta": 1696,
+      "dealPct": 0.0442,
+      "rating": "fair",
+      "usualMiss": 0.0548,
       "dealScore": 0.333,
       "basis": "pooled",
       "cohortN": 3,
@@ -617,7 +679,24 @@
         "negotiability": "high"
       },
       "trust": "verified"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "courtesyofatlanta.com",
+      "feed": {
+        "mileage": 39771,
+        "price": 40065
+      },
+      "page": {
+        "mileage": 39771,
+        "price": 38968,
+        "trim": "Rebel",
+        "color": "Hydro Blue Pearlcoat",
+        "cpo": "dealer"
+      }
+    },
+    "cpoSite": "dealer"
   },
   {
     "id": "api-1c6srflm8nn235442",
@@ -692,6 +771,7 @@
       "dealDelta": 0,
       "dealPct": 0.0,
       "rating": "fair",
+      "usualMiss": 0.0548,
       "dealScore": 0.667,
       "basis": "pooled",
       "cohortN": 3,
@@ -703,6 +783,15 @@
         "negotiability": "high"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "blocked",
+      "host": "almkiaperry.com",
+      "feed": {
+        "mileage": 72459,
+        "price": 32464
+      }
     }
   }
 ]

@@ -66,15 +66,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 20088,
-      "expected": 19407,
+      "marketValue": 20127,
+      "expected": 19434,
       "adjustments": {
-        "config": -0.0435,
+        "config": -0.044,
         "oneOwner": 0.01
       },
-      "dealDelta": -4408,
-      "dealPct": -0.2271,
+      "dealDelta": -4435,
+      "dealPct": -0.2282,
       "rating": "great",
+      "usualMiss": 0.0548,
       "dealScore": 1.0,
       "basis": "msrp_curve",
       "cohortN": 1,
@@ -86,6 +87,19 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "1stchoiceautosga.com",
+      "feed": {
+        "mileage": 122710,
+        "price": 14999
+      },
+      "page": {
+        "mileage": 122710,
+        "trim": "Big Horn"
+      }
     }
   },
   {
@@ -155,15 +169,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 28414,
+      "marketValue": 28408,
       "expected": 29126,
       "adjustments": {
-        "config": 0.0149,
+        "config": 0.0151,
         "oneOwner": 0.01
       },
       "dealDelta": -527,
       "dealPct": -0.0181,
       "rating": "fair",
+      "usualMiss": 0.0513,
       "dealScore": 1.0,
       "basis": "pooled",
       "cohortN": 2,
@@ -175,6 +190,21 @@
         "negotiability": "medium"
       },
       "trust": "verified"
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "autonomousjoy.com",
+      "feed": {
+        "mileage": 111761,
+        "price": 28599
+      },
+      "page": {
+        "mileage": 111761,
+        "price": 28599,
+        "trim": "Limited",
+        "color": "Bright White Clearcoat"
+      }
     }
   },
   {
@@ -201,7 +231,7 @@
     "distanceMi": 21,
     "state": "GA",
     "city": "Marietta",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Ivory White Tri-Coat Pearlcoat",
     "interiorColor": "Indigo/Frost",
@@ -244,15 +274,17 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 34932,
-      "expected": 35808,
+      "marketValue": 34926,
+      "expected": 36163,
       "adjustments": {
-        "config": 0.0149,
-        "oneOwner": 0.01
+        "config": 0.0151,
+        "oneOwner": 0.01,
+        "cpo": 0.01
       },
-      "dealDelta": -116,
-      "dealPct": -0.0032,
+      "dealDelta": -471,
+      "dealPct": -0.013,
       "rating": "fair",
+      "usualMiss": 0.0513,
       "dealScore": 0.5,
       "basis": "pooled",
       "cohortN": 2,
@@ -264,7 +296,24 @@
         "negotiability": "high"
       },
       "trust": "verified"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "nalleylexussmyrna.com",
+      "feed": {
+        "mileage": 47137,
+        "price": 35692
+      },
+      "page": {
+        "mileage": 47137,
+        "price": 36093,
+        "trim": "Limited",
+        "color": "Ivory White Tri-Coat Pearlcoat",
+        "cpo": "dealer"
+      }
+    },
+    "cpoSite": "dealer"
   },
   {
     "id": "api-1c6srfkm0mn666731",
@@ -290,7 +339,7 @@
     "distanceMi": 15,
     "state": "GA",
     "city": "Union City",
-    "cpo": "none",
+    "cpo": "dealer",
     "cpoFeed": false,
     "exteriorColor": "Silver",
     "interiorColor": "Mountain Brown premium leather",
@@ -333,14 +382,16 @@
     "comboConflict": false,
     "cohortReady": true,
     "valuation": {
-      "marketValue": 32711,
-      "expected": 31729,
+      "marketValue": 32797,
+      "expected": 32141,
       "adjustments": {
-        "owners": -0.03
+        "owners": -0.03,
+        "cpo": 0.01
       },
-      "dealDelta": -347,
-      "dealPct": -0.0109,
+      "dealDelta": -759,
+      "dealPct": -0.0236,
       "rating": "fair",
+      "usualMiss": 0.0548,
       "dealScore": 1.0,
       "basis": "msrp_curve",
       "cohortN": 1,
@@ -352,6 +403,22 @@
         "negotiability": "high"
       },
       "trust": "verified"
-    }
+    },
+    "pageCheck": {
+      "date": "2026-12-30",
+      "status": "read",
+      "host": "infinitiatlanta.com",
+      "feed": {
+        "mileage": 96297,
+        "price": 31382
+      },
+      "page": {
+        "price": 31382,
+        "trim": "Limited",
+        "color": "Maximum Steel Metallic Clearcoat",
+        "cpo": "dealer"
+      }
+    },
+    "cpoSite": "dealer"
   }
 ]
