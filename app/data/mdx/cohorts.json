@@ -1,0 +1,1071 @@
+{
+  "generatedAt": "2026-12-31",
+  "bands": {
+    "great": -0.1,
+    "good": -0.05,
+    "fair": 0.05,
+    "high": 0.1
+  },
+  "cohorts": {
+    "2019|Base|gas": {
+      "year": 2019,
+      "trim": "Base",
+      "powertrain": "gas",
+      "n": 3,
+      "mileageRange": [
+        63828,
+        88007
+      ],
+      "theilSen": {
+        "slope": 0.1138,
+        "intercept": 11730.24
+      },
+      "ols": {
+        "slope": 0.0854,
+        "intercept": 13415.79
+      },
+      "parentKey": "Base|gas",
+      "bands": {
+        "great": -0.1575,
+        "good": -0.0788,
+        "fair": 0.0788,
+        "high": 0.1575
+      },
+      "msrp": 44300
+    },
+    "2019|Technology|gas": {
+      "year": 2019,
+      "trim": "Technology",
+      "powertrain": "gas",
+      "n": 7,
+      "mileageRange": [
+        65386,
+        130193
+      ],
+      "theilSen": {
+        "slope": -0.0861,
+        "intercept": 29489.89
+      },
+      "ols": {
+        "slope": -0.0774,
+        "intercept": 28334.89
+      },
+      "parentKey": "Technology|gas",
+      "bands": {
+        "great": -0.1128,
+        "good": -0.0564,
+        "fair": 0.0564,
+        "high": 0.1128
+      },
+      "msrp": 51300
+    },
+    "2019|Advance|gas": {
+      "year": 2019,
+      "trim": "Advance",
+      "powertrain": "gas",
+      "n": 3,
+      "mileageRange": [
+        70579,
+        135271
+      ],
+      "theilSen": {
+        "slope": -0.1207,
+        "intercept": 33510.71
+      },
+      "ols": {
+        "slope": -0.1251,
+        "intercept": 34244.7
+      },
+      "parentKey": "Advance|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 58050
+    },
+    "2019|A-Spec|gas": {
+      "year": 2019,
+      "trim": "A-Spec",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        88273,
+        88273
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "A-Spec|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 54800
+    },
+    "2020|Base|gas": {
+      "year": 2020,
+      "trim": "Base",
+      "powertrain": "gas",
+      "n": 7,
+      "mileageRange": [
+        31429,
+        109711
+      ],
+      "theilSen": {
+        "slope": -0.156,
+        "intercept": 34204.89
+      },
+      "ols": {
+        "slope": -0.1517,
+        "intercept": 33671.25
+      },
+      "parentKey": "Base|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 44500
+    },
+    "2020|Technology|gas": {
+      "year": 2020,
+      "trim": "Technology",
+      "powertrain": "gas",
+      "n": 6,
+      "mileageRange": [
+        56907,
+        152288
+      ],
+      "theilSen": {
+        "slope": -0.1153,
+        "intercept": 33552.91
+      },
+      "ols": {
+        "slope": -0.1108,
+        "intercept": 33249.96
+      },
+      "parentKey": "Technology|gas",
+      "bands": {
+        "great": -0.1017,
+        "good": -0.0508,
+        "fair": 0.0508,
+        "high": 0.1017
+      },
+      "msrp": 49500
+    },
+    "2020|Sport Hybrid|hybrid": {
+      "year": 2020,
+      "trim": "Sport Hybrid",
+      "powertrain": "hybrid",
+      "n": 1,
+      "mileageRange": [
+        102776,
+        102776
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Sport Hybrid|hybrid",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 59750
+    },
+    "2022|Type S Advance|gas": {
+      "year": 2022,
+      "trim": "Type S Advance",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        44180,
+        115084
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Type S Advance|gas",
+      "bands": {
+        "great": -0.1168,
+        "good": -0.0584,
+        "fair": 0.0584,
+        "high": 0.1168
+      },
+      "msrp": 72050
+    },
+    "2022|Base|gas": {
+      "year": 2022,
+      "trim": "Base",
+      "powertrain": "gas",
+      "n": 4,
+      "mileageRange": [
+        37482,
+        62595
+      ],
+      "theilSen": {
+        "slope": -0.1934,
+        "intercept": 41466.81
+      },
+      "ols": {
+        "slope": -0.2065,
+        "intercept": 42062.17
+      },
+      "parentKey": "Base|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 48000
+    },
+    "2022|Technology|gas": {
+      "year": 2022,
+      "trim": "Technology",
+      "powertrain": "gas",
+      "n": 7,
+      "mileageRange": [
+        37845,
+        95932
+      ],
+      "theilSen": {
+        "slope": -0.145,
+        "intercept": 41325.78
+      },
+      "ols": {
+        "slope": -0.1551,
+        "intercept": 42557.18
+      },
+      "parentKey": "Technology|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 52700
+    },
+    "2022|A-Spec|gas": {
+      "year": 2022,
+      "trim": "A-Spec",
+      "powertrain": "gas",
+      "n": 4,
+      "mileageRange": [
+        14853,
+        106302
+      ],
+      "theilSen": {
+        "slope": -0.1133,
+        "intercept": 41320.64
+      },
+      "ols": {
+        "slope": -0.1152,
+        "intercept": 41640.15
+      },
+      "parentKey": "A-Spec|gas",
+      "bands": {
+        "great": -0.146,
+        "good": -0.073,
+        "fair": 0.073,
+        "high": 0.146
+      },
+      "msrp": 58400
+    },
+    "2022|Advance|gas": {
+      "year": 2022,
+      "trim": "Advance",
+      "powertrain": "gas",
+      "n": 4,
+      "mileageRange": [
+        46881,
+        93779
+      ],
+      "theilSen": {
+        "slope": -0.0723,
+        "intercept": 38753.33
+      },
+      "ols": {
+        "slope": -0.0563,
+        "intercept": 37770.11
+      },
+      "parentKey": "Advance|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 61950
+    },
+    "2023|Type S Advance|gas": {
+      "year": 2023,
+      "trim": "Type S Advance",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        45963,
+        45963
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Type S Advance|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 73200
+    },
+    "2023|Technology|gas": {
+      "year": 2023,
+      "trim": "Technology",
+      "powertrain": "gas",
+      "n": 4,
+      "mileageRange": [
+        70392,
+        101063
+      ],
+      "theilSen": {
+        "slope": -0.1607,
+        "intercept": 42254.07
+      },
+      "ols": {
+        "slope": -0.1449,
+        "intercept": 40597.33
+      },
+      "parentKey": "Technology|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 54250
+    },
+    "2023|A-Spec|gas": {
+      "year": 2023,
+      "trim": "A-Spec",
+      "powertrain": "gas",
+      "n": 5,
+      "mileageRange": [
+        24293,
+        141202
+      ],
+      "theilSen": {
+        "slope": -0.1368,
+        "intercept": 44116.95
+      },
+      "ols": {
+        "slope": -0.1422,
+        "intercept": 45191.8
+      },
+      "parentKey": "A-Spec|gas",
+      "bands": {
+        "great": -0.102,
+        "good": -0.051,
+        "fair": 0.051,
+        "high": 0.102
+      },
+      "msrp": 59950
+    },
+    "2023|Base|gas": {
+      "year": 2023,
+      "trim": "Base",
+      "powertrain": "gas",
+      "n": 3,
+      "mileageRange": [
+        49190,
+        66096
+      ],
+      "theilSen": {
+        "slope": -0.1804,
+        "intercept": 42166.42
+      },
+      "ols": {
+        "slope": -0.1824,
+        "intercept": 42267.45
+      },
+      "parentKey": "Base|gas",
+      "bands": {
+        "great": -0.1037,
+        "good": -0.0519,
+        "fair": 0.0519,
+        "high": 0.1037
+      },
+      "msrp": 51750
+    },
+    "2023|Advance|gas": {
+      "year": 2023,
+      "trim": "Advance",
+      "powertrain": "gas",
+      "n": 7,
+      "mileageRange": [
+        21967,
+        111982
+      ],
+      "theilSen": {
+        "slope": -0.1156,
+        "intercept": 43806.78
+      },
+      "ols": {
+        "slope": -0.0883,
+        "intercept": 41785.47
+      },
+      "parentKey": "Advance|gas",
+      "bands": {
+        "great": -0.1023,
+        "good": -0.0511,
+        "fair": 0.0511,
+        "high": 0.1023
+      },
+      "msrp": 63500
+    },
+    "2024|Type S Advance|gas": {
+      "year": 2024,
+      "trim": "Type S Advance",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        39134,
+        39134
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Type S Advance|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 73800
+    },
+    "2024|Base|gas": {
+      "year": 2024,
+      "trim": "Base",
+      "powertrain": "gas",
+      "n": 8,
+      "mileageRange": [
+        14286,
+        51432
+      ],
+      "theilSen": {
+        "slope": -0.0764,
+        "intercept": 40506.75
+      },
+      "ols": {
+        "slope": -0.1576,
+        "intercept": 42307.65
+      },
+      "parentKey": "Base|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 50150
+    },
+    "2024|Technology|gas": {
+      "year": 2024,
+      "trim": "Technology",
+      "powertrain": "gas",
+      "n": 32,
+      "mileageRange": [
+        16230,
+        94345
+      ],
+      "theilSen": {
+        "slope": -0.07,
+        "intercept": 43336.91
+      },
+      "ols": {
+        "slope": -0.0943,
+        "intercept": 43916.43
+      },
+      "parentKey": "Technology|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 54850
+    },
+    "2024|A-Spec|gas": {
+      "year": 2024,
+      "trim": "A-Spec",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        20449,
+        20742
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "A-Spec|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 60550
+    },
+    "2024|Advance|gas": {
+      "year": 2024,
+      "trim": "Advance",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        34971,
+        91209
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Advance|gas",
+      "bands": {
+        "great": -0.1126,
+        "good": -0.0563,
+        "fair": 0.0563,
+        "high": 0.1126
+      },
+      "msrp": 64100
+    },
+    "2025|Base|gas": {
+      "year": 2025,
+      "trim": "Base",
+      "powertrain": "gas",
+      "n": 5,
+      "mileageRange": [
+        11950,
+        75612
+      ],
+      "theilSen": {
+        "slope": -0.1666,
+        "intercept": 45250.39
+      },
+      "ols": {
+        "slope": -0.1577,
+        "intercept": 44322.53
+      },
+      "parentKey": "Base|gas",
+      "bands": {
+        "great": -0.1004,
+        "good": -0.0502,
+        "fair": 0.0502,
+        "high": 0.1004
+      },
+      "msrp": 53400
+    },
+    "2025|Technology|gas": {
+      "year": 2025,
+      "trim": "Technology",
+      "powertrain": "gas",
+      "n": 7,
+      "mileageRange": [
+        12950,
+        30149
+      ],
+      "theilSen": {
+        "slope": -0.1208,
+        "intercept": 47739.0
+      },
+      "ols": {
+        "slope": -0.1762,
+        "intercept": 49251.55
+      },
+      "parentKey": "Technology|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 56600
+    },
+    "2025|A-Spec|gas": {
+      "year": 2025,
+      "trim": "A-Spec",
+      "powertrain": "gas",
+      "n": 3,
+      "mileageRange": [
+        16082,
+        60165
+      ],
+      "theilSen": {
+        "slope": -0.186,
+        "intercept": 52188.09
+      },
+      "ols": {
+        "slope": -0.1638,
+        "intercept": 49820.89
+      },
+      "parentKey": "A-Spec|gas",
+      "bands": {
+        "great": -0.1088,
+        "good": -0.0544,
+        "fair": 0.0544,
+        "high": 0.1088
+      },
+      "msrp": 61800
+    },
+    "2025|Advance|gas": {
+      "year": 2025,
+      "trim": "Advance",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        29087,
+        29087
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Advance|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 66300
+    },
+    "2026|Type S Advance|gas": {
+      "year": 2026,
+      "trim": "Type S Advance",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        2308,
+        7527
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Type S Advance|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 75850
+    },
+    "2026|Base|gas": {
+      "year": 2026,
+      "trim": "Base",
+      "powertrain": "gas",
+      "n": 7,
+      "mileageRange": [
+        2328,
+        6586
+      ],
+      "theilSen": {
+        "slope": -0.143,
+        "intercept": 47261.93
+      },
+      "ols": {
+        "slope": -0.0969,
+        "intercept": 47338.66
+      },
+      "parentKey": "Base|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 51800
+    },
+    "2026|Technology|gas": {
+      "year": 2026,
+      "trim": "Technology",
+      "powertrain": "gas",
+      "n": 24,
+      "mileageRange": [
+        2582,
+        17766
+      ],
+      "theilSen": {
+        "slope": -0.2256,
+        "intercept": 50691.23
+      },
+      "ols": {
+        "slope": -0.27,
+        "intercept": 51921.46
+      },
+      "parentKey": "Technology|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 57200
+    },
+    "2026|A-Spec|gas": {
+      "year": 2026,
+      "trim": "A-Spec",
+      "powertrain": "gas",
+      "n": 6,
+      "mileageRange": [
+        2083,
+        28580
+      ],
+      "theilSen": {
+        "slope": -0.4901,
+        "intercept": 55961.58
+      },
+      "ols": {
+        "slope": -0.4866,
+        "intercept": 55988.82
+      },
+      "parentKey": "A-Spec|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 62400
+    },
+    "2026|Advance|gas": {
+      "year": 2026,
+      "trim": "Advance",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        5177,
+        5177
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Advance|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 66900
+    },
+    "2026|A-Spec Advance|gas": {
+      "year": 2026,
+      "trim": "A-Spec Advance",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        11697,
+        11697
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "A-Spec Advance|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 68900
+    }
+  },
+  "parents": {
+    "Base|gas": {
+      "slope": -0.2949,
+      "intercept": 46783.58
+    },
+    "Technology|gas": {
+      "slope": -0.2759,
+      "intercept": 50914.76
+    },
+    "Advance|gas": {
+      "slope": -0.2243,
+      "intercept": 48608.5
+    },
+    "A-Spec|gas": {
+      "slope": -0.2353,
+      "intercept": 50574.83
+    },
+    "Type S Advance|gas": {
+      "slope": -0.619,
+      "intercept": 72426.57
+    }
+  },
+  "depreciation": {
+    "Base|gas": [
+      {
+        "year": 2019,
+        "age": 7,
+        "medianMileage": 84686,
+        "marketValue": 19697,
+        "msrp": 44300,
+        "retained": 0.445
+      },
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 56368,
+        "marketValue": 26363,
+        "msrp": 44500,
+        "retained": 0.592
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 53024,
+        "marketValue": 30816,
+        "msrp": 48000,
+        "retained": 0.642
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 65979,
+        "marketValue": 30197,
+        "msrp": 51750,
+        "retained": 0.584
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 33895,
+        "marketValue": 37918,
+        "msrp": 50150,
+        "retained": 0.756
+      },
+      {
+        "year": 2025,
+        "age": 1,
+        "medianMileage": 28380,
+        "marketValue": 41990,
+        "msrp": 53400,
+        "retained": 0.786
+      },
+      {
+        "year": 2026,
+        "age": 0,
+        "medianMileage": 5613,
+        "marketValue": 46459,
+        "msrp": 51800,
+        "retained": 0.897
+      }
+    ],
+    "Technology|gas": [
+      {
+        "year": 2019,
+        "age": 7,
+        "medianMileage": 81220,
+        "marketValue": 22498,
+        "msrp": 51300,
+        "retained": 0.439
+      },
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 94253,
+        "marketValue": 22683,
+        "msrp": 49500,
+        "retained": 0.458
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 61932,
+        "marketValue": 32347,
+        "msrp": 52700,
+        "retained": 0.614
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 72636,
+        "marketValue": 30446,
+        "msrp": 54250,
+        "retained": 0.561
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 34329,
+        "marketValue": 40943,
+        "msrp": 54850,
+        "retained": 0.746
+      },
+      {
+        "year": 2025,
+        "age": 1,
+        "medianMileage": 25103,
+        "marketValue": 44707,
+        "msrp": 56600,
+        "retained": 0.79
+      },
+      {
+        "year": 2026,
+        "age": 0,
+        "medianMileage": 5823,
+        "marketValue": 49378,
+        "msrp": 57200,
+        "retained": 0.863
+      }
+    ],
+    "Advance|gas": [
+      {
+        "year": 2019,
+        "age": 7,
+        "medianMileage": 86333,
+        "marketValue": 25764,
+        "msrp": 58050,
+        "retained": 0.444
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 54011,
+        "marketValue": 34534,
+        "msrp": 61950,
+        "retained": 0.557
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 49488,
+        "marketValue": 38404,
+        "msrp": 63500,
+        "retained": 0.605
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 63090,
+        "marketValue": 36351,
+        "msrp": 64100,
+        "retained": 0.567
+      },
+      {
+        "year": 2025,
+        "age": 1,
+        "medianMileage": 29087,
+        "marketValue": 51353,
+        "msrp": 66300,
+        "retained": 0.775
+      },
+      {
+        "year": 2026,
+        "age": 0,
+        "medianMileage": 5177,
+        "marketValue": 58183,
+        "msrp": 66900,
+        "retained": 0.87
+      }
+    ],
+    "A-Spec|gas": [
+      {
+        "year": 2019,
+        "age": 7,
+        "medianMileage": 88273,
+        "marketValue": 23339,
+        "msrp": 54800,
+        "retained": 0.426
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 77009,
+        "marketValue": 32968,
+        "msrp": 58400,
+        "retained": 0.565
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 55794,
+        "marketValue": 38188,
+        "msrp": 59950,
+        "retained": 0.637
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 20595,
+        "marketValue": 42927,
+        "msrp": 60550,
+        "retained": 0.709
+      },
+      {
+        "year": 2025,
+        "age": 1,
+        "medianMileage": 31012,
+        "marketValue": 45684,
+        "msrp": 61800,
+        "retained": 0.739
+      },
+      {
+        "year": 2026,
+        "age": 0,
+        "medianMileage": 5681,
+        "marketValue": 53488,
+        "msrp": 62400,
+        "retained": 0.857
+      }
+    ],
+    "Sport Hybrid|hybrid": [
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 102776,
+        "marketValue": 25081,
+        "msrp": 59750,
+        "retained": 0.42
+      }
+    ],
+    "Type S Advance|gas": [
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 79632,
+        "marketValue": 60582,
+        "msrp": 72050,
+        "retained": 0.841
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 45963,
+        "marketValue": 48741,
+        "msrp": 73200,
+        "retained": 0.666
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 39134,
+        "marketValue": 52838,
+        "msrp": 73800,
+        "retained": 0.716
+      },
+      {
+        "year": 2026,
+        "age": 0,
+        "medianMileage": 4917,
+        "marketValue": 70912,
+        "msrp": 75850,
+        "retained": 0.935
+      }
+    ],
+    "A-Spec Advance|gas": [
+      {
+        "year": 2026,
+        "age": 0,
+        "medianMileage": 11697,
+        "marketValue": 58738,
+        "msrp": 68900,
+        "retained": 0.853
+      }
+    ]
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "generatedAt": "2026-12-31",
+  "bands": {
+    "great": -0.1,
+    "good": -0.05,
+    "fair": 0.05,
+    "high": 0.1
+  },
+  "cohorts": {
+    "2024|Luxury|gas": {
+      "year": 2024,
+      "trim": "Luxury",
+      "powertrain": "gas",
+      "n": 5,
+      "mileageRange": [
+        13461,
+        66320
+      ],
+      "theilSen": {
+        "slope": -0.0599,
+        "intercept": 49270.75
+      },
+      "ols": {
+        "slope": -0.0736,
+        "intercept": 49790.21
+      },
+      "parentKey": "Luxury|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 60400
+    },
+    "2024|Premium|gas": {
+      "year": 2024,
+      "trim": "Premium",
+      "powertrain": "gas",
+      "n": 4,
+      "mileageRange": [
+        11319,
+        33714
+      ],
+      "theilSen": {
+        "slope": -0.1993,
+        "intercept": 52099.53
+      },
+      "ols": {
+        "slope": -0.1569,
+        "intercept": 50993.34
+      },
+      "parentKey": "Premium|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 57900
+    },
+    "2024|F Sport Performance|hybrid": {
+      "year": 2024,
+      "trim": "F Sport Performance",
+      "powertrain": "hybrid",
+      "n": 12,
+      "mileageRange": [
+        24360,
+        59712
+      ],
+      "theilSen": {
+        "slope": -0.1491,
+        "intercept": 58448.1
+      },
+      "ols": {
+        "slope": -0.1347,
+        "intercept": 58697.88
+      },
+      "parentKey": "F Sport Performance|hybrid",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 68000
+    },
+    "2025|Premium|gas": {
+      "year": 2025,
+      "trim": "Premium",
+      "powertrain": "gas",
+      "n": 3,
+      "mileageRange": [
+        7535,
+        32141
+      ],
+      "theilSen": {
+        "slope": -0.417,
+        "intercept": 64390.19
+      },
+      "ols": {
+        "slope": -0.4098,
+        "intercept": 63765.77
+      },
+      "parentKey": "Premium|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 59540
+    },
+    "2025|F Sport Handling|gas": {
+      "year": 2025,
+      "trim": "F Sport Handling",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        15231,
+        15231
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "F Sport Handling|gas",
+      "bands": {
+        "great": -0.1005,
+        "good": -0.0502,
+        "fair": 0.0502,
+        "high": 0.1005
+      },
+      "msrp": null
+    },
+    "2025|F Sport Performance|hybrid": {
+      "year": 2025,
+      "trim": "F Sport Performance",
+      "powertrain": "hybrid",
+      "n": 1,
+      "mileageRange": [
+        13449,
+        13449
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "F Sport Performance|hybrid",
+      "bands": {
+        "great": -0.1005,
+        "good": -0.0502,
+        "fair": 0.0502,
+        "high": 0.1005
+      },
+      "msrp": 68660
+    },
+    "2026|Premium|gas": {
+      "year": 2026,
+      "trim": "Premium",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        4970,
+        16619
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Premium|gas",
+      "bands": {
+        "great": -0.1052,
+        "good": -0.0526,
+        "fair": 0.0526,
+        "high": 0.1052
+      },
+      "msrp": 61340
+    },
+    "2026|F Sport Performance|hybrid": {
+      "year": 2026,
+      "trim": "F Sport Performance",
+      "powertrain": "hybrid",
+      "n": 2,
+      "mileageRange": [
+        1216,
+        17324
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "F Sport Performance|hybrid",
+      "bands": {
+        "great": -0.1061,
+        "good": -0.053,
+        "fair": 0.053,
+        "high": 0.1061
+      },
+      "msrp": 70460
+    }
+  },
+  "parents": {
+    "Luxury|gas": {
+      "slope": -0.0599,
+      "intercept": 49270.75
+    },
+    "Premium|gas": {
+      "slope": -0.4332,
+      "intercept": 63212.56
+    },
+    "F Sport Performance|hybrid": {
+      "slope": -0.2264,
+      "intercept": 62289.42
+    }
+  },
+  "depreciation": {
+    "Luxury|gas": [
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 26049,
+        "marketValue": 47871,
+        "msrp": 60400,
+        "retained": 0.793
+      }
+    ],
+    "Premium|gas": [
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 20431,
+        "marketValue": 48875,
+        "msrp": 57900,
+        "retained": 0.844
+      },
+      {
+        "year": 2025,
+        "age": 1,
+        "medianMileage": 17588,
+        "marketValue": 56893,
+        "msrp": 59540,
+        "retained": 0.956
+      },
+      {
+        "year": 2026,
+        "age": 0,
+        "medianMileage": 10794,
+        "marketValue": 61680,
+        "msrp": 61340,
+        "retained": 1.006
+      }
+    ],
+    "F Sport Performance|hybrid": [
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 38426,
+        "marketValue": 52720,
+        "msrp": 68000,
+        "retained": 0.775
+      },
+      {
+        "year": 2025,
+        "age": 1,
+        "medianMileage": 13449,
+        "marketValue": 62091,
+        "msrp": 68660,
+        "retained": 0.904
+      },
+      {
+        "year": 2026,
+        "age": 0,
+        "medianMileage": 9270,
+        "marketValue": 66082,
+        "msrp": 70460,
+        "retained": 0.938
+      }
+    ]
+  }
+}

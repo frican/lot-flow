@@ -1,0 +1,1287 @@
+{
+  "generatedAt": "2026-12-31",
+  "bands": {
+    "great": -0.1,
+    "good": -0.05,
+    "fair": 0.05,
+    "high": 0.1
+  },
+  "cohorts": {
+    "2019|LX|gas": {
+      "year": 2019,
+      "trim": "LX",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        105050,
+        114000
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "LX|gas",
+      "bands": {
+        "great": -0.1037,
+        "good": -0.0518,
+        "fair": 0.0518,
+        "high": 0.1037
+      },
+      "msrp": 31450
+    },
+    "2019|EX|gas": {
+      "year": 2019,
+      "trim": "EX",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        100271,
+        130200
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "EX|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 34330
+    },
+    "2019|EX-L|gas": {
+      "year": 2019,
+      "trim": "EX-L",
+      "powertrain": "gas",
+      "n": 7,
+      "mileageRange": [
+        60824,
+        188347
+      ],
+      "theilSen": {
+        "slope": -0.0622,
+        "intercept": 26832.45
+      },
+      "ols": {
+        "slope": -0.0632,
+        "intercept": 26343.18
+      },
+      "parentKey": "EX-L|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 39660
+    },
+    "2019|Touring|gas": {
+      "year": 2019,
+      "trim": "Touring",
+      "powertrain": "gas",
+      "n": 5,
+      "mileageRange": [
+        119508,
+        162845
+      ],
+      "theilSen": {
+        "slope": -0.1025,
+        "intercept": 32107.85
+      },
+      "ols": {
+        "slope": -0.1012,
+        "intercept": 31917.32
+      },
+      "parentKey": "Touring|gas",
+      "bands": {
+        "great": -0.1164,
+        "good": -0.0582,
+        "fair": 0.0582,
+        "high": 0.1164
+      },
+      "msrp": 42820
+    },
+    "2019|Elite|gas": {
+      "year": 2019,
+      "trim": "Elite",
+      "powertrain": "gas",
+      "n": 5,
+      "mileageRange": [
+        70264,
+        145225
+      ],
+      "theilSen": {
+        "slope": -0.1862,
+        "intercept": 41078.06
+      },
+      "ols": {
+        "slope": -0.1491,
+        "intercept": 37325.4
+      },
+      "parentKey": "Elite|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 48020
+    },
+    "2020|EX|gas": {
+      "year": 2020,
+      "trim": "EX",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        165855,
+        165855
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "EX|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 34430
+    },
+    "2020|EX-L|gas": {
+      "year": 2020,
+      "trim": "EX-L",
+      "powertrain": "gas",
+      "n": 8,
+      "mileageRange": [
+        24510,
+        163556
+      ],
+      "theilSen": {
+        "slope": -0.1116,
+        "intercept": 32302.62
+      },
+      "ols": {
+        "slope": -0.1112,
+        "intercept": 33385.89
+      },
+      "parentKey": "EX-L|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 37860
+    },
+    "2020|Touring|gas": {
+      "year": 2020,
+      "trim": "Touring",
+      "powertrain": "gas",
+      "n": 9,
+      "mileageRange": [
+        48145,
+        109696
+      ],
+      "theilSen": {
+        "slope": -0.0195,
+        "intercept": 24086.16
+      },
+      "ols": {
+        "slope": -0.0276,
+        "intercept": 24982.83
+      },
+      "parentKey": "Touring|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 42920
+    },
+    "2020|Elite|gas": {
+      "year": 2020,
+      "trim": "Elite",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        71410,
+        80912
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Elite|gas",
+      "bands": {
+        "great": -0.1442,
+        "good": -0.0721,
+        "fair": 0.0721,
+        "high": 0.1442
+      },
+      "msrp": 48120
+    },
+    "2021|Special Edition|gas": {
+      "year": 2021,
+      "trim": "Special Edition",
+      "powertrain": "gas",
+      "n": 8,
+      "mileageRange": [
+        47961,
+        138199
+      ],
+      "theilSen": {
+        "slope": -0.1033,
+        "intercept": 32464.49
+      },
+      "ols": {
+        "slope": -0.1074,
+        "intercept": 32796.62
+      },
+      "parentKey": "Special Edition|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 40260
+    },
+    "2021|EX-L|gas": {
+      "year": 2021,
+      "trim": "EX-L",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        53098,
+        129789
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "EX-L|gas",
+      "bands": {
+        "great": -0.1656,
+        "good": -0.0828,
+        "fair": 0.0828,
+        "high": 0.1656
+      },
+      "msrp": 39660
+    },
+    "2021|Touring|gas": {
+      "year": 2021,
+      "trim": "Touring",
+      "powertrain": "gas",
+      "n": 3,
+      "mileageRange": [
+        56684,
+        237018
+      ],
+      "theilSen": {
+        "slope": -0.0278,
+        "intercept": 29991.96
+      },
+      "ols": {
+        "slope": -0.0223,
+        "intercept": 28433.65
+      },
+      "parentKey": "Touring|gas",
+      "bands": {
+        "great": -0.1486,
+        "good": -0.0743,
+        "fair": 0.0743,
+        "high": 0.1486
+      },
+      "msrp": 43520
+    },
+    "2021|Elite|gas": {
+      "year": 2021,
+      "trim": "Elite",
+      "powertrain": "gas",
+      "n": 3,
+      "mileageRange": [
+        36303,
+        79226
+      ],
+      "theilSen": {
+        "slope": -0.1327,
+        "intercept": 37503.51
+      },
+      "ols": {
+        "slope": -0.1311,
+        "intercept": 37865.48
+      },
+      "parentKey": "Elite|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 48720
+    },
+    "2022|Special Edition|gas": {
+      "year": 2022,
+      "trim": "Special Edition",
+      "powertrain": "gas",
+      "n": 7,
+      "mileageRange": [
+        85823,
+        174548
+      ],
+      "theilSen": {
+        "slope": -0.0959,
+        "intercept": 34033.31
+      },
+      "ols": {
+        "slope": -0.1034,
+        "intercept": 34683.15
+      },
+      "parentKey": "Special Edition|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 40910
+    },
+    "2022|Sport|gas": {
+      "year": 2022,
+      "trim": "Sport",
+      "powertrain": "gas",
+      "n": 8,
+      "mileageRange": [
+        43025,
+        105179
+      ],
+      "theilSen": {
+        "slope": -0.0555,
+        "intercept": 28093.17
+      },
+      "ols": {
+        "slope": -0.0593,
+        "intercept": 28097.29
+      },
+      "parentKey": "Sport|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 38080
+    },
+    "2022|EX-L|gas": {
+      "year": 2022,
+      "trim": "EX-L",
+      "powertrain": "gas",
+      "n": 7,
+      "mileageRange": [
+        27103,
+        86163
+      ],
+      "theilSen": {
+        "slope": -0.0985,
+        "intercept": 32870.63
+      },
+      "ols": {
+        "slope": -0.1377,
+        "intercept": 34916.67
+      },
+      "parentKey": "EX-L|gas",
+      "bands": {
+        "great": -0.1069,
+        "good": -0.0535,
+        "fair": 0.0535,
+        "high": 0.1069
+      },
+      "msrp": 40310
+    },
+    "2022|Touring|gas": {
+      "year": 2022,
+      "trim": "Touring",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        70267,
+        105792
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Touring|gas",
+      "bands": {
+        "great": -0.1163,
+        "good": -0.0582,
+        "fair": 0.0582,
+        "high": 0.1163
+      },
+      "msrp": 46170
+    },
+    "2022|Black Edition|gas": {
+      "year": 2022,
+      "trim": "Black Edition",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        79108,
+        94046
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Black Edition|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 51870
+    },
+    "2023|LX|gas": {
+      "year": 2023,
+      "trim": "LX",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        20312,
+        22834
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "LX|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 37000
+    },
+    "2023|EX-L|gas": {
+      "year": 2023,
+      "trim": "EX-L",
+      "powertrain": "gas",
+      "n": 7,
+      "mileageRange": [
+        18675,
+        169865
+      ],
+      "theilSen": {
+        "slope": -0.1161,
+        "intercept": 38882.02
+      },
+      "ols": {
+        "slope": -0.1041,
+        "intercept": 38448.98
+      },
+      "parentKey": "EX-L|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 42250
+    },
+    "2023|TrailSport|gas": {
+      "year": 2023,
+      "trim": "TrailSport",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        61877,
+        90054
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "TrailSport|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 48350
+    },
+    "2023|Elite|gas": {
+      "year": 2023,
+      "trim": "Elite",
+      "powertrain": "gas",
+      "n": 6,
+      "mileageRange": [
+        33925,
+        79132
+      ],
+      "theilSen": {
+        "slope": -0.24,
+        "intercept": 50194.88
+      },
+      "ols": {
+        "slope": -0.1978,
+        "intercept": 48404.48
+      },
+      "parentKey": "Elite|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 52030
+    },
+    "2023|Touring|gas": {
+      "year": 2023,
+      "trim": "Touring",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        64010,
+        64010
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Touring|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 46450
+    },
+    "2024|EX-L|gas": {
+      "year": 2024,
+      "trim": "EX-L",
+      "powertrain": "gas",
+      "n": 15,
+      "mileageRange": [
+        21242,
+        69152
+      ],
+      "theilSen": {
+        "slope": -0.1448,
+        "intercept": 40590.92
+      },
+      "ols": {
+        "slope": -0.1474,
+        "intercept": 40957.35
+      },
+      "parentKey": "EX-L|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 42400
+    },
+    "2024|TrailSport|gas": {
+      "year": 2024,
+      "trim": "TrailSport",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        29287,
+        29287
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "TrailSport|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 48800
+    },
+    "2024|Touring|gas": {
+      "year": 2024,
+      "trim": "Touring",
+      "powertrain": "gas",
+      "n": 9,
+      "mileageRange": [
+        14247,
+        82011
+      ],
+      "theilSen": {
+        "slope": -0.1317,
+        "intercept": 44601.67
+      },
+      "ols": {
+        "slope": -0.1328,
+        "intercept": 44529.4
+      },
+      "parentKey": "Touring|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 49000
+    },
+    "2024|Elite|gas": {
+      "year": 2024,
+      "trim": "Elite",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        27338,
+        44405
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Elite|gas",
+      "bands": {
+        "great": -0.1037,
+        "good": -0.0518,
+        "fair": 0.0518,
+        "high": 0.1037
+      },
+      "msrp": 52480
+    },
+    "2024|Sport|gas": {
+      "year": 2024,
+      "trim": "Sport",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        65114,
+        65114
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Sport|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 39600
+    },
+    "2025|Sport|gas": {
+      "year": 2025,
+      "trim": "Sport",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        76933,
+        76933
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Sport|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 42300
+    },
+    "2025|EX-L|gas": {
+      "year": 2025,
+      "trim": "EX-L",
+      "powertrain": "gas",
+      "n": 19,
+      "mileageRange": [
+        7387,
+        71426
+      ],
+      "theilSen": {
+        "slope": -0.1388,
+        "intercept": 42459.47
+      },
+      "ols": {
+        "slope": -0.1359,
+        "intercept": 42433.16
+      },
+      "parentKey": "EX-L|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 43500
+    },
+    "2025|TrailSport|gas": {
+      "year": 2025,
+      "trim": "TrailSport",
+      "powertrain": "gas",
+      "n": 3,
+      "mileageRange": [
+        7982,
+        72450
+      ],
+      "theilSen": {
+        "slope": 0.0693,
+        "intercept": 32446.17
+      },
+      "ols": {
+        "slope": 0.0444,
+        "intercept": 35277.08
+      },
+      "parentKey": "TrailSport|gas",
+      "bands": {
+        "great": -0.161,
+        "good": -0.0805,
+        "fair": 0.0805,
+        "high": 0.161
+      },
+      "msrp": 49400
+    },
+    "2025|Touring|gas": {
+      "year": 2025,
+      "trim": "Touring",
+      "powertrain": "gas",
+      "n": 12,
+      "mileageRange": [
+        13440,
+        40921
+      ],
+      "theilSen": {
+        "slope": -0.2094,
+        "intercept": 46905.08
+      },
+      "ols": {
+        "slope": -0.185,
+        "intercept": 46064.84
+      },
+      "parentKey": "Touring|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 49600
+    },
+    "2025|Elite|gas": {
+      "year": 2025,
+      "trim": "Elite",
+      "powertrain": "gas",
+      "n": 5,
+      "mileageRange": [
+        7933,
+        105626
+      ],
+      "theilSen": {
+        "slope": -0.1577,
+        "intercept": 49523.67
+      },
+      "ols": {
+        "slope": -0.1569,
+        "intercept": 49408.92
+      },
+      "parentKey": "Elite|gas",
+      "bands": {
+        "great": -0.1158,
+        "good": -0.0579,
+        "fair": 0.0579,
+        "high": 0.1158
+      },
+      "msrp": 53080
+    },
+    "2025|Black Edition|gas": {
+      "year": 2025,
+      "trim": "Black Edition",
+      "powertrain": "gas",
+      "n": 8,
+      "mileageRange": [
+        17698,
+        62639
+      ],
+      "theilSen": {
+        "slope": -0.1007,
+        "intercept": 47821.76
+      },
+      "ols": {
+        "slope": -0.0999,
+        "intercept": 48212.01
+      },
+      "parentKey": "Black Edition|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 54580
+    },
+    "2026|TrailSport|gas": {
+      "year": 2026,
+      "trim": "TrailSport",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        7900,
+        9311
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "TrailSport|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 50595
+    },
+    "2026|Touring|gas": {
+      "year": 2026,
+      "trim": "Touring",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        8404,
+        13179
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Touring|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 51295
+    },
+    "2026|Elite|gas": {
+      "year": 2026,
+      "trim": "Elite",
+      "powertrain": "gas",
+      "n": 7,
+      "mileageRange": [
+        1039,
+        2661
+      ],
+      "theilSen": {
+        "slope": 0.0,
+        "intercept": 48895.0
+      },
+      "ols": {
+        "slope": 0.0,
+        "intercept": 48895.0
+      },
+      "parentKey": "Elite|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 53695
+    },
+    "2026|Sport|gas": {
+      "year": 2026,
+      "trim": "Sport",
+      "powertrain": "gas",
+      "n": 1,
+      "mileageRange": [
+        1781,
+        1781
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "Sport|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 42395
+    },
+    "2026|EX-L|gas": {
+      "year": 2026,
+      "trim": "EX-L",
+      "powertrain": "gas",
+      "n": 2,
+      "mileageRange": [
+        1482,
+        12086
+      ],
+      "theilSen": null,
+      "ols": null,
+      "parentKey": "EX-L|gas",
+      "bands": {
+        "great": -0.1,
+        "good": -0.05,
+        "fair": 0.05,
+        "high": 0.1
+      },
+      "msrp": 44695
+    }
+  },
+  "parents": {
+    "LX|gas": {
+      "slope": -0.1774,
+      "intercept": 35837.16
+    },
+    "EX|gas": {
+      "slope": -0.0748,
+      "intercept": 27399.23
+    },
+    "EX-L|gas": {
+      "slope": -0.2034,
+      "intercept": 43044.43
+    },
+    "Touring|gas": {
+      "slope": -0.2112,
+      "intercept": 46580.43
+    },
+    "Elite|gas": {
+      "slope": -0.2255,
+      "intercept": 49262.67
+    },
+    "Special Edition|gas": {
+      "slope": -0.0883,
+      "intercept": 31799.01
+    },
+    "Sport|gas": {
+      "slope": -0.1423,
+      "intercept": 35588.54
+    },
+    "Black Edition|gas": {
+      "slope": -0.2549,
+      "intercept": 53152.04
+    },
+    "TrailSport|gas": {
+      "slope": -0.1733,
+      "intercept": 47620.12
+    }
+  },
+  "depreciation": {
+    "LX|gas": [
+      {
+        "year": 2019,
+        "age": 7,
+        "medianMileage": 109525,
+        "marketValue": 16404,
+        "msrp": 31450,
+        "retained": 0.522
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 21573,
+        "marketValue": 31988,
+        "msrp": 37000,
+        "retained": 0.865
+      }
+    ],
+    "EX|gas": [
+      {
+        "year": 2019,
+        "age": 7,
+        "medianMileage": 115235,
+        "marketValue": 15581,
+        "msrp": 34330,
+        "retained": 0.454
+      },
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 165855,
+        "marketValue": 13676,
+        "msrp": 34430,
+        "retained": 0.397
+      }
+    ],
+    "EX-L|gas": [
+      {
+        "year": 2019,
+        "age": 7,
+        "medianMileage": 112945,
+        "marketValue": 19807,
+        "msrp": 39660,
+        "retained": 0.499
+      },
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 98654,
+        "marketValue": 21296,
+        "msrp": 37860,
+        "retained": 0.562
+      },
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 91443,
+        "marketValue": 23359,
+        "msrp": 39660,
+        "retained": 0.589
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 72276,
+        "marketValue": 25739,
+        "msrp": 40310,
+        "retained": 0.639
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 42464,
+        "marketValue": 34580,
+        "msrp": 42250,
+        "retained": 0.818
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 36140,
+        "marketValue": 35359,
+        "msrp": 42400,
+        "retained": 0.834
+      },
+      {
+        "year": 2025,
+        "age": 1,
+        "medianMileage": 37280,
+        "marketValue": 37286,
+        "msrp": 43500,
+        "retained": 0.857
+      },
+      {
+        "year": 2026,
+        "age": 0,
+        "medianMileage": 6784,
+        "marketValue": 46470,
+        "msrp": 44695,
+        "retained": 1.04
+      }
+    ],
+    "Touring|gas": [
+      {
+        "year": 2019,
+        "age": 7,
+        "medianMileage": 132967,
+        "marketValue": 18154,
+        "msrp": 42820,
+        "retained": 0.424
+      },
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 76969,
+        "marketValue": 22585,
+        "msrp": 42920,
+        "retained": 0.526
+      },
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 88455,
+        "marketValue": 28298,
+        "msrp": 43520,
+        "retained": 0.65
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 88029,
+        "marketValue": 26768,
+        "msrp": 46170,
+        "retained": 0.58
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 64010,
+        "marketValue": 33072,
+        "msrp": 46450,
+        "retained": 0.712
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 42880,
+        "marketValue": 38956,
+        "msrp": 49000,
+        "retained": 0.795
+      },
+      {
+        "year": 2025,
+        "age": 1,
+        "medianMileage": 24399,
+        "marketValue": 41796,
+        "msrp": 49600,
+        "retained": 0.843
+      },
+      {
+        "year": 2026,
+        "age": 0,
+        "medianMileage": 10791,
+        "marketValue": 45195,
+        "msrp": 51295,
+        "retained": 0.881
+      }
+    ],
+    "Elite|gas": [
+      {
+        "year": 2019,
+        "age": 7,
+        "medianMileage": 106153,
+        "marketValue": 22383,
+        "msrp": 48020,
+        "retained": 0.466
+      },
+      {
+        "year": 2020,
+        "age": 6,
+        "medianMileage": 76161,
+        "marketValue": 25052,
+        "msrp": 48120,
+        "retained": 0.521
+      },
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 59403,
+        "marketValue": 30990,
+        "msrp": 48720,
+        "retained": 0.636
+      },
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 39868,
+        "marketValue": 40941,
+        "msrp": 52030,
+        "retained": 0.787
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 35871,
+        "marketValue": 41516,
+        "msrp": 52480,
+        "retained": 0.791
+      },
+      {
+        "year": 2025,
+        "age": 1,
+        "medianMileage": 48330,
+        "marketValue": 41900,
+        "msrp": 53080,
+        "retained": 0.789
+      },
+      {
+        "year": 2026,
+        "age": 0,
+        "medianMileage": 1494,
+        "marketValue": 48895,
+        "msrp": 53695,
+        "retained": 0.911
+      }
+    ],
+    "Special Edition|gas": [
+      {
+        "year": 2021,
+        "age": 5,
+        "medianMileage": 95655,
+        "marketValue": 22863,
+        "msrp": 40260,
+        "retained": 0.568
+      },
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 103810,
+        "marketValue": 24214,
+        "msrp": 40910,
+        "retained": 0.592
+      }
+    ],
+    "Sport|gas": [
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 85999,
+        "marketValue": 23187,
+        "msrp": 38080,
+        "retained": 0.609
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 65114,
+        "marketValue": 29522,
+        "msrp": 39600,
+        "retained": 0.746
+      },
+      {
+        "year": 2025,
+        "age": 1,
+        "medianMileage": 76933,
+        "marketValue": 32031,
+        "msrp": 42300,
+        "retained": 0.757
+      },
+      {
+        "year": 2026,
+        "age": 0,
+        "medianMileage": 1781,
+        "marketValue": 40109,
+        "msrp": 42395,
+        "retained": 0.946
+      }
+    ],
+    "Black Edition|gas": [
+      {
+        "year": 2022,
+        "age": 4,
+        "medianMileage": 86577,
+        "marketValue": 27745,
+        "msrp": 51870,
+        "retained": 0.535
+      },
+      {
+        "year": 2025,
+        "age": 1,
+        "medianMileage": 29713,
+        "marketValue": 44829,
+        "msrp": 54580,
+        "retained": 0.821
+      }
+    ],
+    "TrailSport|gas": [
+      {
+        "year": 2023,
+        "age": 3,
+        "medianMileage": 75965,
+        "marketValue": 33046,
+        "msrp": 48350,
+        "retained": 0.683
+      },
+      {
+        "year": 2024,
+        "age": 2,
+        "medianMileage": 29287,
+        "marketValue": 39942,
+        "msrp": 48800,
+        "retained": 0.818
+      },
+      {
+        "year": 2025,
+        "age": 1,
+        "medianMileage": 26082,
+        "marketValue": 40094,
+        "msrp": 49400,
+        "retained": 0.812
+      },
+      {
+        "year": 2026,
+        "age": 0,
+        "medianMileage": 8605,
+        "marketValue": 50054,
+        "msrp": 50595,
+        "retained": 0.989
+      }
+    ]
+  }
+}

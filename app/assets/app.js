@@ -101,6 +101,14 @@ function conditionOf(r) {
   if (r.accidentCount != null) parts.push(`${r.accidentCount} accident${r.accidentCount === 1 ? "" : "s"}`);
   return parts.length ? parts.join(" · ") : "—";
 }
+// Factory window sticker (sticker.py). Shown as-is; option prices do not move the deal rating.
+function stickerBlock(s) {
+  if (!s || s.totalMsrp == null) return "";
+  const paid = (s.options || []).filter(o => o.price > 0);
+  return `<div style="margin-top:8px"><span class="k" style="color:var(--dim)">Window sticker </span>
+    ${f$(s.totalMsrp)} new <span class="stats">(${f$(s.baseMsrp)} base + ${f$(s.optionsTotal)} options + ${f$(s.destination)} destination)</span>
+    ${paid.length ? `<div class="chips">${paid.map(o => `<span>${esc(o.name)} ${f$(o.price)}</span>`).join("")}</div>` : ""}</div>`;
+}
 function cpoBadge(r) {
   if (r.cpo === "manufacturer") return `<span class="badge b-cpo-mfr" title="Manufacturer-certified (OEM program)">OEM CPO</span> `;
   if (r.cpo === "dealer") return `<span class="badge b-cpo" title="Dealer-certified (no OEM program)">CPO·D</span> `;
@@ -767,9 +775,10 @@ function openDetail(rec) {
         ${kv("Drivetrain", rec.drivetrain)} ${kv("Base MSRP", rec.baseMsrp == null ? null : f$(rec.baseMsrp))}
         ${kv("Built", rec.plantCountry ? [rec.plantCity, rec.plantCountry].filter(Boolean).join(", ") : null)}
         ${kv("CPO", rec.cpo === "manufacturer" ? "Yes (OEM)" : rec.cpo === "dealer" ? "Yes (Dealer)" : null)} ${kv("Condition", conditionOf(rec))}
-        ${rec.titleBrand ? `<div><span class="k">Title</span><span class="badge r-branded">${esc(String(rec.titleBrand).toUpperCase())}</span> <span class="stats">source: ${esc(rec.titleBrandSource || "vdp")} — excluded from comps</span></div>` : ""}
+        ${rec.titleBrand ? `<div><span class="k">Title</span><span class="badge r-branded">${esc(String(rec.titleBrand).toUpperCase())}</span> <span class="stats">source: ${esc(rec.titleBrandSource || "vdp")} — excluded from comps</span></div>` : rec.titleCheck && rec.titleCheck.result === "none" ? kv("Title", `No brand or buyback found (checked ${rec.titleCheck.checkedAt})`) : ""}
       </div>
       <div style="margin-top:8px"><span class="k" style="color:var(--dim)">Options </span>${opts}</div>
+      ${stickerBlock(rec.sticker)}
     </div>`;
 
   if (hasChart) {
