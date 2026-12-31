@@ -262,11 +262,25 @@ a:hover { text-decoration: underline; }
 .sect:first-child { border-top: none; }
 .sect h3 { font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: .06em; color: var(--text-muted); margin: 0 0 var(--space-2); font-weight: 650; }
 .chart-wrap { position: relative; height: 340px; }
+.compare-card {
+  position: absolute; z-index: 1; width: min(330px, 100%); padding: var(--space-3);
+  background: var(--surface); border: 1px solid var(--border-strong); border-radius: var(--radius-2);
+  box-shadow: var(--shadow); font-size: var(--fs-sm);
+}
+.compare-head { display: flex; gap: var(--space-2); align-items: flex-start; margin-bottom: var(--space-1); }
+.compare-card table { width: 100%; border-collapse: collapse; margin-bottom: var(--space-2); }
+.compare-card th, .compare-card td {
+  position: static; padding: 3px 4px; text-align: left; vertical-align: top; background: none; border: 0;
+  white-space: normal; font-size: var(--fs-sm); text-transform: none; letter-spacing: 0; cursor: default;
+}
+.compare-card tbody tr { border-top: 1px solid var(--border); }
+.compare-card th { color: var(--text-muted); font-weight: 500; }
 .chart-tools { display: flex; gap: var(--space-2); align-items: center; margin-bottom: var(--space-2); flex-wrap: wrap; }
 .chart-tools button, .chart-tools label {
   font-size: var(--fs-sm); padding: 4px 9px; border: 1px solid var(--border);
   border-radius: var(--radius-1); background: var(--surface-2); color: var(--text-muted); cursor: pointer;
 }
+.chart-tools button[hidden] { display: none; }
 .chart-tools button:hover { color: var(--text); border-color: var(--border-strong); }
 .chart-tools button.on { color: var(--text); border-color: var(--accent); background: var(--accent-weak); }
 .kv { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: var(--space-1) var(--space-4); }

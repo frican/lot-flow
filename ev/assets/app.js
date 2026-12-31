@@ -101,6 +101,14 @@ function conditionOf(r) {
   if (r.accidentCount != null) parts.push(`${r.accidentCount} accident${r.accidentCount === 1 ? "" : "s"}`);
   return parts.length ? parts.join(" · ") : "—";
 }
+// Factory window sticker (sticker.py). Shown as-is; option prices do not move the deal rating.
+function stickerBlock(s) {
+  if (!s || s.totalMsrp == null) return "";
+  const paid = (s.options || []).filter(o => o.price > 0);
+  return `<div style="margin-top:8px"><span class="k" style="color:var(--dim)">Window sticker </span>
+    ${f$(s.totalMsrp)} new <span class="stats">(${f$(s.baseMsrp)} base + ${f$(s.optionsTotal)} options + ${f$(s.destination)} destination)</span>
+    ${paid.length ? `<div class="chips">${paid.map(o => `<span>${esc(o.name)} ${f$(o.price)}</span>`).join("")}</div>` : ""}</div>`;
+}
 function cpoBadge(r) {
   if (r.cpo === "manufacturer") return `<span class="badge b-cpo-mfr" title="Manufacturer-certified (OEM program)">OEM CPO</span> `;
   if (r.cpo === "dealer") return `<span class="badge b-cpo" title="Dealer-certified (no OEM program)">CPO·D</span> `;
@@ -116,6 +124,14 @@ function basisBadge(v) {
   const b = v && v.basis;
   if (b === "msrp_curve") return `<span class="badge b-rare" title="Rare spec — no direct comps; priced off the model's MSRP-retention curve">Rare spec</span>`;
   if (b === "pooled") return `<span class="badge b-thin" title="Few comps — pooled across similar trims for a fair-value fit">Few comps</span>`;
+  if (b === "mileage-range") return `<span class="badge b-unverified" title="No comparable car within 20,000 miles of this one's mileage, so no market value or deal rating">No similar mileage</span>`;
+  if (b === "mileage-suspect") return `<span class="badge b-unverified" title="Listed mileage is very low for this car's age and price, which usually means a missing digit. No market value until it's confirmed">Check mileage</span>`;
+  if (b === "page-mismatch") {
+    const m = v.mismatch || {};
+    if (m.sold) return `<span class="badge b-unverified" title="The dealer's own page says this car is no longer available">Sold?</span>`;
+    const parts = [m.mileage && `${m.mileage.toLocaleString()} miles`, m.price && f$(m.price)].filter(Boolean);
+    return `<span class="badge b-unverified" title="${esc(`The dealer's own page says ${parts.join(" and ")}, which doesn't match our listing data. No market value until they agree`)}">Listing mismatch</span>`;
+  }
   if (b === "price-suspect") return `<span class="badge b-unverified" title="Listed price is far below similar cars (often a fee or a cut-off number), or there are too few cars to tell, so no market value">Check price</span>`;
   if (b === "not-ready" || b == null) return `<span class="badge b-unverified" title="Not cohort-ready — trim/powertrain not verified yet, so no market value">Unverified</span>`;
   return "";
@@ -145,7 +161,7 @@ function adjustmentTitle(v) {
 }
 
 // --- deal rating + market-timing signals (Deals view, valuation.py layers 3-4) ---------------
-// The headline is an ABSOLUTE rating (price vs expected on fixed bands), not a within-cohort
+// The headline is an ABSOLUTE rating (price vs expected, on bands widened by `usualMiss`), not a within-cohort
 // rank — in an overpriced cohort the least-bad car still isn't a deal. The badge is muted when
 // `ratingConfident` is false (a thin pooled/msrp basis can't support an absolute call).
 const RATING_LABEL = { great: "Great", good: "Good", fair: "Fair", high: "High", overpriced: "Over" };
@@ -160,7 +176,7 @@ function ratingBadge(v) {
   if (!r) return `<span class="badge">—</span>`;
   const cls = v.ratingConfident === false ? "r-muted" : "r-" + r;
   const conf = v.confidence == null ? "" : ` · conf ${v.confidence.toFixed(2)}`;
-  const title = `${RATING_LABEL[r] || r} · ${fPct(v.dealPct)} vs expected · ${v.basis}${v.cohortN ? " n=" + v.cohortN : ""}${conf}`;
+  const title = `${RATING_LABEL[r] || r} · ${fPct(v.dealPct)} vs expected · ${v.basis}${v.cohortN ? " n=" + v.cohortN : ""}${conf}${v.usualMiss != null ? ` · our estimates here are typically off by ${(v.usualMiss * 100).toFixed(1)}%` : ""}`;
   return `<span class="badge ${cls}" title="${esc(title)}">${RATING_LABEL[r] || r}</span>`;
 }
 // Market-timing facts kept SEPARATE from value (vAuto's velocity idea): days on lot, price
@@ -424,6 +440,76 @@ const bandPlugin = {
 };
 if (window.Chart) Chart.register(bandPlugin);
 
+// ---- compare card: click another car's dot to see it beside the open car, with its listing ----
+function closeCompare() {
+  const card = document.getElementById("compareCard");
+  if (card) card.remove();
+}
+
+function dealCell(r) {
+  const v = r.valuation || {};
+  if (v.titleBrand || v.rating) return `${ratingBadge(v)}${!v.titleBrand && v.dealPct != null ? ` ${fPct(v.dealPct)}` : ""}`;
+  return basisBadge(v) || '<span class="stats">Not rated</span>';
+}
+
+function openCompare(rec, other, px, py) {
+  closeCompare();
+  const wrap = document.querySelector("#detailBody .chart-wrap");
+  if (!wrap) return;
+  const days = r => { const d = get(r, "valuation.signals.listedDays") ?? r.listedDays; return d == null ? "—" : `${d}d`; };
+  const miles = r => r.mileage == null ? "—" : `${r.mileage.toLocaleString()} mi`;
+  // the difference sits under the clicked car's number: how it compares with the open one
+  const diff = (a, b, fmt) => a == null || b == null || a === b ? ""
+    : `<div class="stats">${b < a ? "−" : "+"}${fmt(Math.abs(b - a))}</div>`;
+  const rows = [
+    ["Price", f$(rec.price), f$(other.price) + diff(rec.price, other.price, f$)],
+    ["Mileage", miles(rec), miles(other) + diff(rec.mileage, other.mileage, n => `${n.toLocaleString()} mi`)],
+    ["Deal", dealCell(rec), dealCell(other)],
+    ["Market value", f$(get(rec, "valuation.expected")), f$(get(other, "valuation.expected"))],
+    ["History", esc(conditionOf(rec)), esc(conditionOf(other))],
+    ["Drivetrain", esc(rec.drivetrain || "—"), esc(other.drivetrain || "—")],
+    ["On lot", days(rec), days(other)],
+    ["Distance", rec.distanceMi == null ? "—" : `${rec.distanceMi} mi`, other.distanceMi == null ? "—" : `${other.distanceMi} mi`],
+  ];
+  const url = (typeof other.url === "string" && /^https?:/.test(other.url)) ? other.url : null;
+  const card = document.createElement("div");
+  card.id = "compareCard";
+  card.className = "compare-card";
+  card.setAttribute("role", "dialog");
+  card.setAttribute("aria-label", "Compare with the open car");
+  card.innerHTML = `
+    <div class="compare-head">
+      <div><strong>${esc(`${other.year} ${other.trim || ""} ${other.powertrain || ""}`.trim())}</strong>
+        <div class="stats">${esc(other.dealer || "Dealer not listed")}</div></div>
+      <button class="modal-x" aria-label="Close comparison">×</button>
+    </div>
+    <table><thead><tr><th></th><th>Open car</th><th>Clicked car</th></tr></thead>
+      <tbody>${rows.map(([k, a, b]) => `<tr><th>${k}</th><td>${a}</td><td>${b}</td></tr>`).join("")}</tbody></table>
+    ${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">View listing ↗</a>` : '<span class="stats">No listing link for this car.</span>'}`;
+  wrap.appendChild(card);
+  // beside the dot, on whichever side has room, kept inside the chart horizontally
+  const w = card.offsetWidth, W = wrap.clientWidth;
+  card.style.left = `${clamp(px + 14 + w <= W ? px + 14 : px - 14 - w, 0, Math.max(0, W - w))}px`;
+  card.style.top = `${clamp(py - card.offsetHeight / 2, 0, Math.max(0, wrap.clientHeight - card.offsetHeight))}px`;
+  card.querySelector("button").onclick = closeCompare;
+  card.querySelector("button").focus({ preventScroll: true });
+}
+
+// Chart.js click/hover handlers shared by both chart modes. Generous 12px reach so dots work by touch.
+function dotAt(evt, chart) {
+  return chart.getElementsAtEventForMode(evt.native || evt, "nearest", { intersect: false }, false)
+    .map(el => ({ el, r: (chart.data.datasets[el.datasetIndex].data[el.index] || {})._r }))
+    .filter(h => h.r && CURRENT_REC && h.r.vin !== CURRENT_REC.vin
+      && Math.hypot(h.el.element.x - evt.x, h.el.element.y - evt.y) <= 12)[0] || null;
+}
+const compareHandlers = {
+  onClick(evt, _els, chart) {
+    const hit = dotAt(evt, chart);
+    if (hit) openCompare(CURRENT_REC, hit.r, hit.el.element.x, hit.el.element.y); else closeCompare();
+  },
+  onHover(evt, _els, chart) { chart.canvas.style.cursor = dotAt(evt, chart) ? "pointer" : ""; },
+};
+
 const chartToggles = { parent: false, bands: true, mode: "scatter" };
 let CURRENT_REC = null;
 
@@ -451,6 +537,7 @@ function renderCohortChart(rec) {
   const cv = document.getElementById("cohortChart");
   if (!cv || !window.Chart) return;
   if (detailChart) { detailChart.destroy(); detailChart = null; }
+  closeCompare();
   const note = document.getElementById("chartNote");
   if (note) note.textContent = "";
   const key = cohortKey(rec);
@@ -491,7 +578,7 @@ function renderCohortChart(rec) {
         { label: "This car", data: [{ x: ageOf(rec), y: rec.price, _r: rec }], pointRadius: 7,
           pointStyle: "rectRot", backgroundColor: surface, borderColor: accent, borderWidth: 2, order: 2 },
       ] },
-      options: { responsive: true, maintainAspectRatio: false,
+      options: { responsive: true, maintainAspectRatio: false, ...compareHandlers,
         scales: { x: { type: "linear", title: { display: true, text: "Vehicle age (years)" },
                        ticks: { color: muted, stepSize: 1, precision: 0 }, grid: { color: grid } },
                   y: { title: { display: true, text: "Listed price" },
@@ -524,7 +611,10 @@ function renderCohortChart(rec) {
     pointRadius: 4, backgroundColor: hexA(accent, .85) });
   datasets.push({ label: "This car", data: [pt(rec)], pointRadius: 7, pointStyle: "rectRot",
     backgroundColor: surface, borderColor: accent, borderWidth: 2 });
-  if (cdata) {
+  // A car we give no value (mileage out of range, suspect or mismatched data) gets its comps only: a
+  // line and deal colors around it would read as the rating we are withholding.
+  const valued = get(rec, "valuation.expected") != null;
+  if (cdata && valued) {
     datasets.push({ label: "Flow Line", type: "line", data: lineSeg(cdata.theilSen, xMin, xMax),
       borderColor: ratingColor("great"), borderWidth: 2, pointRadius: 0, fill: false });
   }
@@ -533,7 +623,9 @@ function renderCohortChart(rec) {
   // cohort whose comps share one mileage → null Theil-Sen) get an explanatory note so the empty
   // deal-band area reads as intentional. Report the engine's cohort size (cohorts.json n = count of
   // cohort-ready members), falling back to the plotted comps (excluding this car) when no viz entry.
-  if (note && (!cdata || !cdata.theilSen)) {
+  if (note && !valued) {
+    note.textContent = "No market value for this car, so no Flow Line or deal colors. Similar cars are shown for reference.";
+  } else if (note && (!cdata || !cdata.theilSen)) {
     const n = (cdata && cdata.n != null) ? cdata.n : cohort.filter(r => r.vin !== rec.vin).length;
     note.textContent = `No Flow Line — too few comps (n=${n}).`;
   }
@@ -543,7 +635,7 @@ function renderCohortChart(rec) {
   detailChart = new Chart(cv, {
     type: "scatter",
     data: { datasets },
-    options: { responsive: true, maintainAspectRatio: false, animation: false,
+    options: { responsive: true, maintainAspectRatio: false, animation: false, ...compareHandlers,
       scales: { x: { title: { display: true, text: "Mileage" }, ticks: { color: muted, callback: v => (v / 1000) + "k" }, grid: { color: grid } },
                 y: { ...(yr ? { min: yr.min, max: yr.max } : {}), title: { display: true, text: "Price" }, ticks: { color: muted, callback: v => "$" + (v / 1000).toFixed(0) + "k" }, grid: { color: grid } } },
       plugins: { legend: { labels: { color: txt } },
@@ -552,8 +644,8 @@ function renderCohortChart(rec) {
     },
     plugins: [bandPlugin],
   });
-  detailChart.$bands = (cdata && cdata.theilSen && chartToggles.bands && COHORTS.bands)
-    ? { line: cdata.theilSen, bands: COHORTS.bands } : null;
+  detailChart.$bands = (valued && cdata && cdata.theilSen && chartToggles.bands && COHORTS.bands)
+    ? { line: cdata.theilSen, bands: cdata.bands || COHORTS.bands } : null;
   detailChart.update();
 }
 
@@ -568,6 +660,7 @@ function replayPriceDrops() {
     if (h && h.length > 1) frames.push({ p, from: h[0].price, to: p.y });
   }));
   if (!frames.length) return;
+  closeCompare();                                        // the dots are about to move
   // The axis is already pinned to this exact range at render time (scatterYRange), so the resting
   // chart and the replay share ONE range — starting the replay doesn't grow the axis and ending it
   // doesn't shrink it. Re-assert it here in case an earlier interaction cleared it; identical math.
@@ -646,12 +739,13 @@ function openDetail(rec) {
         <button id="tgScatter" class="${chartToggles.mode === "scatter" ? "on" : ""}">Price vs mileage</button>
         <button id="tgDep" class="${chartToggles.mode === "depreciation" ? "on" : ""}">Depreciation</button>
         <span style="flex:1"></span>
-        <button id="tgBands" class="${chartToggles.bands ? "on" : ""}">Deal bands</button>
+        <button id="tgBands"${v.expected == null ? " hidden" : ""} class="${chartToggles.bands ? "on" : ""}">Deal bands</button>
         <button id="tgParent" class="${chartToggles.parent ? "on" : ""}">Other trims</button>
         <button id="tgReplay">▶ Price changes</button>
       </div>
       <div class="chart-wrap"><canvas id="cohortChart"></canvas></div>
-      <div id="chartNote" class="vlog"></div>`
+      <div id="chartNote" class="vlog"></div>
+      <div class="vlog">Click a dot to compare that car with this one.</div>`
       : '<p class="vlog">Chart library unavailable offline.</p>'}
     </div>
     <div class="sect"><h3>Price history</h3>
@@ -681,9 +775,10 @@ function openDetail(rec) {
         ${kv("Drivetrain", rec.drivetrain)} ${kv("Base MSRP", rec.baseMsrp == null ? null : f$(rec.baseMsrp))}
         ${kv("Built", rec.plantCountry ? [rec.plantCity, rec.plantCountry].filter(Boolean).join(", ") : null)}
         ${kv("CPO", rec.cpo === "manufacturer" ? "Yes (OEM)" : rec.cpo === "dealer" ? "Yes (Dealer)" : null)} ${kv("Condition", conditionOf(rec))}
-        ${rec.titleBrand ? `<div><span class="k">Title</span><span class="badge r-branded">${esc(String(rec.titleBrand).toUpperCase())}</span> <span class="stats">source: ${esc(rec.titleBrandSource || "vdp")} — excluded from comps</span></div>` : ""}
+        ${rec.titleBrand ? `<div><span class="k">Title</span><span class="badge r-branded">${esc(String(rec.titleBrand).toUpperCase())}</span> <span class="stats">source: ${esc(rec.titleBrandSource || "vdp")} — excluded from comps</span></div>` : rec.titleCheck && rec.titleCheck.result === "none" ? kv("Title", `No brand or buyback found (checked ${rec.titleCheck.checkedAt})`) : ""}
       </div>
       <div style="margin-top:8px"><span class="k" style="color:var(--dim)">Options </span>${opts}</div>
+      ${stickerBlock(rec.sticker)}
     </div>`;
 
   if (hasChart) {
@@ -728,7 +823,10 @@ wireRowClicks("rows");
 wireRowClicks("triageRows");
 document.getElementById("detailClose").addEventListener("click", closeDetail);
 document.getElementById("detail").addEventListener("click", e => { if (e.target.id === "detail") closeDetail(); });
-document.addEventListener("keydown", e => { if (e.key === "Escape" && !document.getElementById("detail").hidden) closeDetail(); });
+document.addEventListener("keydown", e => {
+  if (e.key !== "Escape" || document.getElementById("detail").hidden) return;
+  if (document.getElementById("compareCard")) closeCompare(); else closeDetail();
+});
 
 ["powertrain", "year", "hideGone", "showUnverified"].forEach(id =>
   document.getElementById(id).addEventListener("change", render));
